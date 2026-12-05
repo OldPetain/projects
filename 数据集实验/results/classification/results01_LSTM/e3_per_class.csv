@@ -1,0 +1,4 @@
+model,class_id,class_name,accuracy,precision,recall,f1,support
+LSTM,0,00mm,1.0,1.0,1.0,1.0,3346
+LSTM,1,02mm,1.0,1.0,1.0,1.0,3346
+LSTM,2,20mm,1.0,1.0,1.0,1.0,3346

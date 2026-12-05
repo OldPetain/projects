@@ -1,0 +1,152 @@
+{
+  "modified": "Fri Dec 03 2021 15:36:19 GMT+0800 (中国标准时间)",
+  "background": "rgb(0,0,0)",
+  "stateEnum": [
+    {
+      "value": "红"
+    },
+    {
+      "value": "灰"
+    },
+    {
+      "value": "白"
+    }
+  ],
+  "state": "红",
+  "width": 22,
+  "height": 22,
+  "comps": [
+    {
+      "type": "shape",
+      "borderWidth": 1,
+      "borderColor": "rgb(212,0,0)",
+      "pixelPerfect": true,
+      "state": "红",
+      "rotation": 6.28319,
+      "points": [
+        0.91313,
+        10.16957,
+        21.08687,
+        10.16957,
+        5.25157,
+        5.78167,
+        16.05552,
+        5.78167,
+        13.54879,
+        1.69229,
+        8.0331,
+        1.69229
+      ],
+      "segments": [
+        1,
+        2,
+        1,
+        2,
+        1,
+        2
+      ]
+    },
+    {
+      "type": "shape",
+      "borderWidth": 1,
+      "borderColor": "rgb(212,0,0)",
+      "pixelPerfect": true,
+      "state": "红",
+      "rotation": 6.28319,
+      "points": [
+        11,
+        9.82721,
+        11,
+        22
+      ]
+    },
+    {
+      "type": "shape",
+      "borderWidth": 1,
+      "borderColor": "rgb(124,145,155)",
+      "pixelPerfect": true,
+      "state": "灰",
+      "rotation": 6.28319,
+      "points": [
+        0.91313,
+        10.16957,
+        21.08687,
+        10.16957,
+        5.25157,
+        5.78167,
+        16.05552,
+        5.78167,
+        13.54879,
+        1.69229,
+        8.0331,
+        1.69229
+      ],
+      "segments": [
+        1,
+        2,
+        1,
+        2,
+        1,
+        2
+      ]
+    },
+    {
+      "type": "shape",
+      "borderWidth": 1,
+      "borderColor": "rgb(124,145,155)",
+      "pixelPerfect": true,
+      "state": "灰",
+      "rotation": 6.28319,
+      "points": [
+        11,
+        9.82721,
+        11,
+        22
+      ]
+    },
+    {
+      "type": "shape",
+      "borderWidth": 1,
+      "borderColor": "rgb(255,255,255)",
+      "pixelPerfect": true,
+      "state": "白",
+      "rotation": 6.28319,
+      "points": [
+        0.91313,
+        10.16957,
+        21.08687,
+        10.16957,
+        5.25157,
+        5.78167,
+        16.05552,
+        5.78167,
+        13.54879,
+        1.69229,
+        8.0331,
+        1.69229
+      ],
+      "segments": [
+        1,
+        2,
+        1,
+        2,
+        1,
+        2
+      ]
+    },
+    {
+      "type": "shape",
+      "borderWidth": 1,
+      "borderColor": "rgb(255,255,255)",
+      "pixelPerfect": true,
+      "state": "白",
+      "rotation": 6.28319,
+      "points": [
+        11,
+        9.82721,
+        11,
+        22
+      ]
+    }
+  ]
+}

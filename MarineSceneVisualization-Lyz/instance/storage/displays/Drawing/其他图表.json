@@ -1,0 +1,3812 @@
+{
+  "v": "8.0.5-dev7",
+  "p": {
+    "background": "#141414",
+    "layers": [
+      {
+        "name": "0",
+        "visible": true,
+        "selectable": true,
+        "movable": true,
+        "editable": true
+      }
+    ],
+    "autoAdjustIndex": true,
+    "hierarchicalRendering": true
+  },
+  "a": {
+    "width": 1920,
+    "height": 1080,
+    "pannable": false,
+    "zoomable": false
+  },
+  "d": [
+    {
+      "c": "ht.Node",
+      "i": 28,
+      "p": {
+        "displayName": "sl_0210121_40570_43",
+        "image": "assets/2D/背景.png",
+        "position": {
+          "x": 960,
+          "y": 540
+        },
+        "width": 1920,
+        "height": 1080,
+        "tall": 20
+      },
+      "s": {
+        "select.width": 0,
+        "opacity": 1,
+        "2d.editable": false,
+        "2d.movable": false
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 95,
+      "p": {
+        "displayName": "vBox",
+        "tag": "vBox",
+        "image": "ht.drawing.vBox",
+        "position": {
+          "x": 960,
+          "y": 160
+        },
+        "anchor": {
+          "x": 0.5,
+          "y": 0
+        },
+        "width": 1600,
+        "height": 776,
+        "tall": 20
+      },
+      "s": {
+        "vector.layoutable": true,
+        "visibleCascade": true,
+        "select.width": 0,
+        "2d.selectable": false
+      },
+      "a": {
+        "layoutTranslateY": 0,
+        "scrollbarColor": "rgba(61,171,255,0.2)",
+        "scrollbarWidth": 8,
+        "layoutTranslateX": 0,
+        "autoHideScrollbar": false,
+        "scrollbarInteractiveSize": 16
+      }
+    },
+    {
+      "c": "ht.Block",
+      "i": 97,
+      "p": {
+        "host": {
+          "__i": 95
+        },
+        "position": {
+          "x": 960,
+          "y": 935
+        },
+        "width": 1600,
+        "height": 1550
+      },
+      "s": {
+        "clip.host": true,
+        "2d.selectable": false,
+        "2d.editable": false,
+        "2d.movable": false
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 45,
+      "p": {
+        "displayName": "背景1",
+        "parent": {
+          "__i": 97
+        },
+        "image": "symbols/Drawing/背景1.json",
+        "host": {
+          "__i": 97
+        },
+        "position": {
+          "x": 528,
+          "y": 392
+        },
+        "width": 736,
+        "height": 464,
+        "tall": 20
+      },
+      "s": {
+        "opacity": 1,
+        "select.width": 0,
+        "2d.selectable": false,
+        "clip.host": true,
+        "2d.editable": false,
+        "2d.movable": false
+      },
+      "a": {
+        "title": "仪表盘",
+        "radius": 8,
+        "showTitle": 1
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 33,
+      "p": {
+        "displayName": "仪表10",
+        "parent": {
+          "__i": 97
+        },
+        "image": "symbols/Drawing/仪表/仪表10.json",
+        "host": {
+          "__i": 97
+        },
+        "position": {
+          "x": 296,
+          "y": 312
+        },
+        "width": 176,
+        "height": 176,
+        "tall": 20
+      },
+      "s": {
+        "opacity": 1,
+        "clip.host": true,
+        "2d.editable": false,
+        "2d.movable": false,
+        "select.width": 0
+      },
+      "a": {
+        "value": 40
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 34,
+      "p": {
+        "displayName": "仪表11",
+        "parent": {
+          "__i": 97
+        },
+        "image": "symbols/Drawing/仪表/仪表11.json",
+        "host": {
+          "__i": 97
+        },
+        "position": {
+          "x": 528,
+          "y": 312
+        },
+        "width": 176,
+        "height": 176,
+        "tall": 20
+      },
+      "s": {
+        "opacity": 1,
+        "clip.host": true,
+        "2d.editable": false,
+        "2d.movable": false,
+        "select.width": 0
+      },
+      "a": {
+        "value": 40
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 35,
+      "p": {
+        "displayName": "仪表11",
+        "parent": {
+          "__i": 97
+        },
+        "image": "symbols/Drawing/仪表/仪表14.json",
+        "host": {
+          "__i": 97
+        },
+        "position": {
+          "x": 756,
+          "y": 312
+        },
+        "width": 176,
+        "height": 176,
+        "tall": 20
+      },
+      "s": {
+        "opacity": 1,
+        "clip.host": true,
+        "2d.editable": false,
+        "2d.movable": false,
+        "select.width": 0
+      },
+      "a": {
+        "value": 40
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 36,
+      "p": {
+        "displayName": "仪表12",
+        "parent": {
+          "__i": 97
+        },
+        "image": "symbols/Drawing/仪表/仪表12.json",
+        "host": {
+          "__i": 97
+        },
+        "position": {
+          "x": 296,
+          "y": 512
+        },
+        "width": 176,
+        "height": 176,
+        "tall": 20
+      },
+      "s": {
+        "opacity": 1,
+        "clip.host": true,
+        "2d.editable": false,
+        "2d.movable": false,
+        "select.width": 0
+      },
+      "a": {
+        "value": 40
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 37,
+      "p": {
+        "displayName": "仪表13",
+        "parent": {
+          "__i": 97
+        },
+        "image": "symbols/Drawing/仪表/仪表13.json",
+        "host": {
+          "__i": 97
+        },
+        "position": {
+          "x": 528,
+          "y": 512
+        },
+        "width": 176,
+        "height": 176,
+        "tall": 20
+      },
+      "s": {
+        "opacity": 1,
+        "clip.host": true,
+        "2d.editable": false,
+        "2d.movable": false,
+        "select.width": 0
+      },
+      "a": {
+        "value": 40
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 38,
+      "p": {
+        "displayName": "仪表15",
+        "parent": {
+          "__i": 97
+        },
+        "image": "symbols/Drawing/仪表/仪表15.json",
+        "host": {
+          "__i": 97
+        },
+        "position": {
+          "x": 756,
+          "y": 512
+        },
+        "width": 176,
+        "height": 176,
+        "tall": 20
+      },
+      "s": {
+        "opacity": 1,
+        "clip.host": true,
+        "2d.editable": false,
+        "2d.movable": false,
+        "select.width": 0
+      },
+      "a": {
+        "value": 40
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 46,
+      "p": {
+        "displayName": "背景1",
+        "parent": {
+          "__i": 97
+        },
+        "image": "symbols/Drawing/背景1.json",
+        "host": {
+          "__i": 97
+        },
+        "position": {
+          "x": 528,
+          "y": 788
+        },
+        "width": 736,
+        "height": 264,
+        "tall": 20
+      },
+      "s": {
+        "opacity": 1,
+        "select.width": 0,
+        "2d.selectable": false,
+        "clip.host": true,
+        "2d.editable": false,
+        "2d.movable": false
+      },
+      "a": {
+        "title": "雷达图",
+        "radius": 8,
+        "showTitle": 1
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 39,
+      "p": {
+        "displayName": "radar",
+        "parent": {
+          "__i": 97
+        },
+        "image": "ht.drawing.radar",
+        "host": {
+          "__i": 97
+        },
+        "position": {
+          "x": 760,
+          "y": 804
+        },
+        "width": 224,
+        "height": 200,
+        "tall": 20
+      },
+      "s": {
+        "opacity": 1,
+        "select.width": 0,
+        "clip.host": true,
+        "2d.editable": false,
+        "2d.movable": false
+      },
+      "a": {
+        "dataModel": {
+          "__dm": "{\"v\":\"8.0.5-dev7\",\"p\":{\"autoAdjustIndex\":true,\"hierarchicalRendering\":false},\"d\":[{\"c\":\"ht.Data\",\"i\":4653765,\"p\":{\"displayName\":\"series1\"},\"a\":{\"value\":[88,81,27,87,82,69]}}]}"
+        },
+        "axisName": {
+          "visible": true,
+          "color": "rgba(255,255,255,0.8)",
+          "font": "12px D-DIN-PRO-Regular",
+          "overflow": "clip",
+          "ellipsis": "...",
+          "borderWidth": 0,
+          "borderDashOffset": 0,
+          "cornerRadius": 0,
+          "shadowBlur": 6,
+          "shadowOffsetX": 3,
+          "shadowOffsetY": 3
+        },
+        "labelStyle": {
+          "visible": true,
+          "relativeToName": true,
+          "position": "top",
+          "distance": 0,
+          "align": "center",
+          "vAlign": "",
+          "offset": 0,
+          "rotate": 0,
+          "color": "rgb(255,255,255)",
+          "font": "14px D-DIN-PRO-Regular",
+          "overflow": "clip",
+          "ellipsis": "...",
+          "formatter": "{a}{unit|%}",
+          "rich": [
+            {
+              "styleName": "unit",
+              "type": "text",
+              "font": "12px D-DIN-PRO-Regular",
+              "color": "rgba(255,255,255,0.4)",
+              "vAlign": "bottom",
+              "shadowBlur": 6,
+              "shadowOffsetX": 3,
+              "shadowOffsetY": 3
+            }
+          ],
+          "width": 100,
+          "height": 20,
+          "borderWidth": 0,
+          "borderDashOffset": 0,
+          "cornerRadius": 0,
+          "shadowBlur": 6,
+          "shadowOffsetX": 3,
+          "shadowOffsetY": 3
+        },
+        "outerRadius": 72,
+        "indicator": [
+          {
+            "name": "item1",
+            "max": 100
+          },
+          {
+            "name": "item2",
+            "max": 100
+          },
+          {
+            "name": "item3",
+            "max": 100
+          },
+          {
+            "name": "item4",
+            "max": 100
+          },
+          {
+            "name": "item5",
+            "max": 100
+          },
+          {
+            "name": "item6",
+            "max": 100
+          }
+        ],
+        "axisLabel": {
+          "visible": false,
+          "gapToLine": 4,
+          "rotate": 0,
+          "color": "rgb(255,255,255)",
+          "font": "14px arial, sans-serif",
+          "overflow": "clip",
+          "ellipsis": "...",
+          "minLabelVisible": true,
+          "maxLabelVisible": true,
+          "borderWidth": 0,
+          "borderDashOffset": 0,
+          "cornerRadius": 0,
+          "shadowBlur": 6,
+          "shadowOffsetX": 3,
+          "shadowOffsetY": 3
+        },
+        "nameGap": 4,
+        "splitLine": {
+          "visible": true,
+          "color": "rgba(255,255,255,0.2)",
+          "width": 1,
+          "dashOffset": 0,
+          "cap": "round",
+          "join": "round"
+        },
+        "axisLine": {
+          "visible": true,
+          "color": "rgba(255,255,255,0.2)",
+          "width": 1,
+          "dashOffset": 0,
+          "cap": "round",
+          "join": "round",
+          "innerSymbol": "none",
+          "innerSymbolWidth": 10,
+          "innerSymbolHeight": 15,
+          "innerSymbolOffset": 0,
+          "outerSymbol": "none",
+          "outerSymbolWidth": 10,
+          "outerSymbolHeight": 15,
+          "outerSymbolOffset": 0
+        },
+        "splitArea": {
+          "visible": false,
+          "color": [
+            "rgba(212,225,255,0.05)",
+            "rgba(176,209,255,0.10)"
+          ]
+        },
+        "lineStyle": {
+          "width": 2,
+          "dashOffset": 0,
+          "cap": "round",
+          "join": "round"
+        },
+        "symbolStyle": {
+          "width": 0,
+          "height": 0,
+          "offset": 0,
+          "shadowBlur": 6,
+          "shadowOffsetX": 3,
+          "shadowOffsetY": 3
+        },
+        "colors": [
+          [
+            "radial",
+            0.5,
+            0.5,
+            0.5,
+            0,
+            "rgb(255,74,186)",
+            0.333,
+            "rgb(255,119,0)",
+            0.666,
+            "rgb(102,222,214)",
+            1,
+            "rgb(70,167,232)"
+          ],
+          "rgb(20,62,179)",
+          "rgb(0,153,255)",
+          "rgb(119,110,255)",
+          "rgb(104,212,143)",
+          "rgb(255,145,145)",
+          "rgb(255,201,211)",
+          "rgb(255,179,79)",
+          "rgb(255,208,69)"
+        ],
+        "areaFillColors": [
+          [
+            "radial",
+            0.5,
+            0.5,
+            0.5,
+            0,
+            "rgba(255,74,186,0.4)",
+            0.333,
+            "rgba(255,119,0,0.4)",
+            0.666,
+            "rgba(102,222,214,0.4)",
+            1,
+            "rgba(70,167,232,0.4)"
+          ],
+          [
+            "radial",
+            0.5,
+            0.5,
+            0.5,
+            0,
+            "rgba(70,127,250,0.00)",
+            1,
+            "rgb(46,150,255)"
+          ]
+        ],
+        "areaStyle": {
+          "visible": true,
+          "opacity": 0.5
+        },
+        "centerY": 0.5,
+        "toolTipOption": {
+          "background": "rgba(0,0,0,0)",
+          "backgroundImage": "symbols/Drawing/tooltip背景.json",
+          "titleVisible": true,
+          "titleBackground": [
+            "linear",
+            0.5,
+            0,
+            0.5,
+            1,
+            0,
+            "rgba(64,159,255,0.3)",
+            1,
+            "rgba(10,77,194,0.18)"
+          ],
+          "hPadding": 8,
+          "vPadding": 4,
+          "titleHeight": 28,
+          "itemHeight": 28,
+          "vGap": 0,
+          "labelStyle": {
+            "color": "rgba(255,255,255,0.8)",
+            "font": "14px SourceHanSansCN-Regular",
+            "labelValueGap": 6,
+            "titleColor": "rgb(255,255,255)",
+            "titleFont": "14px SourceHanSansCN-Regular",
+            "titleAlign": "center",
+            "nameColor": "rgba(255,255,255,0.8)",
+            "colonVisible": true,
+            "valueColor": "rgb(255,255,255)",
+            "valueFont": "bold 14px D-DIN-PRO-Medium",
+            "unitColor": "rgba(255,255,255,0.6)",
+            "unitFont": "12px SourceHanSansCN-Regular",
+            "unitAlign": "right",
+            "shadowBlur": 6,
+            "shadowOffsetX": 3,
+            "shadowOffsetY": 3
+          },
+          "iconStyle": {
+            "width": 6,
+            "height": 6,
+            "cornerRadius": [
+              2
+            ],
+            "gap": 4,
+            "backgroundVisible": true,
+            "borderWidth": 0,
+            "borderColorBrightness": 40,
+            "iconBlend": true
+          },
+          "borderStyle": {
+            "color": "rgba(228, 231, 237, 0.10)",
+            "width": 0,
+            "pattern": [],
+            "dashOffset": 0,
+            "cap": "butt",
+            "join": "round",
+            "cornerRadius": [
+              2
+            ]
+          }
+        }
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 40,
+      "p": {
+        "displayName": "radar",
+        "parent": {
+          "__i": 97
+        },
+        "image": "ht.drawing.radar",
+        "host": {
+          "__i": 97
+        },
+        "position": {
+          "x": 528,
+          "y": 804
+        },
+        "width": 224,
+        "height": 200,
+        "tall": 20
+      },
+      "s": {
+        "select.width": 0,
+        "opacity": 1,
+        "clip.host": true,
+        "2d.editable": false,
+        "2d.movable": false
+      },
+      "a": {
+        "dataModel": {
+          "__dm": "{\"v\":\"8.0.5-dev7\",\"p\":{\"autoAdjustIndex\":true,\"hierarchicalRendering\":false},\"d\":[{\"c\":\"ht.Data\",\"i\":4653766,\"p\":{\"displayName\":\"series1\"},\"a\":{\"value\":[10,15,20,18,19,19,12,24,18,20,16,22]}}]}"
+        },
+        "indicator": [
+          {
+            "name": "名称1",
+            "min": 0,
+            "max": 30
+          },
+          {
+            "name": "名称2",
+            "max": 30
+          },
+          {
+            "name": "名称3",
+            "max": 30
+          },
+          {
+            "name": "名称4",
+            "max": 30
+          },
+          {
+            "name": "名称5",
+            "max": 30
+          }
+        ],
+        "isCircle": true,
+        "labelStyle": {
+          "visible": true,
+          "relativeToName": false,
+          "position": "top",
+          "distance": 0,
+          "align": "center",
+          "vAlign": "bottom",
+          "offset": 0,
+          "rotate": 0,
+          "color": "rgb(255,255,255)",
+          "font": "12px D-DIN-PRO-Medium",
+          "lineHeight": 12,
+          "overflow": "clip",
+          "ellipsis": "...",
+          "formatter": "{a}{style1|%}",
+          "rich": [
+            {
+              "styleName": "style1",
+              "type": "text",
+              "font": "10px D-DIN-PRO-Medium",
+              "color": "rgba(255,255,255,0.6)",
+              "vAlign": "bottom",
+              "lineHeight": 12,
+              "shadowBlur": 6,
+              "shadowOffsetX": 3,
+              "shadowOffsetY": 3
+            },
+            null
+          ],
+          "borderWidth": 0,
+          "borderDashOffset": 0,
+          "cornerRadius": 0,
+          "shadowBlur": 6,
+          "shadowOffsetX": 3,
+          "shadowOffsetY": 3
+        },
+        "splitArea": {
+          "visible": false,
+          "color": [
+            "rgba(0,153,255,0.1)",
+            null
+          ]
+        },
+        "axisLabel": {
+          "visible": false,
+          "gapToLine": 8,
+          "rotate": 0,
+          "color": "rgb(255,255,255)",
+          "font": "14px arial, sans-serif",
+          "overflow": "clip",
+          "ellipsis": "...",
+          "minLabelVisible": true,
+          "maxLabelVisible": true,
+          "borderWidth": 0,
+          "borderDashOffset": 0,
+          "cornerRadius": 0
+        },
+        "axisTick": {
+          "visible": false,
+          "length": 0.1,
+          "color": "rgba(138,214,255,0.50)",
+          "width": 3,
+          "dashOffset": 1,
+          "cap": "round",
+          "join": "round"
+        },
+        "colors": [
+          "rgb(166,210,255)",
+          "rgb(20,62,179)",
+          "rgb(0,153,255)",
+          "rgb(119,110,255)",
+          "rgb(104,212,143)",
+          "rgb(255,145,145)",
+          "rgb(255,201,211)",
+          "rgb(255,179,79)",
+          "rgb(255,208,69)"
+        ],
+        "isCrossZero": true,
+        "splitNumber": 4,
+        "axisLine": {
+          "visible": true,
+          "color": "rgba(119,173,201,0.2)",
+          "width": 1,
+          "pattern": [
+            3
+          ],
+          "dashOffset": 0,
+          "cap": "round",
+          "join": "round",
+          "innerSymbol": "none",
+          "innerSymbolWidth": 10,
+          "innerSymbolHeight": 15,
+          "innerSymbolOffset": 0,
+          "outerSymbol": "none",
+          "outerSymbolWidth": 10,
+          "outerSymbolHeight": 15,
+          "outerSymbolOffset": 0
+        },
+        "splitLine": {
+          "visible": true,
+          "color": "rgba(98,162,240,0.2)",
+          "width": 1,
+          "pattern": [
+            2
+          ],
+          "dashOffset": 0,
+          "cap": "round",
+          "join": "round"
+        },
+        "axisName": {
+          "visible": true,
+          "color": "rgba(161,208,255,0.8)",
+          "font": "10px D-DIN-PRO-Medium",
+          "overflow": "clip",
+          "ellipsis": "...",
+          "rich": [
+            {
+              "styleName": "style1",
+              "type": "text",
+              "font": "14px arial, sans-serif",
+              "color": "rgb(110,216,255)",
+              "align": "center",
+              "vAlign": "bottom"
+            },
+            {
+              "styleName": "style2",
+              "type": "text",
+              "font": "10px arial, sans-serif",
+              "color": "rgb(110,216,255)",
+              "align": "center",
+              "vAlign": "bottom"
+            }
+          ],
+          "borderWidth": 0,
+          "borderDashOffset": 0,
+          "cornerRadius": 0,
+          "shadowBlur": 6,
+          "shadowOffsetX": 3,
+          "shadowOffsetY": 3
+        },
+        "areaStyle": {
+          "visible": true,
+          "opacity": 0.5
+        },
+        "outerRadius": 72,
+        "nameGap": 4,
+        "transition": {
+          "enabled": true,
+          "duration": 1500
+        },
+        "toolTipOption": {
+          "background": "rgba(0,0,0,0)",
+          "backgroundImage": "symbols/Drawing/tooltip背景.json",
+          "titleVisible": true,
+          "titleBackground": [
+            "linear",
+            0.5,
+            0,
+            0.5,
+            1,
+            0,
+            "rgba(64,159,255,0.3)",
+            1,
+            "rgba(10,77,194,0.18)"
+          ],
+          "hPadding": 8,
+          "vPadding": 4,
+          "titleHeight": 28,
+          "itemHeight": 28,
+          "vGap": 0,
+          "labelStyle": {
+            "color": "rgba(255,255,255,0.8)",
+            "font": "14px SourceHanSansCN-Regular",
+            "labelValueGap": 6,
+            "titleColor": "rgb(255,255,255)",
+            "titleFont": "14px SourceHanSansCN-Regular",
+            "titleAlign": "center",
+            "nameColor": "rgba(255,255,255,0.8)",
+            "colonVisible": true,
+            "valueColor": "rgb(255,255,255)",
+            "valueFont": "bold 14px D-DIN-PRO-Medium",
+            "unitColor": "rgba(255,255,255,0.6)",
+            "unitFont": "12px SourceHanSansCN-Regular",
+            "unitAlign": "right",
+            "shadowBlur": 6,
+            "shadowOffsetX": 3,
+            "shadowOffsetY": 3
+          },
+          "iconStyle": {
+            "width": 6,
+            "height": 6,
+            "cornerRadius": [
+              2
+            ],
+            "gap": 4,
+            "backgroundVisible": true,
+            "borderWidth": 0,
+            "borderColorBrightness": 40,
+            "iconBlend": true
+          },
+          "borderStyle": {
+            "color": "rgba(228, 231, 237, 0.10)",
+            "width": 0,
+            "pattern": [],
+            "dashOffset": 0,
+            "cap": "butt",
+            "join": "round",
+            "cornerRadius": [
+              2
+            ]
+          }
+        },
+        "clockwise": true,
+        "areaFillColors": [
+          [
+            "radial",
+            0.5,
+            0.5,
+            0.71926,
+            0,
+            "rgba(28,77,212,0.00)",
+            1,
+            "rgb(0,140,255)"
+          ],
+          [
+            "radial",
+            0.5,
+            0.5,
+            0.5,
+            0,
+            "rgba(70,127,250,0.00)",
+            1,
+            "rgb(46,150,255)"
+          ]
+        ],
+        "toolTipEnabled": true,
+        "centerY": 0.5,
+        "symbolStyle": {
+          "width": 5,
+          "height": 5,
+          "offset": 0,
+          "shadowBlur": 6,
+          "shadowOffsetX": 3,
+          "shadowOffsetY": 3
+        }
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 41,
+      "p": {
+        "displayName": "雷达",
+        "parent": {
+          "__i": 97
+        },
+        "image": "symbols/Drawing/图表/雷达.json",
+        "host": {
+          "__i": 97
+        },
+        "position": {
+          "x": 296,
+          "y": 804
+        },
+        "width": 224,
+        "height": 200,
+        "tall": 20
+      },
+      "s": {
+        "opacity": 1,
+        "select.width": 0,
+        "clip.host": true,
+        "2d.editable": false,
+        "2d.movable": false
+      },
+      "a": {
+        "toolTipOption": {
+          "background": "rgba(0,0,0,0)",
+          "backgroundImage": "symbols/Drawing/tooltip背景.json",
+          "titleVisible": true,
+          "titleBackground": [
+            "linear",
+            0.5,
+            0,
+            0.5,
+            1,
+            0,
+            "rgba(64,159,255,0.3)",
+            1,
+            "rgba(10,77,194,0.18)"
+          ],
+          "hPadding": 8,
+          "vPadding": 4,
+          "titleHeight": 28,
+          "itemHeight": 28,
+          "vGap": 0,
+          "labelStyle": {
+            "color": "rgba(255,255,255,0.8)",
+            "font": "14px SourceHanSansCN-Regular",
+            "labelValueGap": 6,
+            "titleColor": "rgb(255,255,255)",
+            "titleFont": "14px SourceHanSansCN-Regular",
+            "titleAlign": "center",
+            "nameColor": "rgba(255,255,255,0.8)",
+            "colonVisible": true,
+            "valueColor": "rgb(255,255,255)",
+            "valueFont": "bold 14px D-DIN-PRO-Medium",
+            "unitColor": "rgba(255,255,255,0.6)",
+            "unitFont": "12px SourceHanSansCN-Regular",
+            "unitAlign": "right",
+            "shadowBlur": 6,
+            "shadowOffsetX": 3,
+            "shadowOffsetY": 3
+          },
+          "iconStyle": {
+            "width": 6,
+            "height": 6,
+            "cornerRadius": [
+              2
+            ],
+            "gap": 4,
+            "backgroundVisible": true,
+            "borderWidth": 0,
+            "borderColorBrightness": 40,
+            "iconBlend": true
+          },
+          "borderStyle": {
+            "color": "rgba(228, 231, 237, 0.10)",
+            "width": 0,
+            "pattern": [],
+            "dashOffset": 0,
+            "cap": "butt",
+            "join": "round",
+            "cornerRadius": [
+              2
+            ]
+          }
+        }
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 49,
+      "p": {
+        "displayName": "背景1",
+        "parent": {
+          "__i": 97
+        },
+        "image": "symbols/Drawing/背景1.json",
+        "host": {
+          "__i": 97
+        },
+        "position": {
+          "x": 928,
+          "y": 160
+        },
+        "anchor": {
+          "x": 0,
+          "y": 0
+        },
+        "width": 832,
+        "height": 232,
+        "tall": 20
+      },
+      "s": {
+        "opacity": 1,
+        "select.width": 0,
+        "2d.selectable": false,
+        "clip.host": true,
+        "2d.editable": false,
+        "2d.movable": false
+      },
+      "a": {
+        "title": "进度条",
+        "radius": 8,
+        "showTitle": 1
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 57,
+      "p": {
+        "displayName": "progress",
+        "parent": {
+          "__i": 97
+        },
+        "image": "ht.drawing.progress",
+        "host": {
+          "__i": 97
+        },
+        "position": {
+          "x": 1056,
+          "y": 296
+        },
+        "width": 176,
+        "height": 176,
+        "tall": 20
+      },
+      "s": {
+        "pixelPerfect": false,
+        "opacity": 1,
+        "type": "ht.drawing.progress",
+        "clip.host": true,
+        "2d.editable": false,
+        "2d.movable": false,
+        "select.width": 0
+      },
+      "a": {
+        "progressType": "line",
+        "valueMode": true,
+        "percent": 48,
+        "successPercent": 0,
+        "value": 40,
+        "successValue": 0,
+        "maxValue": 100,
+        "roundLinecap": false,
+        "lineTypeStyle": {
+          "image": "symbols/Drawing/仪表/进度条样式_01.json",
+          "cornerRadius": [
+            1
+          ],
+          "endShape": "",
+          "endShapeWidth": 2,
+          "gapToBackLine": 4,
+          "pointerImageWidth": 4,
+          "pointerImageHeight": 4,
+          "pointerImageOffsetX": 0,
+          "pointerImageOffsetY": 0,
+          "stripeWidth": 1,
+          "stripeAngle": 30,
+          "stripeGap": 2
+        },
+        "ringTypeStyle": {
+          "radius": 50,
+          "startAngle": -90,
+          "stripeWidth": 1
+        },
+        "dashboardTypeStyle": {
+          "radius": 50,
+          "openAngle": 75,
+          "openDirection": "bottom",
+          "stripeWidth": 1
+        },
+        "labelStyle": {
+          "visible": true,
+          "color": "rgb(255,255,255)",
+          "font": "18px D-DIN-PRO-Medium",
+          "position": "bottom",
+          "width": 43,
+          "leftGap": 12,
+          "rightGap": 6,
+          "offsetX": 0,
+          "offsetY": 0,
+          "overflow": "clip",
+          "ellipsis": "...",
+          "formatter": "{a}%",
+          "valueModeFormatter": "{a}",
+          "getFormatter": "__ht__function(info, data, view) {var text = info.text\nreturn Math.round(text) +\"%\"}",
+          "shadowBlur": 6,
+          "shadowOffsetX": 3,
+          "shadowOffsetY": 3
+        },
+        "backLineStyle": {
+          "width": 8,
+          "cornerRadius": [
+            1
+          ]
+        },
+        "progressLineStyle": {
+          "width": 20,
+          "gradientAlongShape": false,
+          "color": [
+            "linear",
+            0,
+            0.5,
+            1,
+            0.5,
+            0,
+            "rgba(4,102,222,0.6)",
+            1,
+            "rgb(133,218,255)"
+          ],
+          "successColor": "rgb(82,196,26)",
+          "shadowBlur": 6,
+          "shadowOffsetX": 3,
+          "shadowOffsetY": 3
+        },
+        "draw": "__ht__function(g, info, data, view) {ht.Default.drawImage(g,ht.Default.getImage('symbols/Drawing/仪表/柱背景.json'), info.rect.x, info.rect.y-4, info.rect.width, info.rect.height+8)\ninfo.defaultDraw()}"
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 60,
+      "p": {
+        "displayName": "百分比圆",
+        "parent": {
+          "__i": 97
+        },
+        "image": "symbols/Drawing/仪表/百分比圆.json",
+        "host": {
+          "__i": 97
+        },
+        "position": {
+          "x": 1344,
+          "y": 296
+        },
+        "width": 176,
+        "height": 176
+      },
+      "s": {
+        "opacity": 1,
+        "clip.host": true,
+        "2d.editable": false,
+        "2d.movable": false,
+        "select.width": 0
+      },
+      "a": {
+        "value": 40
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 61,
+      "p": {
+        "displayName": "百分比圆",
+        "parent": {
+          "__i": 97
+        },
+        "image": "symbols/Drawing/仪表/百分比仪表.json",
+        "host": {
+          "__i": 97
+        },
+        "position": {
+          "x": 1632,
+          "y": 296
+        },
+        "width": 176,
+        "height": 176
+      },
+      "s": {
+        "opacity": 1,
+        "clip.host": true,
+        "2d.editable": false,
+        "2d.movable": false,
+        "select.width": 0
+      },
+      "a": {
+        "value": 40
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 12,
+      "p": {
+        "displayName": "背景1",
+        "parent": {
+          "__i": 97
+        },
+        "image": "symbols/Drawing/背景1.json",
+        "host": {
+          "__i": 97
+        },
+        "position": {
+          "x": 1056,
+          "y": 540
+        },
+        "width": 256,
+        "height": 232,
+        "tall": 20
+      },
+      "s": {
+        "opacity": 1,
+        "select.width": 0,
+        "2d.selectable": false,
+        "clip.host": true,
+        "2d.editable": false,
+        "2d.movable": false
+      },
+      "a": {
+        "title": "环图",
+        "radius": 8,
+        "showTitle": 1
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 70,
+      "p": {
+        "displayName": "背景1",
+        "parent": {
+          "__i": 97
+        },
+        "image": "symbols/Drawing/背景1.json",
+        "host": {
+          "__i": 97
+        },
+        "position": {
+          "x": 552,
+          "y": 1132
+        },
+        "width": 784,
+        "height": 360,
+        "tall": 20
+      },
+      "s": {
+        "opacity": 1,
+        "select.width": 0,
+        "2d.selectable": false,
+        "clip.host": true,
+        "2d.editable": false,
+        "2d.movable": false
+      },
+      "a": {
+        "title": "图标组",
+        "radius": 8,
+        "showTitle": 1
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 72,
+      "p": {
+        "displayName": "背景1",
+        "parent": {
+          "__i": 97
+        },
+        "image": "symbols/Drawing/背景1.json",
+        "host": {
+          "__i": 97
+        },
+        "position": {
+          "x": 552,
+          "y": 1524
+        },
+        "width": 784,
+        "height": 360,
+        "tall": 20
+      },
+      "s": {
+        "opacity": 1,
+        "select.width": 0,
+        "2d.selectable": false,
+        "clip.host": true,
+        "2d.editable": false,
+        "2d.movable": false
+      },
+      "a": {
+        "title": "轮播图",
+        "radius": 8,
+        "showTitle": 1
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 71,
+      "p": {
+        "displayName": "背景1",
+        "parent": {
+          "__i": 97
+        },
+        "image": "symbols/Drawing/背景1.json",
+        "host": {
+          "__i": 97
+        },
+        "position": {
+          "x": 1368,
+          "y": 1132
+        },
+        "width": 784,
+        "height": 360,
+        "tall": 20
+      },
+      "s": {
+        "opacity": 1,
+        "select.width": 0,
+        "2d.selectable": false,
+        "clip.host": true,
+        "2d.editable": false,
+        "2d.movable": false
+      },
+      "a": {
+        "title": "日历",
+        "radius": 8,
+        "showTitle": 1
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 73,
+      "p": {
+        "displayName": "背景1",
+        "parent": {
+          "__i": 97
+        },
+        "image": "symbols/Drawing/背景1.json",
+        "host": {
+          "__i": 97
+        },
+        "position": {
+          "x": 1368,
+          "y": 1524
+        },
+        "width": 784,
+        "height": 360,
+        "tall": 20
+      },
+      "s": {
+        "opacity": 1,
+        "select.width": 0,
+        "2d.selectable": false,
+        "clip.host": true,
+        "2d.editable": false,
+        "2d.movable": false
+      },
+      "a": {
+        "title": "旋转面板",
+        "radius": 8,
+        "showTitle": 1
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 56,
+      "p": {
+        "displayName": "环形图",
+        "parent": {
+          "__i": 97
+        },
+        "image": "symbols/Drawing/仪表/环形图.json",
+        "host": {
+          "__i": 97
+        },
+        "position": {
+          "x": 1056,
+          "y": 560
+        },
+        "width": 176,
+        "height": 176
+      },
+      "s": {
+        "opacity": 1,
+        "clip.host": true,
+        "2d.editable": false,
+        "2d.movable": false,
+        "select.width": 0
+      },
+      "a": {
+        "dataModel": {
+          "__dm": "{\"v\":\"8.0.5-dev7\",\"p\":{\"autoAdjustIndex\":true,\"hierarchicalRendering\":false},\"d\":[{\"c\":\"ht.Data\",\"i\":4653767,\"p\":{\"displayName\":\"Finished\"},\"s\":{\"icon\":\"symbols/Drawing/完成.json\",\"visible\":true},\"a\":{\"value\":856,\"icon\":\"symbols/Drawing/加油站.json\"}},{\"c\":\"ht.Data\",\"i\":4653768,\"p\":{\"displayName\":\"In Transit\"},\"s\":{\"icon\":\"symbols/Drawing/在途.json\"},\"a\":{\"value\":413,\"icon\":\"symbols/Drawing/加气站.json\"}},{\"c\":\"ht.Data\",\"i\":4653769,\"p\":{\"displayName\":\"Unfinished\"},\"s\":{\"icon\":\"symbols/Drawing/未完成.json\"},\"a\":{\"value\":731,\"nameEng\":\"Gas Station\",\"icon\":\"symbols/Drawing/加氢站.json\"}}]}"
+        }
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 51,
+      "p": {
+        "displayName": "背景1",
+        "parent": {
+          "__i": 97
+        },
+        "image": "symbols/Drawing/背景1.json",
+        "host": {
+          "__i": 97
+        },
+        "position": {
+          "x": 1344,
+          "y": 540
+        },
+        "width": 256,
+        "height": 232,
+        "tall": 20
+      },
+      "s": {
+        "opacity": 1,
+        "select.width": 0,
+        "2d.selectable": false,
+        "clip.host": true,
+        "2d.editable": false,
+        "2d.movable": false
+      },
+      "a": {
+        "title": "水波图",
+        "radius": 8,
+        "showTitle": 1
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 63,
+      "p": {
+        "displayName": "水波图",
+        "parent": {
+          "__i": 97
+        },
+        "image": "symbols/Drawing/仪表/水波图.json",
+        "host": {
+          "__i": 97
+        },
+        "position": {
+          "x": 1344,
+          "y": 560
+        },
+        "width": 176,
+        "height": 176
+      },
+      "s": {
+        "opacity": 1,
+        "clip.host": true,
+        "2d.editable": false,
+        "2d.movable": false,
+        "select.width": 0
+      },
+      "a": {
+        "value": 40
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 52,
+      "p": {
+        "displayName": "背景1",
+        "parent": {
+          "__i": 97
+        },
+        "image": "symbols/Drawing/背景1.json",
+        "host": {
+          "__i": 97
+        },
+        "position": {
+          "x": 1632,
+          "y": 540
+        },
+        "width": 256,
+        "height": 232,
+        "tall": 20
+      },
+      "s": {
+        "opacity": 1,
+        "select.width": 0,
+        "2d.selectable": false,
+        "clip.host": true,
+        "2d.editable": false,
+        "2d.movable": false
+      },
+      "a": {
+        "title": "和弦图",
+        "radius": 8,
+        "showTitle": 1
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 64,
+      "p": {
+        "displayName": "chord",
+        "parent": {
+          "__i": 97
+        },
+        "image": "ht.drawing.chord",
+        "host": {
+          "__i": 97
+        },
+        "position": {
+          "x": 1632,
+          "y": 560
+        },
+        "width": 176,
+        "height": 176
+      },
+      "s": {
+        "opacity": 1,
+        "clip.host": true,
+        "2d.editable": false,
+        "2d.movable": false,
+        "select.width": 0
+      },
+      "a": {
+        "dataModel": {
+          "__dm": "{\"v\":\"8.0.5-dev7\",\"p\":{\"autoAdjustIndex\":true,\"hierarchicalRendering\":false},\"d\":[{\"c\":\"ht.Data\",\"i\":4653770,\"p\":{\"displayName\":\"A\"}},{\"c\":\"ht.Data\",\"i\":4653771,\"p\":{\"displayName\":\"B\"}},{\"c\":\"ht.Data\",\"i\":4653772,\"p\":{\"displayName\":\"C\"}},{\"c\":\"ht.Data\",\"i\":4653773,\"p\":{\"displayName\":\"D\"}},{\"c\":\"ht.Data\",\"i\":4653774,\"p\":{\"displayName\":\"E\"}},{\"c\":\"ht.Data\",\"i\":4653775,\"p\":{\"displayName\":\"F\"}}]}"
+        },
+        "colors": [
+          [
+            "linear",
+            0.5,
+            0,
+            0.5,
+            1,
+            0,
+            "rgba(145, 217, 255, 1)",
+            1,
+            "rgba(67, 157, 255, 1)"
+          ],
+          [
+            "linear",
+            0.5,
+            0,
+            0.5,
+            1,
+            0,
+            "rgb(221,227,237)",
+            1,
+            "rgb(189,200,217)"
+          ],
+          [
+            "linear",
+            0.5,
+            0,
+            0.5,
+            1,
+            0,
+            "rgb(165,242,219)",
+            1,
+            "rgb(114,224,193)"
+          ],
+          [
+            "linear",
+            0.5,
+            0,
+            0.5,
+            1,
+            0,
+            "rgba(219, 212, 255, 1)",
+            1,
+            "rgba(188, 176, 255, 1)"
+          ],
+          [
+            "linear",
+            0.5,
+            0,
+            0.5,
+            1,
+            0,
+            "rgb(255,189,163)",
+            1,
+            "rgb(255,128,99)"
+          ],
+          [
+            "linear",
+            0.5,
+            0,
+            0.5,
+            1,
+            0,
+            "rgb(255,233,179)",
+            1,
+            "rgb(252,192,114)"
+          ]
+        ],
+        "dataWidth": 4,
+        "startAngle": 90,
+        "gapAngle": 8,
+        "lineStyle": {
+          "opacity": 0.3
+        },
+        "labelStyle": {
+          "surround": true,
+          "gap": 4,
+          "color": "rgb(255,255,255)",
+          "font": "12px D-DIN-PRO-Medium"
+        },
+        "links": [
+          {
+            "source": "A",
+            "target": "B",
+            "value": 2
+          },
+          {
+            "source": "B",
+            "target": "C",
+            "value": 2
+          },
+          {
+            "source": "A",
+            "target": "C",
+            "value": 2
+          },
+          {
+            "source": "C",
+            "target": "D",
+            "value": 2
+          },
+          {
+            "source": "C",
+            "target": "E",
+            "value": 2
+          },
+          {
+            "source": "D",
+            "target": "E",
+            "value": 2
+          },
+          {
+            "source": "E",
+            "target": "F",
+            "value": 2
+          },
+          {
+            "source": "F",
+            "target": "B",
+            "value": 1
+          }
+        ]
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 53,
+      "p": {
+        "displayName": "背景1",
+        "parent": {
+          "__i": 97
+        },
+        "image": "symbols/Drawing/背景1.json",
+        "host": {
+          "__i": 97
+        },
+        "position": {
+          "x": 1056,
+          "y": 920
+        },
+        "anchor": {
+          "x": 0.5,
+          "y": 1
+        },
+        "width": 256,
+        "height": 232,
+        "tall": 20
+      },
+      "s": {
+        "opacity": 1,
+        "select.width": 0,
+        "2d.selectable": false,
+        "clip.host": true,
+        "2d.editable": false,
+        "2d.movable": false
+      },
+      "a": {
+        "title": "旭日图",
+        "radius": 8,
+        "showTitle": 1
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 65,
+      "p": {
+        "displayName": "sunburst",
+        "parent": {
+          "__i": 97
+        },
+        "image": "ht.drawing.sunburst",
+        "host": {
+          "__i": 97
+        },
+        "position": {
+          "x": 1056,
+          "y": 824
+        },
+        "width": 176,
+        "height": 176
+      },
+      "s": {
+        "opacity": 1,
+        "clip.host": true,
+        "2d.editable": false,
+        "2d.movable": false,
+        "select.width": 0
+      },
+      "a": {
+        "dataModel": {
+          "__dm": "{\"v\":\"8.0.5-dev7\",\"p\":{\"autoAdjustIndex\":true,\"hierarchicalRendering\":false},\"d\":[{\"c\":\"ht.Data\",\"i\":4653776,\"p\":{\"displayName\":\"1\"},\"s\":{\"itemStyle\":{\"color\":\"rgba(67, 157, 255, 1)\",\"borderColor\":\"rgba(145, 217, 255, 1)\",\"borderWidth\":1}}},{\"c\":\"ht.Data\",\"i\":4653777,\"p\":{\"displayName\":\"1-1\",\"parent\":{\"__i\":4653776}},\"s\":{\"itemStyle\":{\"color\":\"rgba(67,157,255,0.7)\",\"borderColor\":\"rgba(145, 217, 255, 1)\",\"borderWidth\":1}},\"a\":{\"value\":10}},{\"c\":\"ht.Data\",\"i\":4653778,\"p\":{\"displayName\":\"1-1-1\",\"parent\":{\"__i\":4653777}},\"s\":{\"itemStyle\":{\"color\":\"rgba(67,157,255,0.4)\",\"borderColor\":\"rgba(145, 217, 255, 1)\",\"borderWidth\":1}},\"a\":{\"value\":4}},{\"c\":\"ht.Data\",\"i\":4653779,\"p\":{\"displayName\":\"1-1-2\",\"parent\":{\"__i\":4653777}},\"s\":{\"itemStyle\":{\"color\":\"rgba(67,157,255,0.3)\",\"borderColor\":\"rgba(145, 217, 255, 1)\",\"borderWidth\":1}},\"a\":{\"value\":6}},{\"c\":\"ht.Data\",\"i\":4653780,\"p\":{\"displayName\":\"1-2\",\"parent\":{\"__i\":4653776}},\"s\":{\"itemStyle\":{\"color\":\"rgba(67,157,255,0.6)\",\"borderColor\":\"rgba(145, 217, 255, 1)\",\"borderWidth\":1}},\"a\":{\"value\":5}},{\"c\":\"ht.Data\",\"i\":4653781,\"p\":{\"displayName\":\"1-2-1\",\"parent\":{\"__i\":4653780}},\"s\":{\"itemStyle\":{\"color\":\"rgba(67,157,255,0.4)\",\"innerCornerRadius\":0,\"borderColor\":\"rgba(145, 217, 255, 1)\",\"borderWidth\":1}},\"a\":{\"value\":5}},{\"c\":\"ht.Data\",\"i\":4653782,\"p\":{\"displayName\":\"2\"},\"s\":{\"itemStyle\":{\"color\":\"rgb(255,128,99)\",\"borderColor\":\"rgb(255,189,163)\",\"borderWidth\":1}}},{\"c\":\"ht.Data\",\"i\":4653783,\"p\":{\"displayName\":\"2-1\",\"parent\":{\"__i\":4653782}},\"s\":{\"itemStyle\":{\"color\":\"rgba(255,128,99,0.7)\",\"borderColor\":\"rgb(255,189,163)\",\"borderWidth\":1}},\"a\":{\"value\":8}},{\"c\":\"ht.Data\",\"i\":4653784,\"p\":{\"displayName\":\"2-1-1\",\"parent\":{\"__i\":4653783}},\"s\":{\"itemStyle\":{\"color\":\"rgba(255,128,99,0.4)\",\"borderColor\":\"rgb(255,189,163)\",\"borderWidth\":1}},\"a\":{\"value\":5}},{\"c\":\"ht.Data\",\"i\":4653785,\"p\":{\"displayName\":\"2-1-2\",\"parent\":{\"__i\":4653783}},\"s\":{\"itemStyle\":{\"color\":\"rgba(255,128,99,0.3)\",\"borderColor\":\"rgb(255,189,163)\",\"borderWidth\":1}},\"a\":{\"value\":3}},{\"c\":\"ht.Data\",\"i\":4653786,\"p\":{\"displayName\":\"2-2\",\"parent\":{\"__i\":4653782}},\"s\":{\"itemStyle\":{\"color\":\"rgba(255,128,99,0.8)\",\"borderColor\":\"rgb(255,189,163)\",\"borderWidth\":1}},\"a\":{\"value\":4}},{\"c\":\"ht.Data\",\"i\":4653787,\"p\":{\"displayName\":\"2-2-1\",\"parent\":{\"__i\":4653786}},\"s\":{\"itemStyle\":{\"color\":\"rgba(255,128,99,0.4)\",\"borderColor\":\"rgb(255,189,163)\",\"borderWidth\":1}},\"a\":{\"value\":3}},{\"c\":\"ht.Data\",\"i\":4653788,\"p\":{\"displayName\":\"2-2-2\",\"parent\":{\"__i\":4653786}},\"s\":{\"itemStyle\":{\"color\":\"rgba(255,128,99,0.3)\",\"borderColor\":\"rgb(255,189,163)\",\"borderWidth\":1}},\"a\":{\"value\":1}}]}"
+        },
+        "colors": [
+          "rgba(67, 157, 255, 1)",
+          "rgb(204,216,232)",
+          "rgb(107,227,193)",
+          "rgba(188, 176, 255, 1)",
+          "rgb(255,128,99)",
+          "rgb(252,192,114)"
+        ],
+        "borderColors": [
+          "rgba(145, 217, 255, 1)",
+          "rgba(230, 238, 249, 1.00)",
+          "rgba(190, 255, 236, 1.00)",
+          "rgba(219, 212, 255, 1)",
+          "rgb(255,189,163)",
+          "rgb(255,233,179)"
+        ],
+        "itemStyle": {
+          "innerCornerRadius": 0,
+          "outerCornerRadius": 0,
+          "shadowColor": "rgb(0,0,0)",
+          "shadowBlur": 0,
+          "shadowOffsetX": 0,
+          "shadowOffsetY": 0,
+          "innerBorderVisible": false,
+          "borderWidth": 1,
+          "borderPattern": [],
+          "borderDashOffset": 0,
+          "borderCap": "butt",
+          "borderJoin": "miter"
+        },
+        "outerRadius": 0.9,
+        "levelsStyle": [
+          {
+            "innerRadius": "0",
+            "outerRadius": "0"
+          },
+          {
+            "innerRadius": "0",
+            "outerRadius": "34"
+          },
+          {
+            "innerRadius": "36",
+            "outerRadius": "60"
+          },
+          {
+            "innerRadius": "62",
+            "outerRadius": "86"
+          }
+        ],
+        "labelStyle": {
+          "visible": true,
+          "position": "inside",
+          "distance": 5,
+          "align": "center",
+          "vAlign": "middle",
+          "rotate": 0,
+          "rotateType": "tangential",
+          "color": "rgb(255,255,255)",
+          "font": "12px D-DIN-PRO-Medium",
+          "overflow": "clip",
+          "ellipsis": "...",
+          "borderWidth": 0,
+          "borderDashOffset": 0,
+          "cornerRadius": 0,
+          "shadowBlur": 6,
+          "shadowOffsetX": 3,
+          "shadowOffsetY": 3
+        }
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 54,
+      "p": {
+        "displayName": "背景1",
+        "parent": {
+          "__i": 97
+        },
+        "image": "symbols/Drawing/背景1.json",
+        "host": {
+          "__i": 97
+        },
+        "position": {
+          "x": 1344,
+          "y": 920
+        },
+        "anchor": {
+          "x": 0.5,
+          "y": 1
+        },
+        "width": 256,
+        "height": 232,
+        "tall": 20
+      },
+      "s": {
+        "opacity": 1,
+        "select.width": 0,
+        "2d.selectable": false,
+        "clip.host": true,
+        "2d.editable": false,
+        "2d.movable": false
+      },
+      "a": {
+        "title": "漏斗图",
+        "radius": 8,
+        "showTitle": 1
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 66,
+      "p": {
+        "displayName": "funnel",
+        "parent": {
+          "__i": 97
+        },
+        "image": "ht.drawing.funnel",
+        "host": {
+          "__i": 97
+        },
+        "position": {
+          "x": 1348,
+          "y": 824
+        },
+        "width": 216,
+        "height": 176
+      },
+      "s": {
+        "opacity": 1,
+        "clip.host": true,
+        "2d.editable": false,
+        "2d.movable": false,
+        "select.width": 0
+      },
+      "a": {
+        "dataModel": {
+          "__dm": "{\"v\":\"8.0.5-dev7\",\"p\":{\"autoAdjustIndex\":true,\"hierarchicalRendering\":false},\"d\":[{\"c\":\"ht.Data\",\"i\":4653789,\"p\":{\"displayName\":\"步骤1\"},\"a\":{\"value\":100}},{\"c\":\"ht.Data\",\"i\":4653790,\"p\":{\"displayName\":\"步骤2\"},\"a\":{\"value\":88}},{\"c\":\"ht.Data\",\"i\":4653791,\"p\":{\"displayName\":\"步骤3\"},\"a\":{\"value\":75}},{\"c\":\"ht.Data\",\"i\":4653792,\"p\":{\"displayName\":\"步骤4\"},\"a\":{\"value\":52}},{\"c\":\"ht.Data\",\"i\":4653793,\"p\":{\"displayName\":\"步骤5\"},\"a\":{\"value\":44}}]}"
+        },
+        "colors": [
+          [
+            "linear",
+            0.5,
+            0,
+            0.5,
+            1,
+            0,
+            "rgba(145, 217, 255, 1)",
+            1,
+            "rgba(67, 157, 255, 1)"
+          ],
+          [
+            "linear",
+            0.5,
+            0,
+            0.5,
+            1,
+            0,
+            "rgb(221,227,237)",
+            1,
+            "rgb(189,200,217)"
+          ],
+          [
+            "linear",
+            0.5,
+            0,
+            0.5,
+            1,
+            0,
+            "rgb(165,242,219)",
+            1,
+            "rgb(114,224,193)"
+          ],
+          [
+            "linear",
+            0.5,
+            0,
+            0.5,
+            1,
+            0,
+            "rgba(219, 212, 255, 1)",
+            1,
+            "rgba(188, 176, 255, 1)"
+          ],
+          [
+            "linear",
+            0.5,
+            0,
+            0.5,
+            1,
+            0,
+            "rgb(255,189,163)",
+            1,
+            "rgb(255,128,99)"
+          ],
+          [
+            "linear",
+            0.5,
+            0,
+            0.5,
+            1,
+            0,
+            "rgb(255,233,179)",
+            1,
+            "rgb(252,192,114)"
+          ]
+        ],
+        "labelStyle": {
+          "visible": true,
+          "color": "rgb(255,255,255)",
+          "font": "12px D-DIN-PRO-Medium",
+          "position": "right",
+          "rotate": 0,
+          "overflow": "clip",
+          "ellipsis": "...",
+          "formatter": "{a}:   {b}{unit|kW}",
+          "rich": [
+            {
+              "styleName": "unit",
+              "type": "text",
+              "font": "10px D-DIN-PRO-Medium",
+              "color": "rgba(255,255,255,0.60)",
+              "shadowBlur": 6,
+              "shadowOffsetX": 3,
+              "shadowOffsetY": 3
+            }
+          ],
+          "padding": [
+            0
+          ],
+          "borderWidth": 0,
+          "borderDashOffset": 0,
+          "cornerRadius": 0,
+          "shadowBlur": 6,
+          "shadowOffsetX": 3,
+          "shadowOffsetY": 3
+        },
+        "funnelAlign": "left",
+        "padding": [
+          0,
+          80,
+          0,
+          0
+        ],
+        "funnelStyle": {
+          "cornerRadius": 4
+        }
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 55,
+      "p": {
+        "displayName": "背景1",
+        "parent": {
+          "__i": 97
+        },
+        "image": "symbols/Drawing/背景1.json",
+        "host": {
+          "__i": 97
+        },
+        "position": {
+          "x": 1632,
+          "y": 920
+        },
+        "anchor": {
+          "x": 0.5,
+          "y": 1
+        },
+        "width": 256,
+        "height": 232,
+        "tall": 20
+      },
+      "s": {
+        "opacity": 1,
+        "select.width": 0,
+        "2d.selectable": false,
+        "clip.host": true,
+        "2d.editable": false,
+        "2d.movable": false
+      },
+      "a": {
+        "title": "矩形树图",
+        "radius": 8,
+        "showTitle": 1
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 67,
+      "p": {
+        "displayName": "treeMap",
+        "parent": {
+          "__i": 97
+        },
+        "image": "ht.drawing.treeMap",
+        "host": {
+          "__i": 97
+        },
+        "position": {
+          "x": 1632,
+          "y": 824
+        },
+        "width": 224,
+        "height": 176
+      },
+      "s": {
+        "opacity": 1,
+        "clip.host": true,
+        "2d.editable": false,
+        "2d.movable": false,
+        "select.width": 0
+      },
+      "a": {
+        "dataModel": {
+          "__dm": "{\"v\":\"8.0.5-dev7\",\"p\":{\"autoAdjustIndex\":true,\"hierarchicalRendering\":false},\"d\":[{\"c\":\"ht.Data\",\"i\":4653794,\"p\":{\"displayName\":\"1\"},\"s\":{\"background\":\"rgba(87,136,201,0.40)\"}},{\"c\":\"ht.Data\",\"i\":4653795,\"p\":{\"displayName\":\"1-1\",\"parent\":{\"__i\":4653794}},\"a\":{\"value\":100}},{\"c\":\"ht.Data\",\"i\":4653796,\"p\":{\"displayName\":\"1-2\",\"parent\":{\"__i\":4653794}},\"a\":{\"value\":50}},{\"c\":\"ht.Data\",\"i\":4653797,\"p\":{\"displayName\":\"1-3\",\"parent\":{\"__i\":4653794}},\"a\":{\"value\":40}},{\"c\":\"ht.Data\",\"i\":4653798,\"p\":{\"displayName\":\"1-4\",\"parent\":{\"__i\":4653794}},\"a\":{\"value\":40}},{\"c\":\"ht.Data\",\"i\":4653799,\"p\":{\"displayName\":\"1-5\",\"parent\":{\"__i\":4653794}},\"a\":{\"value\":30}},{\"c\":\"ht.Data\",\"i\":4653800,\"p\":{\"displayName\":\"1-6\",\"parent\":{\"__i\":4653794}},\"a\":{\"value\":10}},{\"c\":\"ht.Data\",\"i\":4653801,\"p\":{\"displayName\":\"2\"},\"s\":{\"background\":\"rgba(87,136,201,0.40)\"}},{\"c\":\"ht.Data\",\"i\":4653802,\"p\":{\"displayName\":\"2-1\",\"parent\":{\"__i\":4653801}},\"a\":{\"value\":35}},{\"c\":\"ht.Data\",\"i\":4653803,\"p\":{\"displayName\":\"2-2\",\"parent\":{\"__i\":4653801}},\"a\":{\"value\":23}},{\"c\":\"ht.Data\",\"i\":4653804,\"p\":{\"displayName\":\"2-3\",\"parent\":{\"__i\":4653801}},\"a\":{\"value\":18}},{\"c\":\"ht.Data\",\"i\":4653805,\"p\":{\"displayName\":\"3\"},\"s\":{\"background\":\"rgba(87,136,201,0.40)\"}},{\"c\":\"ht.Data\",\"i\":4653806,\"p\":{\"displayName\":\"3-1\",\"parent\":{\"__i\":4653805}},\"a\":{\"value\":20}},{\"c\":\"ht.Data\",\"i\":4653807,\"p\":{\"displayName\":\"3-2\",\"parent\":{\"__i\":4653805}},\"a\":{\"value\":17}},{\"c\":\"ht.Data\",\"i\":4653808,\"p\":{\"displayName\":\"3-3\",\"parent\":{\"__i\":4653805}},\"a\":{\"value\":14}},{\"c\":\"ht.Data\",\"i\":4653809,\"p\":{\"displayName\":\"4\"},\"s\":{\"background\":\"rgba(87,136,201,0.40)\"}},{\"c\":\"ht.Data\",\"i\":4653810,\"p\":{\"displayName\":\"4-1\",\"parent\":{\"__i\":4653809}},\"a\":{\"value\":51}},{\"c\":\"ht.Data\",\"i\":4653811,\"p\":{\"displayName\":\"5\"},\"s\":{\"background\":\"rgba(87,136,201,0.40)\"}},{\"c\":\"ht.Data\",\"i\":4653812,\"p\":{\"displayName\":\"5-1\",\"parent\":{\"__i\":4653811}},\"s\":{\"background\":null},\"a\":{\"value\":20}},{\"c\":\"ht.Data\",\"i\":4653813,\"p\":{\"displayName\":\"5-2\",\"parent\":{\"__i\":4653811}},\"s\":{\"background\":null},\"a\":{\"value\":20}}]}"
+        },
+        "colors": [
+          [
+            "linear",
+            0.5,
+            0,
+            0.5,
+            1,
+            0,
+            "rgba(145, 217, 255, 1)",
+            1,
+            "rgba(67, 157, 255, 1)"
+          ],
+          [
+            "linear",
+            0.5,
+            0,
+            0.5,
+            1,
+            0,
+            "rgb(221,227,237)",
+            1,
+            "rgb(189,200,217)"
+          ],
+          [
+            "linear",
+            0.5,
+            0,
+            0.5,
+            1,
+            0,
+            "rgb(165,242,219)",
+            1,
+            "rgb(114,224,193)"
+          ],
+          [
+            "linear",
+            0.5,
+            0,
+            0.5,
+            1,
+            0,
+            "rgba(219, 212, 255, 1)",
+            1,
+            "rgba(188, 176, 255, 1)"
+          ],
+          [
+            "linear",
+            0.5,
+            0,
+            0.5,
+            1,
+            0,
+            "rgb(255,189,163)",
+            1,
+            "rgb(255,128,99)"
+          ],
+          [
+            "linear",
+            0.5,
+            0,
+            0.5,
+            1,
+            0,
+            "rgb(255,233,179)",
+            1,
+            "rgb(252,192,114)"
+          ]
+        ],
+        "treeMapType": "nested",
+        "borderStyle": {
+          "innerWidth": 2,
+          "innerColor": "rgba(0,0,0,0)",
+          "outerWidth": 2,
+          "outerColor": "rgba(255,255,255,0)"
+        },
+        "labelStyle": {
+          "visible": true,
+          "align": "center",
+          "vAlign": "middle",
+          "offsetX": 0,
+          "offsetY": 0,
+          "color": "rgb(16,37,68)",
+          "font": "12px D-DIN-PRO-Medium",
+          "shadowBlur": 6,
+          "shadowOffsetX": 3,
+          "shadowOffsetY": 3
+        },
+        "nestedStyle": {
+          "contentPadding": [
+            2
+          ],
+          "titleHeight": 12,
+          "titleLabelFont": "12px D-DIN-PRO-SemiBold",
+          "titleLabelColor": "rgb(255,255,255)",
+          "titleLabelOffsetX": 6
+        },
+        "hoverStyle": {
+          "maskColor": "rgba(2,13,36,0.8)",
+          "cursor": "pointer"
+        },
+        "layeredStyle": {
+          "switchTime": 750,
+          "pathHeight": 20,
+          "pathBackground": "rgb(32,63,110)",
+          "pathLabelFont": "14px arial, sans-serif",
+          "pathLabelColor": "rgb(255,255,255)"
+        },
+        "itemStyle": {
+          "cornerRadius": [
+            4
+          ]
+        }
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 77,
+      "p": {
+        "displayName": "iconGroup",
+        "parent": {
+          "__i": 97
+        },
+        "image": "ht.drawing.iconGroup",
+        "host": {
+          "__i": 97
+        },
+        "position": {
+          "x": 552,
+          "y": 1148
+        },
+        "width": 720,
+        "height": 263,
+        "tall": 20
+      },
+      "s": {
+        "opacity": 1,
+        "type": "ht.drawing.iconGroup",
+        "clip.host": true,
+        "2d.editable": false,
+        "2d.movable": false,
+        "select.width": 0
+      },
+      "a": {
+        "dataModel": {
+          "__dm": "{\"v\":\"8.0.5-dev7\",\"p\":{\"autoAdjustIndex\":true,\"hierarchicalRendering\":false},\"d\":[{\"c\":\"ht.Data\",\"i\":4653814,\"p\":{\"displayName\":\"icon1\"},\"a\":{\"name\":\"A1-01\",\"percent\":76}},{\"c\":\"ht.Data\",\"i\":4653815,\"p\":{\"displayName\":\"icon2\"},\"a\":{\"name\":\"A1-02\",\"percent\":59}},{\"c\":\"ht.Data\",\"i\":4653816,\"p\":{\"displayName\":\"icon3\"},\"a\":{\"name\":\"A1-03\",\"percent\":81}},{\"c\":\"ht.Data\",\"i\":4653817,\"p\":{\"displayName\":\"icon4\"},\"a\":{\"name\":\"A1-04\",\"percent\":25}},{\"c\":\"ht.Data\",\"i\":4653818,\"p\":{\"displayName\":\"icon5\"},\"a\":{\"name\":\"A1-05\",\"percent\":19}},{\"c\":\"ht.Data\",\"i\":4653819,\"p\":{\"displayName\":\"icon6\"},\"a\":{\"name\":\"A1-06\",\"percent\":48}},{\"c\":\"ht.Data\",\"i\":4653820,\"p\":{\"displayName\":\"icon6_6\"},\"a\":{\"name\":\"A1-07\",\"percent\":81}},{\"c\":\"ht.Data\",\"i\":4653821,\"p\":{\"displayName\":\"icon6_7\"},\"a\":{\"name\":\"A1-08\",\"percent\":57}},{\"c\":\"ht.Data\",\"i\":4653822,\"p\":{\"displayName\":\"icon6_8\"},\"a\":{\"name\":\"A1-09\",\"percent\":13}},{\"c\":\"ht.Data\",\"i\":4653823,\"p\":{\"displayName\":\"icon6_9\"},\"a\":{\"name\":\"A1-10\",\"percent\":14}},{\"c\":\"ht.Data\",\"i\":4653824,\"p\":{\"displayName\":\"icon6_10\"},\"a\":{\"name\":\"A2-11\",\"percent\":19}},{\"c\":\"ht.Data\",\"i\":4653825,\"p\":{\"displayName\":\"icon6_11\"},\"a\":{\"name\":\"A2-12\",\"percent\":81}},{\"c\":\"ht.Data\",\"i\":4653826,\"p\":{\"displayName\":\"icon6_12\"},\"a\":{\"name\":\"A2-13\",\"percent\":70}},{\"c\":\"ht.Data\",\"i\":4653827,\"p\":{\"displayName\":\"icon6_13\"},\"a\":{\"name\":\"A2-14\",\"percent\":47}},{\"c\":\"ht.Data\",\"i\":4653828,\"p\":{\"displayName\":\"icon6_14\"},\"a\":{\"name\":\"A2-15\",\"percent\":46}},{\"c\":\"ht.Data\",\"i\":4653829,\"p\":{\"displayName\":\"icon6_15\"},\"a\":{\"name\":\"A2-16\",\"percent\":28}},{\"c\":\"ht.Data\",\"i\":4653830,\"p\":{\"displayName\":\"icon6_16\"},\"a\":{\"name\":\"A2-17\",\"percent\":8}},{\"c\":\"ht.Data\",\"i\":4653831,\"p\":{\"displayName\":\"icon6_17\"},\"a\":{\"name\":\"A2-18\",\"percent\":51}},{\"c\":\"ht.Data\",\"i\":4653832,\"p\":{\"displayName\":\"icon6_18\"},\"a\":{\"name\":\"A2-19\",\"percent\":64}},{\"c\":\"ht.Data\",\"i\":4653833,\"p\":{\"displayName\":\"icon6_19\"},\"a\":{\"name\":\"A2-20\",\"percent\":40}},{\"c\":\"ht.Data\",\"i\":4653834,\"p\":{\"displayName\":\"icon6_20\"},\"a\":{\"name\":\"A2-21\",\"percent\":14}},{\"c\":\"ht.Data\",\"i\":4653835,\"p\":{\"displayName\":\"icon6_21\"},\"a\":{\"name\":\"A2-22\",\"percent\":36}},{\"c\":\"ht.Data\",\"i\":4653836,\"p\":{\"displayName\":\"icon6_22\"},\"a\":{\"name\":\"A2-23\",\"percent\":45}},{\"c\":\"ht.Data\",\"i\":4653837,\"p\":{\"displayName\":\"icon6_23\"},\"a\":{\"name\":\"A2-24\",\"percent\":77}},{\"c\":\"ht.Data\",\"i\":4653838,\"p\":{\"displayName\":\"icon6_24\"},\"a\":{\"name\":\"A2-25\",\"percent\":45}},{\"c\":\"ht.Data\",\"i\":4653839,\"p\":{\"displayName\":\"icon6_25\"},\"a\":{\"name\":\"A2-26\",\"percent\":58}},{\"c\":\"ht.Data\",\"i\":4653840,\"p\":{\"displayName\":\"icon6_26\"},\"a\":{\"name\":\"A2-27\",\"percent\":69}},{\"c\":\"ht.Data\",\"i\":4653841,\"p\":{\"displayName\":\"icon6_27\"},\"a\":{\"name\":\"A2-28\",\"percent\":28}},{\"c\":\"ht.Data\",\"i\":4653842,\"p\":{\"displayName\":\"icon6_28\"},\"a\":{\"name\":\"A2-29\",\"percent\":29}},{\"c\":\"ht.Data\",\"i\":4653843,\"p\":{\"displayName\":\"icon6_29\"},\"a\":{\"name\":\"A2-30\",\"percent\":31}},{\"c\":\"ht.Data\",\"i\":4653844,\"p\":{\"displayName\":\"icon6_30\"},\"a\":{\"name\":\"A2-31\",\"percent\":56}},{\"c\":\"ht.Data\",\"i\":4653845,\"p\":{\"displayName\":\"icon6_31\"},\"a\":{\"name\":\"A2-32\",\"percent\":74}},{\"c\":\"ht.Data\",\"i\":4653846,\"p\":{\"displayName\":\"icon6_32\"},\"a\":{\"name\":\"A2-33\",\"percent\":11}},{\"c\":\"ht.Data\",\"i\":4653847,\"p\":{\"displayName\":\"icon6_33\"},\"a\":{\"name\":\"A2-34\",\"percent\":17}},{\"c\":\"ht.Data\",\"i\":4653848,\"p\":{\"displayName\":\"icon6_34\"},\"a\":{\"name\":\"A2-35\",\"percent\":6}},{\"c\":\"ht.Data\",\"i\":4653849,\"p\":{\"displayName\":\"icon6_35\"},\"a\":{\"name\":\"A2-36\",\"percent\":11}},{\"c\":\"ht.Data\",\"i\":4653850,\"p\":{\"displayName\":\"icon6_36\"},\"a\":{\"name\":\"A2-37\",\"percent\":10}},{\"c\":\"ht.Data\",\"i\":4653851,\"p\":{\"displayName\":\"icon6_37\"},\"a\":{\"name\":\"A2-38\",\"percent\":48}},{\"c\":\"ht.Data\",\"i\":4653852,\"p\":{\"displayName\":\"icon6_38\"},\"a\":{\"name\":\"A2-39\",\"percent\":77}},{\"c\":\"ht.Data\",\"i\":4653853,\"p\":{\"displayName\":\"icon6_39\"},\"a\":{\"name\":\"A2-40\",\"percent\":50}},{\"c\":\"ht.Data\",\"i\":4653854,\"p\":{\"displayName\":\"icon6_40\"},\"a\":{\"name\":\"A2-41\",\"percent\":39}},{\"c\":\"ht.Data\",\"i\":4653855,\"p\":{\"displayName\":\"icon6_41\"},\"a\":{\"name\":\"A2-42\",\"percent\":14}},{\"c\":\"ht.Data\",\"i\":4653856,\"p\":{\"displayName\":\"icon6_42\"},\"a\":{\"name\":\"A2-43\",\"percent\":82}},{\"c\":\"ht.Data\",\"i\":4653857,\"p\":{\"displayName\":\"icon6_43\"},\"a\":{\"name\":\"A2-44\",\"percent\":63}},{\"c\":\"ht.Data\",\"i\":4653858,\"p\":{\"displayName\":\"icon6_44\"},\"a\":{\"name\":\"A2-45\",\"percent\":46}},{\"c\":\"ht.Data\",\"i\":4653859,\"p\":{\"displayName\":\"icon6_45\"},\"a\":{\"name\":\"A2-46\",\"percent\":53}},{\"c\":\"ht.Data\",\"i\":4653860,\"p\":{\"displayName\":\"icon6_46\"},\"a\":{\"name\":\"A2-47\",\"percent\":21}},{\"c\":\"ht.Data\",\"i\":4653861,\"p\":{\"displayName\":\"icon6_47\"},\"a\":{\"name\":\"A2-48\",\"percent\":87}},{\"c\":\"ht.Data\",\"i\":4653862,\"p\":{\"displayName\":\"icon6_48\"},\"a\":{\"name\":\"A2-49\",\"percent\":67}},{\"c\":\"ht.Data\",\"i\":4653863,\"p\":{\"displayName\":\"icon6_49\"},\"a\":{\"name\":\"A2-50\",\"percent\":1}},{\"c\":\"ht.Data\",\"i\":4653864,\"p\":{\"displayName\":\"icon6_51\"},\"a\":{\"name\":\"A2-51\",\"percent\":52}},{\"c\":\"ht.Data\",\"i\":4653865,\"p\":{\"displayName\":\"icon6_52\"},\"a\":{\"name\":\"A2-52\",\"percent\":69}},{\"c\":\"ht.Data\",\"i\":4653866,\"p\":{\"displayName\":\"icon6_53\"},\"a\":{\"name\":\"A2-53\",\"percent\":77}},{\"c\":\"ht.Data\",\"i\":4653867,\"p\":{\"displayName\":\"icon6_54\"},\"a\":{\"name\":\"A2-54\",\"percent\":59}},{\"c\":\"ht.Data\",\"i\":4653868,\"p\":{\"displayName\":\"icon6_55\"},\"a\":{\"name\":\"A2-55\",\"percent\":16}},{\"c\":\"ht.Data\",\"i\":4653869,\"p\":{\"displayName\":\"icon6_56\"},\"a\":{\"name\":\"A2-56\",\"percent\":23}},{\"c\":\"ht.Data\",\"i\":4653870,\"p\":{\"displayName\":\"icon6_57\"},\"a\":{\"name\":\"A2-57\",\"percent\":70}},{\"c\":\"ht.Data\",\"i\":4653871,\"p\":{\"displayName\":\"icon6_58\"},\"a\":{\"name\":\"A2-58\",\"percent\":70}},{\"c\":\"ht.Data\",\"i\":4653872,\"p\":{\"displayName\":\"icon6_59\"},\"a\":{\"name\":\"A2-59\",\"percent\":40}},{\"c\":\"ht.Data\",\"i\":4653873,\"p\":{\"displayName\":\"icon6_59\"},\"a\":{\"name\":\"A2-60\",\"percent\":40}},{\"c\":\"ht.Data\",\"i\":4653874,\"p\":{\"displayName\":\"icon6_60\"},\"a\":{\"name\":\"A2-61\",\"percent\":40}}]}"
+        },
+        "hGap": 4,
+        "vGap": 4,
+        "align": "left",
+        "vAlign": "top",
+        "nowrap": false,
+        "vertical": false,
+        "multiple": false,
+        "cancelableWhenSingle": true,
+        "draggable": false,
+        "sortable": false,
+        "loading": false,
+        "cursorControl": false,
+        "iconStyle": {
+          "icon": "symbols/Drawing/图表/库位.json",
+          "blendMode": "multiply",
+          "width": 68,
+          "height": 48
+        },
+        "labelStyle": {
+          "visible": false,
+          "font": "12px arial, sans-serif",
+          "color": "rgb(0,0,0)",
+          "align": "left",
+          "iconLabelGap": 6
+        },
+        "hoverStyle": {
+          "cursor": "pointer"
+        },
+        "selectStyle": {
+          "cursor": "pointer"
+        },
+        "disabledStyle": {
+          "cursor": "not-allowed"
+        },
+        "loadingStyle": {
+          "image": "drawing.loading",
+          "width": 64,
+          "height": 64,
+          "background": "rgba(28,37,48,0.80)"
+        },
+        "emptyStyle": {
+          "image": "drawing.emptyList",
+          "width": 32.5,
+          "height": 33.75
+        },
+        "scrollbarStyle": {
+          "scrollbarColor": "rgba(61,171,255,0.2)",
+          "scrollbarGap": 0,
+          "scrollbarWidth": 4,
+          "scrollbarWidthAbsolute": false,
+          "scrollbarInteractiveSize": 8,
+          "scrollSpeed": 1,
+          "autoScrollStyle": {
+            "direction": "v",
+            "step": 0.8,
+            "pauseWhenHover": true,
+            "animationType": "pingpong"
+          },
+          "scrollable": false,
+          "pannable": false,
+          "autoHideScrollbar": false,
+          "momentumScroll": true
+        },
+        "toolTipEnabled": false,
+        "toolTipFormatter": "",
+        "iconGroup.scrollWidth": 716,
+        "iconGroup.scrollHeight": 360,
+        "iconGroup.scrollbarColor": "rgba(61,171,255,0.2)",
+        "iconGroup.scrollbarGap": 0,
+        "iconGroup.scrollbarWidth": 4,
+        "iconGroup.scrollbarWidthAbsolute": false,
+        "iconGroup.scrollSpeed": 1,
+        "iconGroup.scrollable": false,
+        "iconGroup.pannable": false,
+        "iconGroup.autoHideScrollbar": false,
+        "iconGroup.momentumScroll": true,
+        "iconGroup.translateX": 0,
+        "iconGroup.translateY": -46.6,
+        "iconGroup.scrollbarInteractiveSize": 8,
+        "iconGroup.autoScrollStyle": {
+          "direction": "v",
+          "step": 0.8,
+          "pauseWhenHover": true,
+          "animationType": "pingpong"
+        }
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 81,
+      "p": {
+        "displayName": "carousel",
+        "parent": {
+          "__i": 97
+        },
+        "tag": "carousel",
+        "image": "ht.drawing.carousel",
+        "host": {
+          "__i": 97
+        },
+        "position": {
+          "x": 552,
+          "y": 1512
+        },
+        "width": 720,
+        "height": 240
+      },
+      "s": {
+        "clip.host": true,
+        "2d.editable": false,
+        "2d.movable": false,
+        "select.width": 0
+      },
+      "a": {
+        "dataModel": {
+          "__dm": "{\"v\":\"8.0.5-dev7\",\"p\":{\"envmapType\":\"legacy\",\"autoAdjustIndex\":true,\"hierarchicalRendering\":false},\"d\":[{\"c\":\"ht.Data\",\"i\":4653875,\"p\":{\"displayName\":\"page1\"}},{\"c\":\"ht.Data\",\"i\":4653876,\"p\":{\"name\":\"page2\",\"displayName\":\"page2\"}},{\"c\":\"ht.Data\",\"i\":4653877,\"p\":{\"displayName\":\"page3\"}},{\"c\":\"ht.Data\",\"i\":4653878,\"p\":{\"displayName\":\"page3_3\"}},{\"c\":\"ht.Data\",\"i\":4653879,\"p\":{\"displayName\":\"page3_4\"}}]}"
+        },
+        "itemStyle": {
+          "width": 688,
+          "height": 208,
+          "backImage": "symbols/Drawing/图表/容器2.json"
+        },
+        "gap": 32,
+        "labelStyle": {
+          "visible": false,
+          "color": "rgb(115,255,253)",
+          "font": "30px sans-serif, Arial",
+          "offsetX": 0,
+          "offsetY": 0
+        },
+        "paginationStyle": {
+          "visible": true,
+          "offset": 12,
+          "isIcon": true,
+          "iconWidth": 6,
+          "iconHeight": 6,
+          "iconGap": 6,
+          "defaultIconCornerRadius": 3,
+          "defaultIconColor": "rgba(61,171,255,0.4)",
+          "currentPageLabelFont": "20px sans-serif, Arial",
+          "currentPageLabelColor": "rgb(0,186,255)",
+          "totalPageLabelFont": "20px sans-serif, Arial",
+          "totalPageLabelColor": "rgb(0,186,255)",
+          "splitLabelFont": "20px sans-serif, Arial",
+          "splitLabelColor": "rgb(0,186,255)"
+        },
+        "navigationStyle": {
+          "visible": true,
+          "iconBackground": [
+            "linear",
+            0.5,
+            0,
+            0.5,
+            1,
+            0,
+            "rgba(61,171,255,0.3)",
+            1,
+            "rgba(61,171,255,0.15)"
+          ],
+          "iconBackCornerRadius": 16,
+          "iconWidth": 16,
+          "iconHeight": 40,
+          "iconOffset": 0,
+          "defaultIconWidth": 12,
+          "defaultIconHeight": 12,
+          "defaultIconColor": "rgb(133,202,255)"
+        },
+        "hoverStyle": {
+          "cursor": "pointer",
+          "navIconBackground": [
+            "linear",
+            0.5,
+            0,
+            0.5,
+            1,
+            0,
+            "rgba(61,171,255,0.6)",
+            1,
+            "rgba(61,171,255,0.4)"
+          ]
+        },
+        "selectStyle": {
+          "pagIconWidth": 18,
+          "pagIconHeight": 6,
+          "pagDefaultIconColor": "#85caff"
+        },
+        "fadeOut": false,
+        "effect": {
+          "type": "slide",
+          "scaleMin": 0.6,
+          "offsetMax": 50,
+          "rotateMax": 15
+        },
+        "loop": true,
+        "autoSlide": true,
+        "fadeOutMaskColor": "rgba(0,0,0,0)",
+        "slideTime": 1500,
+        "vertical": false,
+        "autoSlideTimeGap": 3000,
+        "activeStyle": {
+          "navIconBackground": [
+            "linear",
+            0.5,
+            0,
+            0.5,
+            1,
+            0,
+            "rgba(61,171,255,0.4)",
+            1,
+            "rgba(61,171,255,0.6)"
+          ],
+          "navDefaultIconColor": "rgb(255,255,255)"
+        }
+      }
+    },
+    {
+      "c": "ht.Text",
+      "i": 78,
+      "p": {
+        "parent": {
+          "__i": 97
+        },
+        "host": {
+          "__i": 97
+        },
+        "position": {
+          "x": 214,
+          "y": 1656
+        },
+        "width": 44,
+        "height": 32,
+        "tall": 20
+      },
+      "s": {
+        "text": "切换效果",
+        "type": "text",
+        "text.color": "rgb(157,205,250)",
+        "text.font": "12px SourceHanSansCN-Regular",
+        "pixelPerfect": false,
+        "opacity": 1,
+        "select.width": 0,
+        "clip.host": true,
+        "2d.editable": false,
+        "2d.movable": false
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 79,
+      "p": {
+        "displayName": "checkGroup",
+        "parent": {
+          "__i": 97
+        },
+        "image": "ht.drawing.checkGroup",
+        "host": {
+          "__i": 97
+        },
+        "position": {
+          "x": 448,
+          "y": 1656
+        },
+        "width": 368,
+        "height": 32,
+        "tall": 20
+      },
+      "s": {
+        "interactive": true,
+        "opacity": 1,
+        "select.width": 0,
+        "clip.host": true,
+        "2d.editable": false,
+        "2d.movable": false
+      },
+      "a": {
+        "checkGroup.scrollWidth": 1299.70398,
+        "checkGroup.scrollHeight": 46,
+        "checkGroup.scrollable": false,
+        "checkGroup.pannable": true,
+        "checkGroup.scrollbarColor": "rgb(35,121,207)",
+        "checkGroup.scrollbarGap": 0,
+        "checkGroup.scrollbarWidth": 4,
+        "checkGroup.scrollbarWidthAbsolute": false,
+        "checkGroup.scrollbarInteractiveSize": 6,
+        "checkGroup.autoHideScrollbar": false,
+        "checkGroup.scrollSpeed": 1,
+        "checkGroup.momentumScroll": true,
+        "checkGroup.resetWhenClear": true,
+        "dataModel": {
+          "__dm": "{\"v\":\"8.0.5-dev7\",\"p\":{\"autoAdjustIndex\":true,\"hierarchicalRendering\":false},\"d\":[{\"c\":\"ht.Data\",\"i\":4653880,\"p\":{\"name\":\"slide\",\"displayName\":\"滑动\"},\"s\":{\"checked\":true}},{\"c\":\"ht.Data\",\"i\":4653881,\"p\":{\"name\":\"scale\",\"displayName\":\"缩放\"},\"s\":{\"checked\":false}},{\"c\":\"ht.Data\",\"i\":4653882,\"p\":{\"name\":\"offsetA\",\"displayName\":\"两侧上移\"}},{\"c\":\"ht.Data\",\"i\":4653883,\"p\":{\"name\":\"offsetD\",\"displayName\":\"两侧下移\"},\"s\":{\"checked\":false}},{\"c\":\"ht.Data\",\"i\":4653884,\"p\":{\"name\":\"rotate\",\"displayName\":\"旋转\"},\"s\":{\"checked\":false}}]}"
+        },
+        "checkGroup.translateY": 0,
+        "iconStyle": {
+          "orientation": "left",
+          "gap": 6,
+          "checkIcon": "symbols/Drawing/单选多选/选中_02.json",
+          "uncheckIcon": "symbols/Drawing/单选多选/未选中_02.json",
+          "width": 14,
+          "height": 14
+        },
+        "labelStyle": {
+          "color": "rgb(157,205,250)",
+          "font": "12px SourceHanSansCN-Regular"
+        },
+        "selectStyle": {
+          "labelColor": "rgb(255,255,255)"
+        },
+        "hoverStyle": {
+          "labelColor": "rgb(255,255,255)"
+        },
+        "padding": [
+          2
+        ],
+        "vGap": 10,
+        "hGap": 20,
+        "scrollbarStyle": {
+          "scrollable": false,
+          "pannable": true,
+          "scrollbarColor": "rgb(35,121,207)",
+          "scrollbarGap": 0,
+          "scrollbarWidth": 4,
+          "scrollbarWidthAbsolute": false,
+          "scrollbarInteractiveSize": 6,
+          "autoHideScrollbar": false,
+          "scrollSpeed": 1,
+          "momentumScroll": true,
+          "resetWhenClear": true
+        },
+        "gridAlign": false,
+        "vAlign": "middle",
+        "handleEvent": "__ht__function(event, data, view) {if (event.kind === \"change\"){\n    data.dm().getDataByTag(\"carousel\").a(\"effect\").type = event.newValue[0].getName()\n}}",
+        "multiple": false
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 80,
+      "p": {
+        "displayName": "calendar",
+        "parent": {
+          "__i": 97
+        },
+        "image": "ht.drawing.calendar",
+        "host": {
+          "__i": 97
+        },
+        "position": {
+          "x": 1440,
+          "y": 1016
+        },
+        "anchor": {
+          "x": 0.6,
+          "y": 0
+        },
+        "width": 672,
+        "height": 264,
+        "tall": 20
+      },
+      "s": {
+        "clip.host": true,
+        "2d.editable": false,
+        "2d.movable": false,
+        "select.width": 0
+      },
+      "a": {
+        "multiple": true,
+        "headStyle": {
+          "visible": true,
+          "height": 32,
+          "bottomSplitLineWidth": 1,
+          "labelFont": "32px D-DIN-PRO-Medium",
+          "labelColor": [
+            "linear",
+            0.5,
+            0,
+            0.5,
+            1,
+            0,
+            "rgba(255,255,255,0.4)",
+            1,
+            "rgba(255,255,255,0)"
+          ],
+          "labelOffsetX": 0,
+          "labelOffsetY": 0,
+          "buttonHeight": 28,
+          "buttonBackground": [
+            "linear",
+            0.5,
+            0,
+            0.5,
+            1,
+            0,
+            "rgba(61,171,255,0.3)",
+            1,
+            "rgba(61,171,255,0.15)"
+          ],
+          "buttonOffsetX": 0,
+          "buttonBorderWidth": 0,
+          "buttonCornerRadius": 14,
+          "preMonthButtonWidth": 37,
+          "preMonthIconSize": 12,
+          "preMonthIconColor": "rgb(133,202,255)",
+          "todayButtonWidth": 48,
+          "todayLabelFont": "14px D-DIN-PRO-Medium",
+          "todayLabelColor": "rgb(133,202,255)",
+          "nextMonthButtonWidth": 40,
+          "nextMonthIconSize": 12,
+          "nextMonthIconColor": "rgb(133,202,255)"
+        },
+        "bodyStyle": {
+          "rowLineWidth": 0,
+          "rowLineColor": "rgba(145,175,255,0.30)",
+          "columnLineWidth": 0,
+          "columnLineColor": "rgba(145,175,255,0.30)",
+          "weekHeight": 32,
+          "weekLabelFont": "16px D-DIN-PRO-Medium",
+          "weekLabelColor": "rgb(133,202,255)",
+          "weekLabelOffsetX": 0,
+          "weekLabelOffsetY": 0,
+          "cellWidth": 96,
+          "cellHeight": 32,
+          "dateLabelFont": "16px D-DIN-PRO-Medium",
+          "dateLabelColor": "rgb(255,255,255)",
+          "otherDateLabelColor": "rgba(255,255,255,0.4)",
+          "dateLabelOffsetX": 0,
+          "dateLabelOffsetY": 0,
+          "cellDraw": "__ht__function(g, info, data, view) {var size = 56;\nht.Default.drawImage(g, ht.Default.getImage(img), info.rect.x + (info.rect.width - size) / 2, info.rect.y + (info.rect.height - size / 2) / 2, size, size / 2)\nif ([1, 15, 23, 27].includes(info.date.getDate())) {\n    ht.Default.drawImage(g, ht.Default.getImage(\"symbols/Drawing/图表/日期-可选.json\"), info.rect.x + (info.rect.width - size) / 2, info.rect.y + (info.rect.height - size / 2) / 2, size, size / 2)\n}\n\nvar now = new Date()\nvar img\nvar color = \"rgb(255,160,160)\"\n\n\n\nif (info.date.getDay() == 6 || info.date.getDay() == 0) {\n    if (info.isHovering) img = \"symbols/Drawing/图表/日期-悬浮_01.json\"\n    if (info.isSelected) img = \"symbols/Drawing/图表/日期-选中_01.json\";\n    ht.Default.drawImage(g, ht.Default.getImage(img), info.rect.x + (info.rect.width - size) / 2, info.rect.y + (info.rect.height - size / 2) / 2, size, size / 2)\n    if (info.date.getMonth() !== now.getMonth()) {\n        color = \"rgba(255,160,160,0.4)\"\n    }\n    ht.Default.drawText(g, info.date.getDate(), '16px D-DIN-PRO-Medium', color, info.rect.x, info.rect.y, info.rect.width, info.rect.height, 'center', 'middle');\n}\nelse {\n    if (info.isHovering) img = \"symbols/Drawing/图表/日期-悬浮.json\"\n    if (info.isSelected) img = \"symbols/Drawing/图表/日期-选中.json\";\n    ht.Default.drawImage(g, ht.Default.getImage(img), info.rect.x + (info.rect.width - size) / 2, info.rect.y + (info.rect.height - size / 2) / 2, size, size / 2)\n    info.defaultDraw()\n}}"
+        },
+        "dates": [],
+        "hoverStyle": {
+          "cursor": "pointer",
+          "headButtonBackground": [
+            "linear",
+            0.5,
+            0,
+            0.5,
+            1,
+            0,
+            "rgba(61,171,255,0.6)",
+            1,
+            "rgba(61,171,255,0.4)"
+          ]
+        },
+        "selectStyle": {},
+        "locales": {
+          "language": "en"
+        }
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 82,
+      "p": {
+        "displayName": "slider",
+        "parent": {
+          "__i": 97
+        },
+        "image": "ht.drawing.slider",
+        "host": {
+          "__i": 97
+        },
+        "position": {
+          "x": 1652,
+          "y": 1436
+        },
+        "width": 152,
+        "height": 40,
+        "tall": 20
+      },
+      "s": {
+        "opacity": 0.8,
+        "select.width": 0,
+        "clip.host": true,
+        "2d.editable": false,
+        "2d.movable": false
+      },
+      "a": {
+        "padding": [
+          20
+        ],
+        "barStyle": {
+          "width": 12,
+          "background": [
+            "linear",
+            0.5,
+            0,
+            0.5,
+            1,
+            0,
+            "rgba(32,102,168,0.4)",
+            0.3087,
+            "rgba(16,58,130,0.40)",
+            1,
+            "rgba(46,134,201,0.40)"
+          ],
+          "borderWidth": 0,
+          "cornerRadius": [
+            2
+          ]
+        },
+        "valueBarStyle": {
+          "width": 10,
+          "background": [
+            "linear",
+            0.5,
+            0,
+            0.5,
+            1,
+            0,
+            "rgb(92,173,255)",
+            1,
+            "rgba(10,77,194,0.6)"
+          ],
+          "borderWidth": 0
+        },
+        "included": true,
+        "vertical": false,
+        "disabled": false,
+        "min": 40,
+        "marks": [
+          {
+            "value": 40,
+            "font": "10px D-DIN-PRO-Medium",
+            "labelColor": "rgba(157,205,250,0.6)",
+            "gap": 8,
+            "image": "symbols/Drawing/输入/分割线.json",
+            "width": 4,
+            "height": 16,
+            "otherSide": false,
+            "signVisible": true
+          },
+          {
+            "value": 90,
+            "font": "10px D-DIN-PRO-Medium",
+            "labelColor": "rgba(157,205,250,0.6)",
+            "gap": 8,
+            "image": "symbols/Drawing/输入/分割线.json",
+            "width": 4,
+            "height": 16,
+            "otherSide": false,
+            "signVisible": true
+          }
+        ],
+        "sliderStyle": {
+          "image": "symbols/Drawing/输入/滑块.json",
+          "width": 10,
+          "height": 20,
+          "offsetX": 0,
+          "offsetY": 0,
+          "borderWidth": 1,
+          "borderColor": "rgb(74,234,255)",
+          "cornerRadius": [
+            0.5
+          ],
+          "shadowColor": "rgba(19,47,110,0.6)",
+          "shadowBlur": 6,
+          "shadowOffsetX": 0,
+          "shadowOffsetY": 6
+        },
+        "valueTipStyle": {
+          "enabled": false,
+          "otherSide": false,
+          "gap": 8,
+          "labelColor": "rgb(255,255,255)",
+          "font": "12px D-DIN-PRO-Medium"
+        },
+        "max": 90,
+        "value": 84,
+        "markStyle": {
+          "gap": 12,
+          "font": "12px D-DIN-PRO-Medium"
+        },
+        "step": 1,
+        "handleEvent": "__ht__function(event, data, view) {if (event.kind === \"change\"){\n    data.dm().getDataByTag('rotatePanel').a(\"shortAxisRadius\",event.newValue)\n}}"
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 83,
+      "p": {
+        "displayName": "slider",
+        "parent": {
+          "__i": 97
+        },
+        "image": "ht.drawing.slider",
+        "host": {
+          "__i": 97
+        },
+        "position": {
+          "x": 1652,
+          "y": 1484
+        },
+        "width": 152,
+        "height": 40,
+        "tall": 20
+      },
+      "s": {
+        "opacity": 0.8,
+        "select.width": 0,
+        "clip.host": true,
+        "2d.editable": false,
+        "2d.movable": false
+      },
+      "a": {
+        "padding": [
+          20
+        ],
+        "barStyle": {
+          "width": 12,
+          "background": [
+            "linear",
+            0.5,
+            0,
+            0.5,
+            1,
+            0,
+            "rgba(32,102,168,0.4)",
+            0.3087,
+            "rgba(16,58,130,0.40)",
+            1,
+            "rgba(46,134,201,0.40)"
+          ],
+          "borderWidth": 0,
+          "cornerRadius": [
+            2
+          ]
+        },
+        "valueBarStyle": {
+          "width": 10,
+          "background": [
+            "linear",
+            0.5,
+            0,
+            0.5,
+            1,
+            0,
+            "rgb(92,173,255)",
+            1,
+            "rgba(10,77,194,0.6)"
+          ],
+          "borderWidth": 0
+        },
+        "included": true,
+        "vertical": false,
+        "disabled": false,
+        "min": 1,
+        "marks": [
+          {
+            "value": 1,
+            "font": "10px D-DIN-PRO-Medium",
+            "labelColor": "rgba(157,205,250,0.6)",
+            "gap": 8,
+            "image": "symbols/Drawing/输入/分割线.json",
+            "width": 4,
+            "height": 16,
+            "otherSide": false,
+            "signVisible": true
+          },
+          {
+            "value": 2,
+            "font": "10px D-DIN-PRO-Medium",
+            "labelColor": "rgba(157,205,250,0.6)",
+            "gap": 8,
+            "image": "symbols/Drawing/输入/分割线.json",
+            "width": 4,
+            "height": 16,
+            "otherSide": false,
+            "signVisible": true
+          }
+        ],
+        "sliderStyle": {
+          "image": "symbols/Drawing/输入/滑块.json",
+          "width": 10,
+          "height": 20,
+          "offsetX": 0,
+          "offsetY": 0,
+          "borderWidth": 1,
+          "borderColor": "rgb(74,234,255)",
+          "cornerRadius": [
+            0.5
+          ],
+          "shadowColor": "rgba(19,47,110,0.6)",
+          "shadowBlur": 6,
+          "shadowOffsetX": 0,
+          "shadowOffsetY": 6
+        },
+        "valueTipStyle": {
+          "enabled": false,
+          "otherSide": false,
+          "gap": 8,
+          "labelColor": "rgb(255,255,255)",
+          "font": "12px D-DIN-PRO-Medium"
+        },
+        "max": 2,
+        "value": 1.732,
+        "markStyle": {
+          "gap": 12,
+          "font": "12px D-DIN-PRO-Medium"
+        },
+        "step": 0.01,
+        "handleEvent": "__ht__function(event, data, view) {if (event.kind === \"change\"){\n    data.dm().getDataByTag('rotatePanel').a(\"lsAxisRatio\",event.newValue)\n}}"
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 84,
+      "p": {
+        "displayName": "slider",
+        "parent": {
+          "__i": 97
+        },
+        "image": "ht.drawing.slider",
+        "host": {
+          "__i": 97
+        },
+        "position": {
+          "x": 1652,
+          "y": 1532
+        },
+        "width": 152,
+        "height": 40,
+        "tall": 20
+      },
+      "s": {
+        "opacity": 0.8,
+        "select.width": 0,
+        "clip.host": true,
+        "2d.editable": false,
+        "2d.movable": false
+      },
+      "a": {
+        "padding": [
+          20
+        ],
+        "barStyle": {
+          "width": 12,
+          "background": [
+            "linear",
+            0.5,
+            0,
+            0.5,
+            1,
+            0,
+            "rgba(32,102,168,0.4)",
+            0.3087,
+            "rgba(16,58,130,0.40)",
+            1,
+            "rgba(46,134,201,0.40)"
+          ],
+          "borderWidth": 0,
+          "cornerRadius": [
+            2
+          ]
+        },
+        "valueBarStyle": {
+          "width": 10,
+          "background": [
+            "linear",
+            0.5,
+            0,
+            0.5,
+            1,
+            0,
+            "rgb(92,173,255)",
+            1,
+            "rgba(10,77,194,0.6)"
+          ],
+          "borderWidth": 0
+        },
+        "included": true,
+        "vertical": false,
+        "disabled": false,
+        "min": -30,
+        "marks": [
+          {
+            "value": -30,
+            "font": "10px D-DIN-PRO-Medium",
+            "labelColor": "rgba(157,205,250,0.6)",
+            "gap": 8,
+            "image": "symbols/Drawing/输入/分割线.json",
+            "width": 4,
+            "height": 16,
+            "otherSide": false,
+            "signVisible": true
+          },
+          {
+            "value": 30,
+            "font": "10px D-DIN-PRO-Medium",
+            "labelColor": "rgba(157,205,250,0.6)",
+            "gap": 8,
+            "image": "symbols/Drawing/输入/分割线.json",
+            "width": 4,
+            "height": 16,
+            "otherSide": false,
+            "signVisible": true
+          }
+        ],
+        "sliderStyle": {
+          "image": "symbols/Drawing/输入/滑块.json",
+          "width": 10,
+          "height": 20,
+          "offsetX": 0,
+          "offsetY": 0,
+          "borderWidth": 1,
+          "borderColor": "rgb(74,234,255)",
+          "cornerRadius": [
+            0.5
+          ],
+          "shadowColor": "rgba(19,47,110,0.6)",
+          "shadowBlur": 6,
+          "shadowOffsetX": 0,
+          "shadowOffsetY": 6
+        },
+        "valueTipStyle": {
+          "enabled": false,
+          "otherSide": false,
+          "gap": 8,
+          "labelColor": "rgb(255,255,255)",
+          "font": "12px D-DIN-PRO-Medium"
+        },
+        "max": 30,
+        "value": 0,
+        "markStyle": {
+          "gap": 12,
+          "font": "12px D-DIN-PRO-Medium"
+        },
+        "step": 1,
+        "handleEvent": "__ht__function(event, data, view) {if (event.kind === \"change\"){\n    data.dm().getDataByTag('rotatePanel').a(\"rollAngle\",event.newValue)\n}}"
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 85,
+      "p": {
+        "displayName": "slider",
+        "parent": {
+          "__i": 97
+        },
+        "image": "ht.drawing.slider",
+        "host": {
+          "__i": 97
+        },
+        "position": {
+          "x": 1652,
+          "y": 1580
+        },
+        "width": 152,
+        "height": 40,
+        "tall": 20
+      },
+      "s": {
+        "opacity": 0.8,
+        "select.width": 0,
+        "clip.host": true,
+        "2d.editable": false,
+        "2d.movable": false
+      },
+      "a": {
+        "padding": [
+          20
+        ],
+        "barStyle": {
+          "width": 12,
+          "background": [
+            "linear",
+            0.5,
+            0,
+            0.5,
+            1,
+            0,
+            "rgba(32,102,168,0.4)",
+            0.3087,
+            "rgba(16,58,130,0.40)",
+            1,
+            "rgba(46,134,201,0.40)"
+          ],
+          "borderWidth": 0,
+          "cornerRadius": [
+            2
+          ]
+        },
+        "valueBarStyle": {
+          "width": 10,
+          "background": [
+            "linear",
+            0.5,
+            0,
+            0.5,
+            1,
+            0,
+            "rgb(92,173,255)",
+            1,
+            "rgba(10,77,194,0.6)"
+          ],
+          "borderWidth": 0
+        },
+        "included": true,
+        "vertical": false,
+        "disabled": false,
+        "min": 0,
+        "marks": [
+          {
+            "value": 0,
+            "font": "10px D-DIN-PRO-Medium",
+            "labelColor": "rgba(157,205,250,0.6)",
+            "gap": 8,
+            "image": "symbols/Drawing/输入/分割线.json",
+            "width": 4,
+            "height": 16,
+            "otherSide": false,
+            "signVisible": true
+          },
+          {
+            "value": 1,
+            "font": "10px D-DIN-PRO-Medium",
+            "labelColor": "rgba(157,205,250,0.6)",
+            "gap": 8,
+            "image": "symbols/Drawing/输入/分割线.json",
+            "width": 4,
+            "height": 16,
+            "otherSide": false,
+            "signVisible": true
+          }
+        ],
+        "sliderStyle": {
+          "image": "symbols/Drawing/输入/滑块.json",
+          "width": 10,
+          "height": 20,
+          "offsetX": 0,
+          "offsetY": 0,
+          "borderWidth": 1,
+          "borderColor": "rgb(74,234,255)",
+          "cornerRadius": [
+            0.5
+          ],
+          "shadowColor": "rgba(19,47,110,0.6)",
+          "shadowBlur": 6,
+          "shadowOffsetX": 0,
+          "shadowOffsetY": 6
+        },
+        "valueTipStyle": {
+          "enabled": false,
+          "otherSide": false,
+          "gap": 8,
+          "labelColor": "rgb(255,255,255)",
+          "font": "12px D-DIN-PRO-Medium"
+        },
+        "max": 1,
+        "value": 1,
+        "markStyle": {
+          "gap": 12,
+          "font": "12px D-DIN-PRO-Medium"
+        },
+        "step": 0.01,
+        "handleEvent": "__ht__function(event, data, view) {if (event.kind === \"change\"){\n    data.dm().getDataByTag('rotatePanel').a(\"farMinScale\",event.newValue)\n}}"
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 92,
+      "p": {
+        "displayName": "slider",
+        "parent": {
+          "__i": 97
+        },
+        "image": "ht.drawing.slider",
+        "host": {
+          "__i": 97
+        },
+        "position": {
+          "x": 1652,
+          "y": 1628
+        },
+        "width": 152,
+        "height": 40,
+        "tall": 20
+      },
+      "s": {
+        "opacity": 0.8,
+        "select.width": 0,
+        "clip.host": true,
+        "2d.editable": false,
+        "2d.movable": false
+      },
+      "a": {
+        "padding": [
+          20
+        ],
+        "barStyle": {
+          "width": 12,
+          "background": [
+            "linear",
+            0.5,
+            0,
+            0.5,
+            1,
+            0,
+            "rgba(32,102,168,0.4)",
+            0.3087,
+            "rgba(16,58,130,0.40)",
+            1,
+            "rgba(46,134,201,0.40)"
+          ],
+          "borderWidth": 0,
+          "cornerRadius": [
+            2
+          ]
+        },
+        "valueBarStyle": {
+          "width": 10,
+          "background": [
+            "linear",
+            0.5,
+            0,
+            0.5,
+            1,
+            0,
+            "rgb(92,173,255)",
+            1,
+            "rgba(10,77,194,0.6)"
+          ],
+          "borderWidth": 0
+        },
+        "included": true,
+        "vertical": false,
+        "disabled": false,
+        "min": 0,
+        "marks": [
+          {
+            "value": 0,
+            "font": "10px D-DIN-PRO-Medium",
+            "labelColor": "rgba(157,205,250,0.6)",
+            "gap": 8,
+            "image": "symbols/Drawing/输入/分割线.json",
+            "width": 4,
+            "height": 16,
+            "otherSide": false,
+            "signVisible": true
+          },
+          {
+            "value": 5,
+            "font": "10px D-DIN-PRO-Medium",
+            "labelColor": "rgba(157,205,250,0.6)",
+            "gap": 8,
+            "image": "symbols/Drawing/输入/分割线.json",
+            "width": 4,
+            "height": 16,
+            "otherSide": false,
+            "signVisible": true
+          }
+        ],
+        "sliderStyle": {
+          "image": "symbols/Drawing/输入/滑块.json",
+          "width": 10,
+          "height": 20,
+          "offsetX": 0,
+          "offsetY": 0,
+          "borderWidth": 1,
+          "borderColor": "rgb(74,234,255)",
+          "cornerRadius": [
+            0.5
+          ],
+          "shadowColor": "rgba(19,47,110,0.6)",
+          "shadowBlur": 6,
+          "shadowOffsetX": 0,
+          "shadowOffsetY": 6
+        },
+        "valueTipStyle": {
+          "enabled": false,
+          "otherSide": false,
+          "gap": 8,
+          "labelColor": "rgb(255,255,255)",
+          "font": "12px D-DIN-PRO-Medium"
+        },
+        "max": 5,
+        "value": 1,
+        "markStyle": {
+          "gap": 12,
+          "font": "12px D-DIN-PRO-Medium"
+        },
+        "step": 0.01,
+        "handleEvent": "__ht__function(event, data, view) {if (event.kind === \"change\"){\n    data.dm().getDataByTag('rotatePanel').a(\"rotateSpeed\",event.newValue)\n}}"
+      }
+    },
+    {
+      "c": "ht.Text",
+      "i": 86,
+      "p": {
+        "parent": {
+          "__i": 97
+        },
+        "host": {
+          "__i": 97
+        },
+        "position": {
+          "x": 1534,
+          "y": 1436
+        },
+        "width": 44,
+        "height": 40,
+        "tall": 20
+      },
+      "s": {
+        "text": "半径",
+        "type": "text",
+        "text.color": "rgb(157,205,250)",
+        "text.font": "12px SourceHanSansCN-Regular",
+        "pixelPerfect": false,
+        "opacity": 1,
+        "select.width": 0,
+        "clip.host": true,
+        "2d.editable": false,
+        "2d.movable": false
+      }
+    },
+    {
+      "c": "ht.Text",
+      "i": 87,
+      "p": {
+        "parent": {
+          "__i": 97
+        },
+        "host": {
+          "__i": 97
+        },
+        "position": {
+          "x": 1534,
+          "y": 1484
+        },
+        "width": 44,
+        "height": 40,
+        "tall": 20
+      },
+      "s": {
+        "text": "长宽比",
+        "type": "text",
+        "text.color": "rgb(157,205,250)",
+        "text.font": "12px SourceHanSansCN-Regular",
+        "pixelPerfect": false,
+        "opacity": 1,
+        "select.width": 0,
+        "clip.host": true,
+        "2d.editable": false,
+        "2d.movable": false
+      }
+    },
+    {
+      "c": "ht.Text",
+      "i": 88,
+      "p": {
+        "parent": {
+          "__i": 97
+        },
+        "host": {
+          "__i": 97
+        },
+        "position": {
+          "x": 1534,
+          "y": 1532
+        },
+        "width": 44,
+        "height": 40,
+        "tall": 20
+      },
+      "s": {
+        "text": "倾斜",
+        "type": "text",
+        "text.color": "rgb(157,205,250)",
+        "text.font": "12px SourceHanSansCN-Regular",
+        "pixelPerfect": false,
+        "opacity": 1,
+        "select.width": 0,
+        "clip.host": true,
+        "2d.editable": false,
+        "2d.movable": false
+      }
+    },
+    {
+      "c": "ht.Text",
+      "i": 89,
+      "p": {
+        "parent": {
+          "__i": 97
+        },
+        "host": {
+          "__i": 97
+        },
+        "position": {
+          "x": 1534,
+          "y": 1580
+        },
+        "width": 44,
+        "height": 40,
+        "tall": 20
+      },
+      "s": {
+        "text": "近大远小",
+        "type": "text",
+        "text.color": "rgb(157,205,250)",
+        "text.font": "12px SourceHanSansCN-Regular",
+        "pixelPerfect": false,
+        "opacity": 1,
+        "select.width": 0,
+        "clip.host": true,
+        "2d.editable": false,
+        "2d.movable": false
+      }
+    },
+    {
+      "c": "ht.Text",
+      "i": 93,
+      "p": {
+        "parent": {
+          "__i": 97
+        },
+        "host": {
+          "__i": 97
+        },
+        "position": {
+          "x": 1534,
+          "y": 1628
+        },
+        "width": 44,
+        "height": 40,
+        "tall": 20
+      },
+      "s": {
+        "text": "转速",
+        "type": "text",
+        "text.color": "rgb(157,205,250)",
+        "text.font": "12px SourceHanSansCN-Regular",
+        "pixelPerfect": false,
+        "opacity": 1,
+        "select.width": 0,
+        "clip.host": true,
+        "2d.editable": false,
+        "2d.movable": false
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 90,
+      "p": {
+        "displayName": "电路2",
+        "parent": {
+          "__i": 97
+        },
+        "image": "symbols/Drawing/电路2.json",
+        "host": {
+          "__i": 97
+        },
+        "position": {
+          "x": 1252,
+          "y": 1578
+        },
+        "scale": {
+          "x": 1.732,
+          "y": 1
+        },
+        "width": 264,
+        "height": 264,
+        "tall": 20
+      },
+      "s": {
+        "opacity": 0.4,
+        "body.color": "rgb(145,191,255)",
+        "clip.host": true,
+        "2d.editable": false,
+        "2d.movable": false,
+        "select.width": 0
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 75,
+      "p": {
+        "displayName": "rotatePanel",
+        "parent": {
+          "__i": 97
+        },
+        "tag": "rotatePanel",
+        "image": "ht.drawing.rotatePanel",
+        "host": {
+          "__i": 97
+        },
+        "position": {
+          "x": 1252,
+          "y": 1528
+        },
+        "width": 488,
+        "height": 264
+      },
+      "s": {
+        "clip.host": true,
+        "2d.editable": false,
+        "2d.movable": false,
+        "select.width": 0
+      },
+      "a": {
+        "dataModel": {
+          "__dm": "{\"v\":\"8.0.5-dev7\",\"p\":{\"autoAdjustIndex\":true,\"hierarchicalRendering\":false},\"d\":[{\"c\":\"ht.Data\",\"i\":4653885,\"p\":{\"displayName\":\"data_0\"},\"a\":{\"icon\":\"symbols/Drawing/数据源.json\"}},{\"c\":\"ht.Data\",\"i\":4653886,\"p\":{\"displayName\":\"data_1\"},\"a\":{\"icon\":\"symbols/Drawing/组件.json\"}},{\"c\":\"ht.Data\",\"i\":4653887,\"p\":{\"displayName\":\"data_2\"},\"a\":{\"icon\":\"symbols/Drawing/小面板.json\"}},{\"c\":\"ht.Data\",\"i\":4653888,\"p\":{\"displayName\":\"data_3\"},\"a\":{\"icon\":\"symbols/Drawing/图元.json\"}},{\"c\":\"ht.Data\",\"i\":4653889,\"p\":{\"displayName\":\"data_4\"}}]}"
+        },
+        "iconStyle": {
+          "icon": "symbols/Drawing/图表/风机带底座.json",
+          "width": 80,
+          "height": 80,
+          "color": "rgb(255,255,255)",
+          "font": "14px arial, sans-serif",
+          "background": [
+            "linear",
+            0.5,
+            0,
+            0.5,
+            1,
+            0,
+            "rgb(43,160,255)",
+            1,
+            "rgb(56,73,255)"
+          ],
+          "cornerRadius": 4
+        },
+        "centerY": 0.5,
+        "autoRotate": true,
+        "isSelectFront": false,
+        "trackLineStyle": {
+          "visible": false,
+          "color": "rgb(43,160,255)",
+          "width": 1,
+          "dashOffset": 0
+        },
+        "shortAxisRadius": 84,
+        "rollAngle": 0,
+        "backgroundImage": "symbols/Drawing/背景圈4.json",
+        "lsAxisRatio": 1.732,
+        "enableNearFar": true,
+        "farMinScale": 1,
+        "rotateSpeed": 1
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 44,
+      "p": {
+        "displayName": "title",
+        "image": "symbols/Drawing/title.json",
+        "position": {
+          "x": 240,
+          "y": 112
+        },
+        "width": 160,
+        "height": 64,
+        "tall": 20
+      },
+      "s": {
+        "layout.h": "center",
+        "layout.v": "center",
+        "select.width": 0,
+        "clip.host": true,
+        "2d.editable": false,
+        "2d.movable": false
+      },
+      "a": {
+        "name1Opacity": 1,
+        "name2Opacity": 1,
+        "name2": "他",
+        "nameEngOpacity": 1,
+        "nameEng": "Other",
+        "name1": "其"
+      }
+    },
+    {
+      "c": "ht.Text",
+      "i": 94,
+      "p": {
+        "position": {
+          "x": 1704,
+          "y": 130
+        },
+        "anchor": {
+          "x": 0,
+          "y": 0.5
+        },
+        "width": 56,
+        "height": 28,
+        "tall": 20
+      },
+      "s": {
+        "text": "点击右上角的 “预览” 按钮试试吧",
+        "type": "text",
+        "text.align": "right",
+        "text.color": "rgb(156,219,255)",
+        "text.font": "16px arial",
+        "pixelPerfect": false,
+        "opacity": 1,
+        "layout.h": "center",
+        "layout.v": "center",
+        "2d.editable": false,
+        "2d.movable": false
+      },
+      "a": {
+        "text": "attr@name"
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 98,
+      "p": {
+        "displayName": "button",
+        "tag": "down",
+        "image": "ht.drawing.button",
+        "position": {
+          "x": 960,
+          "y": 968
+        },
+        "width": 120,
+        "height": 32,
+        "tall": 20
+      },
+      "s": {
+        "pixelPerfect": false,
+        "opacity": 1,
+        "state": "normal",
+        "type": "ht.drawing.button",
+        "layout.h": "scale",
+        "layout.v": "scale",
+        "select.width": 0,
+        "2d.editable": false,
+        "2d.movable": false
+      },
+      "a": {
+        "label": "点击下滑",
+        "icon": "symbols/Drawing/icon/下拉.json",
+        "background": "rgba(61,171,255,0.2)",
+        "disabled": false,
+        "align": "center",
+        "padding": [
+          0
+        ],
+        "labelStyle": {
+          "visible": true,
+          "color": "rgb(156,219,255)",
+          "font": "13px SourceHanSansCN-Regular",
+          "shadowBlur": 6,
+          "shadowOffsetX": 3,
+          "shadowOffsetY": 3
+        },
+        "iconStyle": {
+          "position": "left",
+          "gap": 4,
+          "width": 14,
+          "height": 14,
+          "color": "rgb(156,219,255)"
+        },
+        "borderStyle": {
+          "color": "rgb(133,202,255)",
+          "width": 1,
+          "dashOffset": 0,
+          "cap": "butt",
+          "join": "round",
+          "cornerRadius": [
+            0.5
+          ]
+        },
+        "hoverStyle": {
+          "background": "rgba(61,171,255,0.4)",
+          "scale": 1
+        },
+        "activeStyle": {
+          "background": "rgba(61,171,255,0.6)",
+          "scale": 1
+        },
+        "disabledStyle": {
+          "labelColor": "rgba(61,171,255,0.2)",
+          "iconColor": "rgba(61,171,255,0.2)",
+          "borderColor": "rgba(61,171,255,0.2)",
+          "background": "rgba(61,171,255,0.1)",
+          "scale": 1,
+          "triggerEvent": false,
+          "cursor": "not-allowed"
+        },
+        "dropdownIconStyle": {
+          "width": 12,
+          "height": 12,
+          "rightGap": 4
+        },
+        "handleEvent": "__ht__function(event, data, view) {if (event.kind === \"click\"){\n\ndata.dm().getDataByTag('vBox').a(\"layoutTranslateY\",-792)\ndata.dm().getDataByTag('up').a(\"disabled\",false)\ndata.a(\"disabled\",true)\n}}"
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 99,
+      "p": {
+        "displayName": "button",
+        "tag": "up",
+        "image": "ht.drawing.button",
+        "position": {
+          "x": 960,
+          "y": 112
+        },
+        "width": 120,
+        "height": 32,
+        "tall": 20
+      },
+      "s": {
+        "pixelPerfect": false,
+        "opacity": 1,
+        "state": "normal",
+        "type": "ht.drawing.button",
+        "layout.h": "scale",
+        "layout.v": "scale",
+        "select.width": 0,
+        "2d.editable": false,
+        "2d.movable": false,
+        "clip.host": true
+      },
+      "a": {
+        "label": "点击上滑",
+        "icon": "symbols/Drawing/icon/下拉_01.json",
+        "background": "rgba(61,171,255,0.2)",
+        "disabled": true,
+        "align": "center",
+        "padding": [
+          0
+        ],
+        "labelStyle": {
+          "visible": true,
+          "color": "rgb(156,219,255)",
+          "font": "13px SourceHanSansCN-Regular",
+          "shadowBlur": 6,
+          "shadowOffsetX": 3,
+          "shadowOffsetY": 3
+        },
+        "iconStyle": {
+          "position": "left",
+          "gap": 4,
+          "width": 14,
+          "height": 14,
+          "color": "rgb(156,219,255)"
+        },
+        "borderStyle": {
+          "color": "rgb(133,202,255)",
+          "width": 1,
+          "dashOffset": 0,
+          "cap": "butt",
+          "join": "round",
+          "cornerRadius": [
+            0.5
+          ]
+        },
+        "hoverStyle": {
+          "background": "rgba(61,171,255,0.4)",
+          "scale": 1
+        },
+        "activeStyle": {
+          "background": "rgba(61,171,255,0.6)",
+          "scale": 1
+        },
+        "disabledStyle": {
+          "labelColor": "rgba(61,171,255,0.2)",
+          "iconColor": "rgba(61,171,255,0.2)",
+          "borderColor": "rgba(61,171,255,0.2)",
+          "background": "rgba(61,171,255,0.1)",
+          "scale": 1,
+          "triggerEvent": false,
+          "cursor": "not-allowed"
+        },
+        "dropdownIconStyle": {
+          "width": 12,
+          "height": 12,
+          "rightGap": 4
+        },
+        "handleEvent": "__ht__function(event, data, view) {if (event.kind === \"click\"){\ndata.dm().getDataByTag('vBox').a(\"layoutTranslateY\",0)\ndata.dm().getDataByTag('down').a(\"disabled\",false)\ndata.a(\"disabled\",true)\n}}"
+      }
+    }
+  ],
+  "modified": "Fri May 16 2025 16:20:38 GMT+0800 (中国标准时间)",
+  "contentRect": {
+    "x": 0,
+    "y": 0,
+    "width": 1920,
+    "height": 1080
+  }
+}

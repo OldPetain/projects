@@ -1,0 +1,223 @@
+{
+  "modified": "Thu May 15 2025 09:51:03 GMT+0800 (中国标准时间)",
+  "background": "rgba(0, 0, 0, 1)",
+  "dataBindings": [],
+  "gridAngle": 2.0944,
+  "gridRotation": 0.5236,
+  "width": 240,
+  "height": 240,
+  "comps": [
+    {
+      "type": "oval",
+      "background": "rgba(216, 216, 216, 1)",
+      "borderWidth": 3,
+      "borderColor": "rgba(151, 151, 151, 1)",
+      "gradientPack": [
+        "linear",
+        0.5,
+        0,
+        0.5,
+        1,
+        0,
+        "rgba(30, 110, 197, 0)",
+        1,
+        "rgba(85, 146, 240, 0.4)"
+      ],
+      "borderGradientPack": [
+        "linear",
+        0.5,
+        0,
+        0.5,
+        1,
+        0,
+        "rgba(31, 117, 215, 0.00)",
+        1,
+        "rgba(85, 146, 240, 1)"
+      ],
+      "opacity": 0.5,
+      "composite": "lighter",
+      "scaleX": 1.732,
+      "rect": [
+        60,
+        111,
+        120,
+        120
+      ]
+    },
+    {
+      "type": "oval",
+      "background": "rgba(216, 216, 216, 1)",
+      "borderWidth": 3,
+      "borderColor": "rgba(151, 151, 151, 1)",
+      "gradientPack": [
+        "linear",
+        0.5,
+        0,
+        0.5,
+        1,
+        0,
+        "rgba(30, 110, 197, 0)",
+        1,
+        "rgba(85, 146, 240, 0.4)"
+      ],
+      "borderGradientPack": [
+        "linear",
+        0.5,
+        0,
+        0.5,
+        1,
+        0,
+        "rgba(31, 117, 215, 0.00)",
+        1,
+        "rgba(85, 146, 240, 1)"
+      ],
+      "shadow": true,
+      "shadowColor": "rgba(85, 146, 240, 0.5)",
+      "shadowBlur": 2,
+      "shadowOffsetX": 0,
+      "shadowOffsetY": 10,
+      "composite": "lighter",
+      "scaleX": 1.732,
+      "rect": [
+        72,
+        113,
+        96,
+        96
+      ]
+    },
+    {
+      "type": "shape",
+      "background": "rgba(216, 216, 216, 1)",
+      "borderWidth": 1,
+      "borderColor": "rgba(151, 151, 151, 1)",
+      "fillRule": "evenodd",
+      "gradientPack": [
+        "linear",
+        0.5,
+        0,
+        0.5,
+        1,
+        0,
+        "rgba(30, 110, 197, 0)",
+        1,
+        "rgba(85, 146, 240, 0.4)"
+      ],
+      "borderGradientPack": [
+        "linear",
+        0.5,
+        0,
+        0.5,
+        1,
+        0,
+        "rgba(31, 117, 215, 0.00)",
+        1,
+        "rgba(85, 146, 240, 1)"
+      ],
+      "pixelPerfect": true,
+      "composite": "lighter",
+      "points": [
+        36.864,
+        161,
+        36.864,
+        0,
+        203.136,
+        0,
+        203.136,
+        161,
+        203.13599,
+        180.88223,
+        178.78603,
+        194.94112,
+        154.43605,
+        208.99998,
+        120,
+        209,
+        85.56393,
+        208.99998,
+        61.21396,
+        194.94112,
+        36.86399,
+        180.88223,
+        36.864,
+        161
+      ],
+      "segments": [
+        1,
+        2,
+        2,
+        2,
+        3,
+        3,
+        3,
+        3,
+        5
+      ]
+    },
+    {
+      "type": "oval",
+      "background": "rgba(52, 61, 158, 0.00)",
+      "borderColor": "rgba(151, 151, 151, 1)",
+      "gradient": "radial.center",
+      "gradientColor": "rgba(255, 255, 255, 1)",
+      "borderGradientPack": [
+        "linear",
+        0.5,
+        0,
+        0.5,
+        1,
+        0,
+        "rgba(12, 59, 187, 0)",
+        1,
+        "rgba(102, 170, 245, 1)"
+      ],
+      "opacity": 0.5,
+      "shadow": true,
+      "shadowColor": "rgba(15, 110, 240, 0.4)",
+      "shadowBlur": 2,
+      "shadowOffsetX": 0,
+      "shadowOffsetY": 9,
+      "composite": "lighter",
+      "scaleY": 0.1,
+      "rect": [
+        78.78898,
+        169,
+        80,
+        80
+      ]
+    },
+    {
+      "type": "oval",
+      "background": "rgba(52, 61, 158, 0.00)",
+      "borderColor": "rgba(151, 151, 151, 1)",
+      "gradient": "radial.center",
+      "gradientColor": "rgba(255, 255, 255, 1)",
+      "borderGradientPack": [
+        "linear",
+        0.5,
+        0,
+        0.5,
+        1,
+        0,
+        "rgba(12, 59, 187, 0)",
+        1,
+        "rgba(102, 170, 245, 1)"
+      ],
+      "opacity": 0.2,
+      "shadow": true,
+      "shadowColor": "rgba(15, 110, 240, 0.4)",
+      "shadowBlur": 2,
+      "shadowOffsetX": 0,
+      "shadowOffsetY": 9,
+      "composite": "lighter",
+      "scaleX": 0.5,
+      "scaleY": 0.1,
+      "rotation": 5.49779,
+      "rect": [
+        78.78898,
+        169,
+        80,
+        80
+      ]
+    }
+  ]
+}

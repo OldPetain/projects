@@ -1,0 +1,64 @@
+{
+  "modified": "Mon Oct 14 2024 16:14:23 GMT+0800 (中国标准时间)",
+  "background": "rgb(0,0,0)",
+  "dataBindings": [],
+  "animation": {},
+  "width": 68,
+  "height": 68,
+  "comps": [
+    {
+      "type": "arc",
+      "borderWidth": 4,
+      "borderColor": "rgb(133,212,255)",
+      "arcFrom": 4.27606,
+      "arcTo": 6.19592,
+      "arcClose": false,
+      "opacity": 0.5,
+      "layoutH": "left",
+      "layoutV": "center",
+      "composite": "lighter",
+      "rect": [
+        2,
+        2,
+        64,
+        64
+      ]
+    },
+    {
+      "type": "arc",
+      "borderWidth": 4,
+      "borderColor": "rgb(133,212,255)",
+      "arcFrom": 0.08727,
+      "arcTo": 2.00713,
+      "arcClose": false,
+      "opacity": 0.5,
+      "layoutH": "left",
+      "layoutV": "center",
+      "composite": "lighter",
+      "rect": [
+        2,
+        2,
+        64,
+        64
+      ]
+    },
+    {
+      "type": "arc",
+      "borderWidth": 4,
+      "borderColor": "rgb(133,212,255)",
+      "arcFrom": 2.18166,
+      "arcTo": 4.10152,
+      "arcClose": false,
+      "opacity": 0.5,
+      "layoutH": "left",
+      "layoutV": "center",
+      "composite": "lighter",
+      "rect": [
+        2,
+        2,
+        64,
+        64
+      ]
+    }
+  ]
+}

@@ -1,0 +1,152 @@
+{
+  "modified": "Thu Aug 22 2024 12:00:32 GMT+0800 (GMT+08:00)",
+  "width": 307.51215,
+  "height": 436.4594,
+  "comps": [
+    {
+      "type": "image",
+      "name": "symbols/可视化/奥运/圆柱4.json",
+      "pixelPerfect": true,
+      "displayName": "圆柱2",
+      "rect": [
+        107.95409,
+        63.73427,
+        120.4607,
+        216.46697
+      ]
+    },
+    {
+      "type": "image",
+      "name": "symbols/可视化/奥运/圆柱3.json",
+      "pixelPerfect": true,
+      "shadow": true,
+      "shadowColor": "rgba(0,178,255,0.15)",
+      "shadowBlur": 83,
+      "shadowOffsetX": -20,
+      "shadowOffsetY": -70,
+      "displayName": "圆柱2",
+      "rect": [
+        187.05145,
+        219.99243,
+        120.4607,
+        216.46697
+      ]
+    },
+    {
+      "type": "image",
+      "name": "symbols/可视化/奥运/圆柱2.json",
+      "pixelPerfect": true,
+      "shadow": true,
+      "shadowColor": "rgba(244,128,255,0.15)",
+      "shadowBlur": 74,
+      "shadowOffsetX": 29,
+      "shadowOffsetY": -64,
+      "displayName": "圆柱2",
+      "rect": [
+        0,
+        154.21893,
+        120.4607,
+        216.46697
+      ]
+    },
+    {
+      "type": "image",
+      "name": "assets/2D/奥运/日本.png",
+      "pixelPerfect": true,
+      "shadow": true,
+      "shadowColor": "rgba(72,60,232,0.20)",
+      "shadowBlur": 16,
+      "shadowOffsetY": 23,
+      "displayName": "日本2",
+      "rect": [
+        205.51215,
+        160.35042,
+        83,
+        83
+      ]
+    },
+    {
+      "type": "image",
+      "name": "assets/2D/奥运/美国.png",
+      "pixelPerfect": true,
+      "shadow": true,
+      "shadowColor": "rgba(72,60,232,0.20)",
+      "shadowBlur": 16,
+      "shadowOffsetY": 23,
+      "displayName": "美国2",
+      "rect": [
+        126.68444,
+        0,
+        83,
+        83
+      ]
+    },
+    {
+      "type": "image",
+      "name": "assets/2D/奥运/中国.png",
+      "pixelPerfect": true,
+      "shadow": true,
+      "shadowColor": "rgba(72,60,232,0.20)",
+      "shadowBlur": 16,
+      "shadowOffsetY": 23,
+      "displayName": "中国2",
+      "rect": [
+        18.73035,
+        91.71982,
+        83,
+        83
+      ]
+    },
+    {
+      "type": "text",
+      "text": "1",
+      "align": "center",
+      "color": "rgb(255,255,255)",
+      "font": "48px 阿里巴巴普惠黑",
+      "opacity": 0.65,
+      "shadow": true,
+      "shadowColor": "rgba(38,0,255,0.2)",
+      "displayName": "",
+      "rect": [
+        153.06803,
+        110.72525,
+        30.23282,
+        69.99457
+      ]
+    },
+    {
+      "type": "text",
+      "text": "2",
+      "align": "center",
+      "color": "rgb(255,255,255)",
+      "font": "48px 阿里巴巴普惠黑",
+      "opacity": 0.65,
+      "shadow": true,
+      "shadowColor": "rgba(150,69,255,0.20)",
+      "displayName": "",
+      "rect": [
+        45.11394,
+        197.85586,
+        30.23282,
+        69.99457
+      ]
+    },
+    {
+      "type": "text",
+      "text": "3",
+      "align": "center",
+      "color": "rgb(255,255,255)",
+      "font": "48px 阿里巴巴普惠黑",
+      "opacity": 0.65,
+      "shadow": true,
+      "shadowColor": "rgba(0,153,255,0.20)",
+      "displayName": "",
+      "rect": [
+        232.16539,
+        262.4524,
+        30.23282,
+        69.99457
+      ]
+    }
+  ]
+}

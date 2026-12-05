@@ -1,0 +1,21 @@
+{
+  "modelType": "obj",
+  "obj": "assets/场景案例/光伏/设备/equipment_chargepile_1010_01.obj",
+  "mtl": "assets/场景案例/光伏/设备/equipment_chargepile_1010_01.mtl",
+  "image": "",
+  "prefix": "",
+  "center": true,
+  "reverseFlipMtls": "*",
+  "ignoreImage": false,
+  "ignoreColor": false,
+  "s3": [
+    1,
+    1,
+    1
+  ],
+  "r3": [
+    0,
+    0,
+    0
+  ]
+}

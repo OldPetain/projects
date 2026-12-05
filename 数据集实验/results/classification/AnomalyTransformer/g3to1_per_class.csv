@@ -1,0 +1,4 @@
+model,class_id,class_name,accuracy,precision,recall,f1,support
+AnomalyTransformer,0,00mm,0.72,1.0,0.72,0.8372093023255814,50
+AnomalyTransformer,1,02mm,0.0,0.0,0.0,0.0,50
+AnomalyTransformer,2,20mm,1.0,0.43859649122807015,1.0,0.6097560975609756,50

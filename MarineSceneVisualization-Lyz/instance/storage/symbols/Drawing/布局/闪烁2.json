@@ -1,0 +1,27 @@
+{
+  "modified": "Fri May 09 2025 17:42:11 GMT+0800 (中国标准时间)",
+  "background": "rgba(0, 0, 0, 1)",
+  "dataBindings": [],
+  "width": 40,
+  "height": 40,
+  "fitSize": true,
+  "comps": [
+    {
+      "type": "polygon",
+      "borderWidth": 1,
+      "borderColor": "rgb(133,202,255)",
+      "polygonSide": 3,
+      "shadowColor": "rgb(0,115,255)",
+      "shadowBlur": 4,
+      "shadowOffsetX": 0,
+      "shadowOffsetY": 0,
+      "rotation": 1.5708,
+      "rect": [
+        0,
+        0,
+        40,
+        40
+      ]
+    }
+  ]
+}

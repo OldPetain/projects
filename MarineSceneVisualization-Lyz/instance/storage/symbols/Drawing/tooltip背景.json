@@ -1,0 +1,101 @@
+{
+  "modified": "Thu Apr 24 2025 16:26:24 GMT+0800 (中国标准时间)",
+  "background": "#141414",
+  "dataBindings": [
+    {
+      "attr": "radius",
+      "valueType": "CornerRadius",
+      "extraInfo": {
+        "uvMode": true
+      }
+    }
+  ],
+  "gridEnabled": true,
+  "gridBlockSize": 8,
+  "width": 320,
+  "height": 320,
+  "boundExtend": 32,
+  "fitSize": true,
+  "comps": [
+    {
+      "type": "roundRect",
+      "background": "rgba(45,52,61,0.40)",
+      "borderWidth": 1,
+      "borderColor": "rgba(228, 231, 237, 0.10)",
+      "dashColor": "#2C3E50",
+      "gradientPack": [
+        "linear",
+        0.5,
+        0,
+        0.5,
+        1,
+        0,
+        "rgba(10,21,43,0.35)",
+        1,
+        "rgba(19,36,66,0.40)"
+      ],
+      "cornerRadius": {
+        "func": "attr@radius",
+        "value": 4
+      },
+      "pixelPerfect": true,
+      "shadow": true,
+      "shadowColor": "rgba(0,0,0,0.6)",
+      "shadowBlur": 16,
+      "shadowOffsetX": 0,
+      "shadowOffsetY": 12,
+      "rect": [
+        0,
+        0,
+        320,
+        320
+      ]
+    },
+    {
+      "type": "roundRect",
+      "borderWidth": 1,
+      "borderColor": "rgba(228, 231, 237, 0.10)",
+      "dashColor": "#2C3E50",
+      "cornerRadius": {
+        "func": "attr@radius",
+        "value": 4
+      },
+      "pixelPerfect": true,
+      "shadow": true,
+      "shadowColor": "rgba(77,157,255,0.40)",
+      "shadowBlur": 32,
+      "shadowOffsetX": 0,
+      "shadowOffsetY": 0,
+      "shadowInset": true,
+      "rect": [
+        0,
+        0,
+        320,
+        320
+      ]
+    },
+    {
+      "type": "roundRect",
+      "borderColor": "rgba(228, 231, 237, 0.10)",
+      "dashColor": "#2C3E50",
+      "cornerRadius": {
+        "func": "attr@radius",
+        "value": 4
+      },
+      "pixelPerfect": true,
+      "shadow": true,
+      "shadowColor": "rgba(99,151,194,0.25)",
+      "shadowBlur": 24,
+      "shadowOffsetX": 0,
+      "shadowOffsetY": 0,
+      "shadowInset": true,
+      "composite": "lighter",
+      "rect": [
+        0,
+        0,
+        320,
+        320
+      ]
+    }
+  ]
+}

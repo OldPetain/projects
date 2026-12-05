@@ -1,0 +1,168 @@
+{
+  "modified": "Thu Apr 08 2021 10:09:22 GMT+0800 (中国标准时间)",
+  "background": "rgb(61,61,61)",
+  "dataBindings": [
+    {
+      "attr": "value",
+      "valueType": "String",
+      "defaultValue": "空"
+    }
+  ],
+  "stateEnum": [
+    {
+      "value": "normal",
+      "label": "正常"
+    },
+    {
+      "value": "warn",
+      "label": "警告"
+    },
+    {
+      "value": "alert",
+      "label": "故障"
+    }
+  ],
+  "state": "normal",
+  "width": 85,
+  "height": 40,
+  "comps": [
+    {
+      "type": "text",
+      "text": {
+        "func": "attr@value",
+        "value": "商业应急照明"
+      },
+      "align": "center",
+      "color": "#ffffff",
+      "font": "18px Arial",
+      "pixelPerfect": true,
+      "state": "normal",
+      "rect": [
+        -0.00001,
+        0,
+        84.72243,
+        19
+      ]
+    },
+    {
+      "type": "shape",
+      "background": "#FFD900",
+      "fillRule": "evenodd",
+      "pixelPerfect": true,
+      "state": "warn",
+      "points": [
+        41.68324,
+        1,
+        37.02028,
+        1,
+        33.18324,
+        4.83704,
+        33.18324,
+        9.5,
+        33.18324,
+        14.16296,
+        37.02028,
+        18,
+        41.68324,
+        18,
+        46.3462,
+        18,
+        50.18324,
+        14.16296,
+        50.18324,
+        9.5,
+        50.18324,
+        4.83704,
+        46.3462,
+        1,
+        41.68324,
+        1
+      ],
+      "segments": [
+        1,
+        4,
+        4,
+        4,
+        4
+      ]
+    },
+    {
+      "type": "text",
+      "text": {
+        "func": "attr@value",
+        "value": "商业应急照明"
+      },
+      "align": "center",
+      "color": "#ffffff",
+      "font": "18px Arial",
+      "pixelPerfect": true,
+      "state": "warn",
+      "rect": [
+        -0.00001,
+        21,
+        84.72243,
+        19
+      ]
+    },
+    {
+      "type": "shape",
+      "background": "#e02020",
+      "fillRule": "evenodd",
+      "pixelPerfect": true,
+      "state": "alert",
+      "points": [
+        41.68324,
+        1,
+        37.02028,
+        1,
+        33.18324,
+        4.83704,
+        33.18324,
+        9.5,
+        33.18324,
+        14.16296,
+        37.02028,
+        18,
+        41.68324,
+        18,
+        46.3462,
+        18,
+        50.18324,
+        14.16296,
+        50.18324,
+        9.5,
+        50.18324,
+        4.83704,
+        46.3462,
+        1,
+        41.68324,
+        1
+      ],
+      "segments": [
+        1,
+        4,
+        4,
+        4,
+        4
+      ]
+    },
+    {
+      "type": "text",
+      "text": {
+        "func": "attr@value",
+        "value": "商业应急照明"
+      },
+      "align": "center",
+      "color": "#ffffff",
+      "font": "18px Arial",
+      "pixelPerfect": true,
+      "state": "alert",
+      "rect": [
+        -0.00001,
+        21,
+        84.72243,
+        19
+      ]
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "map": "assets/材质库/stone-石/stone_wall_ujdiddfew/ujdiddfew_1K_d.jpg",
+  "alphaTest": 0.4,
+  "aoMap": "assets/材质库/stone-石/stone_wall_ujdiddfew/ujdiddfew_1K_m.jpg",
+  "normalMap": "assets/材质库/stone-石/stone_wall_ujdiddfew/ujdiddfew_1K_n.jpg",
+  "normalScale": [
+    1,
+    -1
+  ],
+  "envMap": "assets/模型库/通用/材质贴图/环境-HDR/Default.hdr",
+  "roughnessMap": "assets/材质库/stone-石/stone_wall_ujdiddfew/ujdiddfew_1K_m.jpg",
+  "type": "pbr"
+}

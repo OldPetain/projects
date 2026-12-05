@@ -1,0 +1,28 @@
+{
+  "modelType": "obj",
+  "obj": "assets/模型库/工业设备/加油机双枪.obj",
+  "mtl": "assets/模型库/工业设备/加油机双枪.mtl",
+  "reverseFlipMtls": "*",
+  "center": true,
+  "ignoreImage": false,
+  "ignoreNormal": false,
+  "ignoreColor": false,
+  "t3": [
+    0,
+    0,
+    0
+  ],
+  "s3": [
+    1,
+    1,
+    1
+  ],
+  "r3": [
+    0,
+    0,
+    0
+  ],
+  "image2d.url": "",
+  "image2d.background": "rgb(0,0,0)",
+  "image2d.borderWidth": 0
+}

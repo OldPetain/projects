@@ -1,0 +1,224 @@
+{
+  "width": 64,
+  "height": 64,
+  "fitSize": false,
+  "comps": [
+    {
+      "type": "roundRect",
+      "background": "#D8D8D8",
+      "borderColor": "#979797",
+      "cornerRadius": 12,
+      "rect": [
+        1.03793,
+        33.49142,
+        61.80749,
+        24.44101
+      ]
+    },
+    {
+      "type": "oval",
+      "background": "#D8D8D8",
+      "borderColor": "#979797",
+      "rect": [
+        10.11308,
+        21.54933,
+        22,
+        22
+      ]
+    },
+    {
+      "type": "oval",
+      "background": "#D8D8D8",
+      "borderColor": "#979797",
+      "rect": [
+        25.83837,
+        15.65885,
+        28,
+        28
+      ]
+    },
+    {
+      "type": "polygon",
+      "background": "#D8D8D8",
+      "borderWidth": 0.6,
+      "borderColor": "rgb(71,65,65)",
+      "rotation": 0.5236,
+      "rect": [
+        17.32044,
+        27.54311,
+        30.30147,
+        25.23165
+      ]
+    },
+    {
+      "type": "shape",
+      "borderWidth": 0.6,
+      "borderColor": "rgb(71,65,65)",
+      "points": [
+        21.84891,
+        34.98457,
+        32.33592,
+        53.22285,
+        43.73484,
+        34.87058,
+        43.80715,
+        34.91976
+      ]
+    },
+    {
+      "type": "shape",
+      "borderWidth": 0.6,
+      "borderColor": "rgb(71,65,65)",
+      "points": [
+        32.59332,
+        27.84287,
+        32.46136,
+        52.65074
+      ]
+    },
+    {
+      "type": "oval",
+      "background": "#D8D8D8",
+      "borderWidth": 0.6,
+      "borderColor": "rgb(71,65,65)",
+      "rect": [
+        31.57075,
+        32.97468,
+        2,
+        2
+      ]
+    },
+    {
+      "type": "oval",
+      "background": "rgb(159,230,217)",
+      "borderWidth": 0.6,
+      "borderColor": "rgb(71,65,65)",
+      "rect": [
+        30.97126,
+        40.68457,
+        3,
+        3
+      ]
+    },
+    {
+      "type": "oval",
+      "background": "rgb(18,157,216)",
+      "borderWidth": 0.6,
+      "borderColor": "rgb(71,65,65)",
+      "rect": [
+        31.50208,
+        44.86839,
+        2,
+        2
+      ]
+    },
+    {
+      "type": "oval",
+      "background": "rgb(18,157,216)",
+      "borderWidth": 0.6,
+      "borderColor": "rgb(71,65,65)",
+      "rect": [
+        20.09099,
+        44.30936,
+        3,
+        3
+      ]
+    },
+    {
+      "type": "oval",
+      "background": "rgb(18,157,216)",
+      "borderWidth": 0.6,
+      "borderColor": "rgb(71,65,65)",
+      "rect": [
+        41.88268,
+        44.30936,
+        3,
+        3
+      ]
+    },
+    {
+      "type": "oval",
+      "background": "rgb(18,157,216)",
+      "borderWidth": 0.6,
+      "borderColor": "rgb(71,65,65)",
+      "rect": [
+        29.95404,
+        49.40378,
+        5,
+        5
+      ]
+    },
+    {
+      "type": "oval",
+      "background": "rgb(240,120,156)",
+      "borderWidth": 0.6,
+      "borderColor": "rgb(71,65,65)",
+      "rect": [
+        17.97514,
+        20.74341,
+        3,
+        3
+      ]
+    },
+    {
+      "type": "oval",
+      "background": "rgb(158,230,217)",
+      "borderWidth": 0.6,
+      "borderColor": "rgb(71,65,65)",
+      "rect": [
+        19.92052,
+        6.75575,
+        5,
+        5
+      ]
+    },
+    {
+      "type": "oval",
+      "background": "rgb(18,157,216)",
+      "borderWidth": 0.6,
+      "borderColor": "rgb(71,65,65)",
+      "rect": [
+        30.09801,
+        25.84844,
+        5,
+        5
+      ]
+    },
+    {
+      "type": "oval",
+      "background": "rgb(159,230,217)",
+      "borderWidth": 0.6,
+      "borderColor": "rgb(71,65,65)",
+      "rect": [
+        19.99114,
+        32.95287,
+        3,
+        3
+      ]
+    },
+    {
+      "type": "oval",
+      "background": "rgb(159,230,217)",
+      "borderWidth": 0.6,
+      "borderColor": "rgb(71,65,65)",
+      "rect": [
+        41.9221,
+        32.84537,
+        3,
+        3
+      ]
+    },
+    {
+      "type": "oval",
+      "background": "rgb(18,157,216)",
+      "borderWidth": 0.6,
+      "borderColor": "rgb(71,65,65)",
+      "rect": [
+        6.05147,
+        16.74489,
+        2,
+        2
+      ]
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "modified": "Tue Apr 29 2025 16:51:08 GMT+0800 (中国标准时间)",
+  "background": "#141414",
+  "dataBindings": [],
+  "width": 152,
+  "height": 152,
+  "fitSize": true,
+  "comps": [
+    {
+      "type": "arc",
+      "borderWidth": 1,
+      "borderColor": "rgba(255,255,255,0.1)",
+      "borderPattern": null,
+      "borderGradientPack": [
+        "radial",
+        0.15,
+        0.15,
+        1.1,
+        0,
+        "rgb(135,195,255)",
+        1,
+        "rgba(97,147,255,0.4)"
+      ],
+      "arcFrom": 2.35619,
+      "arcTo": 7.06858,
+      "arcClose": false,
+      "shadowColor": "rgb(0,0,0)",
+      "shadowBlur": 12,
+      "shadowOffsetX": 0,
+      "shadowOffsetY": 8,
+      "rect": [
+        0,
+        0,
+        152,
+        152
+      ]
+    }
+  ]
+}

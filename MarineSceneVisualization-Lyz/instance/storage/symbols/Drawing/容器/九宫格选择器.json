@@ -1,0 +1,619 @@
+{
+  "modified": "Wed May 14 2025 11:42:45 GMT+0800 (中国标准时间)",
+  "background": "rgb(0,0,0)",
+  "dataBindings": [
+    {
+      "attr": "top",
+      "valueType": "Opacity",
+      "defaultValue": 0,
+      "fixed": true
+    },
+    {
+      "attr": "bottom",
+      "valueType": "Opacity",
+      "defaultValue": 0,
+      "fixed": true
+    },
+    {
+      "attr": "left",
+      "valueType": "Opacity",
+      "defaultValue": 0,
+      "fixed": true
+    },
+    {
+      "attr": "right",
+      "valueType": "Opacity",
+      "defaultValue": 0,
+      "fixed": true
+    },
+    {
+      "attr": "hCenter",
+      "valueType": "Opacity",
+      "defaultValue": 0,
+      "fixed": true
+    },
+    {
+      "attr": "vCenter",
+      "valueType": "Opacity",
+      "defaultValue": 0,
+      "fixed": true
+    },
+    {
+      "attr": "blur",
+      "valueType": "Percentage",
+      "fixed": true
+    },
+    {
+      "attr": "name1",
+      "valueType": "Multiline"
+    },
+    {
+      "attr": "name2",
+      "valueType": "Multiline"
+    }
+  ],
+  "width": 120,
+  "height": 120,
+  "boundExtend": 16,
+  "clip": true,
+  "comps": [
+    {
+      "type": "roundRect",
+      "background": "rgba(0,92,184,0.01)",
+      "borderWidth": 1,
+      "borderColor": "rgba(166,195,255,0.2)",
+      "dashColor": "#2C3E50",
+      "cornerRadius": 2,
+      "pixelPerfect": true,
+      "shadow": true,
+      "shadowColor": "rgba(77,157,255,0.5)",
+      "shadowBlur": 24,
+      "shadowOffsetX": 0,
+      "shadowOffsetY": 0,
+      "shadowInset": true,
+      "rect": [
+        0,
+        0,
+        120,
+        120
+      ]
+    },
+    {
+      "type": "roundRect",
+      "borderWidth": 1,
+      "borderColor": "#85caff",
+      "borderPattern": [
+        2
+      ],
+      "dashColor": "#2C3E50",
+      "cornerRadius": 2,
+      "pixelPerfect": true,
+      "opacity": 0.4,
+      "shadowColor": "rgba(77,157,255,0.5)",
+      "shadowBlur": 24,
+      "shadowOffsetX": 0,
+      "shadowOffsetY": 0,
+      "shadowInset": true,
+      "rect": [
+        30,
+        30,
+        60,
+        60
+      ]
+    },
+    {
+      "type": "shape",
+      "borderWidth": 2,
+      "borderColor": "rgba(87,143,255,0.40)",
+      "dashColor": "#2C3E50",
+      "pixelPerfect": true,
+      "layoutH": "left",
+      "layoutV": "center",
+      "anchorX": 0,
+      "points": [
+        1,
+        60,
+        13,
+        60,
+        1,
+        48,
+        1,
+        72
+      ],
+      "segments": [
+        1,
+        2,
+        1,
+        2
+      ]
+    },
+    {
+      "type": "shape",
+      "borderWidth": 2,
+      "borderColor": "rgba(87,143,255,0.40)",
+      "dashColor": "#2C3E50",
+      "pixelPerfect": true,
+      "layoutH": "right",
+      "layoutV": "center",
+      "anchorX": 1,
+      "points": [
+        107,
+        60,
+        119,
+        60,
+        119,
+        48,
+        119,
+        72
+      ],
+      "segments": [
+        1,
+        2,
+        1,
+        2
+      ]
+    },
+    {
+      "type": "shape",
+      "borderWidth": 2,
+      "borderColor": "rgba(87,143,255,0.40)",
+      "dashColor": "#2C3E50",
+      "pixelPerfect": true,
+      "layoutH": "center",
+      "layoutV": "top",
+      "anchorY": 0,
+      "points": [
+        60,
+        1,
+        60,
+        13,
+        48,
+        1,
+        72,
+        1
+      ],
+      "segments": [
+        1,
+        2,
+        1,
+        2
+      ]
+    },
+    {
+      "type": "shape",
+      "borderWidth": 2,
+      "borderColor": "rgba(87,143,255,0.40)",
+      "dashColor": "#2C3E50",
+      "pixelPerfect": true,
+      "layoutH": "center",
+      "layoutV": "bottom",
+      "anchorY": 1,
+      "points": [
+        60,
+        107,
+        60,
+        119,
+        48,
+        119,
+        72,
+        119
+      ],
+      "segments": [
+        1,
+        2,
+        1,
+        2
+      ]
+    },
+    {
+      "type": "shape",
+      "borderWidth": 2,
+      "borderColor": "rgba(87,143,255,0.40)",
+      "dashColor": "#2C3E50",
+      "pixelPerfect": true,
+      "layoutH": "center",
+      "layoutV": "center",
+      "points": [
+        48,
+        60,
+        72,
+        60,
+        60,
+        48,
+        60,
+        72
+      ],
+      "segments": [
+        1,
+        2,
+        1,
+        2
+      ]
+    },
+    {
+      "type": "rect",
+      "background": "#D8D8D8",
+      "borderColor": "#979797",
+      "gradientPack": [
+        "radial",
+        0.5,
+        0.5,
+        0.5,
+        0,
+        "rgb(51,143,255)",
+        0.31193,
+        "rgba(48,116,211,0.5)",
+        0.66972,
+        "rgba(49,108,196,0.15)",
+        1,
+        "rgba(53,98,176,0)"
+      ],
+      "selectable": false,
+      "opacity": {
+        "func": "attr@top"
+      },
+      "scaleX": 1.4,
+      "rect": [
+        44,
+        -14,
+        32,
+        32
+      ]
+    },
+    {
+      "type": "rect",
+      "background": "#D8D8D8",
+      "borderColor": "#979797",
+      "gradientPack": [
+        "radial",
+        0.5,
+        0.5,
+        0.5,
+        0,
+        "rgb(51,143,255)",
+        0.31193,
+        "rgba(48,116,211,0.5)",
+        0.66972,
+        "rgba(49,108,196,0.15)",
+        1,
+        "rgba(53,98,176,0)"
+      ],
+      "selectable": false,
+      "opacity": {
+        "func": "attr@left"
+      },
+      "scaleY": 1.4,
+      "rect": [
+        -14,
+        44,
+        32,
+        32
+      ]
+    },
+    {
+      "type": "rect",
+      "background": "#D8D8D8",
+      "borderColor": "#979797",
+      "gradientPack": [
+        "radial",
+        0.5,
+        0.5,
+        0.5,
+        0,
+        "rgb(51,143,255)",
+        0.31193,
+        "rgba(48,116,211,0.5)",
+        0.66972,
+        "rgba(49,108,196,0.15)",
+        1,
+        "rgba(53,98,176,0)"
+      ],
+      "selectable": false,
+      "opacity": {
+        "func": "attr@right"
+      },
+      "scaleY": 1.4,
+      "rect": [
+        102,
+        44,
+        32,
+        32
+      ]
+    },
+    {
+      "type": "rect",
+      "background": "#D8D8D8",
+      "borderColor": "#979797",
+      "gradientPack": [
+        "radial",
+        0.5,
+        0.5,
+        0.5,
+        0,
+        "rgb(51,143,255)",
+        0.31193,
+        "rgba(48,116,211,0.5)",
+        0.66972,
+        "rgba(49,108,196,0.15)",
+        1,
+        "rgba(53,98,176,0)"
+      ],
+      "selectable": false,
+      "opacity": {
+        "func": "attr@bottom"
+      },
+      "scaleX": 1.4,
+      "rect": [
+        44,
+        102,
+        32,
+        32
+      ]
+    },
+    {
+      "type": "rect",
+      "background": "#D8D8D8",
+      "borderColor": "#979797",
+      "gradientPack": [
+        "radial",
+        0.5,
+        0.5,
+        0.5,
+        0,
+        "rgb(51,143,255)",
+        0.31193,
+        "rgba(48,116,211,0.5)",
+        0.66972,
+        "rgba(49,108,196,0.15)",
+        1,
+        "rgba(53,98,176,0)"
+      ],
+      "selectable": false,
+      "opacity": {
+        "func": "__ht__function(data, view) {\nreturn data.a(\"hCenter\") == 1 || data.a(\"vCenter\") == 1\n}"
+      },
+      "rect": [
+        44,
+        44,
+        32,
+        32
+      ]
+    },
+    {
+      "type": "shape",
+      "borderWidth": 4,
+      "borderColor": "rgb(133,202,255)",
+      "dashColor": "#2C3E50",
+      "pixelPerfect": true,
+      "opacity": {
+        "func": "attr@top"
+      },
+      "layoutH": "center",
+      "layoutV": "top",
+      "shadow": true,
+      "shadowColor": "rgb(0,115,255)",
+      "shadowOffsetX": 0,
+      "shadowOffsetY": 0,
+      "anchorY": 0,
+      "points": [
+        60,
+        2,
+        60,
+        14,
+        48,
+        2,
+        72,
+        2
+      ],
+      "segments": [
+        1,
+        2,
+        1,
+        2
+      ]
+    },
+    {
+      "type": "shape",
+      "borderWidth": 4,
+      "borderColor": "rgb(133,202,255)",
+      "dashColor": "#2C3E50",
+      "pixelPerfect": true,
+      "opacity": {
+        "func": "attr@bottom"
+      },
+      "layoutH": "center",
+      "layoutV": "bottom",
+      "shadow": true,
+      "shadowColor": "rgb(0,115,255)",
+      "shadowOffsetX": 0,
+      "shadowOffsetY": 0,
+      "anchorY": 0,
+      "scaleY": -1,
+      "points": [
+        60,
+        118,
+        60,
+        130,
+        48,
+        118,
+        72,
+        118
+      ],
+      "segments": [
+        1,
+        2,
+        1,
+        2
+      ]
+    },
+    {
+      "type": "shape",
+      "borderWidth": 4,
+      "borderColor": "rgb(133,202,255)",
+      "dashColor": "#2C3E50",
+      "pixelPerfect": true,
+      "opacity": {
+        "func": "attr@left"
+      },
+      "layoutH": "left",
+      "layoutV": "center",
+      "shadow": true,
+      "shadowColor": "rgb(0,115,255)",
+      "shadowOffsetX": 0,
+      "shadowOffsetY": 0,
+      "anchorY": 0,
+      "rotation": -1.5708,
+      "points": [
+        2,
+        60,
+        2,
+        72,
+        -10,
+        60,
+        14,
+        60
+      ],
+      "segments": [
+        1,
+        2,
+        1,
+        2
+      ]
+    },
+    {
+      "type": "shape",
+      "borderWidth": 4,
+      "borderColor": "rgb(133,202,255)",
+      "dashColor": "#2C3E50",
+      "pixelPerfect": true,
+      "opacity": {
+        "func": "attr@right"
+      },
+      "layoutH": "right",
+      "layoutV": "center",
+      "shadow": true,
+      "shadowColor": "rgb(0,115,255)",
+      "shadowOffsetX": 0,
+      "shadowOffsetY": 0,
+      "anchorY": 0,
+      "rotation": 1.5708,
+      "points": [
+        118,
+        60.00001,
+        118,
+        72.00001,
+        106,
+        60.00001,
+        130,
+        60.00001
+      ],
+      "segments": [
+        1,
+        2,
+        1,
+        2
+      ]
+    },
+    {
+      "type": "shape",
+      "borderWidth": 4,
+      "borderColor": "rgb(133,202,255)",
+      "dashColor": "#2C3E50",
+      "pixelPerfect": true,
+      "opacity": {
+        "func": "attr@vCenter"
+      },
+      "layoutH": "center",
+      "layoutV": "center",
+      "shadow": true,
+      "shadowColor": "rgb(0,115,255)",
+      "shadowOffsetX": 0,
+      "shadowOffsetY": 0,
+      "points": [
+        48,
+        60,
+        72,
+        60
+      ]
+    },
+    {
+      "type": "shape",
+      "borderWidth": 4,
+      "borderColor": "rgb(133,202,255)",
+      "dashColor": "#2C3E50",
+      "pixelPerfect": true,
+      "opacity": {
+        "func": "attr@hCenter"
+      },
+      "layoutH": "center",
+      "layoutV": "center",
+      "shadow": true,
+      "shadowColor": "rgb(0,115,255)",
+      "shadowOffsetX": 0,
+      "shadowOffsetY": 0,
+      "points": [
+        60,
+        48,
+        60,
+        72
+      ]
+    },
+    {
+      "type": "roundRect",
+      "background": "rgba(26,35,74,0.6)",
+      "borderColor": "#979797",
+      "cornerRadius": 2,
+      "opacity": {
+        "func": "attr@blur"
+      },
+      "rect": [
+        0,
+        0,
+        120,
+        120
+      ]
+    },
+    {
+      "type": "text",
+      "text": {
+        "func": "attr@name1",
+        "value": "Workshop"
+      },
+      "align": "center",
+      "color": "rgb(133,202,255)",
+      "font": "16px D-DIN-PRO-Medium",
+      "opacity": {
+        "func": "attr@blur"
+      },
+      "layoutH": "center",
+      "layoutV": "center",
+      "rect": [
+        20,
+        36,
+        80,
+        24
+      ]
+    },
+    {
+      "type": "text",
+      "text": {
+        "func": "attr@name2",
+        "value": "Workshop"
+      },
+      "align": "center",
+      "color": "rgb(133,202,255)",
+      "font": "16px D-DIN-PRO-Medium",
+      "opacity": {
+        "func": "attr@blur"
+      },
+      "layoutH": "center",
+      "layoutV": "center",
+      "rect": [
+        20,
+        60,
+        80,
+        24
+      ]
+    }
+  ]
+}

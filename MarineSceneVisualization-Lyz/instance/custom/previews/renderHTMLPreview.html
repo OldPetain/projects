@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Preview Display</title>
+        <meta charset="UTF-8">
+        <link rel="shortcut icon" href="custom/images/favicon.ico?v=2" />
+        <style>
+            html, body {
+                padding: 0px;
+                margin: 0px;
+            }
+        </style>
+
+        <script src='custom/configs/htconfig.js'></script>
+        <script src='custom/libs/echarts.js'></script>
+        <script src='libs/core/ht.js'></script>
+        <script src='libs/plugin/ht-edgetype.js'></script>
+        <script src="libs/plugin/ht-obj.js"></script>
+        <script src='libs/plugin/ht-form.js'></script>
+
+        <script>
+            function init() {
+                var graphView = new ht.graph.GraphView();
+                graphView.addToDOM();
+
+                var node = new ht.Node();
+                node.s({
+                    "fullscreen": "fill",
+                    "fullscreen.gap": 0
+                });
+                graphView.dm().add(node);
+
+                var imageStr = sessionStorage.getItem('renderHTMLPreview');
+                if (imageStr) {
+                    node.setImage(ht.Default.parse(imageStr));
+                }
+            }
+        </script>
+    </head>
+    <body onload='setTimeout(init, 300)'>
+    </body>
+</html>

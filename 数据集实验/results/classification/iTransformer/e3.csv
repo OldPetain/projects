@@ -1,0 +1,2 @@
+model,accuracy,precision,recall,f1,duration
+iTransformer,0.66,0.8187946074544014,0.66,0.5575563558756835,5.862653493881226

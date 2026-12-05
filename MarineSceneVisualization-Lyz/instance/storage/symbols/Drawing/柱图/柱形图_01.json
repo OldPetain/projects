@@ -1,0 +1,166 @@
+{
+  "modified": "Fri Nov 24 2023 13:52:06 GMT+0800 (中国标准时间)",
+  "background": "rgb(0,0,0)",
+  "animation": {},
+  "width": 24,
+  "height": 120,
+  "fitSize": true,
+  "comps": [
+    {
+      "type": "shape",
+      "background": "#D8D8D8",
+      "borderColor": "#979797",
+      "gradientPack": [
+        "linear",
+        0.5,
+        0,
+        1,
+        1,
+        0,
+        "rgb(143,255,225)",
+        1,
+        "rgba(114,138,224,0.3)"
+      ],
+      "pixelPerfect": true,
+      "opacity": 0.2,
+      "layoutH": "center",
+      "layoutV": "topbottom",
+      "scaleX": 0.875,
+      "scaleY": 0.875,
+      "points": [
+        12.85714,
+        127.66917,
+        12.85714,
+        4.96241,
+        -0.85714,
+        4.96241,
+        -0.85714,
+        127.66917
+      ]
+    },
+    {
+      "type": "shape",
+      "background": "#D8D8D8",
+      "borderColor": "#979797",
+      "gradientPack": [
+        "linear",
+        0.5,
+        0,
+        1,
+        1,
+        0,
+        "rgb(143,173,255)",
+        1,
+        "rgba(143,158,255,0.3)"
+      ],
+      "pixelPerfect": true,
+      "opacity": 0.15,
+      "layoutH": "center",
+      "layoutV": "topbottom",
+      "scaleX": 0.875,
+      "scaleY": 0.875,
+      "points": [
+        24.85714,
+        127.66917,
+        24.85714,
+        4.96241,
+        11.14286,
+        4.96241,
+        11.14286,
+        127.66917
+      ]
+    },
+    {
+      "type": "shape",
+      "background": "#D8D8D8",
+      "borderWidth": 0.5,
+      "borderColor": "#979797",
+      "gradientPack": [
+        "linear",
+        0,
+        1,
+        0.5,
+        0,
+        0,
+        "rgb(143,255,221)",
+        1,
+        "rgba(102,201,255,0.00)"
+      ],
+      "borderGradientPack": [
+        "linear",
+        0.5,
+        0,
+        0.5,
+        1,
+        0,
+        "rgba(143,190,255,0.00)",
+        1,
+        "rgba(255,255,255,0.6)"
+      ],
+      "pixelPerfect": true,
+      "opacity": 0.3,
+      "layoutH": "center",
+      "layoutV": "top",
+      "scaleX": 0.875,
+      "scaleY": 0.875,
+      "points": [
+        12,
+        -0.90226,
+        25.71429,
+        6.31579,
+        12,
+        13.53383,
+        -1.71429,
+        6.31579,
+        12,
+        -0.90226
+      ],
+      "segments": [
+        1,
+        2,
+        2,
+        2,
+        2,
+        5
+      ]
+    },
+    {
+      "type": "shape",
+      "background": "rgb(143,255,225)",
+      "borderColor": "#979797",
+      "pixelPerfect": true,
+      "opacity": 0.2,
+      "layoutH": "center",
+      "layoutV": "top",
+      "scaleX": 0.875,
+      "scaleY": 0.875,
+      "points": [
+        12.85714,
+        13.08271,
+        -0.85714,
+        5.86466,
+        -0.85714,
+        13.08271
+      ]
+    },
+    {
+      "type": "shape",
+      "background": "rgb(143,173,255)",
+      "borderColor": "#979797",
+      "pixelPerfect": true,
+      "opacity": 0.15,
+      "layoutH": "center",
+      "layoutV": "top",
+      "scaleX": -0.875,
+      "scaleY": 0.875,
+      "points": [
+        24.85714,
+        13.08271,
+        11.14286,
+        5.86466,
+        11.14286,
+        13.08271
+      ]
+    }
+  ]
+}

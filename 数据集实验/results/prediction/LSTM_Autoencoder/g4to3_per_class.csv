@@ -1,0 +1,3 @@
+model,class_id,class_name,accuracy,precision,recall,f1,support
+LSTM_Autoencoder,0,healthy,0.015540944411237299,1.0,0.015540944411237299,0.030606238964096526,3346
+LSTM_Autoencoder,1,fault,1.0,0.6701381934708592,1.0,0.8024943038733661,6692

@@ -1,0 +1,27 @@
+{
+  "modelType": "obj",
+  "obj": "assets/模型库/摄像头/枪机_01.obj",
+  "mtl": "assets/模型库/摄像头/枪机_01.mtl",
+  "reverseFlipMtls": "*",
+  "center": true,
+  "ignoreImage": false,
+  "ignoreNormal": false,
+  "ignoreColor": false,
+  "t3": [
+    0,
+    0,
+    0
+  ],
+  "s3": [
+    1,
+    1,
+    1
+  ],
+  "r3": [
+    0,
+    0,
+    0
+  ],
+  "image2d.url": "",
+  "image2d.borderWidth": 0
+}

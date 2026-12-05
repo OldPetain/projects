@@ -1,0 +1,351 @@
+{
+  "modified": "Thu Jul 11 2024 16:15:46 GMT+0800 (中国标准时间)",
+  "dataBindings": [],
+  "animation": {},
+  "width": 112,
+  "height": 40,
+  "fitSize": true,
+  "clip": true,
+  "comps": [
+    {
+      "type": "roundRect",
+      "background": "#D8D8D8",
+      "borderWidth": 1,
+      "borderColor": "#979797",
+      "gradientPack": [
+        "linear",
+        0.5,
+        0,
+        0.5,
+        1,
+        0,
+        "rgba(13,47,94,0.8)",
+        1,
+        "rgb(124,170,217)"
+      ],
+      "borderGradientPack": [
+        "linear",
+        0.5,
+        0,
+        0.5,
+        1,
+        0,
+        "rgb(207,232,255)",
+        1,
+        "rgba(47,76,122,0)"
+      ],
+      "cornerRadius": 4,
+      "pixelPerfect": true,
+      "layoutH": "leftright",
+      "layoutV": "topbottom",
+      "rect": [
+        0.5,
+        0.5,
+        111,
+        39
+      ]
+    },
+    {
+      "type": "oval",
+      "background": "#D8D8D8",
+      "borderWidth": 1,
+      "borderColor": "#979797",
+      "gradientPack": [
+        "linear",
+        0.5,
+        0,
+        0.5,
+        1,
+        0,
+        "rgba(13,47,94,0.8)",
+        1,
+        "rgba(78,126,173,0.8)"
+      ],
+      "borderGradientPack": [
+        "linear",
+        0.5,
+        0,
+        0.5,
+        1,
+        0,
+        "rgb(207,232,255)",
+        1,
+        "rgba(47,76,122,0)"
+      ],
+      "layoutH": "left",
+      "layoutV": "center",
+      "rect": [
+        6,
+        16,
+        8,
+        8
+      ]
+    },
+    {
+      "type": "shape",
+      "background": "#274d79",
+      "gradientPack": [
+        "linear",
+        0.5,
+        0,
+        0.5,
+        1,
+        0,
+        "rgb(207,232,255)",
+        1,
+        "rgba(47,76,122,0)"
+      ],
+      "pixelPerfect": true,
+      "layoutH": "left",
+      "layoutV": "center",
+      "points": [
+        12.5,
+        20,
+        12.5,
+        18.62854,
+        11.37146,
+        17.5,
+        10,
+        17.5,
+        8.62854,
+        17.5,
+        7.5,
+        18.62854,
+        7.5,
+        20,
+        7.5,
+        21.37146,
+        8.62854,
+        22.5,
+        10,
+        22.5,
+        11.37146,
+        22.5,
+        12.5,
+        21.37146,
+        12.5,
+        20
+      ],
+      "segments": [
+        1,
+        4,
+        4,
+        4,
+        4
+      ]
+    },
+    {
+      "type": "oval",
+      "background": "#D8D8D8",
+      "borderWidth": 1,
+      "borderColor": "#979797",
+      "gradientPack": [
+        "linear",
+        0.5,
+        0,
+        0.5,
+        1,
+        0,
+        "rgba(13,47,94,0.8)",
+        1,
+        "rgba(78,126,173,0.8)"
+      ],
+      "borderGradientPack": [
+        "linear",
+        0.5,
+        0,
+        0.5,
+        1,
+        0,
+        "rgb(207,232,255)",
+        1,
+        "rgba(47,76,122,0)"
+      ],
+      "layoutH": "right",
+      "layoutV": "center",
+      "rect": [
+        98,
+        16,
+        8,
+        8
+      ]
+    },
+    {
+      "type": "shape",
+      "background": "#274d79",
+      "gradientPack": [
+        "linear",
+        0.5,
+        0,
+        0.5,
+        1,
+        0,
+        "rgb(207,232,255)",
+        1,
+        "rgba(47,76,122,0)"
+      ],
+      "pixelPerfect": true,
+      "layoutH": "right",
+      "layoutV": "center",
+      "points": [
+        104.5,
+        20,
+        104.5,
+        18.62854,
+        103.37146,
+        17.5,
+        102,
+        17.5,
+        100.62854,
+        17.5,
+        99.5,
+        18.62854,
+        99.5,
+        20,
+        99.5,
+        21.37146,
+        100.62854,
+        22.5,
+        102,
+        22.5,
+        103.37146,
+        22.5,
+        104.5,
+        21.37146,
+        104.5,
+        20
+      ],
+      "segments": [
+        1,
+        4,
+        4,
+        4,
+        4
+      ]
+    },
+    {
+      "type": "shape",
+      "fillRule": "evenodd",
+      "gradientPack": [
+        "linear",
+        0,
+        0,
+        0,
+        1,
+        0,
+        "rgba(29,162,219,0.00)",
+        1,
+        "rgb(140,215,255)"
+      ],
+      "pixelPerfect": true,
+      "opacity": 0.1,
+      "layoutH": "center",
+      "layoutV": "bottom",
+      "points": [
+        19.98517,
+        25.9023,
+        60.74026,
+        25.9023,
+        75.51607,
+        39.5,
+        34.32741,
+        39.5,
+        19.98517,
+        25.9023
+      ]
+    },
+    {
+      "type": "shape",
+      "fillRule": "evenodd",
+      "gradientPack": [
+        "linear",
+        0,
+        0,
+        0,
+        1,
+        0,
+        "rgba(29,162,219,0.00)",
+        1,
+        "rgb(140,215,255)"
+      ],
+      "pixelPerfect": true,
+      "opacity": 0.1,
+      "layoutH": "center",
+      "layoutV": "bottom",
+      "points": [
+        0.5,
+        25.9023,
+        23.91788,
+        25.9023,
+        38.69369,
+        39.5,
+        14.84224,
+        39.5,
+        0.5,
+        25.9023
+      ]
+    },
+    {
+      "type": "shape",
+      "fillRule": "evenodd",
+      "gradientPack": [
+        "linear",
+        0,
+        0,
+        0,
+        1,
+        0,
+        "rgba(29,162,219,0.00)",
+        1,
+        "rgb(140,215,255)"
+      ],
+      "pixelPerfect": true,
+      "opacity": 0.1,
+      "layoutH": "center",
+      "layoutV": "bottom",
+      "points": [
+        78.10798,
+        25.9023,
+        92.45022,
+        25.9023,
+        107.22602,
+        39.5,
+        92.45022,
+        39.5,
+        78.10798,
+        25.9023
+      ]
+    },
+    {
+      "type": "shape",
+      "fillRule": "evenodd",
+      "gradientPack": [
+        "linear",
+        0,
+        0,
+        0,
+        1,
+        0,
+        "rgba(29,162,219,0.00)",
+        1,
+        "rgb(140,215,255)"
+      ],
+      "pixelPerfect": true,
+      "opacity": 0.1,
+      "layoutH": "center",
+      "layoutV": "bottom",
+      "points": [
+        50.23355,
+        25.9023,
+        56.70682,
+        25.9023,
+        71.48263,
+        39.5,
+        64.57579,
+        39.5,
+        50.23355,
+        25.9023
+      ]
+    }
+  ]
+}

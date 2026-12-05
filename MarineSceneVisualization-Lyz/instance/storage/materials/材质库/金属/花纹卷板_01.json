@@ -1,0 +1,9 @@
+{
+  "map": "assets/材质库/metal-金属/花纹金属板/金属灰漆皮_r.jpg",
+  "alphaTest": 0,
+  "normalMap": "assets/材质库/metal-金属/花纹金属板/花纹卷板_n.jpg",
+  "envMap": "assets/模型库/通用/材质贴图/环境-HDR/Default.hdr",
+  "metalness": 1,
+  "roughnessMap": "assets/材质库/metal-金属/花纹金属板/花纹卷板_r.jpg",
+  "type": "pbr"
+}

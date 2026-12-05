@@ -1,0 +1,12 @@
+{
+  "map": "assets/材质库/wood-木材/wood_parquet_udgkcenl/udgkcenl_1K_d.jpg",
+  "alphaTest": 0.4,
+  "normalMap": "assets/材质库/wood-木材/wood_parquet_udgkcenl/udgkcenl_1K_n.jpg",
+  "normalScale": [
+    1,
+    -1
+  ],
+  "envMap": "assets/模型库/通用/材质贴图/环境-HDR/Default.hdr",
+  "roughnessMap": "assets/材质库/wood-木材/wood_parquet_udgkcenl/udgkcenl_1K_r.jpg",
+  "type": "pbr"
+}

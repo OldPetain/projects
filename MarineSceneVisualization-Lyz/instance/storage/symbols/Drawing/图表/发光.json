@@ -1,0 +1,44 @@
+{
+  "modified": "Thu May 08 2025 16:29:19 GMT+0800 (中国标准时间)",
+  "background": "rgb(0,0,0)",
+  "gridEnabled": true,
+  "gridBlockSize": 2,
+  "width": 24,
+  "height": 120,
+  "fitSize": true,
+  "comps": [
+    {
+      "type": "shape",
+      "background": "rgba(216, 216, 216, 1)",
+      "borderColor": "rgba(151, 151, 151, 1)",
+      "gradientPack": [
+        "linear",
+        0.5,
+        0,
+        0.5,
+        1,
+        0,
+        "rgb(255,255,255)",
+        1,
+        "rgba(255,255,255,0)"
+      ],
+      "pixelPerfect": true,
+      "layoutH": "center",
+      "layoutV": "topbottom",
+      "shadowColor": "rgb(255,47,0)",
+      "shadowBlur": 20,
+      "shadowOffsetX": 0,
+      "shadowOffsetY": 0,
+      "scaleX": 0.75,
+      "scaleY": 0.75,
+      "points": [
+        23.33333,
+        140,
+        12.66667,
+        -20,
+        -3.33333,
+        140
+      ]
+    }
+  ]
+}

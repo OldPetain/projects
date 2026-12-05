@@ -1,0 +1,530 @@
+{
+  "v": "8.0.6",
+  "p": {
+    "layers": [
+      {
+        "name": "0",
+        "visible": true,
+        "selectable": true,
+        "movable": true,
+        "editable": true
+      }
+    ],
+    "autoAdjustIndex": true,
+    "hierarchicalRendering": true
+  },
+  "a": {
+    "width": 1920,
+    "height": 1080,
+    "zoomable": false,
+    "pannable": false
+  },
+  "d": [
+    {
+      "c": "ht.Node",
+      "i": 1783,
+      "p": {
+        "displayName": "sl_0210121_40570_43",
+        "image": "assets/2D/背景.png",
+        "position": {
+          "x": 960,
+          "y": 540
+        },
+        "width": 1920,
+        "height": 1080
+      },
+      "s": {
+        "2d.editable": false,
+        "2d.movable": false,
+        "opacity": 1,
+        "layout.h": "leftright",
+        "layout.v": "topbottom",
+        "select.width": 0
+      }
+    },
+    {
+      "c": "ht.Block",
+      "i": 1784,
+      "p": {
+        "host": {
+          "__i": 1783
+        },
+        "position": {
+          "x": 960,
+          "y": 536
+        },
+        "anchor": {
+          "x": 0.5,
+          "y": 0.54808
+        },
+        "width": 1600,
+        "height": 832
+      },
+      "s": {
+        "layout.h": "center",
+        "layout.v": "center",
+        "2d.selectable": false,
+        "2d.editable": false,
+        "2d.movable": false,
+        "select.width": 0
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 1785,
+      "p": {
+        "displayName": "背景1",
+        "parent": {
+          "__i": 1784
+        },
+        "image": "symbols/Drawing/背景1.json",
+        "position": {
+          "x": 416,
+          "y": 340
+        },
+        "width": 512,
+        "height": 360,
+        "tall": 20
+      },
+      "s": {
+        "opacity": 1,
+        "select.width": 0
+      },
+      "a": {
+        "showTitle": 1,
+        "title": "饼图",
+        "seriesModel": {
+          "__dm": "{\"v\":\"8.0.6\",\"p\":{\"autoAdjustIndex\":true,\"hierarchicalRendering\":false},\"d\":[{\"c\":\"ht.Data\",\"i\":1799,\"p\":{\"name\":\"value\",\"displayName\":\"监视负荷\"},\"s\":{\"lineStyle\":{\"width\":1.5,\"pattern\":[0],\"dashOffset\":0,\"cap\":\"butt\",\"join\":\"round\",\"shadowBlur\":6,\"shadowOffsetX\":3,\"shadowOffsetY\":3},\"smooth\":0.4,\"areaStyle\":{\"color\":[\"linear\",0.5,1,0.5,0,0,\"rgba(66,169,237,0)\",1,\"rgba(99,245,255,0.3)\"],\"origin\":\"auto\"},\"type\":\"bar\",\"barStyle\":{\"image\":\"symbols/Drawing/柱图/柱形图.json\",\"containerVisible\":false,\"containerOpacity\":0.15,\"areaImage\":\"symbols/Drawing/柱图/柱形图_01.json\",\"shadowBlur\":6,\"shadowOffsetX\":3,\"shadowOffsetY\":3},\"labelStyle\":{\"visible\":true,\"useStack\":true,\"position\":\"top\",\"font\":\"18px fx-led\",\"color\":[\"linear\",0.5,0,0.5,1,0,\"rgb(255,255,255)\",1,\"rgba(255,255,255,0.6)\"],\"offsetX\":0,\"offsetY\":0,\"shadowBlur\":6,\"shadowOffsetX\":3,\"shadowOffsetY\":3}}}]}"
+        },
+        "radius": 8
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 1786,
+      "p": {
+        "displayName": "数据7",
+        "parent": {
+          "__i": 1784
+        },
+        "image": "symbols/Drawing/图表/数据7.json",
+        "host": {
+          "__i": 1785
+        },
+        "position": {
+          "x": 416,
+          "y": 360
+        },
+        "width": 448,
+        "height": 256
+      },
+      "s": {
+        "layout.h": "leftright",
+        "layout.v": "topbottom",
+        "opacity": 1,
+        "select.width": 0
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 1787,
+      "p": {
+        "displayName": "背景1",
+        "parent": {
+          "__i": 1784
+        },
+        "image": "symbols/Drawing/背景1.json",
+        "position": {
+          "x": 960,
+          "y": 340
+        },
+        "width": 512,
+        "height": 360,
+        "tall": 20
+      },
+      "s": {
+        "opacity": 1,
+        "select.width": 0
+      },
+      "a": {
+        "showTitle": 1,
+        "title": "饼图",
+        "radius": 8
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 1788,
+      "p": {
+        "displayName": "各年项目评价统计",
+        "parent": {
+          "__i": 1784
+        },
+        "image": "symbols/Drawing/图表/各年项目评价统计.json",
+        "host": {
+          "__i": 1787
+        },
+        "position": {
+          "x": 960,
+          "y": 360
+        },
+        "width": 448,
+        "height": 256
+      },
+      "s": {
+        "layout.h": "leftright",
+        "layout.v": "topbottom",
+        "opacity": 1,
+        "select.width": 0
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 1789,
+      "p": {
+        "displayName": "背景1",
+        "parent": {
+          "__i": 1784
+        },
+        "image": "symbols/Drawing/背景1.json",
+        "position": {
+          "x": 1504,
+          "y": 340
+        },
+        "width": 512,
+        "height": 360,
+        "tall": 20
+      },
+      "s": {
+        "opacity": 1,
+        "select.width": 0
+      },
+      "a": {
+        "showTitle": 1,
+        "title": "饼图",
+        "radius": 8
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 1790,
+      "p": {
+        "displayName": "项目异常分布",
+        "parent": {
+          "__i": 1784
+        },
+        "image": "symbols/Drawing/图表/项目异常分布.json",
+        "host": {
+          "__i": 1789
+        },
+        "position": {
+          "x": 1504,
+          "y": 360
+        },
+        "width": 448,
+        "height": 256
+      },
+      "s": {
+        "layout.h": "leftright",
+        "layout.v": "topbottom",
+        "opacity": 1,
+        "select.width": 0
+      },
+      "a": {
+        "dataModel": {
+          "__dm": "{\"v\":\"8.0.6\",\"p\":{\"autoAdjustIndex\":true,\"hierarchicalRendering\":false},\"d\":[{\"c\":\"ht.Data\",\"i\":1800,\"p\":{\"displayName\":\"名称\"},\"s\":{\"itemStyle\":{\"innerCornerRadius\":0,\"outerCornerRadius\":0,\"borderWidth\":6}},\"a\":{\"value\":32}},{\"c\":\"ht.Data\",\"i\":1801,\"p\":{\"displayName\":\"名称\"},\"s\":{\"itemStyle\":{\"innerCornerRadius\":0,\"outerCornerRadius\":0,\"borderWidth\":6}},\"a\":{\"value\":84}},{\"c\":\"ht.Data\",\"i\":1802,\"p\":{\"displayName\":\"名称\"},\"s\":{\"itemStyle\":{\"outerCornerRadius\":0,\"shadowBlur\":0,\"shadowOffsetX\":0,\"borderWidth\":6}},\"a\":{\"value\":22}},{\"c\":\"ht.Data\",\"i\":1803,\"p\":{\"displayName\":\"名称\"},\"s\":{\"itemStyle\":{\"outerCornerRadius\":0,\"shadowBlur\":0,\"shadowOffsetX\":0,\"borderWidth\":6}},\"a\":{\"value\":65}}]}"
+        },
+        "chartLegend.scrollWidth": 256,
+        "chartLegend.scrollHeight": 120,
+        "chartLegend.scrollable": true,
+        "chartLegend.pannable": true,
+        "chartLegend.scrollbarColor": "rgb(35,121,207)",
+        "chartLegend.scrollbarGap": 0,
+        "chartLegend.scrollbarWidth": 4,
+        "chartLegend.scrollbarWidthAbsolute": false,
+        "chartLegend.scrollbarInteractiveSize": 6,
+        "chartLegend.autoHideScrollbar": false,
+        "chartLegend.scrollSpeed": 1,
+        "chartLegend.momentumScroll": true,
+        "chartLegend.resetWhenClear": true,
+        "chartLegend.translateX": 0,
+        "chartLegend.translateY": 0
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 1791,
+      "p": {
+        "displayName": "背景1",
+        "parent": {
+          "__i": 1784
+        },
+        "image": "symbols/Drawing/背景1.json",
+        "position": {
+          "x": 416,
+          "y": 732
+        },
+        "width": 512,
+        "height": 360,
+        "tall": 20
+      },
+      "s": {
+        "opacity": 1,
+        "select.width": 0
+      },
+      "a": {
+        "showTitle": 1,
+        "title": "3D 饼图",
+        "radius": 8
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 1792,
+      "p": {
+        "displayName": "饼图_01",
+        "parent": {
+          "__i": 1784
+        },
+        "image": "symbols/Drawing/图表/饼图_01.json",
+        "host": {
+          "__i": 1791
+        },
+        "position": {
+          "x": 416,
+          "y": 752
+        },
+        "width": 448,
+        "height": 256
+      },
+      "s": {
+        "layout.h": "leftright",
+        "layout.v": "topbottom",
+        "opacity": 1,
+        "select.width": 0
+      },
+      "a": {
+        "dataModel": {
+          "__dm": "{\"v\":\"8.0.6\",\"p\":{\"autoAdjustIndex\":true,\"hierarchicalRendering\":false},\"d\":[{\"c\":\"ht.Data\",\"i\":1804,\"p\":{\"displayName\":\"正常\"},\"a\":{\"value\":80,\"percent\":18.6}},{\"c\":\"ht.Data\",\"i\":1805,\"p\":{\"displayName\":\"异常\"},\"s\":{\"offset\":12,\"height\":24},\"a\":{\"value\":40,\"percent\":34.29}}]}"
+        }
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 1793,
+      "p": {
+        "displayName": "背景1",
+        "parent": {
+          "__i": 1784
+        },
+        "image": "symbols/Drawing/背景1.json",
+        "position": {
+          "x": 960,
+          "y": 732
+        },
+        "width": 512,
+        "height": 360,
+        "tall": 20
+      },
+      "s": {
+        "opacity": 1,
+        "select.width": 0
+      },
+      "a": {
+        "showTitle": 1,
+        "title": "3D 饼图",
+        "radius": 8
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 1794,
+      "p": {
+        "displayName": "饼图",
+        "parent": {
+          "__i": 1784
+        },
+        "image": "symbols/Drawing/图表/饼图.json",
+        "host": {
+          "__i": 1793
+        },
+        "position": {
+          "x": 960,
+          "y": 752
+        },
+        "width": 448,
+        "height": 256
+      },
+      "s": {
+        "layout.h": "leftright",
+        "layout.v": "topbottom",
+        "opacity": 1,
+        "select.width": 0
+      },
+      "a": {
+        "dataModel": {
+          "__dm": "{\"v\":\"8.0.6\",\"p\":{\"autoAdjustIndex\":true,\"hierarchicalRendering\":false},\"d\":[{\"c\":\"ht.Data\",\"i\":1806,\"p\":{\"name\":\"item3\",\"displayName\":\"故障停机\"},\"s\":{\"height\":10},\"a\":{\"value\":4}},{\"c\":\"ht.Data\",\"i\":1807,\"p\":{\"name\":\"item2\",\"displayName\":\"通讯中断\"},\"s\":{\"height\":8},\"a\":{\"value\":5}},{\"c\":\"ht.Data\",\"i\":1808,\"p\":{\"displayName\":\"运行低效\"},\"s\":{\"height\":12},\"a\":{\"value\":3}},{\"c\":\"ht.Data\",\"i\":1809,\"p\":{\"displayName\":\"异常告警\"},\"s\":{\"height\":14},\"a\":{\"value\":2}}]}"
+        },
+        "chartLegend.scrollWidth": 152,
+        "chartLegend.scrollHeight": 136,
+        "chartLegend.scrollable": true,
+        "chartLegend.pannable": true,
+        "chartLegend.scrollbarColor": "rgb(35,121,207)",
+        "chartLegend.scrollbarGap": 0,
+        "chartLegend.scrollbarWidth": 4,
+        "chartLegend.scrollbarWidthAbsolute": false,
+        "chartLegend.scrollbarInteractiveSize": 6,
+        "chartLegend.autoHideScrollbar": false,
+        "chartLegend.scrollSpeed": 1,
+        "chartLegend.momentumScroll": true,
+        "chartLegend.resetWhenClear": true,
+        "chartLegend.translateX": 0
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 1795,
+      "p": {
+        "displayName": "背景1",
+        "parent": {
+          "__i": 1784
+        },
+        "image": "symbols/Drawing/背景1.json",
+        "position": {
+          "x": 1504,
+          "y": 732
+        },
+        "width": 512,
+        "height": 360,
+        "tall": 20
+      },
+      "s": {
+        "opacity": 1,
+        "select.width": 0
+      },
+      "a": {
+        "showTitle": 1,
+        "title": "3D 饼图",
+        "radius": 8
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 1796,
+      "p": {
+        "displayName": "稼动率",
+        "parent": {
+          "__i": 1784
+        },
+        "image": "symbols/Drawing/图表/稼动率.json",
+        "host": {
+          "__i": 1795
+        },
+        "position": {
+          "x": 1504,
+          "y": 752
+        },
+        "width": 448,
+        "height": 256
+      },
+      "s": {
+        "layout.h": "leftright",
+        "layout.v": "topbottom",
+        "opacity": 1,
+        "select.width": 0
+      },
+      "a": {
+        "dataModel": {
+          "__dm": "{\"v\":\"8.0.6\",\"p\":{\"autoAdjustIndex\":true,\"hierarchicalRendering\":false},\"d\":[{\"c\":\"ht.Data\",\"i\":1810,\"p\":{\"displayName\":\"名称1\"},\"s\":{\"height\":8},\"a\":{\"value\":19}},{\"c\":\"ht.Data\",\"i\":1811,\"p\":{\"displayName\":\"名称2\"},\"s\":{\"height\":12},\"a\":{\"value\":8}},{\"c\":\"ht.Data\",\"i\":1812,\"p\":{\"displayName\":\"名称3\"},\"s\":{\"height\":16},\"a\":{\"value\":4}}]}"
+        },
+        "hover": 0,
+        "chartLegend.scrollWidth": 168,
+        "chartLegend.scrollHeight": 228,
+        "chartLegend.scrollable": true,
+        "chartLegend.pannable": true,
+        "chartLegend.scrollbarColor": "rgb(35,121,207)",
+        "chartLegend.scrollbarGap": 0,
+        "chartLegend.scrollbarWidth": 4,
+        "chartLegend.scrollbarWidthAbsolute": false,
+        "chartLegend.scrollbarInteractiveSize": 6,
+        "chartLegend.autoHideScrollbar": false,
+        "chartLegend.scrollSpeed": 1,
+        "chartLegend.momentumScroll": true,
+        "chartLegend.resetWhenClear": true,
+        "chartLegend.translateX": 0
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 1797,
+      "p": {
+        "displayName": "title",
+        "parent": {
+          "__i": 1784
+        },
+        "image": "symbols/Drawing/title.json",
+        "host": {
+          "__i": 1783
+        },
+        "position": {
+          "x": 240,
+          "y": 112
+        },
+        "width": 160,
+        "height": 64,
+        "tall": 20
+      },
+      "s": {
+        "layout.h": "center",
+        "layout.v": "center",
+        "select.width": 0
+      },
+      "a": {
+        "name1Opacity": 1,
+        "name2Opacity": 1,
+        "name2": "图",
+        "nameEngOpacity": 1,
+        "nameEng": "Pie",
+        "name1": "饼"
+      }
+    },
+    {
+      "c": "ht.Text",
+      "i": 1798,
+      "p": {
+        "position": {
+          "x": 1704,
+          "y": 130
+        },
+        "anchor": {
+          "x": 0,
+          "y": 0.5
+        },
+        "width": 56,
+        "height": 28,
+        "tall": 20
+      },
+      "s": {
+        "text": "点击右上角的 “预览” 按钮试试吧",
+        "type": "text",
+        "text.align": "right",
+        "text.color": "rgb(156,219,255)",
+        "text.font": "16px arial",
+        "pixelPerfect": false,
+        "opacity": 1,
+        "layout.h": "center",
+        "layout.v": "center"
+      },
+      "a": {
+        "text": "attr@name"
+      }
+    }
+  ],
+  "modified": "Wed May 21 2025 09:47:02 GMT+0800 (GMT+08:00)",
+  "contentRect": {
+    "x": 0,
+    "y": 0,
+    "width": 1920,
+    "height": 1080
+  }
+}

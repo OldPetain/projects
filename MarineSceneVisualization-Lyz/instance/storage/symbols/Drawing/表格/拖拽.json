@@ -1,0 +1,158 @@
+{
+  "modified": "Tue Apr 15 2025 15:06:07 GMT+0800 (中国标准时间)",
+  "background": "rgb(0,0,0)",
+  "xAlignmentGuides": [
+    -11.3
+  ],
+  "width": 16,
+  "height": 16,
+  "fitSize": true,
+  "interactive": true,
+  "pixelPerfect": false,
+  "comps": [
+    {
+      "type": "circle",
+      "background": "#9dcdfa",
+      "borderColor": "#979797",
+      "borderGradientPack": [
+        "linear",
+        0.5,
+        0,
+        0.5,
+        1,
+        0,
+        "rgb(145,255,211)",
+        1,
+        "rgba(82,255,243,0.20)"
+      ],
+      "layoutH": "center",
+      "layoutV": "center",
+      "rect": [
+        3.25,
+        9.25,
+        1.5,
+        1.5
+      ]
+    },
+    {
+      "type": "circle",
+      "background": "#9dcdfa",
+      "borderColor": "#979797",
+      "borderGradientPack": [
+        "linear",
+        0.5,
+        0,
+        0.5,
+        1,
+        0,
+        "rgb(145,255,211)",
+        1,
+        "rgba(82,255,243,0.20)"
+      ],
+      "layoutH": "center",
+      "layoutV": "center",
+      "rect": [
+        7.25,
+        9.25,
+        1.5,
+        1.5
+      ]
+    },
+    {
+      "type": "circle",
+      "background": "#9dcdfa",
+      "borderColor": "#979797",
+      "borderGradientPack": [
+        "linear",
+        0.5,
+        0,
+        0.5,
+        1,
+        0,
+        "rgb(145,255,211)",
+        1,
+        "rgba(82,255,243,0.20)"
+      ],
+      "layoutH": "center",
+      "layoutV": "center",
+      "rect": [
+        3.25,
+        5.25,
+        1.5,
+        1.5
+      ]
+    },
+    {
+      "type": "circle",
+      "background": "#9dcdfa",
+      "borderColor": "#979797",
+      "borderGradientPack": [
+        "linear",
+        0.5,
+        0,
+        0.5,
+        1,
+        0,
+        "rgb(145,255,211)",
+        1,
+        "rgba(82,255,243,0.20)"
+      ],
+      "layoutH": "center",
+      "layoutV": "center",
+      "rect": [
+        7.25,
+        5.25,
+        1.5,
+        1.5
+      ]
+    },
+    {
+      "type": "circle",
+      "background": "#9dcdfa",
+      "borderColor": "#979797",
+      "borderGradientPack": [
+        "linear",
+        0.5,
+        0,
+        0.5,
+        1,
+        0,
+        "rgb(145,255,211)",
+        1,
+        "rgba(82,255,243,0.20)"
+      ],
+      "layoutH": "center",
+      "layoutV": "center",
+      "rect": [
+        11.25,
+        9.25,
+        1.5,
+        1.5
+      ]
+    },
+    {
+      "type": "circle",
+      "background": "#9dcdfa",
+      "borderColor": "#979797",
+      "borderGradientPack": [
+        "linear",
+        0.5,
+        0,
+        0.5,
+        1,
+        0,
+        "rgb(145,255,211)",
+        1,
+        "rgba(82,255,243,0.20)"
+      ],
+      "layoutH": "center",
+      "layoutV": "center",
+      "rect": [
+        11.25,
+        5.25,
+        1.5,
+        1.5
+      ]
+    }
+  ]
+}

@@ -1,0 +1,2 @@
+model,accuracy,precision,recall,f1,duration
+PatchTST,1.0,1.0,1.0,1.0,1.9074320793151855

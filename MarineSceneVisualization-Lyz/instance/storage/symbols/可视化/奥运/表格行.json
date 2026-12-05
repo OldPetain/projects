@@ -1,0 +1,166 @@
+{
+  "modified": "Thu Aug 22 2024 11:19:13 GMT+0800 (GMT+08:00)",
+  "background": "rgb(61,61,61)",
+  "dataBindings": [
+    {
+      "attr": "flag",
+      "valueType": "Image"
+    },
+    {
+      "attr": "rank",
+      "valueType": "Multiline"
+    },
+    {
+      "attr": "NOCs",
+      "valueType": "Multiline"
+    },
+    {
+      "attr": "Gold",
+      "valueType": "Multiline"
+    },
+    {
+      "attr": "Silver",
+      "valueType": "Multiline"
+    },
+    {
+      "attr": "Bronze",
+      "valueType": "Multiline"
+    },
+    {
+      "attr": "Totals",
+      "valueType": "Multiline"
+    }
+  ],
+  "width": 1238.04104,
+  "height": 116.70923,
+  "fitSize": true,
+  "comps": [
+    {
+      "type": "roundRect",
+      "background": "rgb(255,255,255)",
+      "borderColor": "#979797",
+      "cornerRadius": 20,
+      "pixelPerfect": true,
+      "rect": [
+        79.5044,
+        10,
+        1158.53664,
+        80
+      ]
+    },
+    {
+      "type": "image",
+      "stretch": "uniform",
+      "name": "symbols/可视化/奥运/国旗.json",
+      "pixelPerfect": true,
+      "displayName": "国旗",
+      "scaleX": 0.9,
+      "scaleY": 0.9,
+      "rect": [
+        101.53211,
+        24.5,
+        72,
+        51
+      ]
+    },
+    {
+      "type": "image",
+      "stretch": "uniform",
+      "name": "symbols/可视化/奥运/NO.json",
+      "displayName": "NO",
+      "rect": [
+        0.00001,
+        23.359,
+        53.28201,
+        53.28201
+      ]
+    },
+    {
+      "type": "text",
+      "text": {
+        "func": "attr@NOCs",
+        "value": "CHN"
+      },
+      "color": "#272982",
+      "font": {
+        "func": "attr@stateFont",
+        "value": "bold 30px Arial Narrow"
+      },
+      "displayName": "",
+      "rect": [
+        194.81967,
+        27.91765,
+        54.6206,
+        44.1647
+      ]
+    },
+    {
+      "type": "text",
+      "text": {
+        "func": "attr@Gold",
+        "value": "40"
+      },
+      "align": "center",
+      "color": "#272982",
+      "font": "bold 30px Arial Narrow",
+      "displayName": "",
+      "rect": [
+        428.12841,
+        27.91765,
+        54.6206,
+        44.1647
+      ]
+    },
+    {
+      "type": "text",
+      "text": {
+        "func": "attr@Silver",
+        "value": "44"
+      },
+      "align": "center",
+      "color": "#272982",
+      "font": "bold 30px Arial Narrow",
+      "displayName": "",
+      "rect": [
+        666.19366,
+        27.91765,
+        54.6206,
+        44.1647
+      ]
+    },
+    {
+      "type": "text",
+      "text": {
+        "func": "attr@Bronze",
+        "value": "42"
+      },
+      "align": "center",
+      "color": "#272982",
+      "font": "bold 30px Arial Narrow",
+      "displayName": "",
+      "rect": [
+        900.68312,
+        27.91765,
+        54.6206,
+        44.1647
+      ]
+    },
+    {
+      "type": "text",
+      "text": {
+        "func": "attr@Totals",
+        "value": "126"
+      },
+      "align": "center",
+      "color": "#272982",
+      "font": "bold 30px Arial Narrow",
+      "displayName": "",
+      "rect": [
+        1110.55831,
+        27.91765,
+        54.6206,
+        44.1647
+      ]
+    }
+  ]
+}

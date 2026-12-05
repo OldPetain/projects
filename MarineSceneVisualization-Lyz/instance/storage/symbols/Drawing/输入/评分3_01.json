@@ -1,0 +1,22 @@
+{
+  "modified": "Wed Apr 30 2025 09:35:34 GMT+0800 (中国标准时间)",
+  "width": 16,
+  "height": 16,
+  "comps": [
+    {
+      "type": "ht.drawing.commonAnimation",
+      "displayName": "commonAnimation",
+      "rect": [
+        0,
+        0,
+        16,
+        16
+      ],
+      "image": "symbols/Drawing/输入/评分3.json",
+      "padding": [
+        0
+      ],
+      "rotateStep": 0.01047
+    }
+  ]
+}

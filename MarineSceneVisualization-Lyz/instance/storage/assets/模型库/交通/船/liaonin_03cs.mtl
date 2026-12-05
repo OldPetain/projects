@@ -1,0 +1,53 @@
+newmtl liaonin_03cs_liaonin_03cs_LiaoNingJian_ZhuTi
+	Ns 0.0000
+	Ni 1.5000
+	d 1.0000
+	Tr 0.0000
+	Tf 1.0000 1.0000 1.0000 
+	illum 2
+	Ka 0.0000 0.0000 0.0000
+	Kd 1.0000 1.0000 1.0000
+	Ks 0.0000 0.0000 0.0000
+	Ke 0.0000 0.0000 0.0000
+	map_Ka assets/模型库/交通/船/LiaoNingJian_ZhuTi_d.jpg
+	map_Kd assets/模型库/交通/船/LiaoNingJian_ZhuTi_d.jpg
+
+newmtl liaonin_03cs_liaonin_03cs_Material__680
+	Ns 0.0000
+	Ni 1.5000
+	d 1.0000
+	Tr 0.0000
+	Tf 1.0000 1.0000 1.0000 
+	illum 2
+	Ka 0.0000 0.0000 0.0000
+	Kd 1.0000 1.0000 1.0000
+	Ks 0.0000 0.0000 0.0000
+	Ke 0.0000 0.0000 0.0000
+	map_Ka assets/模型库/交通/船/LiaoNingJian_ZhuTi_d.jpg
+	map_Kd assets/模型库/交通/船/LiaoNingJian_ZhuTi_d.jpg
+
+newmtl liaonin_03cs_liaonin_03cs_Material__679
+	Ns 0.0000
+	Ni 1.5000
+	d 1.0000
+	Tr 0.0000
+	Tf 1.0000 1.0000 1.0000 
+	illum 2
+	Ka 0.0000 0.0000 0.0000
+	Kd 0.1860 0.3417 0.4151
+	Ks 0.0000 0.0000 0.0000
+	Ke 0.0000 0.0000 0.0000
+
+newmtl liaonin_03cs_liaonin_03cs_LiaoNingJian_JianDao_df
+	Ns 0.0000
+	Ni 1.5000
+	d 1.0000
+	Tr 0.0000
+	Tf 1.0000 1.0000 1.0000 
+	illum 2
+	Ka 0.0000 0.0000 0.0000
+	Kd 1.0000 1.0000 1.0000
+	Ks 0.0000 0.0000 0.0000
+	Ke 0.0000 0.0000 0.0000
+	map_Ka assets/模型库/交通/船/WaLiangGe_JianDao_ZhuTi_d.jpg
+	map_Kd assets/模型库/交通/船/WaLiangGe_JianDao_ZhuTi_d.jpg

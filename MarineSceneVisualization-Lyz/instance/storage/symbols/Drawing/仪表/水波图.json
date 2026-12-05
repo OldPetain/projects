@@ -1,0 +1,234 @@
+{
+  "modified": "Tue Apr 29 2025 18:19:22 GMT+0800 (中国标准时间)",
+  "background": "#141414",
+  "dataBindings": [
+    {
+      "attr": "value",
+      "valueType": "Number",
+      "name": "drawing.value",
+      "extraInfo": {
+        "span": 3
+      }
+    }
+  ],
+  "xAlignmentGuides": [
+    -298
+  ],
+  "width": 176,
+  "height": 176,
+  "comps": [
+    {
+      "type": "oval",
+      "background": "rgba(0, 0, 0, 0.2)",
+      "borderWidth": 1,
+      "borderColor": "rgba(255, 255, 255, 0.1)",
+      "gradientPack": [
+        "radial",
+        0,
+        0,
+        1.29453,
+        0.11927,
+        "rgb(148,182,227)",
+        0.77064,
+        "rgba(20,49,103,0.2)",
+        1,
+        "rgba(35,79,143,0.5)"
+      ],
+      "borderGradientPack": [
+        "linear",
+        0,
+        0,
+        1,
+        1,
+        0,
+        "rgba(255, 255, 255, 1)",
+        0.5,
+        "rgba(255, 255, 255, 0)",
+        1,
+        "rgba(255, 255, 255, 0.3)"
+      ],
+      "shadow": true,
+      "shadowColor": "rgb(111,164,237)",
+      "shadowBlur": 16,
+      "shadowOffsetX": 0,
+      "shadowOffsetY": 0,
+      "shadowInset": true,
+      "rect": [
+        20,
+        20,
+        136,
+        136
+      ]
+    },
+    {
+      "type": "ht.drawing.liquid",
+      "layoutV": "center",
+      "displayName": "liquid",
+      "rect": [
+        28,
+        28,
+        120,
+        120
+      ],
+      "value": {
+        "func": "attr@value"
+      },
+      "background": "rgba(0,22,69,0.2)",
+      "waves": [
+        {
+          "color": [
+            "radial",
+            0.9,
+            0.9,
+            0.5,
+            0,
+            "rgb(188,184,255)",
+            0.34862,
+            "rgba(158,156,247,0.83)",
+            0.72018,
+            "rgba(109,109,230,0.56)",
+            1,
+            "rgba(27,32,204,0.10)"
+          ],
+          "speed": -1,
+          "height": 6,
+          "length": 48
+        },
+        {
+          "color": [
+            "radial",
+            0,
+            0,
+            1,
+            0,
+            "rgb(220,196,255)",
+            0.37615,
+            "rgba(197,180,252,0.93)",
+            0.61468,
+            "rgba(161,156,246,0.82)",
+            1,
+            "rgba(56,85,232,0.50)"
+          ],
+          "speed": 1.2,
+          "height": 12,
+          "length": 48
+        }
+      ],
+      "labelStyle": {
+        "visible": true,
+        "color": "rgb(255,255,255)",
+        "font": "24px D-DIN-PRO-Medium",
+        "align": "center",
+        "vAlign": "middle",
+        "offsetX": 0,
+        "offsetY": 0,
+        "overflow": "clip",
+        "ellipsis": "...",
+        "formatter": "{a}%",
+        "rich": [],
+        "width": 43,
+        "shadowBlur": 6,
+        "shadowOffsetX": 3,
+        "shadowOffsetY": 3
+      }
+    },
+    {
+      "type": "oval",
+      "background": "rgba(0, 0, 0, 0.2)",
+      "borderColor": "rgba(255, 255, 255, 0.1)",
+      "gradientPack": [
+        "radial",
+        0,
+        0,
+        1,
+        0,
+        "rgba(255, 255, 255, 1)",
+        1,
+        "rgba(255, 255, 255, 0)"
+      ],
+      "borderGradientPack": [
+        "linear",
+        0,
+        0,
+        1,
+        1,
+        0,
+        "rgba(255, 255, 255, 1)",
+        0.5,
+        "rgba(255, 255, 255, 0)",
+        1,
+        "rgba(255, 255, 255, 0.3)"
+      ],
+      "opacity": 0.4,
+      "anchorY": 0,
+      "rect": [
+        36,
+        28,
+        104,
+        104
+      ]
+    },
+    {
+      "type": "oval",
+      "borderWidth": 8,
+      "borderColor": "rgba(255,255,255,0.1)",
+      "borderPattern": [
+        1,
+        3
+      ],
+      "borderGradientPack": [
+        "radial",
+        0.5,
+        0.5,
+        0.5226,
+        0.90708,
+        "rgb(135,195,255)",
+        1,
+        "rgba(5,83,250,0.10)"
+      ],
+      "opacity": 0.6,
+      "shadowColor": "rgb(0,0,0)",
+      "shadowBlur": 12,
+      "shadowOffsetX": 0,
+      "shadowOffsetY": 8,
+      "rect": [
+        4,
+        4,
+        168,
+        168
+      ]
+    },
+    {
+      "type": "ht.drawing.commonAnimation",
+      "displayName": "commonAnimation",
+      "rect": [
+        12,
+        12,
+        152,
+        152
+      ],
+      "image": "symbols/Drawing/仪表/旋转.json",
+      "padding": [
+        0
+      ],
+      "rotateStep": 0.01745,
+      "opacityStep": 0.06
+    },
+    {
+      "type": "ht.drawing.commonAnimation",
+      "displayName": "commonAnimation",
+      "rect": [
+        16,
+        16,
+        144,
+        144
+      ],
+      "image": "symbols/Drawing/仪表/旋转.json",
+      "padding": [
+        0
+      ],
+      "rotateStep": -0.01745,
+      "opacityStep": 0.06
+    }
+  ]
+}

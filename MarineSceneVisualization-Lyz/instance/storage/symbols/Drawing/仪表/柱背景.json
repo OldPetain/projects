@@ -1,0 +1,52 @@
+{
+  "modified": "Thu Apr 24 2025 20:06:53 GMT+0800 (中国标准时间)",
+  "background": "rgba(78, 78, 78, 1)",
+  "dataBindings": [],
+  "width": 120,
+  "height": 12,
+  "fitSize": true,
+  "comps": [
+    {
+      "type": "roundRect",
+      "background": "rgba(201, 201, 201, 1)",
+      "borderWidth": 1,
+      "borderColor": "rgba(140, 140, 140, 1)",
+      "gradientPack": [
+        "linear",
+        0.5,
+        1,
+        0.5,
+        0,
+        0,
+        "rgba(101, 175, 255, 0.4)",
+        0.25229,
+        "rgba(103, 172, 255, 0.06)",
+        0.64,
+        "rgba(103, 156, 255, 0.06)",
+        1,
+        "rgba(101, 185, 255, 0.6)"
+      ],
+      "borderGradientPack": [
+        "linear",
+        1,
+        0.5,
+        0.09606,
+        0.5,
+        0,
+        "rgba(163, 206, 255, 1)",
+        0,
+        "rgba(163, 206, 255, 1)",
+        1,
+        "rgba(101, 174, 255, 0.2)"
+      ],
+      "cornerRadius": 2,
+      "layoutH": "leftright",
+      "rect": [
+        0,
+        0,
+        120,
+        12
+      ]
+    }
+  ]
+}

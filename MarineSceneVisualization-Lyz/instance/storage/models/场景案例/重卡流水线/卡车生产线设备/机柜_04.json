@@ -1,0 +1,21 @@
+{
+  "modelType": "obj",
+  "obj": "assets/场景案例/重卡流水线/卡车生产线设备/cabinetlsx_1002_02.obj",
+  "mtl": "assets/场景案例/重卡流水线/卡车生产线设备/cabinetlsx_1002_02.mtl",
+  "image": "",
+  "prefix": "",
+  "center": true,
+  "reverseFlipMtls": "*",
+  "ignoreImage": false,
+  "ignoreColor": false,
+  "s3": [
+    1,
+    1,
+    1
+  ],
+  "r3": [
+    0,
+    0,
+    0
+  ]
+}

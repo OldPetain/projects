@@ -1,0 +1,146 @@
+{
+  "modified": "Tue Feb 08 2022 15:34:34 GMT+0800 (GMT+08:00)",
+  "dataBindings": [],
+  "width": 96.16039,
+  "height": 78.11643,
+  "comps": [
+    {
+      "type": "shape",
+      "background": "#0c7292",
+      "pixelPerfect": true,
+      "points": [
+        2.84688,
+        7.59168,
+        2.84688,
+        78.11643,
+        2.84688,
+        78.11643,
+        2.84688,
+        78.11643,
+        1.89792,
+        78.11643,
+        1.89792,
+        78.11643,
+        1.89792,
+        78.11643,
+        1.89792,
+        7.59168,
+        1.89792,
+        7.59168,
+        1.89792,
+        7.59168,
+        2.84688,
+        7.59168,
+        2.84688,
+        7.59168,
+        2.84688,
+        7.59168
+      ],
+      "segments": [
+        1,
+        2,
+        3,
+        2,
+        3,
+        2,
+        3,
+        2,
+        3,
+        5
+      ]
+    },
+    {
+      "type": "shape",
+      "background": "#5cbece",
+      "pixelPerfect": true,
+      "points": [
+        4.7448,
+        0,
+        4.7448,
+        4.7448,
+        0,
+        4.7448,
+        0,
+        0
+      ],
+      "segments": [
+        1,
+        2,
+        2,
+        2,
+        5
+      ]
+    },
+    {
+      "type": "text",
+      "text": "冷却水总流量",
+      "color": "#3e3a31",
+      "font": "20px YouSheBiaoTiHei",
+      "pixelPerfect": true,
+      "rect": [
+        14.25639,
+        15.50975,
+        0.001,
+        0.001
+      ]
+    },
+    {
+      "type": "text",
+      "text": {
+        "func": "__ht__function(data, view) {\nlet num = data.a('tnum1');\r\nif(num !== undefined) {\r\n    num = Math.ceil(num)/10;\r\n    num = num.toFixed(1);\r\n} else {\r\n    num = 0;\r\n}\r\nreturn num;\n}",
+        "value": "230.5"
+      },
+      "color": "#3e3a31",
+      "font": "bold 12px arial",
+      "pixelPerfect": true,
+      "rect": [
+        14.25739,
+        37.85004,
+        0.001,
+        0.001
+      ]
+    },
+    {
+      "type": "text",
+      "text": {
+        "func": "__ht__function(data, view) {\nlet num = data.a('tnum2');\r\nif(num !== undefined) {\r\n    num = Math.ceil(num)/10;\r\n    num = num.toFixed(0);\r\n} else {\r\n    num = 0;\r\n}\r\nreturn num;\n}",
+        "value": "4524737"
+      },
+      "color": "#3e3a31",
+      "font": "bold 12px arial",
+      "pixelPerfect": true,
+      "rect": [
+        14.25539,
+        57.96501,
+        0.001,
+        0.001
+      ]
+    },
+    {
+      "type": "text",
+      "text": "m3/h",
+      "color": "#3e3a31",
+      "font": "bold 12px arial",
+      "pixelPerfect": true,
+      "rect": [
+        66.50512,
+        37.85004,
+        0.001,
+        0.001
+      ]
+    },
+    {
+      "type": "text",
+      "text": "m3",
+      "color": "#3e3a31",
+      "font": "bold 12px arial",
+      "pixelPerfect": true,
+      "rect": [
+        76.76037,
+        57.96501,
+        0.001,
+        0.001
+      ]
+    }
+  ]
+}

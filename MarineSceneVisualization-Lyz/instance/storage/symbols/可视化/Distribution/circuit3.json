@@ -1,0 +1,129 @@
+{
+  "modified": "Fri Jul 23 2021 14:08:49 GMT+0800 (中国标准时间)",
+  "dataBindings": [
+    {
+      "attr": "values",
+      "valueType": "Object",
+      "defaultValue": [
+        {
+          "VolPA": 20,
+          "VolPB": 20,
+          "VolPC": 20,
+          "IA": 0,
+          "IB": 0,
+          "IC": 0,
+          "ActivePW": 0,
+          "PF": 0,
+          "APProductionKWH": 0,
+          "state": "normal"
+        }
+      ]
+    }
+  ],
+  "width": 15,
+  "height": 35,
+  "comps": [
+    {
+      "type": "shape",
+      "background": "#04c507",
+      "borderColor": "#04c507",
+      "visible": {
+        "func": "__ht__function(data, view) {\nif (data.a('values')[0].VolL1 >= 5000 || data.a('values')[0].VolL2 >= 5000 || data.a('values')[0].VolL3 >= 5000) {\r\n    return false;\r\n}\r\nelse {\r\n    return true;\r\n}\n}",
+        "value": true
+      },
+      "pixelPerfect": true,
+      "rotation": 1.5708,
+      "points": [
+        -9.53885,
+        24.44173,
+        -9.53885,
+        10.44173,
+        -9.53885,
+        10.44173,
+        -9.53885,
+        10.44173,
+        24.46115,
+        10.44173,
+        24.46115,
+        10.44173,
+        24.46115,
+        10.44173,
+        24.46115,
+        24.44173,
+        24.46115,
+        24.44173,
+        24.46115,
+        24.44173,
+        -9.53885,
+        24.44173,
+        -9.53885,
+        24.44173,
+        -9.53885,
+        24.44173
+      ],
+      "segments": [
+        1,
+        2,
+        3,
+        2,
+        3,
+        2,
+        3,
+        2,
+        3,
+        5
+      ]
+    },
+    {
+      "type": "shape",
+      "background": "#e02020",
+      "fillRule": "evenodd",
+      "visible": {
+        "func": "__ht__function(data, view) {\nif (data.a('values')[0].VolL1 >= 5000 || data.a('values')[0].VolL2 >= 5000 || data.a('values')[0].VolL3 >= 5000) {\r\n    return true;\r\n}\r\nelse {\r\n    return false;\r\n}\n}",
+        "value": false
+      },
+      "pixelPerfect": true,
+      "rotation": 1.5708,
+      "points": [
+        -9.53885,
+        24.44173,
+        -9.53885,
+        10.44173,
+        -9.53885,
+        10.44173,
+        -9.53885,
+        10.44173,
+        24.46115,
+        10.44173,
+        24.46115,
+        10.44173,
+        24.46115,
+        10.44173,
+        24.46115,
+        24.44173,
+        24.46115,
+        24.44173,
+        24.46115,
+        24.44173,
+        -9.53885,
+        24.44173,
+        -9.53885,
+        24.44173,
+        -9.53885,
+        24.44173
+      ],
+      "segments": [
+        1,
+        2,
+        3,
+        2,
+        3,
+        2,
+        3,
+        2,
+        3,
+        5
+      ]
+    }
+  ]
+}

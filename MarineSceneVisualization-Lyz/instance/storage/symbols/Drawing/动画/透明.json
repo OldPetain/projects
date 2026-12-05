@@ -1,0 +1,79 @@
+{
+  "modified": "Tue May 06 2025 15:06:23 GMT+0800 (中国标准时间)",
+  "background": "rgb(0,0,0)",
+  "width": 16,
+  "height": 16,
+  "comps": [
+    {
+      "type": "roundRect",
+      "background": "rgb(255,255,255)",
+      "borderColor": "rgb(255,255,255)",
+      "cornerRadius": [
+        0,
+        0.5,
+        0,
+        0
+      ],
+      "opacity": 0.5,
+      "rect": [
+        1,
+        8,
+        7,
+        7
+      ]
+    },
+    {
+      "type": "roundRect",
+      "background": "rgb(255,255,255)",
+      "borderColor": "rgb(255,255,255)",
+      "cornerRadius": [
+        0,
+        0,
+        0.5,
+        0
+      ],
+      "opacity": 0.25,
+      "rect": [
+        8,
+        8,
+        7,
+        7
+      ]
+    },
+    {
+      "type": "roundRect",
+      "background": "rgb(255,255,255)",
+      "borderColor": "rgb(255,255,255)",
+      "cornerRadius": [
+        0.5,
+        0,
+        0,
+        0
+      ],
+      "rect": [
+        1,
+        1,
+        7,
+        7
+      ]
+    },
+    {
+      "type": "roundRect",
+      "background": "rgb(255,255,255)",
+      "borderColor": "rgb(255,255,255)",
+      "cornerRadius": [
+        0,
+        0,
+        0,
+        0.5
+      ],
+      "opacity": 0.75,
+      "rect": [
+        8,
+        1,
+        7,
+        7
+      ]
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+.vscode/
+.vscode/**
+logs/
+*.log
+
+target/
+target/**
+Cargo.lock
+
+.cache/
+tmp/
+
+compile_commands.json
+
+test_resources/dump/
+test_resources/bin/
+test_resources/obj/
+
+riscof_work/
+__pycache__/
+
+# arch test is not included because it's too large
+/external/riscv-arch-test
+
+*.dtb
+*.elf
+*.[oa]
+
+perf.data
+flamegraph.svg
+
+# Chapter 6 downloads, extracted root filesystems and disk images
+/chapter6/build/

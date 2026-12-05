@@ -1,0 +1,25 @@
+# 本地工具配置
+.agents/
+.codex/
+
+# 数据集：保留说明文件，不提交大体积数据
+dataset/*
+!dataset/README.md
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# 模型与日志
+*.pt
+*.pth
+*.ckpt
+*.log
+
+# 环境变量与系统文件
+.env
+.DS_Store

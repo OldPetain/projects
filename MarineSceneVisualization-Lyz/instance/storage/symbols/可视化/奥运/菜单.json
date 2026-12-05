@@ -1,0 +1,300 @@
+{
+  "modified": "Thu Aug 22 2024 11:16:19 GMT+0800 (GMT+08:00)",
+  "background": "rgb(61,61,61)",
+  "dataBindings": [
+    {
+      "attr": "ht.label1",
+      "valueType": "Multiline"
+    },
+    {
+      "attr": "ht.label2",
+      "valueType": "Multiline"
+    },
+    {
+      "attr": "ht.label3",
+      "valueType": "Multiline"
+    },
+    {
+      "attr": "ht.onChange",
+      "valueType": "Function",
+      "extraInfo": {
+        "arguments": [
+          "state"
+        ]
+      }
+    }
+  ],
+  "stateEnum": [
+    {
+      "value": "1"
+    },
+    {
+      "value": "2"
+    },
+    {
+      "value": "3"
+    }
+  ],
+  "state": "1",
+  "width": 829.75875,
+  "height": 129.51477,
+  "interactive": true,
+  "comps": [
+    {
+      "type": "shape",
+      "background": "rgb(255,255,255)",
+      "borderColor": "#979797",
+      "fillRule": "evenodd",
+      "pixelPerfect": true,
+      "shadow": true,
+      "shadowColor": "rgba(33,6,186,0.05)",
+      "shadowBlur": 32,
+      "shadowOffsetX": 0,
+      "shadowOffsetY": 12,
+      "closePath": true,
+      "points": [
+        93.91604,
+        27.83899,
+        20,
+        27.83899,
+        14.47717,
+        27.83899,
+        9.76313,
+        29.79161,
+        5.85788,
+        33.69684,
+        1.95264,
+        37.60209,
+        0.00002,
+        42.31614,
+        0,
+        47.83899,
+        0,
+        109.51477,
+        0.00002,
+        115.0376,
+        1.95264,
+        119.75165,
+        5.85788,
+        123.65692,
+        9.76313,
+        127.56215,
+        14.47717,
+        129.51477,
+        20,
+        129.51477,
+        809.75874,
+        129.51477,
+        815.28161,
+        129.51477,
+        819.99566,
+        127.56215,
+        823.90089,
+        123.65692,
+        827.80613,
+        119.75165,
+        829.75874,
+        115.0376,
+        829.75874,
+        109.51477,
+        829.75874,
+        47.83899,
+        829.75874,
+        42.31614,
+        827.80613,
+        37.60209,
+        823.90089,
+        33.69684,
+        819.99566,
+        29.79161,
+        815.28161,
+        27.83899,
+        809.75874,
+        27.83899,
+        157.8308,
+        27.83899,
+        152.49749,
+        27.83899,
+        148.22728,
+        25.70833,
+        145.02017,
+        21.44701,
+        136.25372,
+        9.79892,
+        128.89216,
+        0.01752,
+        121.50012,
+        0,
+        114.07763,
+        9.74631,
+        105.14581,
+        21.4745,
+        100.70889,
+        27.83899,
+        93.91604,
+        27.83899,
+        93.91604,
+        27.83899,
+        103.25621,
+        27.83899
+      ],
+      "segments": [
+        1,
+        2,
+        4,
+        4,
+        2,
+        4,
+        4,
+        2,
+        4,
+        4,
+        2,
+        4,
+        4,
+        2,
+        4,
+        2,
+        4,
+        2,
+        4,
+        2
+      ]
+    },
+    {
+      "type": "image",
+      "name": "symbols/可视化/奥运/按钮背景.json",
+      "state": "1",
+      "displayName": "按钮背景",
+      "rect": [
+        17.39197,
+        44.68433,
+        215.09631,
+        67.98513
+      ]
+    },
+    {
+      "type": "image",
+      "name": "symbols/可视化/奥运/按钮背景.json",
+      "state": "2",
+      "displayName": "按钮背景",
+      "rect": [
+        299.3297,
+        44.68433,
+        227.09631,
+        67.98513
+      ]
+    },
+    {
+      "type": "image",
+      "name": "symbols/可视化/奥运/按钮背景.json",
+      "state": "3",
+      "displayName": "按钮背景",
+      "rect": [
+        581.67777,
+        44.68433,
+        215.09631,
+        67.98513
+      ]
+    },
+    {
+      "type": "image",
+      "name": "symbols/可视化/奥运/按钮背景.json",
+      "opacity": 0,
+      "displayName": "Paris",
+      "rect": [
+        17.39197,
+        44.68433,
+        215.09631,
+        67.98513
+      ],
+      "onClick": "__ht__function(event, data, view, point, width, height) {var oldState = data.s('state')\r\ndata.s('state','1')\r\ndata.a('ht.onChange') && data.a('ht.onChange')(data.s('state'),oldState)}"
+    },
+    {
+      "type": "image",
+      "name": "symbols/可视化/奥运/按钮背景.json",
+      "opacity": 0,
+      "displayName": "Tokyo",
+      "rect": [
+        299.3297,
+        44.68433,
+        227.09631,
+        67.98513
+      ],
+      "onClick": "__ht__function(event, data, view, point, width, height) {var oldState = data.s('state')\r\ndata.s('state','2')\r\ndata.a('ht.onChange') && data.a('ht.onChange')(data.s('state'),oldState)}"
+    },
+    {
+      "type": "image",
+      "name": "symbols/可视化/奥运/按钮背景.json",
+      "opacity": 0,
+      "displayName": "Rio",
+      "rect": [
+        581.67777,
+        44.68433,
+        215.09631,
+        67.98513
+      ],
+      "onClick": "__ht__function(event, data, view, point, width, height) {var oldState = data.s('state')\r\ndata.s('state','3')\r\ndata.a('ht.onChange') && data.a('ht.onChange')(data.s('state'),oldState)}"
+    },
+    {
+      "type": "text",
+      "text": {
+        "func": "attr@ht.label1",
+        "value": "Paris 2024"
+      },
+      "align": "center",
+      "color": {
+        "func": "__ht__function(data, view) {\nvar state = data.s('state')\r\nif(state === \"1\"){\r\n    return \"rgb(207,207,255)\"\r\n}\r\nreturn \"rgb(157,157,199)\"\n}",
+        "value": "rgb(207,207,255)"
+      },
+      "font": "bold 26px Arial",
+      "displayName": "",
+      "rect": [
+        46.85426,
+        58.82611,
+        156.17172,
+        39.70157
+      ]
+    },
+    {
+      "type": "text",
+      "text": {
+        "func": "attr@ht.label2",
+        "value": "Tokyo 2020"
+      },
+      "align": "center",
+      "color": {
+        "func": "__ht__function(data, view) {\nvar state = data.s('state')\r\nif(state === \"2\"){\r\n    return \"rgb(207,207,255)\"\r\n}\r\nreturn \"rgb(157,157,199)\"\n}",
+        "value": "rgb(157,157,199)"
+      },
+      "font": "bold 26px Arial",
+      "displayName": "",
+      "rect": [
+        334.792,
+        58.82611,
+        156.17172,
+        39.70157
+      ]
+    },
+    {
+      "type": "text",
+      "text": {
+        "func": "attr@ht.label3",
+        "value": " Rio 2016"
+      },
+      "align": "center",
+      "color": {
+        "func": "__ht__function(data, view) {\nvar state = data.s('state')\r\nif(state === \"3\"){\r\n    return \"rgb(207,207,255)\"\r\n}\r\nreturn \"rgb(157,157,199)\"\n}",
+        "value": "rgb(157,157,199)"
+      },
+      "font": "bold 26px Arial",
+      "displayName": "",
+      "rect": [
+        611.14006,
+        58.82611,
+        156.17172,
+        39.70157
+      ]
+    }
+  ]
+}

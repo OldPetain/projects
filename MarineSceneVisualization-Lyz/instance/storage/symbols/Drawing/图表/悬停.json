@@ -1,0 +1,280 @@
+{
+  "modified": "Fri Apr 18 2025 11:24:31 GMT+0800 (中国标准时间)",
+  "background": "rgb(0,0,0)",
+  "width": 50,
+  "height": 200,
+  "fitSize": true,
+  "comps": [
+    {
+      "type": "shape",
+      "borderWidth": 2,
+      "borderColor": "#979797",
+      "borderGradientPack": [
+        "linear",
+        0.5,
+        0,
+        0.5,
+        1,
+        0,
+        "rgba(255,255,255,0)",
+        1,
+        "rgb(255,255,255)"
+      ],
+      "opacity": 0.4,
+      "layoutH": "left",
+      "layoutV": "topbottom",
+      "shadow": true,
+      "shadowColor": "rgba(255,255,255,0.4)",
+      "shadowBlur": 2,
+      "shadowOffsetX": 2,
+      "shadowOffsetY": 0,
+      "composite": "lighter",
+      "points": [
+        0,
+        200,
+        0,
+        0
+      ]
+    },
+    {
+      "type": "shape",
+      "borderWidth": 2,
+      "borderColor": "#979797",
+      "borderGradientPack": [
+        "linear",
+        0.5,
+        0,
+        0.5,
+        1,
+        0,
+        "rgba(255,255,255,0)",
+        1,
+        "rgb(255,255,255)"
+      ],
+      "opacity": 0.4,
+      "layoutH": "right",
+      "layoutV": "topbottom",
+      "shadow": true,
+      "shadowColor": "rgba(255,255,255,0.4)",
+      "shadowBlur": 2,
+      "shadowOffsetX": -2,
+      "shadowOffsetY": 0,
+      "composite": "lighter",
+      "points": [
+        50,
+        200,
+        50,
+        0
+      ]
+    },
+    {
+      "type": "shape",
+      "borderWidth": 1,
+      "borderColor": "#979797",
+      "borderGradientPack": [
+        "linear",
+        0.5,
+        0,
+        0.5,
+        1,
+        0,
+        "rgba(255,255,255,0)",
+        1,
+        "rgb(255,255,255)"
+      ],
+      "opacity": 0.4,
+      "layoutH": "left",
+      "layoutV": "bottom",
+      "shadowColor": "rgb(255,255,255)",
+      "shadowBlur": 4,
+      "shadowOffsetX": 2,
+      "shadowOffsetY": 0,
+      "composite": "lighter",
+      "points": [
+        -0.025,
+        200,
+        0.025,
+        100
+      ]
+    },
+    {
+      "type": "shape",
+      "borderWidth": 1,
+      "borderColor": "#979797",
+      "borderGradientPack": [
+        "linear",
+        0.5,
+        0,
+        0.5,
+        1,
+        0,
+        "rgba(255,255,255,0)",
+        1,
+        "rgb(255,255,255)"
+      ],
+      "opacity": 0.4,
+      "layoutH": "right",
+      "layoutV": "bottom",
+      "shadowColor": "rgb(255,255,255)",
+      "shadowBlur": 4,
+      "shadowOffsetX": -2,
+      "shadowOffsetY": 0,
+      "composite": "lighter",
+      "points": [
+        49.975,
+        200,
+        50.025,
+        100
+      ]
+    },
+    {
+      "type": "rect",
+      "background": "#D8D8D8",
+      "gradientPack": [
+        "linear",
+        0.5,
+        0,
+        0.5,
+        1,
+        0,
+        "rgba(5,97,255,0.00)",
+        1,
+        "rgba(199,233,255,0.20)"
+      ],
+      "borderGradientPack": [
+        "linear",
+        0.5,
+        0,
+        0.5,
+        1,
+        0,
+        "rgba(255,255,255,0)",
+        1,
+        "rgb(255,255,255)"
+      ],
+      "composite": "lighter",
+      "rect": [
+        0,
+        0,
+        50,
+        200
+      ]
+    },
+    {
+      "type": "rect",
+      "background": "#D8D8D8",
+      "gradientPack": [
+        "linear",
+        0.5,
+        0,
+        0.5,
+        1,
+        0,
+        "rgba(5,97,255,0.00)",
+        1,
+        "rgba(199,233,255,0.20)"
+      ],
+      "borderGradientPack": [
+        "linear",
+        0.5,
+        0,
+        0.5,
+        1,
+        0,
+        "rgba(255,255,255,0)",
+        1,
+        "rgb(255,255,255)"
+      ],
+      "opacity": 0.4,
+      "shadow": true,
+      "shadowColor": "rgb(255,255,255)",
+      "shadowBlur": 4,
+      "shadowOffsetX": 0,
+      "shadowOffsetY": 4,
+      "composite": "lighter",
+      "rect": [
+        0,
+        160,
+        50,
+        40
+      ]
+    },
+    {
+      "type": "rect",
+      "background": "#D8D8D8",
+      "gradientPack": [
+        "linear",
+        0.5,
+        0,
+        0.5,
+        1,
+        0,
+        "rgba(5,97,255,0.00)",
+        1,
+        "rgba(199,233,255,0.20)"
+      ],
+      "borderGradientPack": [
+        "linear",
+        0.5,
+        0,
+        0.5,
+        1,
+        0,
+        "rgba(255,255,255,0)",
+        1,
+        "rgb(255,255,255)"
+      ],
+      "opacity": 0.7,
+      "shadow": true,
+      "shadowColor": "rgb(255,255,255)",
+      "shadowBlur": 4,
+      "shadowOffsetX": 0,
+      "shadowOffsetY": 4,
+      "composite": "lighter",
+      "rect": [
+        0,
+        180,
+        50,
+        20
+      ]
+    },
+    {
+      "type": "rect",
+      "background": "#D8D8D8",
+      "gradientPack": [
+        "linear",
+        0.5,
+        0,
+        0.5,
+        1,
+        0,
+        "rgba(5,97,255,0.00)",
+        1,
+        "rgba(199,233,255,0.20)"
+      ],
+      "borderGradientPack": [
+        "linear",
+        0.5,
+        0,
+        0.5,
+        1,
+        0,
+        "rgba(255,255,255,0)",
+        1,
+        "rgb(255,255,255)"
+      ],
+      "shadow": true,
+      "shadowColor": "rgb(255,255,255)",
+      "shadowBlur": 4,
+      "shadowOffsetX": 0,
+      "shadowOffsetY": 4,
+      "composite": "lighter",
+      "rect": [
+        0,
+        190,
+        50,
+        10
+      ]
+    }
+  ]
+}

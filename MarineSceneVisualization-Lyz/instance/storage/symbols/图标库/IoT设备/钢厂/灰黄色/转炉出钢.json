@@ -1,0 +1,68 @@
+{
+  "modified": "Tue Apr 08 2025 17:26:47 GMT+0800 (GMT+08:00)",
+  "cacheRule": true,
+  "width": 164,
+  "height": 340,
+  "comps": [
+    {
+      "type": "image",
+      "name": "symbols/图标库/IoT设备/钢厂/灰黄色/转炉3.json",
+      "displayName": "转炉8",
+      "rect": [
+        0,
+        0,
+        164,
+        180
+      ]
+    },
+    {
+      "type": "image",
+      "name": "symbols/图标库/IoT设备/钢厂/灰黄色/钢包3D.json",
+      "displayName": "钢包3D",
+      "rect": [
+        18,
+        205,
+        128,
+        135
+      ]
+    },
+    {
+      "type": "oval",
+      "background": "#ffa357",
+      "borderColor": "rgba(209,216,222,0.4)",
+      "shadowColor": "rgb(89,102,113)",
+      "shadowBlur": 4,
+      "shadowOffsetX": 2,
+      "shadowOffsetY": 2,
+      "scaleY": 0.75,
+      "rect": [
+        78,
+        87.22157,
+        8,
+        8
+      ]
+    },
+    {
+      "type": "rect",
+      "background": "#D8D8D8",
+      "borderColor": "#979797",
+      "gradientPack": [
+        "linear",
+        0.5,
+        0,
+        0.5,
+        0.5,
+        0,
+        "#ffa155",
+        1,
+        "rgb(255,237,145)"
+      ],
+      "rect": [
+        78,
+        91.38594,
+        8,
+        138.55463
+      ]
+    }
+  ]
+}

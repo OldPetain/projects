@@ -1,0 +1,98 @@
+{
+  "modified": "Fri Apr 18 2025 16:17:43 GMT+0800 (中国标准时间)",
+  "dataBindings": [
+    {
+      "attr": "radius",
+      "valueType": "CornerRadius",
+      "extraInfo": {
+        "uvMode": true
+      }
+    },
+    {
+      "attr": "name",
+      "valueType": "Multiline"
+    },
+    {
+      "attr": "value",
+      "valueType": "Multiline"
+    },
+    {
+      "attr": "unit",
+      "valueType": "Multiline"
+    }
+  ],
+  "width": 200,
+  "height": 40,
+  "boundExtend": 8,
+  "fitSize": true,
+  "clip": true,
+  "comps": [
+    {
+      "type": "image",
+      "name": "symbols/Drawing/tooltip背景.json",
+      "displayName": "tooltip背景",
+      "rect": [
+        0,
+        0,
+        200,
+        40
+      ]
+    },
+    {
+      "type": "text",
+      "text": {
+        "func": "attr@name",
+        "value": "名称1"
+      },
+      "color": "rgb(156,219,255)",
+      "font": "18px simhei",
+      "layoutH": "left",
+      "layoutV": "center",
+      "anchorX": 0,
+      "rect": [
+        8,
+        6,
+        56,
+        28
+      ]
+    },
+    {
+      "type": "text",
+      "text": {
+        "func": "attr@value",
+        "value": "100"
+      },
+      "align": "right",
+      "color": "rgb(255,255,255)",
+      "font": "24px D-DIN-PRO-MEDIUM",
+      "layoutH": "right",
+      "layoutV": "center",
+      "anchorX": 1,
+      "rect": [
+        110,
+        6,
+        60,
+        28
+      ]
+    },
+    {
+      "type": "text",
+      "text": {
+        "func": "attr@unit",
+        "value": "吨"
+      },
+      "color": "rgb(255,255,255)",
+      "font": "16px simhei",
+      "opacity": 0.6,
+      "layoutH": "right",
+      "layoutV": "center",
+      "anchorX": 0,
+      "rect": [
+        170,
+        6,
+        20,
+        28
+      ]
+    }
+  ]
+}

@@ -1,0 +1,2 @@
+model,accuracy,precision,recall,f1,duration
+TimesNet,1.0,1.0,1.0,1.0,10.563652992248535

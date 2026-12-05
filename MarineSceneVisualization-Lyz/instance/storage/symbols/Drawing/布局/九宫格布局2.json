@@ -1,0 +1,263 @@
+{
+  "modified": "Mon May 12 2025 14:27:50 GMT+0800 (中国标准时间)",
+  "background": "rgb(0,0,0)",
+  "dataBindings": [],
+  "gridEnabled": true,
+  "gridBlockSize": 4,
+  "width": 240,
+  "height": 240,
+  "boundExtend": 8,
+  "fitSize": true,
+  "interactive": true,
+  "animation": {
+    "1746775839921977": {
+      "未命名_0": {
+        "s_bgClip": [
+          0,
+          -0.01,
+          "Sine.easeInOut",
+          0,
+          "right",
+          100,
+          1.01,
+          "Sine.easeInOut",
+          0,
+          "right",
+          200,
+          -0.01,
+          0,
+          0,
+          "right"
+        ],
+        "r": true,
+        "e": 200
+      }
+    }
+  },
+  "comps": [
+    {
+      "type": "text",
+      "text": "HIGHTOPO",
+      "align": "center",
+      "color": "rgb(255,255,255)",
+      "gradientPack": [
+        "linear",
+        0.5,
+        0,
+        0.5,
+        1,
+        0,
+        "rgb(99,171,242)",
+        1,
+        "rgb(199,236,255)"
+      ],
+      "font": "22px youshebiaotihei",
+      "layoutH": "center",
+      "layoutV": "top",
+      "shadow": true,
+      "shadowColor": "rgb(44,90,153)",
+      "shadowBlur": 12,
+      "shadowOffsetX": 0,
+      "shadowOffsetY": 0,
+      "rect": [
+        80,
+        24,
+        80,
+        24
+      ]
+    },
+    {
+      "type": "ht.drawing.buttonGroup",
+      "layoutH": "center",
+      "layoutV": "center",
+      "displayName": "buttonGroup",
+      "rect": [
+        44,
+        60,
+        152,
+        164
+      ],
+      "onClick": "__ht__function(event, data, view, point, width, height) {\nreturn ht.drawing.buttonGroupInteractor.onClick.apply(this, arguments);\n}",
+      "onDoubleClick": "__ht__function(event, data, view, point, width, height) {\nreturn ht.drawing.buttonGroupInteractor.onDoubleClick.apply(this, arguments);\n}",
+      "onContextMenu": "__ht__function(event, data, view, point, width, height) {\nreturn ht.drawing.buttonGroupInteractor.onContextMenu.apply(this, arguments);\n}",
+      "onDown": "__ht__function(event, data, view, point, width, height) {\nreturn ht.drawing.buttonGroupInteractor.onDown.apply(this, arguments);\n}",
+      "onUp": "__ht__function(event, data, view, point, width, height) {\nreturn ht.drawing.buttonGroupInteractor.onUp.apply(this, arguments);\n}",
+      "onMove": "__ht__function(event, data, view, point, width, height) {\nreturn ht.drawing.buttonGroupInteractor.onMove.apply(this, arguments);\n}",
+      "onEnter": "__ht__function(event, data, view, point, width, height) {\nreturn ht.drawing.buttonGroupInteractor.onEnter.apply(this, arguments);\n}",
+      "onHover": "__ht__function(event, data, view, point, width, height) {\nreturn ht.drawing.buttonGroupInteractor.onHover.apply(this, arguments);\n}",
+      "onLeave": "__ht__function(event, data, view, point, width, height) {\nreturn ht.drawing.buttonGroupInteractor.onLeave.apply(this, arguments);\n}",
+      "onBeginDrag": "__ht__function(event, data, view, point, width, height) {\nreturn ht.drawing.buttonGroupInteractor.onBeginDrag.apply(this, arguments);\n}",
+      "onDrag": "__ht__function(event, data, view, point, width, height) {\nreturn ht.drawing.buttonGroupInteractor.onDrag.apply(this, arguments);\n}",
+      "onEndDrag": "__ht__function(event, data, view, point, width, height) {\nreturn ht.drawing.buttonGroupInteractor.onEndDrag.apply(this, arguments);\n}",
+      "onScroll": "__ht__function(event, data, view, point, width, height) {\nreturn ht.drawing.buttonGroupInteractor.onScroll.apply(this, arguments);\n}",
+      "dataModel": "__ht__dataModel{\"v\":\"7.2.7\",\"p\":{\"autoAdjustIndex\":true,\"hierarchicalRendering\":false},\"d\":[{\"c\":\"ht.Data\",\"i\":120,\"p\":{\"displayName\":\"Button 1\"},\"s\":{\"checked\":true}},{\"c\":\"ht.Data\",\"i\":121,\"p\":{\"displayName\":\"Button 2\"}},{\"c\":\"ht.Data\",\"i\":122,\"p\":{\"displayName\":\"Button 3\"}}]}",
+      "background": "rgba(0,115,255,0.1)",
+      "checkMode": true,
+      "vertical": true,
+      "gap": 16,
+      "layoutStyle": {
+        "width": 120,
+        "height": 32
+      },
+      "labelStyle": {
+        "visible": true,
+        "color": "rgb(133,202,255)",
+        "font": "14px D-DIN-PRO-Medium",
+        "align": "center",
+        "shadowBlur": 6,
+        "shadowOffsetX": 3,
+        "shadowOffsetY": 3
+      },
+      "borderStyle": {
+        "color": "rgb(133,202,255)",
+        "width": 1,
+        "dashOffset": 0,
+        "cap": "butt",
+        "join": "round",
+        "cornerRadius": [
+          2
+        ]
+      },
+      "hoverStyle": {
+        "backgroundImage": "symbols/Drawing/布局/按钮背景.json",
+        "scale": 1,
+        "cursor": "pointer"
+      },
+      "activeStyle": {
+        "backgroundImage": "symbols/Drawing/布局/按钮背景.json",
+        "scale": 1
+      },
+      "selectStyle": {
+        "background": "rgba(0,115,255,0.4)",
+        "backgroundImage": "symbols/Drawing/布局/按钮背景.json",
+        "scale": 1
+      },
+      "selectHoverStyle": {
+        "scale": 1
+      },
+      "selectActiveStyle": {
+        "scale": 1
+      }
+    },
+    {
+      "type": "shape",
+      "borderWidth": 0.5,
+      "borderColor": "rgb(0,115,255)",
+      "opacity": 0.4,
+      "layoutH": "center",
+      "layoutV": "center",
+      "shadowColor": "rgb(0,115,255)",
+      "shadowBlur": 4,
+      "shadowOffsetX": 0,
+      "shadowOffsetY": 0,
+      "points": [
+        56,
+        68,
+        48,
+        68,
+        48,
+        216,
+        56,
+        216
+      ]
+    },
+    {
+      "type": "shape",
+      "borderWidth": 0.5,
+      "borderColor": "rgb(0,115,255)",
+      "opacity": 0.4,
+      "layoutH": "center",
+      "layoutV": "center",
+      "shadowColor": "rgb(0,115,255)",
+      "shadowBlur": 4,
+      "shadowOffsetX": 0,
+      "shadowOffsetY": 0,
+      "points": [
+        184,
+        68,
+        192,
+        68,
+        192,
+        216,
+        184,
+        216
+      ]
+    },
+    {
+      "type": "shape",
+      "borderWidth": 2,
+      "borderColor": "rgb(133,202,255)",
+      "layoutH": "center",
+      "layoutV": "top",
+      "shadow": true,
+      "shadowColor": "rgb(0,115,255)",
+      "shadowBlur": 4,
+      "shadowOffsetX": 0,
+      "shadowOffsetY": 0,
+      "points": [
+        48,
+        36,
+        40,
+        36
+      ]
+    },
+    {
+      "type": "shape",
+      "borderWidth": 2.5,
+      "borderColor": "rgb(133,202,255)",
+      "layoutH": "left",
+      "layoutV": "top",
+      "shadow": true,
+      "shadowColor": "rgb(0,115,255)",
+      "shadowBlur": 4,
+      "shadowOffsetX": 0,
+      "shadowOffsetY": 0,
+      "points": [
+        52,
+        64,
+        44,
+        64,
+        44,
+        72
+      ]
+    },
+    {
+      "type": "shape",
+      "borderWidth": 2,
+      "borderColor": "rgb(133,202,255)",
+      "layoutH": "center",
+      "layoutV": "top",
+      "shadow": true,
+      "shadowColor": "rgb(0,115,255)",
+      "shadowBlur": 4,
+      "shadowOffsetX": 0,
+      "shadowOffsetY": 0,
+      "points": [
+        200,
+        36,
+        192,
+        36
+      ]
+    },
+    {
+      "type": "shape",
+      "borderWidth": 2.5,
+      "borderColor": "rgb(133,202,255)",
+      "layoutH": "right",
+      "layoutV": "bottom",
+      "shadow": true,
+      "shadowColor": "rgb(0,115,255)",
+      "shadowBlur": 4,
+      "shadowOffsetX": 0,
+      "shadowOffsetY": 0,
+      "points": [
+        196,
+        212,
+        196,
+        220,
+        188,
+        220
+      ]
+    }
+  ]
+}

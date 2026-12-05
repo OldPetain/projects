@@ -1,0 +1,187 @@
+{
+  "modified": "Tue Apr 29 2025 16:29:50 GMT+0800 (中国标准时间)",
+  "background": "#141414",
+  "dataBindings": [
+    {
+      "attr": "value",
+      "valueType": "Number",
+      "name": "drawing.value",
+      "extraInfo": {
+        "span": 3
+      }
+    }
+  ],
+  "width": 200,
+  "height": 200,
+  "comps": [
+    {
+      "type": "oval",
+      "borderWidth": 8,
+      "borderColor": "rgba(255,255,255,0.1)",
+      "borderGradientPack": [
+        "radial",
+        0.15,
+        0.15,
+        1.1,
+        0,
+        "rgb(168,196,224)",
+        0.59633,
+        "rgba(86,124,227,0.10)",
+        1,
+        "rgba(125,183,255,0.30)"
+      ],
+      "shadowColor": "rgb(0,0,0)",
+      "shadowBlur": 12,
+      "shadowOffsetX": 0,
+      "shadowOffsetY": 8,
+      "rect": [
+        4,
+        4,
+        192,
+        192
+      ]
+    },
+    {
+      "type": "ht.drawing.gauge",
+      "pixelPerfect": true,
+      "shadowColor": "rgb(255,255,255)",
+      "shadowOffsetX": 0,
+      "shadowOffsetY": 0,
+      "displayName": "gauge",
+      "rect": [
+        0,
+        0,
+        200,
+        200
+      ],
+      "value": {
+        "func": "attr@value",
+        "value": 100
+      },
+      "startAngle": 0.7854,
+      "endAngle": 5.49779,
+      "ticks": [
+        {
+          "position": "inside",
+          "radius": 88,
+          "length": 16,
+          "width": 1,
+          "interval": 10,
+          "color": "rgb(0,0,0)"
+        },
+        {
+          "position": "inside",
+          "radius": 88,
+          "length": 8,
+          "width": 1,
+          "interval": 2,
+          "color": "rgb(0,0,0)"
+        }
+      ],
+      "labels": [],
+      "lines": [
+        {
+          "radius": 88,
+          "width": 32,
+          "cap": "butt",
+          "color": [
+            "linear",
+            0.5,
+            0.5,
+            1,
+            0.5,
+            0,
+            "rgba(6,51,148,0)",
+            1,
+            "rgba(32,85,199,0.20)"
+          ],
+          "fitValueColor": false,
+          "gradientAlongShape": true
+        }
+      ],
+      "pointerIcon": "symbols/Drawing/指针15.json",
+      "pointerWidth": 200,
+      "pointerHeight": 200,
+      "pointerOffsetX": -100,
+      "pointerColor": null,
+      "valueLineRadius": 88,
+      "valueLineWidth": 36,
+      "valueLineCap": "butt",
+      "valueLineColor": [
+        "linear",
+        0.5,
+        0,
+        0.5,
+        1,
+        0,
+        "rgb(133,218,255)",
+        1,
+        "rgba(4,102,222,0.6)"
+      ],
+      "gradientAlongShape": false
+    },
+    {
+      "type": "oval",
+      "background": "rgba(0, 0, 0, 0.2)",
+      "borderColor": "rgba(255, 255, 255, 0.1)",
+      "gradientPack": [
+        "radial",
+        0,
+        0,
+        1,
+        0,
+        "rgba(255, 255, 255, 1)",
+        1,
+        "rgba(255, 255, 255, 0)"
+      ],
+      "borderGradientPack": [
+        "linear",
+        0,
+        0,
+        1,
+        1,
+        0,
+        "rgba(255, 255, 255, 1)",
+        0.5,
+        "rgba(255, 255, 255, 0)",
+        1,
+        "rgba(255, 255, 255, 0.3)"
+      ],
+      "opacity": 0.4,
+      "rect": [
+        56,
+        56,
+        88,
+        88
+      ]
+    },
+    {
+      "type": "text",
+      "text": {
+        "func": "__ht__function(data, view) {\nvar value = data.a(\"value\")\nreturn Math.round(value)\n}",
+        "value": "30"
+      },
+      "align": "center",
+      "gradientPack": [
+        "linear",
+        0,
+        0,
+        1,
+        1,
+        0,
+        "rgb(255,255,255)",
+        1,
+        "rgba(255,255,255,0.6)"
+      ],
+      "font": "bold 28px D-DIN-PRO-Medium",
+      "borderWidth": 0.5,
+      "borderColor": "rgb(255,255,255)",
+      "rect": [
+        68,
+        80,
+        64,
+        40
+      ]
+    }
+  ]
+}

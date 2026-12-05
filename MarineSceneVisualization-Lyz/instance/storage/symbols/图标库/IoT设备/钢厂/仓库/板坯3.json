@@ -1,0 +1,107 @@
+{
+  "modified": "Tue Apr 08 2025 17:23:08 GMT+0800 (GMT+08:00)",
+  "cacheRule": true,
+  "width": 200,
+  "height": 200,
+  "comps": [
+    {
+      "type": "image",
+      "name": "symbols/图标库/IoT设备/钢厂/仓库/板坯1.json",
+      "displayName": "板坯1",
+      "rect": [
+        1.74672,
+        70.18005,
+        196.28319,
+        119.27979
+      ]
+    },
+    {
+      "type": "image",
+      "name": "symbols/图标库/IoT设备/钢厂/仓库/板坯1.json",
+      "displayName": "板坯1",
+      "rect": [
+        2.89398,
+        63.27025,
+        196.28319,
+        119.27979
+      ]
+    },
+    {
+      "type": "image",
+      "name": "symbols/图标库/IoT设备/钢厂/仓库/板坯1.json",
+      "displayName": "板坯1",
+      "rect": [
+        1.74672,
+        55.27008,
+        196.28319,
+        119.27979
+      ]
+    },
+    {
+      "type": "image",
+      "name": "symbols/图标库/IoT设备/钢厂/仓库/板坯1.json",
+      "displayName": "板坯1",
+      "rect": [
+        2.89398,
+        48.36028,
+        196.28319,
+        119.27979
+      ]
+    },
+    {
+      "type": "image",
+      "name": "symbols/图标库/IoT设备/钢厂/仓库/板坯1.json",
+      "displayName": "板坯1",
+      "rect": [
+        1.74672,
+        40.36011,
+        196.28319,
+        119.27979
+      ]
+    },
+    {
+      "type": "image",
+      "name": "symbols/图标库/IoT设备/钢厂/仓库/板坯1.json",
+      "displayName": "板坯1",
+      "rect": [
+        2.89398,
+        33.4503,
+        196.28319,
+        119.27979
+      ]
+    },
+    {
+      "type": "image",
+      "name": "symbols/图标库/IoT设备/钢厂/仓库/板坯1.json",
+      "displayName": "板坯1",
+      "rect": [
+        2.12914,
+        25.45013,
+        196.28319,
+        119.27979
+      ]
+    },
+    {
+      "type": "image",
+      "name": "symbols/图标库/IoT设备/钢厂/仓库/板坯1.json",
+      "displayName": "板坯1",
+      "rect": [
+        2.51156,
+        18.54033,
+        196.28319,
+        119.27979
+      ]
+    },
+    {
+      "type": "image",
+      "name": "symbols/图标库/IoT设备/钢厂/仓库/板坯2.json",
+      "displayName": "板坯2",
+      "rect": [
+        2.12914,
+        10.54016,
+        196.28319,
+        119.27979
+      ]
+    }
+  ]
+}

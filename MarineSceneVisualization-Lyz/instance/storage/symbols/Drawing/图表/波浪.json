@@ -1,0 +1,93 @@
+{
+  "modified": "Thu May 08 2025 16:33:20 GMT+0800 (中国标准时间)",
+  "dataBindings": [],
+  "width": 600,
+  "height": 200,
+  "comps": [
+    {
+      "type": "ht.drawing.marquee",
+      "pixelPerfect": true,
+      "opacity": 0.6,
+      "displayName": "marquee",
+      "rect": [
+        0,
+        40,
+        600,
+        120
+      ],
+      "onClick": "__ht__function(event, data, view, point, width, height) {return ht.drawing.marqueeInteractor.onClick.apply(this, arguments);}",
+      "onDoubleClick": "__ht__function(event, data, view, point, width, height) {return ht.drawing.marqueeInteractor.onDoubleClick.apply(this, arguments);}",
+      "onContextMenu": "__ht__function(event, data, view, point, width, height) {return ht.drawing.marqueeInteractor.onContextMenu.apply(this, arguments);}",
+      "onDown": "__ht__function(event, data, view, point, width, height) {return ht.drawing.marqueeInteractor.onDown.apply(this, arguments);}",
+      "onUp": "__ht__function(event, data, view, point, width, height) {return ht.drawing.marqueeInteractor.onUp.apply(this, arguments);}",
+      "onMove": "__ht__function(event, data, view, point, width, height) {return ht.drawing.marqueeInteractor.onMove.apply(this, arguments);}",
+      "onEnter": "__ht__function(event, data, view, point, width, height) {return ht.drawing.marqueeInteractor.onEnter.apply(this, arguments);}",
+      "onHover": "__ht__function(event, data, view, point, width, height) {return ht.drawing.marqueeInteractor.onHover.apply(this, arguments);}",
+      "onLeave": "__ht__function(event, data, view, point, width, height) {return ht.drawing.marqueeInteractor.onLeave.apply(this, arguments);}",
+      "onBeginDrag": "__ht__function(event, data, view, point, width, height) {return ht.drawing.marqueeInteractor.onBeginDrag.apply(this, arguments);}",
+      "onDrag": "__ht__function(event, data, view, point, width, height) {return ht.drawing.marqueeInteractor.onDrag.apply(this, arguments);}",
+      "onEndDrag": "__ht__function(event, data, view, point, width, height) {return ht.drawing.marqueeInteractor.onEndDrag.apply(this, arguments);}",
+      "onScroll": "__ht__function(event, data, view, point, width, height) {return ht.drawing.marqueeInteractor.onScroll.apply(this, arguments);}",
+      "iconConfig": [
+        {
+          "icon": "symbols/Drawing/图表/波浪2.json",
+          "width": 600,
+          "height": 120,
+          "gap": 6
+        }
+      ],
+      "direction": "right",
+      "connect": true,
+      "connectGap": 0,
+      "speed": 1.5,
+      "labelStyle": {
+        "align": "left",
+        "vAlign": "middle",
+        "color": "rgb(99,164,255)",
+        "font": "32px arial, sans-serif"
+      }
+    },
+    {
+      "type": "ht.drawing.marquee",
+      "pixelPerfect": true,
+      "opacity": 0.4,
+      "displayName": "marquee",
+      "rect": [
+        0,
+        120,
+        600,
+        120
+      ],
+      "onClick": "__ht__function(event, data, view, point, width, height) {return ht.drawing.marqueeInteractor.onClick.apply(this, arguments);}",
+      "onDoubleClick": "__ht__function(event, data, view, point, width, height) {return ht.drawing.marqueeInteractor.onDoubleClick.apply(this, arguments);}",
+      "onContextMenu": "__ht__function(event, data, view, point, width, height) {return ht.drawing.marqueeInteractor.onContextMenu.apply(this, arguments);}",
+      "onDown": "__ht__function(event, data, view, point, width, height) {return ht.drawing.marqueeInteractor.onDown.apply(this, arguments);}",
+      "onUp": "__ht__function(event, data, view, point, width, height) {return ht.drawing.marqueeInteractor.onUp.apply(this, arguments);}",
+      "onMove": "__ht__function(event, data, view, point, width, height) {return ht.drawing.marqueeInteractor.onMove.apply(this, arguments);}",
+      "onEnter": "__ht__function(event, data, view, point, width, height) {return ht.drawing.marqueeInteractor.onEnter.apply(this, arguments);}",
+      "onHover": "__ht__function(event, data, view, point, width, height) {return ht.drawing.marqueeInteractor.onHover.apply(this, arguments);}",
+      "onLeave": "__ht__function(event, data, view, point, width, height) {return ht.drawing.marqueeInteractor.onLeave.apply(this, arguments);}",
+      "onBeginDrag": "__ht__function(event, data, view, point, width, height) {return ht.drawing.marqueeInteractor.onBeginDrag.apply(this, arguments);}",
+      "onDrag": "__ht__function(event, data, view, point, width, height) {return ht.drawing.marqueeInteractor.onDrag.apply(this, arguments);}",
+      "onEndDrag": "__ht__function(event, data, view, point, width, height) {return ht.drawing.marqueeInteractor.onEndDrag.apply(this, arguments);}",
+      "onScroll": "__ht__function(event, data, view, point, width, height) {return ht.drawing.marqueeInteractor.onScroll.apply(this, arguments);}",
+      "iconConfig": [
+        {
+          "icon": "symbols/Drawing/图表/波浪2.json",
+          "width": 600,
+          "height": 120,
+          "gap": 6
+        }
+      ],
+      "connect": true,
+      "connectGap": 0,
+      "speed": 2.5,
+      "labelStyle": {
+        "align": "left",
+        "vAlign": "middle",
+        "color": "rgb(99,164,255)",
+        "font": "32px arial, sans-serif"
+      }
+    }
+  ]
+}

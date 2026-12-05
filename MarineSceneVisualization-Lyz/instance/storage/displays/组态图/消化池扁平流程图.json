@@ -1,0 +1,6061 @@
+{
+  "v": "7.6.0-dev9",
+  "p": {
+    "background": "rgb(0,0,0)",
+    "layers": [
+      {
+        "name": "0",
+        "visible": true,
+        "selectable": true,
+        "movable": true,
+        "editable": true
+      }
+    ],
+    "autoAdjustIndex": true,
+    "hierarchicalRendering": true
+  },
+  "a": {},
+  "d": [
+    {
+      "c": "ht.Node",
+      "i": 1,
+      "p": {
+        "displayName": "节点",
+        "position": {
+          "x": 927.59795,
+          "y": 891.95919
+        },
+        "width": 1920,
+        "height": 1080
+      },
+      "s": {
+        "shape": "rect",
+        "shape.background": "#D8D8D8",
+        "shape.border.width": 1,
+        "shape.border.color": "#979797",
+        "fullscreen": "fill",
+        "fullscreen.lock": "v",
+        "fullscreen.gap": 0
+      }
+    },
+    {
+      "c": "ht.Block",
+      "i": 9,
+      "p": {
+        "displayName": "底板",
+        "parent": {
+          "__i": 1
+        },
+        "host": {
+          "__i": 1
+        },
+        "position": {
+          "x": 927.59795,
+          "y": 891.95919
+        },
+        "width": 1920,
+        "height": 1080
+      },
+      "s": {
+        "2d.editable": false,
+        "2d.movable": false,
+        "layout.h": "leftright",
+        "layout.v": "topbottom"
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 3,
+      "p": {
+        "displayName": "底板",
+        "parent": {
+          "__i": 9
+        },
+        "image": "symbols/图纸案例/消化池扁平流程图/底板.json",
+        "position": {
+          "x": 927.59795,
+          "y": 891.95919
+        },
+        "width": 1920,
+        "height": 1080
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 2,
+      "p": {
+        "displayName": "装饰",
+        "parent": {
+          "__i": 9
+        },
+        "image": "symbols/图纸案例/消化池扁平流程图/装饰.json",
+        "position": {
+          "x": 927.59795,
+          "y": 891.95919
+        },
+        "width": 1920,
+        "height": 1080
+      },
+      "s": {
+        "opacity": 1
+      }
+    },
+    {
+      "c": "ht.Block",
+      "i": 8,
+      "p": {
+        "displayName": "顶部状态栏",
+        "parent": {
+          "__i": 1
+        },
+        "host": {
+          "__i": 1
+        },
+        "position": {
+          "x": 927.59795,
+          "y": 384.95919
+        },
+        "width": 1920,
+        "height": 66
+      },
+      "s": {
+        "2d.editable": false,
+        "2d.movable": false,
+        "layout.h": "leftright",
+        "layout.v": "topbottom",
+        "2d.visible": false
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 4,
+      "p": {
+        "displayName": "顶部状态栏",
+        "parent": {
+          "__i": 8
+        },
+        "image": "symbols/图纸案例/消化池扁平流程图/暗色立体风格/顶部状态栏.json",
+        "position": {
+          "x": 927.59795,
+          "y": 384.95919
+        },
+        "width": 1920,
+        "height": 66
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 5,
+      "p": {
+        "displayName": "退出摁键",
+        "parent": {
+          "__i": 8
+        },
+        "image": "symbols/图纸案例/消化池扁平流程图/暗色立体风格/退出摁键.json",
+        "position": {
+          "x": 1815.59795,
+          "y": 384.95919
+        },
+        "width": 144,
+        "height": 66
+      }
+    },
+    {
+      "c": "ht.Block",
+      "i": 246,
+      "p": {
+        "displayName": "切换摁键",
+        "parent": {
+          "__i": 1
+        },
+        "host": {
+          "__i": 1
+        },
+        "position": {
+          "x": 1512.7766,
+          "y": 424.99145
+        },
+        "anchor": {
+          "x": 0.24163,
+          "y": 0.5
+        },
+        "width": 434.54694,
+        "height": 60
+      },
+      "s": {
+        "layout.h": "right",
+        "layout.v": "top"
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 220,
+      "p": {
+        "displayName": "2扁平风格按键",
+        "parent": {
+          "__i": 246
+        },
+        "tag": "dimensional",
+        "image": "symbols/图纸案例/消化池扁平流程图/2扁平风格按键.json",
+        "position": {
+          "x": 1512.7766,
+          "y": 424.99145
+        },
+        "width": 210,
+        "height": 60
+      },
+      "s": {
+        "state": "2"
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 223,
+      "p": {
+        "displayName": "扁平风格摁键2",
+        "parent": {
+          "__i": 246
+        },
+        "tag": "plane",
+        "image": "assets/2D/浅色扁平风格/扁平风格摁键2.svg",
+        "position": {
+          "x": 1743.82354,
+          "y": 424.99145
+        },
+        "width": 197,
+        "height": 51
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 16,
+      "p": {
+        "displayName": "标题",
+        "parent": {
+          "__i": 1
+        },
+        "image": "symbols/图纸案例/消化池扁平流程图/标题.json",
+        "host": {
+          "__i": 1
+        },
+        "position": {
+          "x": 153.40783,
+          "y": 499.89941
+        },
+        "width": 371.61977,
+        "height": 297.47888
+      },
+      "s": {
+        "layout.h": "left",
+        "layout.v": "top"
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 117,
+      "p": {
+        "displayName": "管线",
+        "parent": {
+          "__i": 1
+        },
+        "image": "symbols/图纸案例/消化池扁平流程图/管线.json",
+        "position": {
+          "x": 926.59795,
+          "y": 939.27961
+        },
+        "width": 1792,
+        "height": 828
+      },
+      "s": {
+        "2d.editable": false,
+        "2d.movable": false
+      }
+    },
+    {
+      "c": "ht.Block",
+      "i": 12,
+      "p": {
+        "displayName": "消化池",
+        "parent": {
+          "__i": 1
+        },
+        "position": {
+          "x": 1019.19092,
+          "y": 961.62788
+        },
+        "anchor": {
+          "x": 0.5,
+          "y": 0.42551
+        },
+        "width": 245,
+        "height": 417.77636
+      },
+      "s": {
+        "2d.editable": false,
+        "2d.movable": false
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 241,
+      "p": {
+        "displayName": "顶部标识M大号",
+        "parent": {
+          "__i": 12
+        },
+        "image": "symbols/图纸案例/消化池扁平流程图/顶部标识M大号.json",
+        "position": {
+          "x": 1020.24192,
+          "y": 798.86061
+        },
+        "width": 32,
+        "height": 30
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 7,
+      "p": {
+        "displayName": "搅拌器",
+        "parent": {
+          "__i": 12
+        },
+        "image": "symbols/图纸案例/消化池扁平流程图/搅拌器.json",
+        "position": {
+          "x": 1019.19092,
+          "y": 961.62788
+        },
+        "width": 82,
+        "height": 349
+      },
+      "a": {
+        "rotateFan": 0.15524
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 273,
+      "p": {
+        "displayName": "叶轮螺母",
+        "parent": {
+          "__i": 12
+        },
+        "image": "symbols/图纸案例/消化池扁平流程图/叶轮螺母.json",
+        "position": {
+          "x": 1019.84906,
+          "y": 1112.67001
+        },
+        "width": 12,
+        "height": 12
+      },
+      "s": {
+        "2d.visible": false
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 271,
+      "p": {
+        "displayName": "液面",
+        "parent": {
+          "__i": 12
+        },
+        "image": "symbols/图纸案例/消化池扁平流程图/液面.json",
+        "position": {
+          "x": 1020.19092,
+          "y": 1097.00093
+        },
+        "width": 189.30679,
+        "height": 142.87579
+      },
+      "s": {
+        "2d.visible": false
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 272,
+      "p": {
+        "displayName": "waterFlow",
+        "parent": {
+          "__i": 12
+        },
+        "image": "symbols/图纸案例/消化池扁平流程图/絮凝剂/2D/开发/waterFlow.json",
+        "position": {
+          "x": 1020.19092,
+          "y": 1093.77571
+        },
+        "width": 189.30679,
+        "height": 163.06919
+      },
+      "a": {
+        "level": 0.3825,
+        "color": [
+          "rgba(121,166,226,0.6)",
+          "rgba(77,94,180,0.7)"
+        ],
+        "num": 0.1575,
+        "width": 0.1,
+        "height": 5
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 6,
+      "p": {
+        "displayName": "消化池",
+        "parent": {
+          "__i": 12
+        },
+        "image": "symbols/图纸案例/消化池扁平流程图/消化池.json",
+        "position": {
+          "x": 1019.19092,
+          "y": 1038.13697
+        },
+        "width": 245,
+        "height": 327
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 15,
+      "p": {
+        "displayName": "阻火器",
+        "parent": {
+          "__i": 1
+        },
+        "image": "symbols/图纸案例/消化池扁平流程图/阻火器.json",
+        "position": {
+          "x": 1292.76077,
+          "y": 814.3203
+        },
+        "width": 74,
+        "height": 61
+      },
+      "s": {
+        "2d.editable": false,
+        "2d.movable": false
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 17,
+      "p": {
+        "displayName": "换热器",
+        "parent": {
+          "__i": 1
+        },
+        "image": "symbols/图纸案例/消化池扁平流程图/换热器.json",
+        "position": {
+          "x": 640.54384,
+          "y": 905.99279
+        },
+        "width": 140,
+        "height": 71
+      },
+      "s": {
+        "2d.editable": false,
+        "2d.movable": false
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 18,
+      "p": {
+        "displayName": "中型阀门B-紫色",
+        "parent": {
+          "__i": 1
+        },
+        "image": "symbols/图纸案例/消化池扁平流程图/中型阀门B-紫色.json",
+        "position": {
+          "x": 420.53058,
+          "y": 793.8203
+        },
+        "width": 38,
+        "height": 41
+      },
+      "s": {
+        "2d.editable": false,
+        "2d.movable": false
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 19,
+      "p": {
+        "displayName": "中型阀门B-红色",
+        "parent": {
+          "__i": 1
+        },
+        "image": "symbols/图纸案例/消化池扁平流程图/中型阀门B-红色.json",
+        "position": {
+          "x": 420.53058,
+          "y": 901.99279
+        },
+        "width": 38,
+        "height": 41
+      },
+      "s": {
+        "2d.editable": false,
+        "2d.movable": false
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 20,
+      "p": {
+        "displayName": "中型阀门A-红色",
+        "parent": {
+          "__i": 1
+        },
+        "image": "symbols/图纸案例/消化池扁平流程图/中型阀门A-红色.json",
+        "position": {
+          "x": 420.53058,
+          "y": 1055.92041
+        },
+        "width": 45,
+        "height": 43
+      },
+      "s": {
+        "2d.editable": false,
+        "2d.movable": false
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 21,
+      "p": {
+        "displayName": "大型阀门-紫色",
+        "parent": {
+          "__i": 1
+        },
+        "image": "symbols/图纸案例/消化池扁平流程图/大型阀门-紫色.json",
+        "position": {
+          "x": 312.57174,
+          "y": 790.8203
+        },
+        "width": 48,
+        "height": 52
+      },
+      "s": {
+        "2d.editable": false,
+        "2d.movable": false
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 22,
+      "p": {
+        "displayName": "大型阀门-红色",
+        "parent": {
+          "__i": 1
+        },
+        "image": "symbols/图纸案例/消化池扁平流程图/大型阀门-红色.json",
+        "position": {
+          "x": 312.57174,
+          "y": 898.63697
+        },
+        "width": 48,
+        "height": 52
+      },
+      "s": {
+        "2d.editable": false,
+        "2d.movable": false
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 23,
+      "p": {
+        "displayName": "手动蓝色",
+        "parent": {
+          "__i": 1
+        },
+        "image": "symbols/图纸案例/消化池扁平流程图/手动蓝色.json",
+        "position": {
+          "x": 278.36347,
+          "y": 749.51124
+        },
+        "width": 53,
+        "height": 17
+      },
+      "s": {
+        "2d.editable": false,
+        "2d.movable": false
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 24,
+      "p": {
+        "displayName": "手动红色",
+        "parent": {
+          "__i": 1
+        },
+        "image": "symbols/图纸案例/消化池扁平流程图/手动红色.json",
+        "position": {
+          "x": 278.36347,
+          "y": 857.8203
+        },
+        "width": 53,
+        "height": 17
+      },
+      "s": {
+        "2d.editable": false,
+        "2d.movable": false
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 25,
+      "p": {
+        "displayName": "手动蓝色",
+        "parent": {
+          "__i": 1
+        },
+        "image": "symbols/图纸案例/消化池扁平流程图/手动蓝色.json",
+        "position": {
+          "x": 468.53058,
+          "y": 749.51124
+        },
+        "width": 53,
+        "height": 17,
+        "tall": 20
+      },
+      "s": {
+        "2d.editable": false,
+        "2d.movable": false
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 26,
+      "p": {
+        "displayName": "手动红色",
+        "parent": {
+          "__i": 1
+        },
+        "image": "symbols/图纸案例/消化池扁平流程图/手动红色.json",
+        "position": {
+          "x": 468.53058,
+          "y": 857.8203
+        },
+        "width": 53,
+        "height": 17,
+        "tall": 20
+      },
+      "s": {
+        "2d.editable": false,
+        "2d.movable": false
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 27,
+      "p": {
+        "displayName": "顶部标识",
+        "parent": {
+          "__i": 1
+        },
+        "image": "symbols/图纸案例/消化池扁平流程图/顶部标识.json",
+        "position": {
+          "x": 420.53058,
+          "y": 759.51124
+        },
+        "width": 18,
+        "height": 18
+      },
+      "s": {
+        "2d.editable": false,
+        "2d.movable": false
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 28,
+      "p": {
+        "displayName": "中型阀门C",
+        "parent": {
+          "__i": 1
+        },
+        "image": "symbols/图纸案例/消化池扁平流程图/中型阀门C.json",
+        "position": {
+          "x": 1188.59761,
+          "y": 536.27961
+        },
+        "width": 42,
+        "height": 34
+      },
+      "s": {
+        "2d.editable": false,
+        "2d.movable": false
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 29,
+      "p": {
+        "displayName": "中型阀门C",
+        "parent": {
+          "__i": 1
+        },
+        "image": "symbols/图纸案例/消化池扁平流程图/中型阀门C.json",
+        "position": {
+          "x": 1188.59761,
+          "y": 615.84347
+        },
+        "width": 42,
+        "height": 34,
+        "tall": 20
+      },
+      "s": {
+        "2d.editable": false,
+        "2d.movable": false
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 30,
+      "p": {
+        "displayName": "中型阀门C",
+        "parent": {
+          "__i": 1
+        },
+        "image": "symbols/图纸案例/消化池扁平流程图/中型阀门C.json",
+        "position": {
+          "x": 1188.59761,
+          "y": 692.61586
+        },
+        "width": 42,
+        "height": 34,
+        "tall": 20
+      },
+      "s": {
+        "2d.editable": false,
+        "2d.movable": false
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 31,
+      "p": {
+        "displayName": "手动蓝色",
+        "parent": {
+          "__i": 1
+        },
+        "image": "symbols/图纸案例/消化池扁平流程图/手动蓝色.json",
+        "position": {
+          "x": 1145.41173,
+          "y": 502.90482
+        },
+        "width": 53,
+        "height": 17,
+        "tall": 20
+      },
+      "s": {
+        "2d.editable": false,
+        "2d.movable": false
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 32,
+      "p": {
+        "displayName": "顶部标识2",
+        "parent": {
+          "__i": 1
+        },
+        "image": "symbols/图纸案例/消化池扁平流程图/顶部标识2.json",
+        "position": {
+          "x": 1188.59761,
+          "y": 503.90482
+        },
+        "width": 19,
+        "height": 19
+      },
+      "s": {
+        "2d.editable": false,
+        "2d.movable": false
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 34,
+      "p": {
+        "displayName": "手动蓝色",
+        "parent": {
+          "__i": 1
+        },
+        "image": "symbols/图纸案例/消化池扁平流程图/手动蓝色.json",
+        "position": {
+          "x": 1145.41173,
+          "y": 580.73187
+        },
+        "width": 53,
+        "height": 17,
+        "tall": 20
+      },
+      "s": {
+        "2d.editable": false,
+        "2d.movable": false
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 35,
+      "p": {
+        "displayName": "顶部标识2",
+        "parent": {
+          "__i": 1
+        },
+        "image": "symbols/图纸案例/消化池扁平流程图/顶部标识2.json",
+        "position": {
+          "x": 1188.59761,
+          "y": 580.73187
+        },
+        "width": 19,
+        "height": 19,
+        "tall": 20
+      },
+      "s": {
+        "2d.editable": false,
+        "2d.movable": false
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 38,
+      "p": {
+        "displayName": "顶部标识2",
+        "parent": {
+          "__i": 1
+        },
+        "image": "symbols/图纸案例/消化池扁平流程图/顶部标识2.json",
+        "position": {
+          "x": 1187.59761,
+          "y": 660.86898
+        },
+        "width": 19,
+        "height": 19,
+        "tall": 20
+      },
+      "s": {
+        "2d.editable": false,
+        "2d.movable": false
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 40,
+      "p": {
+        "displayName": "手动红色",
+        "parent": {
+          "__i": 1
+        },
+        "image": "symbols/图纸案例/消化池扁平流程图/手动红色.json",
+        "position": {
+          "x": 1145.41173,
+          "y": 657.86898
+        },
+        "width": 53,
+        "height": 17,
+        "tall": 20
+      },
+      "s": {
+        "2d.editable": false,
+        "2d.movable": false
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 41,
+      "p": {
+        "displayName": "大型阀门-紫色",
+        "parent": {
+          "__i": 1
+        },
+        "image": "symbols/图纸案例/消化池扁平流程图/大型阀门-紫色.json",
+        "rotation": 4.71239,
+        "position": {
+          "x": 677.9963,
+          "y": 717.01124
+        },
+        "width": 48,
+        "height": 52,
+        "tall": 20
+      },
+      "s": {
+        "2d.editable": false,
+        "2d.movable": false
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 42,
+      "p": {
+        "displayName": "顶部标识",
+        "parent": {
+          "__i": 1
+        },
+        "image": "symbols/图纸案例/消化池扁平流程图/顶部标识.json",
+        "position": {
+          "x": 420.53058,
+          "y": 866.8203
+        },
+        "width": 18,
+        "height": 18,
+        "tall": 20
+      },
+      "s": {
+        "2d.editable": false,
+        "2d.movable": false
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 43,
+      "p": {
+        "displayName": "仪器编码",
+        "parent": {
+          "__i": 1
+        },
+        "image": "symbols/图纸案例/消化池扁平流程图/仪器编码.json",
+        "position": {
+          "x": 1229.38326,
+          "y": 503.90482
+        },
+        "width": 50,
+        "height": 10
+      },
+      "s": {
+        "2d.editable": false,
+        "2d.movable": false
+      },
+      "a": {
+        "文字信息": "SV4111-01"
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 44,
+      "p": {
+        "displayName": "仪器编码",
+        "parent": {
+          "__i": 1
+        },
+        "image": "symbols/图纸案例/消化池扁平流程图/仪器编码.json",
+        "position": {
+          "x": 1229.38326,
+          "y": 580.73187
+        },
+        "width": 50,
+        "height": 10,
+        "tall": 20
+      },
+      "s": {
+        "2d.editable": false,
+        "2d.movable": false
+      },
+      "a": {
+        "文字信息": "SV4112-01"
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 45,
+      "p": {
+        "displayName": "仪器编码",
+        "parent": {
+          "__i": 1
+        },
+        "image": "symbols/图纸案例/消化池扁平流程图/仪器编码.json",
+        "position": {
+          "x": 1229.38326,
+          "y": 659.86898
+        },
+        "width": 50,
+        "height": 10,
+        "tall": 20
+      },
+      "s": {
+        "2d.editable": false,
+        "2d.movable": false
+      },
+      "a": {
+        "文字信息": "SV4113-01"
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 48,
+      "p": {
+        "displayName": "小型阀门",
+        "parent": {
+          "__i": 1
+        },
+        "image": "symbols/图纸案例/消化池扁平流程图/小型阀门.json",
+        "rotation": 4.71239,
+        "position": {
+          "x": 580.89788,
+          "y": 849.3203
+        },
+        "width": 31,
+        "height": 32
+      },
+      "s": {
+        "2d.editable": false,
+        "2d.movable": false
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 49,
+      "p": {
+        "displayName": "小型阀门",
+        "parent": {
+          "__i": 1
+        },
+        "image": "symbols/图纸案例/消化池扁平流程图/小型阀门.json",
+        "rotation": 1.5708,
+        "position": {
+          "x": 697.54384,
+          "y": 849.3203
+        },
+        "width": 31,
+        "height": 32,
+        "tall": 20
+      },
+      "s": {
+        "2d.editable": false,
+        "2d.movable": false
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 50,
+      "p": {
+        "displayName": "小型阀门",
+        "parent": {
+          "__i": 1
+        },
+        "image": "symbols/图纸案例/消化池扁平流程图/小型阀门.json",
+        "position": {
+          "x": 544.33206,
+          "y": 906.49279
+        },
+        "width": 31,
+        "height": 32
+      },
+      "s": {
+        "2d.editable": false,
+        "2d.movable": false
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 51,
+      "p": {
+        "displayName": "小型阀门",
+        "parent": {
+          "__i": 1
+        },
+        "image": "symbols/图纸案例/消化池扁平流程图/小型阀门.json",
+        "position": {
+          "x": 735.47156,
+          "y": 906.49279
+        },
+        "width": 31,
+        "height": 32,
+        "tall": 20
+      },
+      "s": {
+        "2d.editable": false,
+        "2d.movable": false
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 52,
+      "p": {
+        "displayName": "小型阀门",
+        "parent": {
+          "__i": 1
+        },
+        "image": "symbols/图纸案例/消化池扁平流程图/小型阀门.json",
+        "position": {
+          "x": 319.36347,
+          "y": 681.01124
+        },
+        "width": 31,
+        "height": 32,
+        "tall": 20
+      },
+      "s": {
+        "2d.editable": false,
+        "2d.movable": false
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 53,
+      "p": {
+        "displayName": "小型阀门",
+        "parent": {
+          "__i": 1
+        },
+        "image": "symbols/图纸案例/消化池扁平流程图/小型阀门.json",
+        "position": {
+          "x": 319.36347,
+          "y": 608.23187
+        },
+        "width": 31,
+        "height": 32,
+        "tall": 20
+      },
+      "s": {
+        "2d.editable": false,
+        "2d.movable": false
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 56,
+      "p": {
+        "displayName": "中型阀门A-紫色",
+        "parent": {
+          "__i": 1
+        },
+        "image": "symbols/图纸案例/消化池扁平流程图/中型阀门A-紫色.json",
+        "position": {
+          "x": 454.62115,
+          "y": 603.73187
+        },
+        "width": 42,
+        "height": 40
+      },
+      "s": {
+        "2d.editable": false,
+        "2d.movable": false
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 58,
+      "p": {
+        "displayName": "手动蓝色",
+        "parent": {
+          "__i": 1
+        },
+        "image": "symbols/图纸案例/消化池扁平流程图/手动蓝色.json",
+        "position": {
+          "x": 413.03058,
+          "y": 567.23187
+        },
+        "width": 53,
+        "height": 17
+      },
+      "s": {
+        "2d.editable": false,
+        "2d.movable": false
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 59,
+      "p": {
+        "displayName": "数据信息",
+        "parent": {
+          "__i": 1
+        },
+        "image": "symbols/图纸案例/消化池扁平流程图/数据信息.json",
+        "position": {
+          "x": 495.03058,
+          "y": 566.86831
+        },
+        "width": 52.29497,
+        "height": 17.72711,
+        "tall": 20
+      },
+      "s": {
+        "2d.editable": false,
+        "2d.movable": false
+      },
+      "a": {
+        "0": "%",
+        "1": "100.3",
+        "数据": "100.3",
+        "单位": "%"
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 61,
+      "p": {
+        "displayName": "管道",
+        "parent": {
+          "__i": 1
+        },
+        "image": "symbols/图纸案例/消化池扁平流程图/管道.json",
+        "position": {
+          "x": 230.40719,
+          "y": 611.84347
+        },
+        "width": 20,
+        "height": 28
+      },
+      "s": {
+        "2d.editable": false,
+        "2d.movable": false
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 63,
+      "p": {
+        "displayName": "小型阀门",
+        "parent": {
+          "__i": 1
+        },
+        "image": "symbols/图纸案例/消化池扁平流程图/小型阀门.json",
+        "rotation": 4.71239,
+        "position": {
+          "x": 685.9963,
+          "y": 660.11586
+        },
+        "width": 31,
+        "height": 32,
+        "tall": 20
+      },
+      "s": {
+        "2d.editable": false,
+        "2d.movable": false
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 64,
+      "p": {
+        "displayName": "小型阀门",
+        "parent": {
+          "__i": 1
+        },
+        "image": "symbols/图纸案例/消化池扁平流程图/小型阀门.json",
+        "rotation": 4.71239,
+        "position": {
+          "x": 580.89788,
+          "y": 647.51124
+        },
+        "width": 31,
+        "height": 32,
+        "tall": 20
+      },
+      "s": {
+        "2d.editable": false,
+        "2d.movable": false
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 65,
+      "p": {
+        "displayName": "顶部标识",
+        "parent": {
+          "__i": 1
+        },
+        "image": "symbols/图纸案例/消化池扁平流程图/顶部标识.json",
+        "position": {
+          "x": 638.54384,
+          "y": 717.01124
+        },
+        "width": 18,
+        "height": 18
+      },
+      "s": {
+        "2d.editable": false,
+        "2d.movable": false
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 66,
+      "p": {
+        "displayName": "小型阀门",
+        "parent": {
+          "__i": 1
+        },
+        "image": "symbols/图纸案例/消化池扁平流程图/小型阀门.json",
+        "position": {
+          "x": 1331.37009,
+          "y": 535.27961
+        },
+        "width": 31,
+        "height": 32
+      },
+      "s": {
+        "2d.editable": false,
+        "2d.movable": false
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 67,
+      "p": {
+        "displayName": "小型阀门",
+        "parent": {
+          "__i": 1
+        },
+        "image": "symbols/图纸案例/消化池扁平流程图/小型阀门.json",
+        "position": {
+          "x": 1331.37009,
+          "y": 613.84347
+        },
+        "width": 31,
+        "height": 32,
+        "tall": 20
+      },
+      "s": {
+        "2d.editable": false,
+        "2d.movable": false
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 68,
+      "p": {
+        "displayName": "小型阀门",
+        "parent": {
+          "__i": 1
+        },
+        "image": "symbols/图纸案例/消化池扁平流程图/小型阀门.json",
+        "position": {
+          "x": 1331.37009,
+          "y": 693.61586
+        },
+        "width": 31,
+        "height": 32,
+        "tall": 20
+      },
+      "s": {
+        "2d.editable": false,
+        "2d.movable": false
+      }
+    },
+    {
+      "c": "ht.Block",
+      "i": 82,
+      "p": {
+        "displayName": "进泥信息",
+        "parent": {
+          "__i": 1
+        },
+        "position": {
+          "x": 590.99229,
+          "y": 1007.52379
+        },
+        "anchor": {
+          "x": 0.14437,
+          "y": 0.17297
+        },
+        "width": 69.9196,
+        "height": 57.71368
+      },
+      "s": {
+        "2d.editable": false,
+        "2d.movable": false
+      }
+    },
+    {
+      "c": "ht.Text",
+      "i": 77,
+      "p": {
+        "displayName": "0.1",
+        "parent": {
+          "__i": 82
+        },
+        "position": {
+          "x": 590.99229,
+          "y": 1007.52379
+        },
+        "width": 20.18883,
+        "height": 19.96515
+      },
+      "s": {
+        "text": "0.1",
+        "type": "text",
+        "text.color": "#3e3a31",
+        "text.font": "bold 14px D-DINExp-Bold, \"D-DIN Exp\"",
+        "opacity": 1
+      }
+    },
+    {
+      "c": "ht.Text",
+      "i": 78,
+      "p": {
+        "parent": {
+          "__i": 82
+        },
+        "position": {
+          "x": 598.178,
+          "y": 1025.50534
+        },
+        "width": 34.56024,
+        "height": 19.96515
+      },
+      "s": {
+        "text": "8075",
+        "type": "text",
+        "text.color": "#3e3a31",
+        "text.font": "bold 14px D-DINExp-Bold, \"D-DIN Exp\"",
+        "opacity": 1
+      }
+    },
+    {
+      "c": "ht.Text",
+      "i": 79,
+      "p": {
+        "parent": {
+          "__i": 82
+        },
+        "position": {
+          "x": 635.29786,
+          "y": 1007.52379
+        },
+        "width": 31.02174,
+        "height": 16.23172
+      },
+      "s": {
+        "text": "m3/h",
+        "type": "text",
+        "text.color": "#3e3a31",
+        "text.font": "bold 14px D-DINExp-Bold, \"D-DIN Exp\"",
+        "opacity": 1
+      }
+    },
+    {
+      "c": "ht.Text",
+      "i": 80,
+      "p": {
+        "parent": {
+          "__i": 82
+        },
+        "position": {
+          "x": 640.7966,
+          "y": 1025.50534
+        },
+        "width": 20.04176,
+        "height": 16.23172
+      },
+      "s": {
+        "text": "m3",
+        "type": "text",
+        "text.color": "#3e3a31",
+        "text.font": "bold 14px D-DINExp-Bold, \"D-DIN Exp\"",
+        "opacity": 1
+      }
+    },
+    {
+      "c": "ht.Text",
+      "i": 81,
+      "p": {
+        "parent": {
+          "__i": 82
+        },
+        "position": {
+          "x": 608.1189,
+          "y": 1046.98531
+        },
+        "width": 54.44203,
+        "height": 16.53915
+      },
+      "s": {
+        "text": "LT-4101-01",
+        "type": "text",
+        "text.color": "#4d5fb4",
+        "text.font": "bold 14px D-DINExp-Bold, \"D-DIN Exp\"",
+        "opacity": 1
+      }
+    },
+    {
+      "c": "ht.Block",
+      "i": 88,
+      "p": {
+        "displayName": "排泥信息",
+        "parent": {
+          "__i": 1
+        },
+        "position": {
+          "x": 1614.95607,
+          "y": 1185.15752
+        },
+        "anchor": {
+          "x": 0.14437,
+          "y": 0.17297
+        },
+        "width": 69.9196,
+        "height": 57.71368
+      },
+      "s": {
+        "2d.editable": false,
+        "2d.movable": false
+      }
+    },
+    {
+      "c": "ht.Text",
+      "i": 83,
+      "p": {
+        "parent": {
+          "__i": 88
+        },
+        "position": {
+          "x": 1614.95607,
+          "y": 1185.15752
+        },
+        "width": 20.18883,
+        "height": 19.96515
+      },
+      "s": {
+        "text": "0.0",
+        "type": "text",
+        "text.color": "#3e3a31",
+        "text.font": "bold 14px D-DINExp-Bold, \"D-DIN Exp\"",
+        "opacity": 1
+      }
+    },
+    {
+      "c": "ht.Text",
+      "i": 84,
+      "p": {
+        "parent": {
+          "__i": 88
+        },
+        "position": {
+          "x": 1622.14178,
+          "y": 1203.13908
+        },
+        "width": 34.56024,
+        "height": 19.96515
+      },
+      "s": {
+        "text": "7955",
+        "type": "text",
+        "text.color": "#3e3a31",
+        "text.font": "bold 14px D-DINExp-Bold, \"D-DIN Exp\"",
+        "opacity": 1
+      }
+    },
+    {
+      "c": "ht.Text",
+      "i": 85,
+      "p": {
+        "parent": {
+          "__i": 88
+        },
+        "position": {
+          "x": 1659.26164,
+          "y": 1185.15752
+        },
+        "width": 31.02174,
+        "height": 16.23172
+      },
+      "s": {
+        "text": "m3/h",
+        "type": "text",
+        "text.color": "#3e3a31",
+        "text.font": "bold 14px D-DINExp-Bold, \"D-DIN Exp\"",
+        "opacity": 1
+      }
+    },
+    {
+      "c": "ht.Text",
+      "i": 86,
+      "p": {
+        "parent": {
+          "__i": 88
+        },
+        "position": {
+          "x": 1664.76038,
+          "y": 1203.13908
+        },
+        "width": 20.04176,
+        "height": 16.23172
+      },
+      "s": {
+        "text": "m3",
+        "type": "text",
+        "text.color": "#3e3a31",
+        "text.font": "bold 14px D-DINExp-Bold, \"D-DIN Exp\"",
+        "opacity": 1
+      }
+    },
+    {
+      "c": "ht.Text",
+      "i": 87,
+      "p": {
+        "parent": {
+          "__i": 88
+        },
+        "position": {
+          "x": 1632.08267,
+          "y": 1224.61905
+        },
+        "width": 54.44203,
+        "height": 16.53915
+      },
+      "s": {
+        "text": "FT-4104-01",
+        "type": "text",
+        "text.color": "#4d5fb4",
+        "text.font": "bold 14px D-DINExp-Bold, \"D-DIN Exp\"",
+        "opacity": 1
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 89,
+      "p": {
+        "displayName": "自动",
+        "parent": {
+          "__i": 1
+        },
+        "image": "symbols/图纸案例/消化池扁平流程图/自动.json",
+        "position": {
+          "x": 386.53058,
+          "y": 1012.83031
+        },
+        "width": 53,
+        "height": 17
+      },
+      "s": {
+        "2d.editable": false,
+        "2d.movable": false
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 90,
+      "p": {
+        "displayName": "数据信息",
+        "parent": {
+          "__i": 1
+        },
+        "image": "symbols/图纸案例/消化池扁平流程图/数据信息.json",
+        "position": {
+          "x": 459.03058,
+          "y": 1012.83031
+        },
+        "width": 59,
+        "height": 17
+      },
+      "s": {
+        "2d.editable": false,
+        "2d.movable": false
+      },
+      "a": {
+        "0": "%",
+        "1": "0.4",
+        "数据": "0.4",
+        "单位": "%"
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 91,
+      "p": {
+        "displayName": "数据信息",
+        "parent": {
+          "__i": 1
+        },
+        "image": "symbols/图纸案例/消化池扁平流程图/数据信息.json",
+        "position": {
+          "x": 348.86347,
+          "y": 856.32036
+        },
+        "width": 59,
+        "height": 17,
+        "tall": 20
+      },
+      "s": {
+        "2d.editable": false,
+        "2d.movable": false
+      },
+      "a": {
+        "1": "0.0",
+        "数据": "0.0"
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 92,
+      "p": {
+        "displayName": "数据信息",
+        "parent": {
+          "__i": 1
+        },
+        "image": "symbols/图纸案例/消化池扁平流程图/数据信息.json",
+        "position": {
+          "x": 348.86347,
+          "y": 749.51124
+        },
+        "width": 59,
+        "height": 17,
+        "tall": 20
+      },
+      "s": {
+        "2d.editable": false,
+        "2d.movable": false
+      },
+      "a": {
+        "数据": "50.6"
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 100,
+      "p": {
+        "displayName": "冷却水总流量",
+        "parent": {
+          "__i": 1
+        },
+        "image": "symbols/图纸案例/消化池扁平流程图/冷却水总流量.json",
+        "position": {
+          "x": 197.36287,
+          "y": 561.67366
+        },
+        "width": 96.16039,
+        "height": 78.11643
+      },
+      "s": {
+        "2d.editable": false,
+        "2d.movable": false
+      }
+    },
+    {
+      "c": "ht.Block",
+      "i": 110,
+      "p": {
+        "displayName": "紫色管线信息1",
+        "parent": {
+          "__i": 1
+        },
+        "position": {
+          "x": 511.19051,
+          "y": 1180.93765
+        },
+        "anchor": {
+          "x": 0.02413,
+          "y": 0.44798
+        },
+        "width": 98.30079,
+        "height": 81.11315
+      },
+      "s": {
+        "2d.editable": false,
+        "2d.movable": false
+      }
+    },
+    {
+      "c": "ht.Shape",
+      "i": 101,
+      "p": {
+        "parent": {
+          "__i": 110
+        },
+        "position": {
+          "x": 511.19051,
+          "y": 1180.93765
+        },
+        "width": 0.94896,
+        "height": 72.67339,
+        "segments": {
+          "__a": [
+            1,
+            2,
+            3,
+            2,
+            3,
+            2,
+            3,
+            2,
+            3,
+            5
+          ]
+        },
+        "points": {
+          "__a": [
+            {
+              "x": 510.71603,
+              "y": 1217.27434
+            },
+            {
+              "x": 510.71603,
+              "y": 1144.60095
+            },
+            {
+              "x": 510.71603,
+              "y": 1144.60095
+            },
+            {
+              "x": 510.71603,
+              "y": 1144.60095
+            },
+            {
+              "x": 511.66499,
+              "y": 1144.60095
+            },
+            {
+              "x": 511.66499,
+              "y": 1144.60095
+            },
+            {
+              "x": 511.66499,
+              "y": 1144.60095
+            },
+            {
+              "x": 511.66499,
+              "y": 1217.27434
+            },
+            {
+              "x": 511.66499,
+              "y": 1217.27434
+            },
+            {
+              "x": 511.66499,
+              "y": 1217.27434
+            },
+            {
+              "x": 510.71603,
+              "y": 1217.27434
+            },
+            {
+              "x": 510.71603,
+              "y": 1217.27434
+            },
+            {
+              "x": 510.71603,
+              "y": 1217.27434
+            }
+          ]
+        }
+      },
+      "s": {
+        "type": "shape",
+        "opacity": 1,
+        "shape.background": "#4d5fb4",
+        "shape.border.color": null,
+        "shape.dash.pattern": [
+          16,
+          16
+        ]
+      }
+    },
+    {
+      "c": "ht.Shape",
+      "i": 102,
+      "p": {
+        "parent": {
+          "__i": 110
+        },
+        "position": {
+          "x": 511.19051,
+          "y": 1223.3417
+        },
+        "width": 4.7448,
+        "height": 4.7448,
+        "segments": {
+          "__a": [
+            1,
+            2,
+            2,
+            2,
+            5
+          ]
+        },
+        "points": {
+          "__a": [
+            {
+              "x": 508.8181,
+              "y": 1225.7141
+            },
+            {
+              "x": 508.8181,
+              "y": 1220.9693
+            },
+            {
+              "x": 513.56291,
+              "y": 1220.9693
+            },
+            {
+              "x": 513.56291,
+              "y": 1225.7141
+            }
+          ]
+        }
+      },
+      "s": {
+        "type": "shape",
+        "opacity": 1,
+        "shape.background": "#6cc0ee",
+        "shape.border.color": null,
+        "shape.dash.pattern": [
+          16,
+          16
+        ]
+      }
+    },
+    {
+      "c": "ht.Text",
+      "i": 103,
+      "p": {
+        "parent": {
+          "__i": 110
+        },
+        "position": {
+          "x": 532.72473,
+          "y": 1162.95085
+        },
+        "width": 24.14517,
+        "height": 21.53091
+      },
+      "s": {
+        "text": "pH",
+        "type": "text",
+        "text.color": "#3e3a31",
+        "text.font": "13.98468103176834px YouSheBiaoTiHei",
+        "opacity": 1
+      }
+    },
+    {
+      "c": "ht.Text",
+      "i": 104,
+      "p": {
+        "parent": {
+          "__i": 110
+        },
+        "position": {
+          "x": 563.26954,
+          "y": 1162.95085
+        },
+        "width": 28.45099,
+        "height": 19.96515
+      },
+      "s": {
+        "text": "8.14",
+        "type": "text",
+        "text.color": "#3e3a31",
+        "text.font": "bold 13.98468103176834px D-DINExp-Bold, \"D-DIN Exp\"",
+        "opacity": 1
+      }
+    },
+    {
+      "c": "ht.Text",
+      "i": 105,
+      "p": {
+        "parent": {
+          "__i": 110
+        },
+        "position": {
+          "x": 597.65244,
+          "y": 1162.95085
+        },
+        "width": 17.88968,
+        "height": 16.23172
+      },
+      "s": {
+        "text": "pH",
+        "type": "text",
+        "text.color": "#3e3a31",
+        "text.font": "bold 12px arial",
+        "opacity": 1
+      }
+    },
+    {
+      "c": "ht.Text",
+      "i": 106,
+      "p": {
+        "parent": {
+          "__i": 110
+        },
+        "position": {
+          "x": 534.7216,
+          "y": 1184.92678
+        },
+        "width": 29.72318,
+        "height": 21.53091
+      },
+      "s": {
+        "text": "温度",
+        "type": "text",
+        "text.color": "#3e3a31",
+        "text.font": "13.98468103176834px YouSheBiaoTiHei",
+        "opacity": 1
+      }
+    },
+    {
+      "c": "ht.Text",
+      "i": 107,
+      "p": {
+        "parent": {
+          "__i": 110
+        },
+        "position": {
+          "x": 568.7845,
+          "y": 1184.92678
+        },
+        "width": 28.45099,
+        "height": 19.96515
+      },
+      "s": {
+        "text": "41.8",
+        "type": "text",
+        "text.color": "#3e3a31",
+        "text.font": "bold 13.98468103176834px D-DINExp-Bold, \"D-DIN Exp\"",
+        "opacity": 1
+      }
+    },
+    {
+      "c": "ht.Text",
+      "i": 108,
+      "p": {
+        "parent": {
+          "__i": 110
+        },
+        "position": {
+          "x": 599.65034,
+          "y": 1186.92459
+        },
+        "width": 14.9371,
+        "height": 15.48395
+      },
+      "s": {
+        "text": "℃",
+        "type": "text",
+        "text.color": "#3e3a31",
+        "text.font": "bold 12px arial",
+        "opacity": 1
+      }
+    },
+    {
+      "c": "ht.Text",
+      "i": 109,
+      "p": {
+        "parent": {
+          "__i": 110
+        },
+        "position": {
+          "x": 548.2987,
+          "y": 1206.67496
+        },
+        "width": 54.44203,
+        "height": 16.53915
+      },
+      "s": {
+        "text": "LT-4101-01",
+        "type": "text",
+        "text.color": "#4d5fb4",
+        "text.font": "bold 12px D-DINExp-Bold, \"D-DIN Exp\"",
+        "opacity": 1
+      }
+    },
+    {
+      "c": "ht.Block",
+      "i": 116,
+      "p": {
+        "displayName": "紫色管线信息2",
+        "parent": {
+          "__i": 1
+        },
+        "position": {
+          "x": 776.13351,
+          "y": 1171.29968
+        },
+        "anchor": {
+          "x": 0.96274,
+          "y": 0.42817
+        },
+        "width": 63.67524,
+        "height": 59.13722
+      },
+      "s": {
+        "2d.editable": false,
+        "2d.movable": false
+      }
+    },
+    {
+      "c": "ht.Shape",
+      "i": 111,
+      "p": {
+        "parent": {
+          "__i": 116
+        },
+        "position": {
+          "x": 776.13351,
+          "y": 1171.29968
+        },
+        "width": 0.94896,
+        "height": 50.64153,
+        "segments": {
+          "__a": [
+            1,
+            2,
+            3,
+            2,
+            3,
+            2,
+            3,
+            2,
+            3,
+            5
+          ]
+        },
+        "points": {
+          "__a": [
+            {
+              "x": 775.65903,
+              "y": 1196.62044
+            },
+            {
+              "x": 775.65903,
+              "y": 1145.97892
+            },
+            {
+              "x": 775.65903,
+              "y": 1145.97892
+            },
+            {
+              "x": 775.65903,
+              "y": 1145.97892
+            },
+            {
+              "x": 776.60799,
+              "y": 1145.97892
+            },
+            {
+              "x": 776.60799,
+              "y": 1145.97892
+            },
+            {
+              "x": 776.60799,
+              "y": 1145.97892
+            },
+            {
+              "x": 776.60799,
+              "y": 1196.62044
+            },
+            {
+              "x": 776.60799,
+              "y": 1196.62044
+            },
+            {
+              "x": 776.60799,
+              "y": 1196.62044
+            },
+            {
+              "x": 775.65903,
+              "y": 1196.62044
+            },
+            {
+              "x": 775.65903,
+              "y": 1196.62044
+            },
+            {
+              "x": 775.65903,
+              "y": 1196.62044
+            }
+          ]
+        }
+      },
+      "s": {
+        "type": "shape",
+        "opacity": 1,
+        "shape.background": "#0c7292",
+        "shape.border.color": null,
+        "shape.dash.pattern": [
+          16,
+          16
+        ]
+      }
+    },
+    {
+      "c": "ht.Shape",
+      "i": 112,
+      "p": {
+        "parent": {
+          "__i": 116
+        },
+        "position": {
+          "x": 776.13351,
+          "y": 1202.74374
+        },
+        "width": 4.7448,
+        "height": 4.7448,
+        "segments": {
+          "__a": [
+            1,
+            2,
+            2,
+            2,
+            5
+          ]
+        },
+        "points": {
+          "__a": [
+            {
+              "x": 773.76111,
+              "y": 1205.11614
+            },
+            {
+              "x": 773.76111,
+              "y": 1200.37134
+            },
+            {
+              "x": 778.50591,
+              "y": 1200.37134
+            },
+            {
+              "x": 778.50591,
+              "y": 1205.11614
+            }
+          ]
+        }
+      },
+      "s": {
+        "type": "shape",
+        "opacity": 1,
+        "shape.background": "#6bc0db",
+        "shape.border.color": null,
+        "shape.dash.pattern": [
+          16,
+          16
+        ]
+      }
+    },
+    {
+      "c": "ht.Text",
+      "i": 113,
+      "p": {
+        "parent": {
+          "__i": 116
+        },
+        "position": {
+          "x": 729.9322,
+          "y": 1165.32773
+        },
+        "width": 28.45099,
+        "height": 19.96515
+      },
+      "s": {
+        "text": "41.8",
+        "type": "text",
+        "text.color": "#3e3a31",
+        "text.font": "bold 13.98468103176834px D-DINExp-Bold, \"D-DIN Exp\"",
+        "opacity": 1
+      }
+    },
+    {
+      "c": "ht.Text",
+      "i": 114,
+      "p": {
+        "parent": {
+          "__i": 116
+        },
+        "position": {
+          "x": 761.77757,
+          "y": 1167.32554
+        },
+        "width": 15.9332,
+        "height": 16.52985
+      },
+      "s": {
+        "text": "℃",
+        "type": "text",
+        "text.color": "#3e3a31",
+        "text.font": "11.986869455801434px SegoeUISymbol, \"Segoe UI Symbol\"",
+        "opacity": 1
+      }
+    },
+    {
+      "c": "ht.Text",
+      "i": 115,
+      "p": {
+        "parent": {
+          "__i": 116
+        },
+        "position": {
+          "x": 742.05168,
+          "y": 1186.74027
+        },
+        "width": 54.44203,
+        "height": 16.53915
+      },
+      "s": {
+        "text": "LT-4101-01",
+        "type": "text",
+        "text.color": "#4d5fb4",
+        "text.font": "bold 10.987963667817981px D-DINExp-Bold, \"D-DIN Exp\"",
+        "opacity": 1
+      }
+    },
+    {
+      "c": "ht.Block",
+      "i": 120,
+      "p": {
+        "displayName": "进泥自动",
+        "parent": {
+          "__i": 1
+        },
+        "position": {
+          "x": 495.03058,
+          "y": 985.88586
+        },
+        "anchor": {
+          "x": 0.44292,
+          "y": 0.5
+        },
+        "width": 80,
+        "height": 28
+      },
+      "s": {
+        "2d.editable": false,
+        "2d.movable": false
+      }
+    },
+    {
+      "c": "ht.Shape",
+      "i": 118,
+      "p": {
+        "parent": {
+          "__i": 120
+        },
+        "position": {
+          "x": 499.59679,
+          "y": 985.88586
+        },
+        "width": 80,
+        "height": 28,
+        "segments": {
+          "__a": [
+            1,
+            2,
+            3,
+            2,
+            3,
+            2,
+            3,
+            2,
+            3,
+            5
+          ]
+        },
+        "points": {
+          "__a": [
+            {
+              "x": 459.5968,
+              "y": 971.88586
+            },
+            {
+              "x": 539.59679,
+              "y": 971.88586
+            },
+            {
+              "x": 539.59679,
+              "y": 971.88586
+            },
+            {
+              "x": 539.59679,
+              "y": 971.88586
+            },
+            {
+              "x": 539.59679,
+              "y": 999.88586
+            },
+            {
+              "x": 539.59679,
+              "y": 999.88586
+            },
+            {
+              "x": 539.59679,
+              "y": 999.88586
+            },
+            {
+              "x": 459.5968,
+              "y": 999.88586
+            },
+            {
+              "x": 459.5968,
+              "y": 999.88586
+            },
+            {
+              "x": 459.5968,
+              "y": 999.88586
+            },
+            {
+              "x": 459.5968,
+              "y": 971.88586
+            },
+            {
+              "x": 459.5968,
+              "y": 971.88586
+            },
+            {
+              "x": 459.5968,
+              "y": 971.88586
+            }
+          ]
+        }
+      },
+      "s": {
+        "type": "shape",
+        "opacity": 1,
+        "shape.background": "#4d5fb4",
+        "shape.border.color": null,
+        "shape.dash.pattern": [
+          16,
+          16
+        ]
+      }
+    },
+    {
+      "c": "ht.Text",
+      "i": 119,
+      "p": {
+        "displayName": "进泥自动",
+        "parent": {
+          "__i": 120
+        },
+        "position": {
+          "x": 499.59629,
+          "y": 985.88586
+        },
+        "width": 0.001,
+        "height": 0.001
+      },
+      "s": {
+        "text": "进泥自动",
+        "type": "text",
+        "text.color": "#ecebea",
+        "text.font": "12px arial",
+        "opacity": 1,
+        "text.align": "center",
+        "2d.editable": false,
+        "2d.movable": false
+      }
+    },
+    {
+      "c": "ht.Block",
+      "i": 123,
+      "p": {
+        "displayName": "排泥自动",
+        "parent": {
+          "__i": 1
+        },
+        "position": {
+          "x": 1487.08923,
+          "y": 1161.31062
+        },
+        "width": 80,
+        "height": 28
+      },
+      "s": {
+        "2d.editable": false,
+        "2d.movable": false
+      }
+    },
+    {
+      "c": "ht.Shape",
+      "i": 121,
+      "p": {
+        "parent": {
+          "__i": 123
+        },
+        "position": {
+          "x": 1487.08923,
+          "y": 1161.31062
+        },
+        "width": 80,
+        "height": 28,
+        "segments": {
+          "__a": [
+            1,
+            2,
+            3,
+            2,
+            3,
+            2,
+            3,
+            2,
+            3,
+            5
+          ]
+        },
+        "points": {
+          "__a": [
+            {
+              "x": 1447.08924,
+              "y": 1147.31063
+            },
+            {
+              "x": 1527.08924,
+              "y": 1147.31063
+            },
+            {
+              "x": 1527.08924,
+              "y": 1147.31063
+            },
+            {
+              "x": 1527.08924,
+              "y": 1147.31063
+            },
+            {
+              "x": 1527.08924,
+              "y": 1175.31062
+            },
+            {
+              "x": 1527.08924,
+              "y": 1175.31062
+            },
+            {
+              "x": 1527.08924,
+              "y": 1175.31062
+            },
+            {
+              "x": 1447.08924,
+              "y": 1175.31062
+            },
+            {
+              "x": 1447.08924,
+              "y": 1175.31062
+            },
+            {
+              "x": 1447.08924,
+              "y": 1175.31062
+            },
+            {
+              "x": 1447.08924,
+              "y": 1147.31063
+            },
+            {
+              "x": 1447.08924,
+              "y": 1147.31063
+            },
+            {
+              "x": 1447.08924,
+              "y": 1147.31063
+            }
+          ]
+        }
+      },
+      "s": {
+        "type": "shape",
+        "opacity": 1,
+        "shape.background": "#4d5fb4",
+        "shape.border.color": null,
+        "shape.dash.pattern": [
+          16,
+          16
+        ]
+      }
+    },
+    {
+      "c": "ht.Text",
+      "i": 122,
+      "p": {
+        "parent": {
+          "__i": 123
+        },
+        "position": {
+          "x": 1487.09391,
+          "y": 1161.81508
+        },
+        "width": 0.001,
+        "height": 0.001
+      },
+      "s": {
+        "text": "排泥自动",
+        "type": "text",
+        "text.color": "#ecebea",
+        "text.font": "12px arial",
+        "opacity": 1,
+        "text.align": "center"
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 125,
+      "p": {
+        "displayName": "小型阀门",
+        "parent": {
+          "__i": 1
+        },
+        "image": "symbols/图纸案例/消化池扁平流程图/小型阀门.json",
+        "position": {
+          "x": 214.36287,
+          "y": 1061.98531
+        },
+        "width": 31,
+        "height": 32,
+        "tall": 20
+      },
+      "s": {
+        "2d.editable": false,
+        "2d.movable": false
+      }
+    },
+    {
+      "c": "ht.Block",
+      "i": 131,
+      "p": {
+        "displayName": "黄色管线信息1",
+        "parent": {
+          "__i": 1
+        },
+        "position": {
+          "x": 1166.67696,
+          "y": 901.13473
+        },
+        "anchor": {
+          "x": 0.44045,
+          "y": 0.05542
+        },
+        "width": 87.90471,
+        "height": 45.07327
+      },
+      "s": {
+        "2d.editable": false,
+        "2d.movable": false
+      }
+    },
+    {
+      "c": "ht.Shape",
+      "i": 126,
+      "p": {
+        "parent": {
+          "__i": 131
+        },
+        "position": {
+          "x": 1166.67696,
+          "y": 901.13473
+        },
+        "width": 77.43518,
+        "height": 0.92199,
+        "segments": {
+          "__a": [
+            1,
+            2,
+            3,
+            2,
+            3,
+            2,
+            3,
+            2,
+            3,
+            5
+          ]
+        },
+        "points": {
+          "__a": [
+            {
+              "x": 1205.39455,
+              "y": 901.59573
+            },
+            {
+              "x": 1127.95938,
+              "y": 901.59573
+            },
+            {
+              "x": 1127.95938,
+              "y": 901.59573
+            },
+            {
+              "x": 1127.95938,
+              "y": 901.59573
+            },
+            {
+              "x": 1127.95938,
+              "y": 900.67374
+            },
+            {
+              "x": 1127.95938,
+              "y": 900.67374
+            },
+            {
+              "x": 1127.95938,
+              "y": 900.67374
+            },
+            {
+              "x": 1205.39455,
+              "y": 900.67374
+            },
+            {
+              "x": 1205.39455,
+              "y": 900.67374
+            },
+            {
+              "x": 1205.39455,
+              "y": 900.67374
+            },
+            {
+              "x": 1205.39455,
+              "y": 901.59573
+            },
+            {
+              "x": 1205.39455,
+              "y": 901.59573
+            },
+            {
+              "x": 1205.39455,
+              "y": 901.59573
+            }
+          ]
+        }
+      },
+      "s": {
+        "type": "shape",
+        "opacity": 1,
+        "shape.background": "#dcb800",
+        "shape.border.color": null,
+        "shape.dash.pattern": [
+          16,
+          16
+        ]
+      }
+    },
+    {
+      "c": "ht.Shape",
+      "i": 127,
+      "p": {
+        "parent": {
+          "__i": 131
+        },
+        "position": {
+          "x": 1213.36682,
+          "y": 901.13423
+        },
+        "width": 4.99453,
+        "height": 4.99453,
+        "segments": {
+          "__a": [
+            1,
+            2,
+            3,
+            2,
+            3,
+            2,
+            3,
+            2,
+            3,
+            5
+          ]
+        },
+        "points": {
+          "__a": [
+            {
+              "x": 1215.86408,
+              "y": 903.6315
+            },
+            {
+              "x": 1210.86956,
+              "y": 903.6315
+            },
+            {
+              "x": 1210.86956,
+              "y": 903.6315
+            },
+            {
+              "x": 1210.86956,
+              "y": 903.6315
+            },
+            {
+              "x": 1210.86956,
+              "y": 898.63697
+            },
+            {
+              "x": 1210.86956,
+              "y": 898.63697
+            },
+            {
+              "x": 1210.86956,
+              "y": 898.63697
+            },
+            {
+              "x": 1215.86408,
+              "y": 898.63697
+            },
+            {
+              "x": 1215.86408,
+              "y": 898.63697
+            },
+            {
+              "x": 1215.86408,
+              "y": 898.63697
+            },
+            {
+              "x": 1215.86408,
+              "y": 903.6315
+            },
+            {
+              "x": 1215.86408,
+              "y": 903.6315
+            },
+            {
+              "x": 1215.86408,
+              "y": 903.6315
+            }
+          ]
+        }
+      },
+      "s": {
+        "type": "shape",
+        "opacity": 1,
+        "shape.background": "#dcb800",
+        "shape.border.color": null,
+        "shape.dash.pattern": [
+          16,
+          16
+        ]
+      }
+    },
+    {
+      "c": "ht.Text",
+      "i": 128,
+      "p": {
+        "parent": {
+          "__i": 131
+        },
+        "position": {
+          "x": 1173.04144,
+          "y": 917.46036
+        },
+        "width": 38.20903,
+        "height": 19.96515
+      },
+      "s": {
+        "text": "23.60",
+        "type": "text",
+        "text.color": "#3e3a31",
+        "text.font": "bold 13.98468103176834px D-DINExp-Bold, \"D-DIN Exp\"",
+        "opacity": 1
+      }
+    },
+    {
+      "c": "ht.Text",
+      "i": 129,
+      "p": {
+        "parent": {
+          "__i": 131
+        },
+        "position": {
+          "x": 1201.89894,
+          "y": 917.46036
+        },
+        "width": 14.01375,
+        "height": 16.23172
+      },
+      "s": {
+        "text": "m",
+        "type": "text",
+        "text.color": "#3e3a31",
+        "text.font": "10.987963667817981px D-DINExp, \"D-DIN Exp\"",
+        "opacity": 1
+      }
+    },
+    {
+      "c": "ht.Text",
+      "i": 130,
+      "p": {
+        "parent": {
+          "__i": 131
+        },
+        "position": {
+          "x": 1181.15794,
+          "y": 935.44066
+        },
+        "width": 54.44203,
+        "height": 16.53915
+      },
+      "s": {
+        "text": "LT-4101-01",
+        "type": "text",
+        "text.color": "#a58e19",
+        "text.font": "bold 12px D-DINExp-Bold, \"D-DIN Exp\"",
+        "opacity": 1
+      }
+    },
+    {
+      "c": "ht.Block",
+      "i": 137,
+      "p": {
+        "displayName": "黄色管线信息2",
+        "parent": {
+          "__i": 1
+        },
+        "position": {
+          "x": 1254.86475,
+          "y": 912.24157
+        },
+        "anchor": {
+          "x": 0.02946,
+          "y": 0.41601
+        },
+        "width": 80.53683,
+        "height": 62.13394
+      },
+      "s": {
+        "2d.editable": false,
+        "2d.movable": false
+      }
+    },
+    {
+      "c": "ht.Shape",
+      "i": 132,
+      "p": {
+        "parent": {
+          "__i": 137
+        },
+        "position": {
+          "x": 1254.86475,
+          "y": 912.24157
+        },
+        "width": 0.94896,
+        "height": 51.69637,
+        "segments": {
+          "__a": [
+            1,
+            2,
+            3,
+            2,
+            3,
+            2,
+            3,
+            2,
+            3,
+            5
+          ]
+        },
+        "points": {
+          "__a": [
+            {
+              "x": 1254.39027,
+              "y": 938.08976
+            },
+            {
+              "x": 1254.39027,
+              "y": 886.39339
+            },
+            {
+              "x": 1254.39027,
+              "y": 886.39339
+            },
+            {
+              "x": 1254.39027,
+              "y": 886.39339
+            },
+            {
+              "x": 1255.33923,
+              "y": 886.39339
+            },
+            {
+              "x": 1255.33923,
+              "y": 886.39339
+            },
+            {
+              "x": 1255.33923,
+              "y": 886.39339
+            },
+            {
+              "x": 1255.33923,
+              "y": 938.08976
+            },
+            {
+              "x": 1255.33923,
+              "y": 938.08976
+            },
+            {
+              "x": 1255.33923,
+              "y": 938.08976
+            },
+            {
+              "x": 1254.39027,
+              "y": 938.08976
+            },
+            {
+              "x": 1254.39027,
+              "y": 938.08976
+            },
+            {
+              "x": 1254.39027,
+              "y": 938.08976
+            }
+          ]
+        }
+      },
+      "s": {
+        "type": "shape",
+        "opacity": 1,
+        "shape.background": "#dcb800",
+        "shape.border.color": null,
+        "shape.dash.pattern": [
+          16,
+          16
+        ]
+      }
+    },
+    {
+      "c": "ht.Shape",
+      "i": 133,
+      "p": {
+        "parent": {
+          "__i": 137
+        },
+        "position": {
+          "x": 1254.86475,
+          "y": 946.15492
+        },
+        "width": 4.7448,
+        "height": 4.7448,
+        "segments": {
+          "__a": [
+            1,
+            2,
+            2,
+            2,
+            5
+          ]
+        },
+        "points": {
+          "__a": [
+            {
+              "x": 1252.49235,
+              "y": 948.52733
+            },
+            {
+              "x": 1252.49235,
+              "y": 943.78252
+            },
+            {
+              "x": 1257.23716,
+              "y": 943.78252
+            },
+            {
+              "x": 1257.23716,
+              "y": 948.52733
+            }
+          ]
+        }
+      },
+      "s": {
+        "type": "shape",
+        "opacity": 1,
+        "shape.background": "#dcb800",
+        "shape.border.color": null,
+        "shape.dash.pattern": [
+          16,
+          16
+        ]
+      }
+    },
+    {
+      "c": "ht.Text",
+      "i": 134,
+      "p": {
+        "parent": {
+          "__i": 137
+        },
+        "position": {
+          "x": 1283.22851,
+          "y": 909.73782
+        },
+        "width": 35.97224,
+        "height": 19.96515
+      },
+      "s": {
+        "text": "-0.02",
+        "type": "text",
+        "text.color": "#3e3a31",
+        "text.font": "bold 13.98468103176834px D-DINExp-Bold, \"D-DIN Exp\"",
+        "opacity": 1
+      }
+    },
+    {
+      "c": "ht.Text",
+      "i": 135,
+      "p": {
+        "parent": {
+          "__i": 137
+        },
+        "position": {
+          "x": 1321.18564,
+          "y": 909.73782
+        },
+        "width": 23.6871,
+        "height": 16.23172
+      },
+      "s": {
+        "text": "Kpa",
+        "type": "text",
+        "text.color": "#3e3a31",
+        "text.font": "10.987963667817981px D-DINExp, \"D-DIN Exp\"",
+        "opacity": 1
+      }
+    },
+    {
+      "c": "ht.Text",
+      "i": 136,
+      "p": {
+        "parent": {
+          "__i": 137
+        },
+        "position": {
+          "x": 1292.4724,
+          "y": 932.10132
+        },
+        "width": 54.44203,
+        "height": 16.53915
+      },
+      "s": {
+        "text": "LT-4101-01",
+        "type": "text",
+        "text.color": "#a58e19",
+        "text.font": "bold 12px D-DINExp-Bold, \"D-DIN Exp\"",
+        "opacity": 1
+      }
+    },
+    {
+      "c": "ht.Block",
+      "i": 143,
+      "p": {
+        "displayName": "黄色管线信息3",
+        "parent": {
+          "__i": 1
+        },
+        "position": {
+          "x": 1485.67861,
+          "y": 853.20704
+        },
+        "anchor": {
+          "x": 0.02704,
+          "y": 0.41601
+        },
+        "width": 87.73263,
+        "height": 62.13394
+      },
+      "s": {
+        "2d.editable": false,
+        "2d.movable": false
+      }
+    },
+    {
+      "c": "ht.Shape",
+      "i": 138,
+      "p": {
+        "parent": {
+          "__i": 143
+        },
+        "position": {
+          "x": 1485.67861,
+          "y": 853.20704
+        },
+        "width": 0.94896,
+        "height": 51.69637,
+        "segments": {
+          "__a": [
+            1,
+            2,
+            3,
+            2,
+            3,
+            2,
+            3,
+            2,
+            3,
+            5
+          ]
+        },
+        "points": {
+          "__a": [
+            {
+              "x": 1485.20413,
+              "y": 879.05522
+            },
+            {
+              "x": 1485.20413,
+              "y": 827.35885
+            },
+            {
+              "x": 1485.20413,
+              "y": 827.35885
+            },
+            {
+              "x": 1485.20413,
+              "y": 827.35885
+            },
+            {
+              "x": 1486.15309,
+              "y": 827.35885
+            },
+            {
+              "x": 1486.15309,
+              "y": 827.35885
+            },
+            {
+              "x": 1486.15309,
+              "y": 827.35885
+            },
+            {
+              "x": 1486.15309,
+              "y": 879.05522
+            },
+            {
+              "x": 1486.15309,
+              "y": 879.05522
+            },
+            {
+              "x": 1486.15309,
+              "y": 879.05522
+            },
+            {
+              "x": 1485.20413,
+              "y": 879.05522
+            },
+            {
+              "x": 1485.20413,
+              "y": 879.05522
+            },
+            {
+              "x": 1485.20413,
+              "y": 879.05522
+            }
+          ]
+        }
+      },
+      "s": {
+        "type": "shape",
+        "opacity": 1,
+        "shape.background": "#dcb800",
+        "shape.border.color": null,
+        "shape.dash.pattern": [
+          16,
+          16
+        ]
+      }
+    },
+    {
+      "c": "ht.Shape",
+      "i": 139,
+      "p": {
+        "parent": {
+          "__i": 143
+        },
+        "position": {
+          "x": 1485.67861,
+          "y": 887.12039
+        },
+        "width": 4.7448,
+        "height": 4.7448,
+        "segments": {
+          "__a": [
+            1,
+            2,
+            2,
+            2,
+            5
+          ]
+        },
+        "points": {
+          "__a": [
+            {
+              "x": 1483.30621,
+              "y": 889.49279
+            },
+            {
+              "x": 1483.30621,
+              "y": 884.74799
+            },
+            {
+              "x": 1488.05101,
+              "y": 884.74799
+            },
+            {
+              "x": 1488.05101,
+              "y": 889.49279
+            }
+          ]
+        }
+      },
+      "s": {
+        "type": "shape",
+        "opacity": 1,
+        "shape.background": "#dcb800",
+        "shape.border.color": null,
+        "shape.dash.pattern": [
+          16,
+          16
+        ]
+      }
+    },
+    {
+      "c": "ht.Text",
+      "i": 140,
+      "p": {
+        "parent": {
+          "__i": 143
+        },
+        "position": {
+          "x": 1515.2047,
+          "y": 850.70329
+        },
+        "width": 38.27892,
+        "height": 19.96515
+      },
+      "s": {
+        "text": "296.3",
+        "type": "text",
+        "text.color": "#3e3a31",
+        "text.font": "bold 13.98468103176834px D-DINExp-Bold, \"D-DIN Exp\"",
+        "opacity": 1
+      }
+    },
+    {
+      "c": "ht.Text",
+      "i": 141,
+      "p": {
+        "parent": {
+          "__i": 143
+        },
+        "position": {
+          "x": 1555.52797,
+          "y": 850.70329
+        },
+        "width": 31.02174,
+        "height": 16.23172
+      },
+      "s": {
+        "text": "m3/h",
+        "type": "text",
+        "text.color": "#3e3a31",
+        "text.font": "bold 12px arial",
+        "opacity": 1
+      }
+    },
+    {
+      "c": "ht.Text",
+      "i": 142,
+      "p": {
+        "parent": {
+          "__i": 143
+        },
+        "position": {
+          "x": 1523.28626,
+          "y": 873.06679
+        },
+        "width": 54.44203,
+        "height": 16.53915
+      },
+      "s": {
+        "text": "LT-4101-01",
+        "type": "text",
+        "text.color": "#a58e19",
+        "text.font": "bold 12px D-DINExp-Bold, \"D-DIN Exp\"",
+        "opacity": 1
+      }
+    },
+    {
+      "c": "ht.Block",
+      "i": 158,
+      "p": {
+        "displayName": "消化排泥环管",
+        "parent": {
+          "__i": 1
+        },
+        "position": {
+          "x": 1788.32354,
+          "y": 1247.00233
+        },
+        "width": 108,
+        "height": 28
+      },
+      "s": {
+        "2d.editable": false,
+        "2d.movable": false
+      }
+    },
+    {
+      "c": "ht.Shape",
+      "i": 156,
+      "p": {
+        "parent": {
+          "__i": 158
+        },
+        "position": {
+          "x": 1788.32354,
+          "y": 1247.00233
+        },
+        "width": 108,
+        "height": 28,
+        "segments": {
+          "__a": [
+            1,
+            2,
+            4,
+            4,
+            2,
+            2,
+            5
+          ]
+        },
+        "points": {
+          "__a": [
+            {
+              "x": 1734.32354,
+              "y": 1233.00233
+            },
+            {
+              "x": 1830.51104,
+              "y": 1233.00233
+            },
+            {
+              "x": 1836.99119,
+              "y": 1233.00233
+            },
+            {
+              "x": 1842.32354,
+              "y": 1239.32215
+            },
+            {
+              "x": 1842.32354,
+              "y": 1247.00233
+            },
+            {
+              "x": 1842.32354,
+              "y": 1254.68251
+            },
+            {
+              "x": 1836.99119,
+              "y": 1261.00233
+            },
+            {
+              "x": 1830.51104,
+              "y": 1261.00233
+            },
+            {
+              "x": 1734.32354,
+              "y": 1261.00233
+            },
+            {
+              "x": 1739.65717,
+              "y": 1247.00233
+            }
+          ]
+        }
+      },
+      "s": {
+        "type": "shape",
+        "opacity": 1,
+        "shape.background": "#4d5fb4",
+        "shape.border.color": null,
+        "shape.dash.pattern": [
+          16,
+          16
+        ]
+      }
+    },
+    {
+      "c": "ht.Text",
+      "i": 157,
+      "p": {
+        "displayName": "消化排泥环管",
+        "parent": {
+          "__i": 158
+        },
+        "position": {
+          "x": 1790.32806,
+          "y": 1247.50678
+        },
+        "width": 0.001,
+        "height": 0.001
+      },
+      "s": {
+        "text": "消化排泥环管",
+        "type": "text",
+        "text.color": "#ecebea",
+        "text.font": "12px arial",
+        "opacity": 1,
+        "text.align": "center"
+      }
+    },
+    {
+      "c": "ht.Block",
+      "i": 146,
+      "p": {
+        "displayName": "冲洗水环管",
+        "parent": {
+          "__i": 1
+        },
+        "position": {
+          "x": 1788.32354,
+          "y": 622.35496
+        },
+        "width": 108,
+        "height": 28
+      },
+      "s": {
+        "2d.editable": false,
+        "2d.movable": false
+      }
+    },
+    {
+      "c": "ht.Shape",
+      "i": 144,
+      "p": {
+        "parent": {
+          "__i": 146
+        },
+        "position": {
+          "x": 1788.32354,
+          "y": 622.35496
+        },
+        "width": 108,
+        "height": 28,
+        "segments": {
+          "__a": [
+            1,
+            2,
+            4,
+            4,
+            2,
+            2,
+            5
+          ]
+        },
+        "points": {
+          "__a": [
+            {
+              "x": 1842.32354,
+              "y": 608.35496
+            },
+            {
+              "x": 1746.13605,
+              "y": 608.35496
+            },
+            {
+              "x": 1739.6559,
+              "y": 608.35496
+            },
+            {
+              "x": 1734.32354,
+              "y": 614.67478
+            },
+            {
+              "x": 1734.32354,
+              "y": 622.35496
+            },
+            {
+              "x": 1734.32354,
+              "y": 630.03514
+            },
+            {
+              "x": 1739.6559,
+              "y": 636.35496
+            },
+            {
+              "x": 1746.13605,
+              "y": 636.35496
+            },
+            {
+              "x": 1842.32354,
+              "y": 636.35496
+            },
+            {
+              "x": 1836.98992,
+              "y": 622.35496
+            }
+          ]
+        }
+      },
+      "s": {
+        "type": "shape",
+        "opacity": 1,
+        "shape.background": "#0c7292",
+        "shape.border.color": null,
+        "shape.dash.pattern": [
+          16,
+          16
+        ]
+      }
+    },
+    {
+      "c": "ht.Text",
+      "i": 145,
+      "p": {
+        "parent": {
+          "__i": 146
+        },
+        "position": {
+          "x": 1790.32814,
+          "y": 622.85941
+        },
+        "width": 0.001,
+        "height": 0.001
+      },
+      "s": {
+        "text": "冲洗水环管",
+        "type": "text",
+        "text.color": "#ecebea",
+        "text.font": "12px arial",
+        "opacity": 1,
+        "text.align": "center"
+      }
+    },
+    {
+      "c": "ht.Block",
+      "i": 149,
+      "p": {
+        "displayName": "消泡剂环管",
+        "parent": {
+          "__i": 1
+        },
+        "position": {
+          "x": 1788.32354,
+          "y": 699.12735
+        },
+        "width": 108,
+        "height": 28
+      },
+      "s": {
+        "2d.editable": false,
+        "2d.movable": false
+      }
+    },
+    {
+      "c": "ht.Shape",
+      "i": 147,
+      "p": {
+        "parent": {
+          "__i": 149
+        },
+        "position": {
+          "x": 1788.32354,
+          "y": 699.12735
+        },
+        "width": 108,
+        "height": 28,
+        "segments": {
+          "__a": [
+            1,
+            2,
+            4,
+            4,
+            2,
+            2,
+            5
+          ]
+        },
+        "points": {
+          "__a": [
+            {
+              "x": 1842.32354,
+              "y": 685.12735
+            },
+            {
+              "x": 1746.13605,
+              "y": 685.12735
+            },
+            {
+              "x": 1739.6559,
+              "y": 685.12735
+            },
+            {
+              "x": 1734.32354,
+              "y": 691.44717
+            },
+            {
+              "x": 1734.32354,
+              "y": 699.12735
+            },
+            {
+              "x": 1734.32354,
+              "y": 706.80753
+            },
+            {
+              "x": 1739.6559,
+              "y": 713.12735
+            },
+            {
+              "x": 1746.13605,
+              "y": 713.12735
+            },
+            {
+              "x": 1842.32354,
+              "y": 713.12735
+            },
+            {
+              "x": 1836.98992,
+              "y": 699.12735
+            }
+          ]
+        }
+      },
+      "s": {
+        "type": "shape",
+        "opacity": 1,
+        "shape.background": "#ba520e",
+        "shape.border.color": null,
+        "shape.dash.pattern": [
+          16,
+          16
+        ]
+      }
+    },
+    {
+      "c": "ht.Text",
+      "i": 148,
+      "p": {
+        "parent": {
+          "__i": 149
+        },
+        "position": {
+          "x": 1790.32814,
+          "y": 699.6318
+        },
+        "width": 0.001,
+        "height": 0.001
+      },
+      "s": {
+        "text": "消泡剂环管",
+        "type": "text",
+        "text.color": "#ecebea",
+        "text.font": "12px arial",
+        "opacity": 1,
+        "text.align": "center"
+      }
+    },
+    {
+      "c": "ht.Block",
+      "i": 152,
+      "p": {
+        "displayName": "沼气环管",
+        "parent": {
+          "__i": 1
+        },
+        "position": {
+          "x": 1788.32354,
+          "y": 820.4377
+        },
+        "width": 108,
+        "height": 28
+      },
+      "s": {
+        "2d.editable": false,
+        "2d.movable": false
+      }
+    },
+    {
+      "c": "ht.Shape",
+      "i": 150,
+      "p": {
+        "parent": {
+          "__i": 152
+        },
+        "position": {
+          "x": 1788.32354,
+          "y": 820.4377
+        },
+        "width": 108,
+        "height": 28,
+        "segments": {
+          "__a": [
+            1,
+            2,
+            4,
+            4,
+            2,
+            2,
+            5
+          ]
+        },
+        "points": {
+          "__a": [
+            {
+              "x": 1734.32354,
+              "y": 806.4377
+            },
+            {
+              "x": 1830.51104,
+              "y": 806.4377
+            },
+            {
+              "x": 1836.99119,
+              "y": 806.4377
+            },
+            {
+              "x": 1842.32354,
+              "y": 812.75752
+            },
+            {
+              "x": 1842.32354,
+              "y": 820.4377
+            },
+            {
+              "x": 1842.32354,
+              "y": 828.11788
+            },
+            {
+              "x": 1836.99119,
+              "y": 834.4377
+            },
+            {
+              "x": 1830.51104,
+              "y": 834.4377
+            },
+            {
+              "x": 1734.32354,
+              "y": 834.4377
+            },
+            {
+              "x": 1739.65717,
+              "y": 820.4377
+            }
+          ]
+        }
+      },
+      "s": {
+        "type": "shape",
+        "opacity": 1,
+        "shape.background": "#a58e19",
+        "shape.border.color": null,
+        "shape.dash.pattern": [
+          16,
+          16
+        ]
+      }
+    },
+    {
+      "c": "ht.Text",
+      "i": 151,
+      "p": {
+        "parent": {
+          "__i": 152
+        },
+        "position": {
+          "x": 1790.32822,
+          "y": 820.94215
+        },
+        "width": 0.001,
+        "height": 0.001
+      },
+      "s": {
+        "text": "沼气环管",
+        "type": "text",
+        "text.color": "#ecebea",
+        "text.font": "12px arial",
+        "opacity": 1,
+        "text.align": "center"
+      }
+    },
+    {
+      "c": "ht.Block",
+      "i": 155,
+      "p": {
+        "displayName": "溢流排泥环管",
+        "parent": {
+          "__i": 1
+        },
+        "position": {
+          "x": 1788.32354,
+          "y": 1018.0123
+        },
+        "width": 108,
+        "height": 28
+      },
+      "s": {
+        "2d.editable": false,
+        "2d.movable": false
+      }
+    },
+    {
+      "c": "ht.Shape",
+      "i": 153,
+      "p": {
+        "parent": {
+          "__i": 155
+        },
+        "position": {
+          "x": 1788.32354,
+          "y": 1018.0123
+        },
+        "width": 108,
+        "height": 28,
+        "segments": {
+          "__a": [
+            1,
+            2,
+            4,
+            4,
+            2,
+            2,
+            5
+          ]
+        },
+        "points": {
+          "__a": [
+            {
+              "x": 1734.32354,
+              "y": 1004.0123
+            },
+            {
+              "x": 1830.51104,
+              "y": 1004.0123
+            },
+            {
+              "x": 1836.99119,
+              "y": 1004.0123
+            },
+            {
+              "x": 1842.32354,
+              "y": 1010.33212
+            },
+            {
+              "x": 1842.32354,
+              "y": 1018.0123
+            },
+            {
+              "x": 1842.32354,
+              "y": 1025.69246
+            },
+            {
+              "x": 1836.99119,
+              "y": 1032.0123
+            },
+            {
+              "x": 1830.51104,
+              "y": 1032.0123
+            },
+            {
+              "x": 1734.32354,
+              "y": 1032.0123
+            },
+            {
+              "x": 1739.65717,
+              "y": 1018.0123
+            }
+          ]
+        }
+      },
+      "s": {
+        "type": "shape",
+        "opacity": 1,
+        "shape.background": "#4d5fb4",
+        "shape.border.color": null,
+        "shape.dash.pattern": [
+          16,
+          16
+        ]
+      }
+    },
+    {
+      "c": "ht.Text",
+      "i": 154,
+      "p": {
+        "displayName": "溢流排泥环管",
+        "parent": {
+          "__i": 155
+        },
+        "position": {
+          "x": 1790.32806,
+          "y": 1018.51675
+        },
+        "width": 0.001,
+        "height": 0.001
+      },
+      "s": {
+        "text": "溢流排泥环管",
+        "type": "text",
+        "text.color": "#ecebea",
+        "text.font": "12px arial",
+        "opacity": 1,
+        "text.align": "center"
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 159,
+      "p": {
+        "displayName": "小型阀门",
+        "parent": {
+          "__i": 1
+        },
+        "image": "symbols/图纸案例/消化池扁平流程图/小型阀门.json",
+        "position": {
+          "x": 1292.4724,
+          "y": 743.51124
+        },
+        "width": 31,
+        "height": 32,
+        "tall": 20
+      },
+      "s": {
+        "2d.editable": false,
+        "2d.movable": false
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 160,
+      "p": {
+        "displayName": "小型阀门",
+        "parent": {
+          "__i": 1
+        },
+        "image": "symbols/图纸案例/消化池扁平流程图/小型阀门.json",
+        "position": {
+          "x": 1225.09761,
+          "y": 813.3203
+        },
+        "width": 31,
+        "height": 32,
+        "tall": 20
+      },
+      "s": {
+        "2d.editable": false,
+        "2d.movable": false
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 161,
+      "p": {
+        "displayName": "小型阀门",
+        "parent": {
+          "__i": 1
+        },
+        "image": "symbols/图纸案例/消化池扁平流程图/小型阀门.json",
+        "position": {
+          "x": 1358.04204,
+          "y": 813.3203
+        },
+        "width": 31,
+        "height": 32,
+        "tall": 20
+      },
+      "s": {
+        "2d.editable": false,
+        "2d.movable": false
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 162,
+      "p": {
+        "displayName": "小型阀门",
+        "parent": {
+          "__i": 1
+        },
+        "image": "symbols/图纸案例/消化池扁平流程图/小型阀门.json",
+        "position": {
+          "x": 1488.05101,
+          "y": 743.51124
+        },
+        "width": 31,
+        "height": 32,
+        "tall": 20
+      },
+      "s": {
+        "2d.editable": false,
+        "2d.movable": false
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 163,
+      "p": {
+        "displayName": "小型阀门",
+        "parent": {
+          "__i": 1
+        },
+        "image": "symbols/图纸案例/消化池扁平流程图/小型阀门.json",
+        "position": {
+          "x": 1457.05101,
+          "y": 813.3203
+        },
+        "width": 31,
+        "height": 32,
+        "tall": 20
+      },
+      "s": {
+        "2d.editable": false,
+        "2d.movable": false
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 164,
+      "p": {
+        "displayName": "小型阀门",
+        "parent": {
+          "__i": 1
+        },
+        "image": "symbols/图纸案例/消化池扁平流程图/小型阀门.json",
+        "position": {
+          "x": 1519.05101,
+          "y": 813.3203
+        },
+        "width": 31,
+        "height": 32,
+        "tall": 20
+      },
+      "s": {
+        "2d.editable": false,
+        "2d.movable": false
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 165,
+      "p": {
+        "displayName": "小型阀门",
+        "parent": {
+          "__i": 1
+        },
+        "image": "symbols/图纸案例/消化池扁平流程图/小型阀门.json",
+        "position": {
+          "x": 846.71731,
+          "y": 1059.42041
+        },
+        "width": 31,
+        "height": 32,
+        "tall": 20
+      },
+      "s": {
+        "2d.editable": false,
+        "2d.movable": false
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 166,
+      "p": {
+        "displayName": "小型阀门",
+        "parent": {
+          "__i": 1
+        },
+        "image": "symbols/图纸案例/消化池扁平流程图/小型阀门.json",
+        "position": {
+          "x": 846.71731,
+          "y": 1099.04808
+        },
+        "width": 31,
+        "height": 32,
+        "tall": 20
+      },
+      "s": {
+        "2d.editable": false,
+        "2d.movable": false
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 167,
+      "p": {
+        "displayName": "小型阀门",
+        "parent": {
+          "__i": 1
+        },
+        "image": "symbols/图纸案例/消化池扁平流程图/小型阀门.json",
+        "position": {
+          "x": 846.71731,
+          "y": 1139.32008
+        },
+        "width": 31,
+        "height": 32,
+        "tall": 20
+      },
+      "s": {
+        "2d.editable": false,
+        "2d.movable": false
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 168,
+      "p": {
+        "displayName": "搅拌器信息",
+        "parent": {
+          "__i": 1
+        },
+        "image": "symbols/图纸案例/消化池扁平流程图/搅拌器信息.json",
+        "position": {
+          "x": 973.45801,
+          "y": 862.82036
+        },
+        "width": 57,
+        "height": 13
+      },
+      "s": {
+        "2d.editable": false,
+        "2d.movable": false
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 169,
+      "p": {
+        "displayName": "搅拌自动",
+        "parent": {
+          "__i": 1
+        },
+        "image": "symbols/图纸案例/消化池扁平流程图/搅拌自动.json",
+        "position": {
+          "x": 908.18394,
+          "y": 840.45541
+        },
+        "width": 76,
+        "height": 20
+      },
+      "s": {
+        "2d.editable": false,
+        "2d.movable": false
+      }
+    },
+    {
+      "c": "ht.Block",
+      "i": 173,
+      "p": {
+        "displayName": "自动",
+        "parent": {
+          "__i": 1
+        },
+        "position": {
+          "x": 969.9478,
+          "y": 840.45541
+        },
+        "width": 42,
+        "height": 20
+      },
+      "s": {
+        "2d.editable": false,
+        "2d.movable": false
+      }
+    },
+    {
+      "c": "ht.Shape",
+      "i": 171,
+      "p": {
+        "parent": {
+          "__i": 173
+        },
+        "position": {
+          "x": 969.9478,
+          "y": 840.45541
+        },
+        "width": 42,
+        "height": 20,
+        "segments": {
+          "__a": [
+            1,
+            2,
+            3,
+            2,
+            3,
+            2,
+            3,
+            2,
+            3,
+            5
+          ]
+        },
+        "points": {
+          "__a": [
+            {
+              "x": 948.9478,
+              "y": 830.45541
+            },
+            {
+              "x": 990.9478,
+              "y": 830.45541
+            },
+            {
+              "x": 990.9478,
+              "y": 830.45541
+            },
+            {
+              "x": 990.9478,
+              "y": 830.45541
+            },
+            {
+              "x": 990.9478,
+              "y": 850.45541
+            },
+            {
+              "x": 990.9478,
+              "y": 850.45541
+            },
+            {
+              "x": 990.9478,
+              "y": 850.45541
+            },
+            {
+              "x": 948.9478,
+              "y": 850.45541
+            },
+            {
+              "x": 948.9478,
+              "y": 850.45541
+            },
+            {
+              "x": 948.9478,
+              "y": 850.45541
+            },
+            {
+              "x": 948.9478,
+              "y": 830.45541
+            },
+            {
+              "x": 948.9478,
+              "y": 830.45541
+            },
+            {
+              "x": 948.9478,
+              "y": 830.45541
+            }
+          ]
+        }
+      },
+      "s": {
+        "type": "shape",
+        "opacity": 1,
+        "shape.background": "#8c899d",
+        "shape.border.color": null,
+        "shape.dash.pattern": [
+          16,
+          16
+        ]
+      }
+    },
+    {
+      "c": "ht.Text",
+      "i": 172,
+      "p": {
+        "parent": {
+          "__i": 173
+        },
+        "position": {
+          "x": 969.9478,
+          "y": 840.45541
+        },
+        "width": 0.001,
+        "height": 0.001
+      },
+      "s": {
+        "text": "自动",
+        "type": "text",
+        "text.color": "#fbfbfb",
+        "text.font": "12px arial",
+        "opacity": 1,
+        "text.align": "center"
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 174,
+      "p": {
+        "displayName": "数据信息",
+        "parent": {
+          "__i": 1
+        },
+        "image": "symbols/图纸案例/消化池扁平流程图/数据信息.json",
+        "position": {
+          "x": 1079.69949,
+          "y": 840.45541
+        },
+        "width": 59,
+        "height": 17
+      },
+      "s": {
+        "2d.editable": false,
+        "2d.movable": false
+      },
+      "a": {
+        "1": "50.4",
+        "数据": "50.4"
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 175,
+      "p": {
+        "displayName": "小型阀门",
+        "parent": {
+          "__i": 1
+        },
+        "image": "symbols/图纸案例/消化池扁平流程图/小型阀门.json",
+        "position": {
+          "x": 1609.55049,
+          "y": 1012.83031
+        },
+        "width": 31,
+        "height": 32,
+        "tall": 20
+      },
+      "s": {
+        "2d.editable": false,
+        "2d.movable": false
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 176,
+      "p": {
+        "displayName": "小型阀门",
+        "parent": {
+          "__i": 1
+        },
+        "image": "symbols/图纸案例/消化池扁平流程图/小型阀门.json",
+        "position": {
+          "x": 1488.05101,
+          "y": 1240.61905
+        },
+        "width": 31,
+        "height": 32,
+        "tall": 20
+      },
+      "s": {
+        "2d.editable": false,
+        "2d.movable": false
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 177,
+      "p": {
+        "displayName": "小型阀门",
+        "parent": {
+          "__i": 1
+        },
+        "image": "symbols/图纸案例/消化池扁平流程图/小型阀门.json",
+        "position": {
+          "x": 1488.05101,
+          "y": 1340.39205
+        },
+        "width": 31,
+        "height": 32,
+        "tall": 20
+      },
+      "s": {
+        "2d.editable": false,
+        "2d.movable": false
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 178,
+      "p": {
+        "displayName": "大型阀门-红色",
+        "parent": {
+          "__i": 1
+        },
+        "image": "symbols/图纸案例/消化池扁平流程图/大型阀门-红色.json",
+        "position": {
+          "x": 1382.04204,
+          "y": 1232.88862
+        },
+        "width": 48,
+        "height": 52
+      },
+      "s": {
+        "2d.editable": false,
+        "2d.movable": false
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 179,
+      "p": {
+        "displayName": "中型阀门B-红色",
+        "parent": {
+          "__i": 1
+        },
+        "image": "symbols/图纸案例/消化池扁平流程图/中型阀门B-红色.json",
+        "position": {
+          "x": 1382.04204,
+          "y": 1335.89205
+        },
+        "width": 38,
+        "height": 41
+      },
+      "s": {
+        "2d.editable": false,
+        "2d.movable": false
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 180,
+      "p": {
+        "displayName": "中型阀门B-红色",
+        "parent": {
+          "__i": 1
+        },
+        "image": "symbols/图纸案例/消化池扁平流程图/中型阀门B-红色.json",
+        "position": {
+          "x": 1282.21464,
+          "y": 1235.44454
+        },
+        "width": 38,
+        "height": 41,
+        "tall": 20
+      },
+      "s": {
+        "2d.editable": false,
+        "2d.movable": false
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 181,
+      "p": {
+        "displayName": "自动",
+        "parent": {
+          "__i": 1
+        },
+        "image": "symbols/图纸案例/消化池扁平流程图/自动.json",
+        "position": {
+          "x": 1236.71464,
+          "y": 1204.03179
+        },
+        "width": 53,
+        "height": 17
+      },
+      "s": {
+        "2d.editable": false,
+        "2d.movable": false
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 182,
+      "p": {
+        "displayName": "自动",
+        "parent": {
+          "__i": 1
+        },
+        "image": "symbols/图纸案例/消化池扁平流程图/自动.json",
+        "position": {
+          "x": 1339.30175,
+          "y": 1204.03179
+        },
+        "width": 53,
+        "height": 17,
+        "tall": 20
+      },
+      "s": {
+        "2d.editable": false,
+        "2d.movable": false
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 183,
+      "p": {
+        "displayName": "数据信息",
+        "parent": {
+          "__i": 1
+        },
+        "image": "symbols/图纸案例/消化池扁平流程图/数据信息.json",
+        "position": {
+          "x": 1427.62206,
+          "y": 1204.03179
+        },
+        "width": 59,
+        "height": 17
+      },
+      "s": {
+        "2d.editable": false,
+        "2d.movable": false
+      },
+      "a": {
+        "1": "0.0",
+        "数据": "0.0"
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 184,
+      "p": {
+        "displayName": "顶部标识",
+        "parent": {
+          "__i": 1
+        },
+        "image": "symbols/图纸案例/消化池扁平流程图/顶部标识.json",
+        "position": {
+          "x": 1281.21464,
+          "y": 1202.27338
+        },
+        "width": 18,
+        "height": 18
+      },
+      "s": {
+        "2d.editable": false,
+        "2d.movable": false
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 185,
+      "p": {
+        "displayName": "顶部标识",
+        "parent": {
+          "__i": 1
+        },
+        "image": "symbols/图纸案例/消化池扁平流程图/顶部标识.json",
+        "position": {
+          "x": 1382.04204,
+          "y": 1301.2789
+        },
+        "width": 18,
+        "height": 18,
+        "tall": 20
+      },
+      "s": {
+        "2d.editable": false,
+        "2d.movable": false
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 187,
+      "p": {
+        "displayName": "手动红色",
+        "parent": {
+          "__i": 1
+        },
+        "image": "symbols/图纸案例/消化池扁平流程图/手动红色.json",
+        "position": {
+          "x": 1339.30175,
+          "y": 1300.7789
+        },
+        "width": 53,
+        "height": 17
+      },
+      "s": {
+        "2d.editable": false,
+        "2d.movable": false
+      }
+    },
+    {
+      "c": "ht.Text",
+      "i": 188,
+      "p": {
+        "parent": {
+          "__i": 1
+        },
+        "position": {
+          "x": 638.54384,
+          "y": 956.91411
+        },
+        "width": 42.55716,
+        "height": 21.51837
+      },
+      "s": {
+        "text": "换热器",
+        "type": "text",
+        "text.color": "#3e3a31",
+        "text.font": "13.973902792352662px YouSheBiaoTiHei",
+        "opacity": 1,
+        "2d.editable": false,
+        "2d.movable": false
+      }
+    },
+    {
+      "c": "ht.Text",
+      "i": 189,
+      "p": {
+        "parent": {
+          "__i": 1
+        },
+        "position": {
+          "x": 1021.67523,
+          "y": 1216.50232
+        },
+        "width": 61.45485,
+        "height": 22.77237
+      },
+      "s": {
+        "text": "1#消化池",
+        "type": "text",
+        "text.color": "#3e3a31",
+        "text.font": "14.972038706092137px YouSheBiaoTiHei",
+        "opacity": 1,
+        "2d.editable": false,
+        "2d.movable": false
+      }
+    },
+    {
+      "c": "ht.Text",
+      "i": 190,
+      "p": {
+        "parent": {
+          "__i": 1
+        },
+        "position": {
+          "x": 1291.52317,
+          "y": 864.79721
+        },
+        "width": 42.55716,
+        "height": 21.51837
+      },
+      "s": {
+        "text": "阻火器",
+        "type": "text",
+        "text.color": "#3e3a31",
+        "text.font": "14px YouSheBiaoTiHei",
+        "opacity": 1,
+        "2d.editable": false,
+        "2d.movable": false
+      }
+    },
+    {
+      "c": "ht.Block",
+      "i": 201,
+      "p": {
+        "displayName": "消化池信息1",
+        "parent": {
+          "__i": 1
+        },
+        "position": {
+          "x": 878.41291,
+          "y": 923.82951
+        },
+        "anchor": {
+          "x": 0.55955,
+          "y": 0.05576
+        },
+        "width": 87.8148,
+        "height": 44.75193
+      },
+      "s": {
+        "2d.editable": false,
+        "2d.movable": false
+      }
+    },
+    {
+      "c": "ht.Shape",
+      "i": 196,
+      "p": {
+        "parent": {
+          "__i": 201
+        },
+        "position": {
+          "x": 878.41291,
+          "y": 923.82951
+        },
+        "width": 77.35685,
+        "height": 0.92106,
+        "segments": {
+          "__a": [
+            1,
+            2,
+            3,
+            2,
+            3,
+            2,
+            3,
+            2,
+            3,
+            5
+          ]
+        },
+        "points": {
+          "__a": [
+            {
+              "x": 839.73449,
+              "y": 923.36898
+            },
+            {
+              "x": 917.09134,
+              "y": 923.36898
+            },
+            {
+              "x": 917.09134,
+              "y": 923.36898
+            },
+            {
+              "x": 917.09134,
+              "y": 923.36898
+            },
+            {
+              "x": 917.09134,
+              "y": 924.29004
+            },
+            {
+              "x": 917.09134,
+              "y": 924.29004
+            },
+            {
+              "x": 917.09134,
+              "y": 924.29004
+            },
+            {
+              "x": 839.73449,
+              "y": 924.29004
+            },
+            {
+              "x": 839.73449,
+              "y": 924.29004
+            },
+            {
+              "x": 839.73449,
+              "y": 924.29004
+            },
+            {
+              "x": 839.73449,
+              "y": 923.36898
+            },
+            {
+              "x": 839.73449,
+              "y": 923.36898
+            },
+            {
+              "x": 839.73449,
+              "y": 923.36898
+            }
+          ]
+        }
+      },
+      "s": {
+        "type": "shape",
+        "opacity": 1,
+        "shape.background": "#4d5fb4",
+        "shape.border.color": null,
+        "shape.dash.pattern": [
+          16,
+          16
+        ]
+      }
+    },
+    {
+      "c": "ht.Shape",
+      "i": 197,
+      "p": {
+        "parent": {
+          "__i": 201
+        },
+        "position": {
+          "x": 831.77128,
+          "y": 923.82901
+        },
+        "width": 4.98948,
+        "height": 4.98948,
+        "segments": {
+          "__a": [
+            1,
+            2,
+            3,
+            2,
+            3,
+            2,
+            3,
+            2,
+            3,
+            5
+          ]
+        },
+        "points": {
+          "__a": [
+            {
+              "x": 829.27654,
+              "y": 921.33427
+            },
+            {
+              "x": 834.26602,
+              "y": 921.33427
+            },
+            {
+              "x": 834.26602,
+              "y": 921.33427
+            },
+            {
+              "x": 834.26602,
+              "y": 921.33427
+            },
+            {
+              "x": 834.26602,
+              "y": 926.32375
+            },
+            {
+              "x": 834.26602,
+              "y": 926.32375
+            },
+            {
+              "x": 834.26602,
+              "y": 926.32375
+            },
+            {
+              "x": 829.27654,
+              "y": 926.32375
+            },
+            {
+              "x": 829.27654,
+              "y": 926.32375
+            },
+            {
+              "x": 829.27654,
+              "y": 926.32375
+            },
+            {
+              "x": 829.27654,
+              "y": 921.33427
+            },
+            {
+              "x": 829.27654,
+              "y": 921.33427
+            },
+            {
+              "x": 829.27654,
+              "y": 921.33427
+            }
+          ]
+        }
+      },
+      "s": {
+        "type": "shape",
+        "opacity": 1,
+        "shape.background": "#6cc0ee",
+        "shape.border.color": null,
+        "shape.dash.pattern": [
+          16,
+          16
+        ]
+      }
+    },
+    {
+      "c": "ht.Text",
+      "i": 198,
+      "p": {
+        "parent": {
+          "__i": 201
+        },
+        "position": {
+          "x": 858.27394,
+          "y": 939.86021
+        },
+        "width": 38.18456,
+        "height": 19.95374
+      },
+      "s": {
+        "text": "23.60",
+        "type": "text",
+        "text.color": "#3e3a31",
+        "text.font": "bold 13.970535824820587px D-DINExp-Bold, \"D-DIN Exp\"",
+        "opacity": 1
+      }
+    },
+    {
+      "c": "ht.Text",
+      "i": 199,
+      "p": {
+        "parent": {
+          "__i": 201
+        },
+        "position": {
+          "x": 892.54317,
+          "y": 940.85811
+        },
+        "width": 14.91663,
+        "height": 17.33456
+      },
+      "s": {
+        "text": "m",
+        "type": "text",
+        "text.color": "#3e3a31",
+        "text.font": "11.97474499270336px D-DINExp, \"D-DIN Exp\"",
+        "opacity": 1
+      }
+    },
+    {
+      "c": "ht.Text",
+      "i": 200,
+      "p": {
+        "parent": {
+          "__i": 201
+        },
+        "position": {
+          "x": 866.3797,
+          "y": 957.82233
+        },
+        "width": 54.39607,
+        "height": 16.52774
+      },
+      "s": {
+        "text": "LT-4101-01",
+        "type": "text",
+        "text.color": "#4d5fb4",
+        "text.font": "bold 12px D-DINExp-Bold, \"D-DIN Exp\"",
+        "opacity": 1
+      }
+    },
+    {
+      "c": "ht.Block",
+      "i": 207,
+      "p": {
+        "displayName": "消化池信息2",
+        "parent": {
+          "__i": 1
+        },
+        "position": {
+          "x": 1164.22945,
+          "y": 1146.22738
+        },
+        "anchor": {
+          "x": 0.48624,
+          "y": 0.34412
+        },
+        "width": 100,
+        "height": 100
+      },
+      "s": {
+        "2d.editable": false,
+        "2d.movable": false
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 275,
+      "p": {
+        "displayName": "waterLevel",
+        "parent": {
+          "__i": 207
+        },
+        "image": "symbols/图纸案例/消化池扁平流程图/暗色立体风格/waterLevel.json",
+        "position": {
+          "x": 1165.6051,
+          "y": 1161.81508
+        },
+        "width": 100,
+        "height": 100
+      },
+      "a": {
+        "waterLevel": 11
+      }
+    },
+    {
+      "c": "ht.Shape",
+      "i": 202,
+      "p": {
+        "parent": {
+          "__i": 207
+        },
+        "position": {
+          "x": 1164.22945,
+          "y": 1146.22738
+        },
+        "width": 77.35685,
+        "height": 0.92106,
+        "segments": {
+          "__a": [
+            1,
+            2,
+            3,
+            2,
+            3,
+            2,
+            3,
+            2,
+            3,
+            5
+          ]
+        },
+        "points": {
+          "__a": [
+            {
+              "x": 1202.90788,
+              "y": 1146.68791
+            },
+            {
+              "x": 1125.55103,
+              "y": 1146.68791
+            },
+            {
+              "x": 1125.55103,
+              "y": 1146.68791
+            },
+            {
+              "x": 1125.55103,
+              "y": 1146.68791
+            },
+            {
+              "x": 1125.55103,
+              "y": 1145.76685
+            },
+            {
+              "x": 1125.55103,
+              "y": 1145.76685
+            },
+            {
+              "x": 1125.55103,
+              "y": 1145.76685
+            },
+            {
+              "x": 1202.90788,
+              "y": 1145.76685
+            },
+            {
+              "x": 1202.90788,
+              "y": 1145.76685
+            },
+            {
+              "x": 1202.90788,
+              "y": 1145.76685
+            },
+            {
+              "x": 1202.90788,
+              "y": 1146.68791
+            },
+            {
+              "x": 1202.90788,
+              "y": 1146.68791
+            },
+            {
+              "x": 1202.90788,
+              "y": 1146.68791
+            }
+          ]
+        }
+      },
+      "s": {
+        "type": "shape",
+        "opacity": 1,
+        "shape.background": "#4d5fb4",
+        "shape.border.color": null,
+        "shape.dash.pattern": [
+          16,
+          16
+        ]
+      }
+    },
+    {
+      "c": "ht.Shape",
+      "i": 203,
+      "p": {
+        "parent": {
+          "__i": 207
+        },
+        "position": {
+          "x": 1210.87208,
+          "y": 1146.22688
+        },
+        "width": 4.98948,
+        "height": 4.98948,
+        "segments": {
+          "__a": [
+            1,
+            2,
+            3,
+            2,
+            3,
+            2,
+            3,
+            2,
+            3,
+            5
+          ]
+        },
+        "points": {
+          "__a": [
+            {
+              "x": 1213.36682,
+              "y": 1148.72162
+            },
+            {
+              "x": 1208.37734,
+              "y": 1148.72162
+            },
+            {
+              "x": 1208.37734,
+              "y": 1148.72162
+            },
+            {
+              "x": 1208.37734,
+              "y": 1148.72162
+            },
+            {
+              "x": 1208.37734,
+              "y": 1143.73214
+            },
+            {
+              "x": 1208.37734,
+              "y": 1143.73214
+            },
+            {
+              "x": 1208.37734,
+              "y": 1143.73214
+            },
+            {
+              "x": 1213.36682,
+              "y": 1143.73214
+            },
+            {
+              "x": 1213.36682,
+              "y": 1143.73214
+            },
+            {
+              "x": 1213.36682,
+              "y": 1143.73214
+            },
+            {
+              "x": 1213.36682,
+              "y": 1148.72162
+            },
+            {
+              "x": 1213.36682,
+              "y": 1148.72162
+            },
+            {
+              "x": 1213.36682,
+              "y": 1148.72162
+            }
+          ]
+        }
+      },
+      "s": {
+        "type": "shape",
+        "opacity": 1,
+        "shape.background": "#6cc0ee",
+        "shape.border.color": null,
+        "shape.dash.pattern": [
+          16,
+          16
+        ]
+      }
+    },
+    {
+      "c": "ht.Text",
+      "i": 204,
+      "p": {
+        "parent": {
+          "__i": 207
+        },
+        "position": {
+          "x": 1165.6051,
+          "y": 1160.33514
+        },
+        "width": 38.18456,
+        "height": 19.95374
+      },
+      "s": {
+        "text": "30",
+        "type": "text",
+        "text.color": "#3e3a31",
+        "text.font": "bold 13.970535824820587px D-DINExp-Bold, \"D-DIN Exp\"",
+        "opacity": 1,
+        "2d.visible": false
+      }
+    },
+    {
+      "c": "ht.Text",
+      "i": 205,
+      "p": {
+        "parent": {
+          "__i": 207
+        },
+        "position": {
+          "x": 1199.87433,
+          "y": 1160.33514
+        },
+        "width": 14.91663,
+        "height": 17.33456
+      },
+      "s": {
+        "text": "m",
+        "type": "text",
+        "text.color": "#3e3a31",
+        "text.font": "11.97474499270336px D-DINExp, \"D-DIN Exp\"",
+        "opacity": 1
+      }
+    },
+    {
+      "c": "ht.Text",
+      "i": 206,
+      "p": {
+        "parent": {
+          "__i": 207
+        },
+        "position": {
+          "x": 1179.21825,
+          "y": 1182.65507
+        },
+        "width": 54.39607,
+        "height": 16.52774
+      },
+      "s": {
+        "text": "LT-4102-01",
+        "type": "text",
+        "text.color": "#4d5fb4",
+        "text.font": "bold 12px D-DINExp-Bold, \"D-DIN Exp\"",
+        "opacity": 1
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 208,
+      "p": {
+        "displayName": "消化池电流",
+        "parent": {
+          "__i": 1
+        },
+        "image": "symbols/图纸案例/消化池扁平流程图/消化池电流.json",
+        "position": {
+          "x": 938.9478,
+          "y": 788.8203
+        },
+        "width": 104,
+        "height": 46
+      },
+      "s": {
+        "2d.editable": false,
+        "2d.movable": false
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 209,
+      "p": {
+        "displayName": "消化池温度",
+        "parent": {
+          "__i": 1
+        },
+        "image": "symbols/图纸案例/消化池扁平流程图/消化池温度.json",
+        "position": {
+          "x": 1025.45801,
+          "y": 1292.2789
+        },
+        "width": 104,
+        "height": 46
+      },
+      "s": {
+        "2d.editable": false,
+        "2d.movable": false
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 210,
+      "p": {
+        "displayName": "仪器编码",
+        "parent": {
+          "__i": 1
+        },
+        "image": "symbols/图纸案例/消化池扁平流程图/仪器编码.json",
+        "position": {
+          "x": 728.9322,
+          "y": 718.01124
+        },
+        "width": 50,
+        "height": 10
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 211,
+      "p": {
+        "displayName": "仪器编码",
+        "parent": {
+          "__i": 1
+        },
+        "image": "symbols/图纸案例/消化池扁平流程图/仪器编码.json",
+        "position": {
+          "x": 420.53058,
+          "y": 825.4377
+        },
+        "width": 50,
+        "height": 10,
+        "tall": 20
+      },
+      "a": {
+        "文字信息": "AV4205-01"
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 212,
+      "p": {
+        "displayName": "仪器编码",
+        "parent": {
+          "__i": 1
+        },
+        "image": "symbols/图纸案例/消化池扁平流程图/仪器编码.json",
+        "position": {
+          "x": 311.37836,
+          "y": 824.4377
+        },
+        "width": 50,
+        "height": 10,
+        "tall": 20
+      },
+      "a": {
+        "文字信息": "P4201-01"
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 213,
+      "p": {
+        "displayName": "仪器编码",
+        "parent": {
+          "__i": 1
+        },
+        "image": "symbols/图纸案例/消化池扁平流程图/仪器编码.json",
+        "position": {
+          "x": 311.37836,
+          "y": 937.19083
+        },
+        "width": 50,
+        "height": 10,
+        "tall": 20
+      },
+      "a": {
+        "文字信息": "P4201-02"
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 214,
+      "p": {
+        "displayName": "仪器编码",
+        "parent": {
+          "__i": 1
+        },
+        "image": "symbols/图纸案例/消化池扁平流程图/仪器编码.json",
+        "position": {
+          "x": 420.53058,
+          "y": 937.19083
+        },
+        "width": 50,
+        "height": 10,
+        "tall": 20
+      },
+      "a": {
+        "文字信息": "AV4205-02"
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 215,
+      "p": {
+        "displayName": "仪器编码",
+        "parent": {
+          "__i": 1
+        },
+        "image": "symbols/图纸案例/消化池扁平流程图/仪器编码.json",
+        "position": {
+          "x": 420.53058,
+          "y": 1088.31536
+        },
+        "width": 50,
+        "height": 10,
+        "tall": 20
+      },
+      "a": {
+        "文字信息": "AV4103-01"
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 216,
+      "p": {
+        "displayName": "仪器编码",
+        "parent": {
+          "__i": 1
+        },
+        "image": "symbols/图纸案例/消化池扁平流程图/仪器编码.json",
+        "position": {
+          "x": 453.62115,
+          "y": 630.84347
+        },
+        "width": 50,
+        "height": 10,
+        "tall": 20
+      },
+      "a": {
+        "文字信息": "AV4204-01"
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 217,
+      "p": {
+        "displayName": "仪器编码",
+        "parent": {
+          "__i": 1
+        },
+        "image": "symbols/图纸案例/消化池扁平流程图/仪器编码.json",
+        "position": {
+          "x": 1281.21464,
+          "y": 1269.2789
+        },
+        "width": 50,
+        "height": 10,
+        "tall": 20
+      },
+      "a": {
+        "文字信息": "AV4105-05"
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 218,
+      "p": {
+        "displayName": "仪器编码",
+        "parent": {
+          "__i": 1
+        },
+        "image": "symbols/图纸案例/消化池扁平流程图/仪器编码.json",
+        "position": {
+          "x": 1381.04204,
+          "y": 1269.2789
+        },
+        "width": 50,
+        "height": 10,
+        "tall": 20
+      },
+      "a": {
+        "文字信息": "P4102-01"
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 219,
+      "p": {
+        "displayName": "仪器编码",
+        "parent": {
+          "__i": 1
+        },
+        "image": "symbols/图纸案例/消化池扁平流程图/仪器编码.json",
+        "position": {
+          "x": 1381.04204,
+          "y": 1366.8203
+        },
+        "width": 50,
+        "height": 10,
+        "tall": 20
+      },
+      "a": {
+        "文字信息": "AV4104-01"
+      }
+    },
+    {
+      "c": "ht.Block",
+      "i": 226,
+      "p": {
+        "displayName": "换热自动",
+        "parent": {
+          "__i": 1
+        },
+        "position": {
+          "x": 617.26526,
+          "y": 548.74281
+        },
+        "width": 80,
+        "height": 28
+      },
+      "s": {
+        "2d.editable": false,
+        "2d.movable": false
+      }
+    },
+    {
+      "c": "ht.Shape",
+      "i": 224,
+      "p": {
+        "parent": {
+          "__i": 226
+        },
+        "position": {
+          "x": 617.26526,
+          "y": 548.74281
+        },
+        "width": 80,
+        "height": 28,
+        "segments": {
+          "__a": [
+            1,
+            2,
+            3,
+            2,
+            3,
+            2,
+            3,
+            2,
+            3,
+            5
+          ]
+        },
+        "points": {
+          "__a": [
+            {
+              "x": 577.26527,
+              "y": 534.74281
+            },
+            {
+              "x": 657.26525,
+              "y": 534.74281
+            },
+            {
+              "x": 657.26525,
+              "y": 534.74281
+            },
+            {
+              "x": 657.26525,
+              "y": 534.74281
+            },
+            {
+              "x": 657.26525,
+              "y": 562.74281
+            },
+            {
+              "x": 657.26525,
+              "y": 562.74281
+            },
+            {
+              "x": 657.26525,
+              "y": 562.74281
+            },
+            {
+              "x": 577.26527,
+              "y": 562.74281
+            },
+            {
+              "x": 577.26527,
+              "y": 562.74281
+            },
+            {
+              "x": 577.26527,
+              "y": 562.74281
+            },
+            {
+              "x": 577.26527,
+              "y": 534.74281
+            },
+            {
+              "x": 577.26527,
+              "y": 534.74281
+            },
+            {
+              "x": 577.26527,
+              "y": 534.74281
+            }
+          ]
+        }
+      },
+      "s": {
+        "type": "shape",
+        "opacity": 1,
+        "shape.background": "#0c7292",
+        "shape.border.color": null,
+        "shape.dash.pattern": [
+          16,
+          16
+        ]
+      }
+    },
+    {
+      "c": "ht.Text",
+      "i": 225,
+      "p": {
+        "displayName": "换热自动",
+        "parent": {
+          "__i": 226
+        },
+        "position": {
+          "x": 617.26476,
+          "y": 548.74231
+        },
+        "width": 0.001,
+        "height": 0.001
+      },
+      "s": {
+        "text": "换热自动",
+        "type": "text",
+        "text.color": "#ecebea",
+        "text.font": "12px arial",
+        "opacity": 1,
+        "text.align": "center"
+      }
+    },
+    {
+      "c": "ht.Block",
+      "i": 229,
+      "p": {
+        "displayName": "二级冷却水1",
+        "parent": {
+          "__i": 1
+        },
+        "position": {
+          "x": 152.91327,
+          "y": 612.3709
+        },
+        "width": 108,
+        "height": 28
+      },
+      "s": {
+        "2d.editable": false,
+        "2d.movable": false
+      }
+    },
+    {
+      "c": "ht.Shape",
+      "i": 227,
+      "p": {
+        "parent": {
+          "__i": 229
+        },
+        "position": {
+          "x": 152.91327,
+          "y": 612.3709
+        },
+        "width": 108,
+        "height": 28,
+        "segments": {
+          "__a": [
+            1,
+            2,
+            4,
+            4,
+            2,
+            2,
+            5
+          ]
+        },
+        "points": {
+          "__a": [
+            {
+              "x": 98.91327,
+              "y": 626.3709
+            },
+            {
+              "x": 195.10076,
+              "y": 626.3709
+            },
+            {
+              "x": 201.58091,
+              "y": 626.3709
+            },
+            {
+              "x": 206.91326,
+              "y": 620.05108
+            },
+            {
+              "x": 206.91326,
+              "y": 612.3709
+            },
+            {
+              "x": 206.91326,
+              "y": 604.69072
+            },
+            {
+              "x": 201.58091,
+              "y": 598.3709
+            },
+            {
+              "x": 195.10076,
+              "y": 598.3709
+            },
+            {
+              "x": 98.91327,
+              "y": 598.3709
+            },
+            {
+              "x": 104.24689,
+              "y": 612.3709
+            }
+          ]
+        }
+      },
+      "s": {
+        "type": "shape",
+        "opacity": 1,
+        "shape.background": "#0c7292",
+        "shape.border.color": null,
+        "shape.dash.pattern": [
+          16,
+          16
+        ]
+      }
+    },
+    {
+      "c": "ht.Text",
+      "i": 228,
+      "p": {
+        "parent": {
+          "__i": 229
+        },
+        "position": {
+          "x": 154.91786,
+          "y": 612.87535
+        },
+        "width": 0.001,
+        "height": 0.001
+      },
+      "s": {
+        "text": "二级冷却水",
+        "type": "text",
+        "text.color": "#ecebea",
+        "text.font": "12px arial",
+        "opacity": 1,
+        "text.align": "center"
+      }
+    },
+    {
+      "c": "ht.Block",
+      "i": 232,
+      "p": {
+        "displayName": "二级冷却水2",
+        "parent": {
+          "__i": 1
+        },
+        "position": {
+          "x": 152.91327,
+          "y": 686.10439
+        },
+        "width": 108,
+        "height": 28
+      },
+      "s": {
+        "2d.editable": false,
+        "2d.movable": false
+      }
+    },
+    {
+      "c": "ht.Shape",
+      "i": 230,
+      "p": {
+        "parent": {
+          "__i": 232
+        },
+        "position": {
+          "x": 152.91327,
+          "y": 686.10439
+        },
+        "width": 108,
+        "height": 28,
+        "segments": {
+          "__a": [
+            1,
+            2,
+            4,
+            4,
+            2,
+            2,
+            5
+          ]
+        },
+        "points": {
+          "__a": [
+            {
+              "x": 206.91326,
+              "y": 672.10439
+            },
+            {
+              "x": 110.72577,
+              "y": 672.10439
+            },
+            {
+              "x": 104.24562,
+              "y": 672.10439
+            },
+            {
+              "x": 98.91327,
+              "y": 678.42421
+            },
+            {
+              "x": 98.91327,
+              "y": 686.10439
+            },
+            {
+              "x": 98.91327,
+              "y": 693.78455
+            },
+            {
+              "x": 104.24562,
+              "y": 700.10439
+            },
+            {
+              "x": 110.72577,
+              "y": 700.10439
+            },
+            {
+              "x": 206.91326,
+              "y": 700.10439
+            },
+            {
+              "x": 201.57964,
+              "y": 686.10439
+            }
+          ]
+        }
+      },
+      "s": {
+        "type": "shape",
+        "opacity": 1,
+        "shape.background": "#0c7292",
+        "shape.border.color": null,
+        "shape.dash.pattern": [
+          16,
+          16
+        ]
+      }
+    },
+    {
+      "c": "ht.Text",
+      "i": 231,
+      "p": {
+        "parent": {
+          "__i": 232
+        },
+        "position": {
+          "x": 154.91786,
+          "y": 686.60884
+        },
+        "width": 0.001,
+        "height": 0.001
+      },
+      "s": {
+        "text": "二级冷却水",
+        "type": "text",
+        "text.color": "#ecebea",
+        "text.font": "12px arial",
+        "opacity": 1,
+        "text.align": "center"
+      }
+    },
+    {
+      "c": "ht.Block",
+      "i": 235,
+      "p": {
+        "displayName": "消化进泥环管",
+        "parent": {
+          "__i": 1
+        },
+        "position": {
+          "x": 78.54543,
+          "y": 1065.7434
+        },
+        "width": 108,
+        "height": 28
+      },
+      "s": {
+        "2d.editable": false,
+        "2d.movable": false
+      }
+    },
+    {
+      "c": "ht.Shape",
+      "i": 233,
+      "p": {
+        "parent": {
+          "__i": 235
+        },
+        "position": {
+          "x": 78.54543,
+          "y": 1065.7434
+        },
+        "width": 108,
+        "height": 28,
+        "segments": {
+          "__a": [
+            1,
+            2,
+            4,
+            4,
+            2,
+            2,
+            5
+          ]
+        },
+        "points": {
+          "__a": [
+            {
+              "x": 24.54543,
+              "y": 1051.7434
+            },
+            {
+              "x": 120.73292,
+              "y": 1051.7434
+            },
+            {
+              "x": 127.21307,
+              "y": 1051.7434
+            },
+            {
+              "x": 132.54543,
+              "y": 1058.06322
+            },
+            {
+              "x": 132.54543,
+              "y": 1065.7434
+            },
+            {
+              "x": 132.54543,
+              "y": 1073.42358
+            },
+            {
+              "x": 127.21307,
+              "y": 1079.7434
+            },
+            {
+              "x": 120.73292,
+              "y": 1079.7434
+            },
+            {
+              "x": 24.54543,
+              "y": 1079.7434
+            },
+            {
+              "x": 29.87905,
+              "y": 1065.7434
+            }
+          ]
+        }
+      },
+      "s": {
+        "type": "shape",
+        "opacity": 1,
+        "shape.background": "#4d5fb4",
+        "shape.border.color": null,
+        "shape.dash.pattern": [
+          16,
+          16
+        ]
+      }
+    },
+    {
+      "c": "ht.Text",
+      "i": 234,
+      "p": {
+        "displayName": "消化进泥环管",
+        "parent": {
+          "__i": 235
+        },
+        "position": {
+          "x": 80.54994,
+          "y": 1066.24785
+        },
+        "width": 0.001,
+        "height": 0.001
+      },
+      "s": {
+        "text": "消化进泥环管",
+        "type": "text",
+        "text.color": "#ecebea",
+        "text.font": "12px arial",
+        "opacity": 1,
+        "text.align": "center"
+      }
+    }
+  ],
+  "modified": "Mon Aug 22 2022 14:24:19 GMT+0800 (GMT+08:00)",
+  "contentRect": {
+    "x": -33.90205,
+    "y": 350.45919,
+    "width": 1923,
+    "height": 1083
+  }
+}

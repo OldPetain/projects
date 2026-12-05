@@ -1,0 +1,106 @@
+{
+  "modified": "Fri May 16 2025 15:03:46 GMT+0800 (中国标准时间)",
+  "dataBindings": [
+    {
+      "attr": "name",
+      "valueType": "Multiline"
+    }
+  ],
+  "width": 200,
+  "height": 40,
+  "boundExtend": 8,
+  "fitSize": true,
+  "clip": true,
+  "comps": [
+    {
+      "type": "roundRect",
+      "background": "rgba(45,52,61,0.40)",
+      "borderWidth": 1,
+      "borderColor": "rgba(228, 231, 237, 0.10)",
+      "dashColor": "#2C3E50",
+      "gradientPack": [
+        "linear",
+        0.5,
+        0,
+        0.5,
+        1,
+        0,
+        "rgba(10,21,43,0.35)",
+        1,
+        "rgba(19,36,66,0.40)"
+      ],
+      "cornerRadius": 4,
+      "pixelPerfect": true,
+      "shadow": true,
+      "shadowColor": "rgba(0,0,0,0.6)",
+      "shadowBlur": 16,
+      "shadowOffsetX": 0,
+      "shadowOffsetY": 12,
+      "rect": [
+        0,
+        0,
+        200,
+        40
+      ]
+    },
+    {
+      "type": "roundRect",
+      "borderWidth": 1,
+      "borderColor": "rgba(228, 231, 237, 0.10)",
+      "dashColor": "#2C3E50",
+      "cornerRadius": 4,
+      "pixelPerfect": true,
+      "shadow": true,
+      "shadowColor": "rgba(77,157,255,0.40)",
+      "shadowBlur": 32,
+      "shadowOffsetX": 0,
+      "shadowOffsetY": 0,
+      "shadowInset": true,
+      "rect": [
+        0,
+        0,
+        200,
+        40
+      ]
+    },
+    {
+      "type": "roundRect",
+      "borderColor": "rgba(228, 231, 237, 0.10)",
+      "dashColor": "#2C3E50",
+      "cornerRadius": 4,
+      "pixelPerfect": true,
+      "shadow": true,
+      "shadowColor": "rgba(99,151,194,0.25)",
+      "shadowBlur": 24,
+      "shadowOffsetX": 0,
+      "shadowOffsetY": 0,
+      "shadowInset": true,
+      "composite": "lighter",
+      "rect": [
+        0,
+        0,
+        200,
+        40
+      ]
+    },
+    {
+      "type": "text",
+      "text": {
+        "func": "attr@name",
+        "value": "名称1"
+      },
+      "align": "center",
+      "color": "rgb(156,219,255)",
+      "font": "16px arial",
+      "layoutH": "center",
+      "layoutV": "center",
+      "anchorX": 0,
+      "rect": [
+        72,
+        6,
+        56,
+        28
+      ]
+    }
+  ]
+}

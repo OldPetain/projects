@@ -1,0 +1,1025 @@
+{
+  "modified": "Thu Apr 07 2022 11:42:53 GMT+0800 (中国标准时间)",
+  "dataBindings": [
+    {
+      "attr": "pct",
+      "valueType": "String"
+    }
+  ],
+  "width": 76,
+  "height": 6,
+  "comps": [
+    {
+      "type": "shape",
+      "background": "#D8D8D8",
+      "borderColor": "#979797",
+      "borderJoin": "miter",
+      "fillRule": "evenodd",
+      "gradientPack": [
+        "linear",
+        0.50001,
+        0,
+        0.50001,
+        1,
+        0,
+        "#5b5350",
+        0.47,
+        "#564e4b",
+        0.97,
+        "#49413e"
+      ],
+      "pixelPerfect": true,
+      "points": [
+        5.55784,
+        0,
+        6.9179,
+        0,
+        1.36006,
+        5.74351,
+        0,
+        5.74351,
+        5.55784,
+        0
+      ],
+      "segments": [
+        1,
+        2,
+        2,
+        2,
+        2,
+        5
+      ]
+    },
+    {
+      "type": "shape",
+      "background": "#D8D8D8",
+      "borderColor": "#979797",
+      "borderJoin": "miter",
+      "fillRule": "evenodd",
+      "gradientPack": [
+        "linear",
+        0.50001,
+        0,
+        0.50001,
+        1,
+        0,
+        "#5b5350",
+        0.47,
+        "#564e4b",
+        0.97,
+        "#49413e"
+      ],
+      "pixelPerfect": true,
+      "points": [
+        8.55784,
+        0,
+        9.9179,
+        0,
+        4.36006,
+        5.74351,
+        3,
+        5.74351,
+        8.55784,
+        0
+      ],
+      "segments": [
+        1,
+        2,
+        2,
+        2,
+        2,
+        5
+      ]
+    },
+    {
+      "type": "shape",
+      "background": "#D8D8D8",
+      "borderColor": "#979797",
+      "borderJoin": "miter",
+      "fillRule": "evenodd",
+      "gradientPack": [
+        "linear",
+        0.50001,
+        0,
+        0.50001,
+        1,
+        0,
+        "#5b5350",
+        0.47,
+        "#564e4b",
+        0.97,
+        "#49413e"
+      ],
+      "pixelPerfect": true,
+      "displayName": "不规则图形",
+      "points": [
+        11.55784,
+        0,
+        12.9179,
+        0,
+        7.36006,
+        5.74351,
+        6,
+        5.74351,
+        11.55784,
+        0
+      ],
+      "segments": [
+        1,
+        2,
+        2,
+        2,
+        2,
+        5
+      ]
+    },
+    {
+      "type": "shape",
+      "background": "#D8D8D8",
+      "borderColor": "#979797",
+      "borderJoin": "miter",
+      "fillRule": "evenodd",
+      "gradientPack": [
+        "linear",
+        0.50001,
+        0,
+        0.50001,
+        1,
+        0,
+        "#5b5350",
+        0.47,
+        "#564e4b",
+        0.97,
+        "#49413e"
+      ],
+      "pixelPerfect": true,
+      "points": [
+        14.55784,
+        0,
+        15.9179,
+        0,
+        10.36006,
+        5.74351,
+        9,
+        5.74351,
+        14.55784,
+        0
+      ],
+      "segments": [
+        1,
+        2,
+        2,
+        2,
+        2,
+        5
+      ]
+    },
+    {
+      "type": "shape",
+      "background": "#D8D8D8",
+      "borderColor": "#979797",
+      "borderJoin": "miter",
+      "fillRule": "evenodd",
+      "gradientPack": [
+        "linear",
+        0.50001,
+        0,
+        0.50001,
+        1,
+        0,
+        "#5b5350",
+        0.47,
+        "#564e4b",
+        0.97,
+        "#49413e"
+      ],
+      "pixelPerfect": true,
+      "displayName": "不规则图形",
+      "points": [
+        17.55784,
+        0,
+        18.9179,
+        0,
+        13.36006,
+        5.74351,
+        12,
+        5.74351,
+        17.55784,
+        0
+      ],
+      "segments": [
+        1,
+        2,
+        2,
+        2,
+        2,
+        5
+      ]
+    },
+    {
+      "type": "shape",
+      "background": "#D8D8D8",
+      "borderColor": "#979797",
+      "borderJoin": "miter",
+      "fillRule": "evenodd",
+      "gradientPack": [
+        "linear",
+        0.50001,
+        0,
+        0.50001,
+        1,
+        0,
+        "#5b5350",
+        0.47,
+        "#564e4b",
+        0.97,
+        "#49413e"
+      ],
+      "pixelPerfect": true,
+      "points": [
+        20.55784,
+        0,
+        21.9179,
+        0,
+        16.36006,
+        5.74351,
+        15,
+        5.74351,
+        20.55784,
+        0
+      ],
+      "segments": [
+        1,
+        2,
+        2,
+        2,
+        2,
+        5
+      ]
+    },
+    {
+      "type": "shape",
+      "background": "#D8D8D8",
+      "borderColor": "#979797",
+      "borderJoin": "miter",
+      "fillRule": "evenodd",
+      "gradientPack": [
+        "linear",
+        0.50001,
+        0,
+        0.50001,
+        1,
+        0,
+        "#5b5350",
+        0.47,
+        "#564e4b",
+        0.97,
+        "#49413e"
+      ],
+      "pixelPerfect": true,
+      "points": [
+        23.55784,
+        0,
+        24.9179,
+        0,
+        19.36006,
+        5.74351,
+        18,
+        5.74351,
+        23.55784,
+        0
+      ],
+      "segments": [
+        1,
+        2,
+        2,
+        2,
+        2,
+        5
+      ]
+    },
+    {
+      "type": "shape",
+      "background": "#D8D8D8",
+      "borderColor": "#979797",
+      "borderJoin": "miter",
+      "fillRule": "evenodd",
+      "gradientPack": [
+        "linear",
+        0.50001,
+        0,
+        0.50001,
+        1,
+        0,
+        "#5b5350",
+        0.47,
+        "#564e4b",
+        0.97,
+        "#49413e"
+      ],
+      "pixelPerfect": true,
+      "points": [
+        26.55784,
+        0,
+        27.9179,
+        0,
+        22.36006,
+        5.74351,
+        21,
+        5.74351,
+        26.55784,
+        0
+      ],
+      "segments": [
+        1,
+        2,
+        2,
+        2,
+        2,
+        5
+      ]
+    },
+    {
+      "type": "shape",
+      "background": "#D8D8D8",
+      "borderColor": "#979797",
+      "borderJoin": "miter",
+      "fillRule": "evenodd",
+      "gradientPack": [
+        "linear",
+        0.50001,
+        0,
+        0.50001,
+        1,
+        0,
+        "#5b5350",
+        0.47,
+        "#564e4b",
+        0.97,
+        "#49413e"
+      ],
+      "pixelPerfect": true,
+      "points": [
+        29.55784,
+        0,
+        30.9179,
+        0,
+        25.36006,
+        5.74351,
+        24,
+        5.74351,
+        29.55784,
+        0
+      ],
+      "segments": [
+        1,
+        2,
+        2,
+        2,
+        2,
+        5
+      ]
+    },
+    {
+      "type": "shape",
+      "background": "#D8D8D8",
+      "borderColor": "#979797",
+      "borderJoin": "miter",
+      "fillRule": "evenodd",
+      "gradientPack": [
+        "linear",
+        0.50001,
+        0,
+        0.50001,
+        1,
+        0,
+        "#5b5350",
+        0.47,
+        "#564e4b",
+        0.97,
+        "#49413e"
+      ],
+      "pixelPerfect": true,
+      "points": [
+        32.55784,
+        0,
+        33.9179,
+        0,
+        28.36006,
+        5.74351,
+        27,
+        5.74351,
+        32.55784,
+        0
+      ],
+      "segments": [
+        1,
+        2,
+        2,
+        2,
+        2,
+        5
+      ]
+    },
+    {
+      "type": "shape",
+      "background": "#D8D8D8",
+      "borderColor": "#979797",
+      "borderJoin": "miter",
+      "fillRule": "evenodd",
+      "gradientPack": [
+        "linear",
+        0.50001,
+        0,
+        0.50001,
+        1,
+        0,
+        "#5b5350",
+        0.47,
+        "#564e4b",
+        0.97,
+        "#49413e"
+      ],
+      "pixelPerfect": true,
+      "points": [
+        35.55784,
+        0,
+        36.9179,
+        0,
+        31.36006,
+        5.74351,
+        30,
+        5.74351,
+        35.55784,
+        0
+      ],
+      "segments": [
+        1,
+        2,
+        2,
+        2,
+        2,
+        5
+      ]
+    },
+    {
+      "type": "shape",
+      "background": "#D8D8D8",
+      "borderColor": "#979797",
+      "borderJoin": "miter",
+      "fillRule": "evenodd",
+      "gradientPack": [
+        "linear",
+        0.50001,
+        0,
+        0.50001,
+        1,
+        0,
+        "#5b5350",
+        0.47,
+        "#564e4b",
+        0.97,
+        "#49413e"
+      ],
+      "pixelPerfect": true,
+      "points": [
+        38.55784,
+        0,
+        39.9179,
+        0,
+        34.36006,
+        5.74351,
+        33,
+        5.74351,
+        38.55784,
+        0
+      ],
+      "segments": [
+        1,
+        2,
+        2,
+        2,
+        2,
+        5
+      ]
+    },
+    {
+      "type": "shape",
+      "background": "#D8D8D8",
+      "borderColor": "#979797",
+      "borderJoin": "miter",
+      "fillRule": "evenodd",
+      "gradientPack": [
+        "linear",
+        0.50001,
+        0,
+        0.50001,
+        1,
+        0,
+        "#5b5350",
+        0.47,
+        "#564e4b",
+        0.97,
+        "#49413e"
+      ],
+      "pixelPerfect": true,
+      "points": [
+        41.55784,
+        0,
+        42.9179,
+        0,
+        37.36006,
+        5.74351,
+        36,
+        5.74351,
+        41.55784,
+        0
+      ],
+      "segments": [
+        1,
+        2,
+        2,
+        2,
+        2,
+        5
+      ]
+    },
+    {
+      "type": "shape",
+      "background": "#D8D8D8",
+      "borderColor": "#979797",
+      "borderJoin": "miter",
+      "fillRule": "evenodd",
+      "gradientPack": [
+        "linear",
+        0.50001,
+        0,
+        0.50001,
+        1,
+        0,
+        "#5b5350",
+        0.47,
+        "#564e4b",
+        0.97,
+        "#49413e"
+      ],
+      "pixelPerfect": true,
+      "points": [
+        44.55784,
+        0,
+        45.9179,
+        0,
+        40.36006,
+        5.74351,
+        39,
+        5.74351,
+        44.55784,
+        0
+      ],
+      "segments": [
+        1,
+        2,
+        2,
+        2,
+        2,
+        5
+      ]
+    },
+    {
+      "type": "shape",
+      "background": "#D8D8D8",
+      "borderColor": "#979797",
+      "borderJoin": "miter",
+      "fillRule": "evenodd",
+      "gradientPack": [
+        "linear",
+        0.50001,
+        0,
+        0.50001,
+        1,
+        0,
+        "#5b5350",
+        0.47,
+        "#564e4b",
+        0.97,
+        "#49413e"
+      ],
+      "pixelPerfect": true,
+      "points": [
+        47.55784,
+        0,
+        48.9179,
+        0,
+        43.36006,
+        5.74351,
+        42,
+        5.74351,
+        47.55784,
+        0
+      ],
+      "segments": [
+        1,
+        2,
+        2,
+        2,
+        2,
+        5
+      ]
+    },
+    {
+      "type": "shape",
+      "background": "#D8D8D8",
+      "borderColor": "#979797",
+      "borderJoin": "miter",
+      "fillRule": "evenodd",
+      "gradientPack": [
+        "linear",
+        0.50001,
+        0,
+        0.50001,
+        1,
+        0,
+        "#5b5350",
+        0.47,
+        "#564e4b",
+        0.97,
+        "#49413e"
+      ],
+      "pixelPerfect": true,
+      "points": [
+        50.55784,
+        0,
+        51.9179,
+        0,
+        46.36006,
+        5.74351,
+        45,
+        5.74351,
+        50.55784,
+        0
+      ],
+      "segments": [
+        1,
+        2,
+        2,
+        2,
+        2,
+        5
+      ]
+    },
+    {
+      "type": "shape",
+      "background": "#D8D8D8",
+      "borderColor": "#979797",
+      "borderJoin": "miter",
+      "fillRule": "evenodd",
+      "gradientPack": [
+        "linear",
+        0.50001,
+        0,
+        0.50001,
+        1,
+        0,
+        "#5b5350",
+        0.47,
+        "#564e4b",
+        0.97,
+        "#49413e"
+      ],
+      "pixelPerfect": true,
+      "points": [
+        53.55784,
+        0,
+        54.9179,
+        0,
+        49.36006,
+        5.74351,
+        48,
+        5.74351,
+        53.55784,
+        0
+      ],
+      "segments": [
+        1,
+        2,
+        2,
+        2,
+        2,
+        5
+      ]
+    },
+    {
+      "type": "shape",
+      "background": "#D8D8D8",
+      "borderColor": "#979797",
+      "borderJoin": "miter",
+      "fillRule": "evenodd",
+      "gradientPack": [
+        "linear",
+        0.50001,
+        0,
+        0.50001,
+        1,
+        0,
+        "#5b5350",
+        0.47,
+        "#564e4b",
+        0.97,
+        "#49413e"
+      ],
+      "pixelPerfect": true,
+      "points": [
+        56.55784,
+        0,
+        57.9179,
+        0,
+        52.36006,
+        5.74351,
+        51,
+        5.74351,
+        56.55784,
+        0
+      ],
+      "segments": [
+        1,
+        2,
+        2,
+        2,
+        2,
+        5
+      ]
+    },
+    {
+      "type": "shape",
+      "background": "#D8D8D8",
+      "borderColor": "#979797",
+      "borderJoin": "miter",
+      "fillRule": "evenodd",
+      "gradientPack": [
+        "linear",
+        0.50001,
+        0,
+        0.50001,
+        1,
+        0,
+        "#5b5350",
+        0.47,
+        "#564e4b",
+        0.97,
+        "#49413e"
+      ],
+      "pixelPerfect": true,
+      "points": [
+        59.55784,
+        0,
+        60.9179,
+        0,
+        55.36006,
+        5.74351,
+        54,
+        5.74351,
+        59.55784,
+        0
+      ],
+      "segments": [
+        1,
+        2,
+        2,
+        2,
+        2,
+        5
+      ]
+    },
+    {
+      "type": "shape",
+      "background": "#D8D8D8",
+      "borderColor": "#979797",
+      "borderJoin": "miter",
+      "fillRule": "evenodd",
+      "gradientPack": [
+        "linear",
+        0.50001,
+        0,
+        0.50001,
+        1,
+        0,
+        "#5b5350",
+        0.47,
+        "#564e4b",
+        0.97,
+        "#49413e"
+      ],
+      "pixelPerfect": true,
+      "points": [
+        62.55784,
+        0,
+        63.9179,
+        0,
+        58.36006,
+        5.74351,
+        57,
+        5.74351,
+        62.55784,
+        0
+      ],
+      "segments": [
+        1,
+        2,
+        2,
+        2,
+        2,
+        5
+      ]
+    },
+    {
+      "type": "shape",
+      "background": "#D8D8D8",
+      "borderColor": "#979797",
+      "borderJoin": "miter",
+      "fillRule": "evenodd",
+      "gradientPack": [
+        "linear",
+        0.50001,
+        0,
+        0.50001,
+        1,
+        0,
+        "#5b5350",
+        0.47,
+        "#564e4b",
+        0.97,
+        "#49413e"
+      ],
+      "pixelPerfect": true,
+      "points": [
+        65.55784,
+        0,
+        66.9179,
+        0,
+        61.36006,
+        5.74351,
+        60,
+        5.74351,
+        65.55784,
+        0
+      ],
+      "segments": [
+        1,
+        2,
+        2,
+        2,
+        2,
+        5
+      ]
+    },
+    {
+      "type": "shape",
+      "background": "#D8D8D8",
+      "borderColor": "#979797",
+      "borderJoin": "miter",
+      "fillRule": "evenodd",
+      "gradientPack": [
+        "linear",
+        0.50001,
+        0,
+        0.50001,
+        1,
+        0,
+        "#5b5350",
+        0.47,
+        "#564e4b",
+        0.97,
+        "#49413e"
+      ],
+      "pixelPerfect": true,
+      "points": [
+        68.55784,
+        0,
+        69.9179,
+        0,
+        64.36006,
+        5.74351,
+        63,
+        5.74351,
+        68.55784,
+        0
+      ],
+      "segments": [
+        1,
+        2,
+        2,
+        2,
+        2,
+        5
+      ]
+    },
+    {
+      "type": "shape",
+      "background": "#D8D8D8",
+      "borderColor": "#979797",
+      "borderJoin": "miter",
+      "fillRule": "evenodd",
+      "gradientPack": [
+        "linear",
+        0.50001,
+        0,
+        0.50001,
+        1,
+        0,
+        "#5b5350",
+        0.47,
+        "#564e4b",
+        0.97,
+        "#49413e"
+      ],
+      "pixelPerfect": true,
+      "points": [
+        71.55784,
+        0,
+        72.9179,
+        0,
+        67.36006,
+        5.74351,
+        66,
+        5.74351,
+        71.55784,
+        0
+      ],
+      "segments": [
+        1,
+        2,
+        2,
+        2,
+        2,
+        5
+      ]
+    },
+    {
+      "type": "shape",
+      "background": "#D8D8D8",
+      "borderColor": "#979797",
+      "borderJoin": "miter",
+      "fillRule": "evenodd",
+      "gradientPack": [
+        "linear",
+        0.50001,
+        0,
+        0.50001,
+        1,
+        0,
+        "#5b5350",
+        0.47,
+        "#564e4b",
+        0.97,
+        "#49413e"
+      ],
+      "pixelPerfect": true,
+      "points": [
+        74.55784,
+        0,
+        75.9179,
+        0,
+        70.36006,
+        5.74351,
+        69,
+        5.74351,
+        74.55784,
+        0
+      ],
+      "segments": [
+        1,
+        2,
+        2,
+        2,
+        2,
+        5
+      ]
+    },
+    {
+      "type": "rect",
+      "background": "#D8D8D8",
+      "borderColor": "#979797",
+      "gradientPack": [
+        "linear",
+        0,
+        0.49976,
+        1,
+        0.49976,
+        0,
+        "rgb(189,17,20)",
+        1,
+        "rgb(242,75,78)"
+      ],
+      "anchorX": 0,
+      "rect": {
+        "func": "__ht__function(data, view) {\nvar pct = data.a('pct');\r\nif (!pct) return [0, 0, 0, 6];\r\nif (Number(pct) / 100 > 1) {\r\n    pct = 100;\r\n}\r\nelse if (Number(pct) / 100 < 0) {\r\n    pct = 0;\r\n}\r\nreturn [0, 0, 76 * pct / 100, 6];\n}",
+        "value": [
+          0,
+          0,
+          30,
+          6
+        ]
+      }
+    }
+  ]
+}

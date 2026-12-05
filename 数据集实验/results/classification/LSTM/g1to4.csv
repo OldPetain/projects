@@ -1,0 +1,2 @@
+model,accuracy,precision,recall,f1,duration
+LSTM,1.0,1.0,1.0,1.0,8.887562990188599

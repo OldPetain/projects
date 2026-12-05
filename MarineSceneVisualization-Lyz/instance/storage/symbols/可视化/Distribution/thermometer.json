@@ -1,0 +1,109 @@
+{
+  "modified": "Fri Apr 09 2021 10:40:30 GMT+0800 (中国标准时间)",
+  "background": "rgb(61,61,61)",
+  "dataBindings": [
+    {
+      "attr": "temA",
+      "valueType": "String"
+    },
+    {
+      "attr": "temB",
+      "valueType": "String"
+    },
+    {
+      "attr": "temC",
+      "valueType": "String"
+    }
+  ],
+  "width": 135,
+  "height": 74,
+  "comps": [
+    {
+      "type": "text",
+      "text": "A相温度：",
+      "color": "#ffffff",
+      "font": "18px Arial",
+      "pixelPerfect": true,
+      "rect": [
+        2.99406,
+        12.47657,
+        0.01,
+        0.01
+      ]
+    },
+    {
+      "type": "text",
+      "text": "B相温度：",
+      "color": "#ffffff",
+      "font": "18px Arial",
+      "pixelPerfect": true,
+      "rect": [
+        2.99406,
+        37.47657,
+        0.01,
+        0.01
+      ]
+    },
+    {
+      "type": "text",
+      "text": "C相温度：",
+      "color": "#ffffff",
+      "font": "18px Arial",
+      "pixelPerfect": true,
+      "rect": [
+        2.99406,
+        62.47657,
+        0.01,
+        0.01
+      ]
+    },
+    {
+      "type": "text",
+      "text": {
+        "func": "attr@temA",
+        "value": "-℃"
+      },
+      "color": "#ffffff",
+      "font": "18px Arial",
+      "pixelPerfect": true,
+      "rect": [
+        82.99406,
+        13.47657,
+        0.01,
+        0.01
+      ]
+    },
+    {
+      "type": "text",
+      "text": {
+        "func": "attr@temB",
+        "value": "-℃"
+      },
+      "color": "#ffffff",
+      "font": "18px Arial",
+      "pixelPerfect": true,
+      "rect": [
+        82.99406,
+        37.47657,
+        0.01,
+        0.01
+      ]
+    },
+    {
+      "type": "text",
+      "text": {
+        "func": "attr@temC",
+        "value": "-℃"
+      },
+      "color": "#ffffff",
+      "font": "18px Arial",
+      "pixelPerfect": true,
+      "rect": [
+        82.99406,
+        62.47657,
+        0.01,
+        0.01
+      ]
+    }
+  ]
+}

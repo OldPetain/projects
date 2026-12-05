@@ -1,0 +1,19 @@
+{
+  "modelType": "obj",
+  "obj": "assets/场景案例/town/multi_storied_01.obj",
+  "mtl": "assets/场景案例/town/multi_storied_01.mtl",
+  "image": "",
+  "prefix": "",
+  "center": true,
+  "reverseFlipMtls": "*",
+  "s3": [
+    10,
+    10,
+    10
+  ],
+  "r3": [
+    0,
+    0,
+    0
+  ]
+}

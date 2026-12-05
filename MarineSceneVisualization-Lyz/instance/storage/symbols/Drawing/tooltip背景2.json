@@ -1,0 +1,263 @@
+{
+  "modified": "Fri Mar 08 2024 18:04:38 GMT+0800 (中国标准时间)",
+  "background": "rgb(0,0,0)",
+  "dataBindings": [
+    {
+      "attr": "title",
+      "valueType": "Multiline"
+    },
+    {
+      "attr": "titleEng",
+      "valueType": "Multiline"
+    }
+  ],
+  "gridEnabled": true,
+  "gridBlockSize": 4,
+  "gridThickLinesEvery": 16,
+  "animation": {},
+  "width": 504,
+  "height": 202,
+  "boundExtend": 20,
+  "fitSize": true,
+  "comps": [
+    {
+      "type": "shape",
+      "background": "rgb(78,102,128)",
+      "borderWidth": 1,
+      "borderColor": "rgba(145,168,191,0.4)",
+      "pixelPerfect": true,
+      "layoutV": "topbottom",
+      "shadowColor": "rgba(8,21,33,0.8)",
+      "shadowBlur": 24,
+      "shadowOffsetX": 6,
+      "shadowOffsetY": 12,
+      "points": [
+        500,
+        6,
+        500,
+        198,
+        4,
+        198,
+        4,
+        6
+      ]
+    },
+    {
+      "type": "shape",
+      "background": "rgb(33,58,82)",
+      "borderColor": "#FFA63E",
+      "pixelPerfect": true,
+      "layoutH": "leftright",
+      "layoutV": "topbottom",
+      "shadowColor": "rgb(21,39,56)",
+      "shadowOffsetX": 0,
+      "shadowOffsetY": 4,
+      "points": [
+        498,
+        8,
+        498,
+        196,
+        6,
+        196,
+        6,
+        8
+      ]
+    },
+    {
+      "type": "shape",
+      "background": "#253a4f",
+      "borderWidth": 1,
+      "borderColor": "rgba(145,168,191,0.4)",
+      "gradientPack": [
+        "linear",
+        0.5,
+        0,
+        0.5,
+        1,
+        0,
+        "#a2b3c5",
+        1,
+        "#8d9fb1"
+      ],
+      "pixelPerfect": true,
+      "layoutH": "leftright",
+      "layoutV": "top",
+      "anchorX": 1,
+      "points": [
+        4,
+        6,
+        4,
+        4,
+        500,
+        4,
+        500,
+        6
+      ]
+    },
+    {
+      "type": "shape",
+      "background": "rgb(78,102,128)",
+      "borderColor": "rgba(145,168,191,0.4)",
+      "pixelPerfect": true,
+      "layoutH": "right",
+      "layoutV": "top",
+      "points": [
+        456,
+        6,
+        498,
+        6,
+        498,
+        10,
+        460,
+        10
+      ]
+    },
+    {
+      "type": "shape",
+      "background": "rgb(78,102,128)",
+      "borderColor": "rgba(145,168,191,0.4)",
+      "pixelPerfect": true,
+      "layoutH": "left",
+      "layoutV": "bottom",
+      "points": [
+        91,
+        197,
+        6,
+        197,
+        6,
+        190,
+        10,
+        194,
+        88,
+        194
+      ]
+    },
+    {
+      "type": "shape",
+      "background": "rgb(78,102,128)",
+      "borderColor": "rgba(145,168,191,0.4)",
+      "pixelPerfect": true,
+      "layoutH": "right",
+      "layoutV": "top",
+      "points": [
+        344,
+        7,
+        346,
+        5,
+        402,
+        5,
+        404,
+        7
+      ]
+    },
+    {
+      "type": "shape",
+      "background": "#253a4f",
+      "borderColor": "rgba(145,168,191,0.4)",
+      "gradientPack": [
+        "linear",
+        0.5,
+        0,
+        0.5,
+        1,
+        0,
+        "#a2b3c5",
+        1,
+        "#8d9fb1"
+      ],
+      "pixelPerfect": true,
+      "layoutH": "leftright",
+      "layoutV": "bottom",
+      "anchorX": 1,
+      "points": [
+        4,
+        198,
+        4,
+        197,
+        500,
+        197,
+        500,
+        198
+      ]
+    },
+    {
+      "type": "text",
+      "text": {
+        "func": "attr@value",
+        "value": "8888.8"
+      },
+      "align": "right",
+      "color": {
+        "func": "attr@color",
+        "value": "#79F2FF"
+      },
+      "font": "18px Bender",
+      "pixelPerfect": true,
+      "layoutH": "right",
+      "layoutV": "center",
+      "shadow": true,
+      "shadowColor": {
+        "func": "attr@colorShadow",
+        "value": "#2679FF"
+      },
+      "shadowBlur": 4,
+      "shadowOffsetX": 0,
+      "shadowOffsetY": 2,
+      "rect": [
+        400,
+        92,
+        64,
+        20
+      ]
+    },
+    {
+      "type": "text",
+      "text": {
+        "func": "attr@name",
+        "value": "纯枪"
+      },
+      "color": "rgb(204,220,237)",
+      "font": "14px SourceHanSansCN-Light",
+      "pixelPerfect": true,
+      "layoutH": "left",
+      "layoutV": "center",
+      "rect": [
+        12,
+        92,
+        72,
+        20
+      ]
+    },
+    {
+      "type": "text",
+      "text": {
+        "func": "attr@unit",
+        "value": "t"
+      },
+      "align": "right",
+      "color": {
+        "func": "attr@color",
+        "value": "rgb(121,242,255)"
+      },
+      "font": "12px SourceHanSansCN-Light",
+      "pixelPerfect": true,
+      "opacity": 0.6,
+      "layoutH": "right",
+      "layoutV": "center",
+      "shadow": true,
+      "shadowColor": {
+        "func": "attr@colorShadow",
+        "value": "#2679FF"
+      },
+      "shadowBlur": 4,
+      "shadowOffsetX": 0,
+      "shadowOffsetY": 2,
+      "rect": [
+        472,
+        94,
+        16,
+        16
+      ]
+    }
+  ]
+}

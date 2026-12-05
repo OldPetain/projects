@@ -1,0 +1,96 @@
+{
+  "dataBindings": [
+    {
+      "attr": "width",
+      "valueType": "String",
+      "defaultValue": "3",
+      "name": "限制宽度"
+    }
+  ],
+  "width": 100,
+  "height": 100,
+  "comps": [
+    {
+      "type": "oval",
+      "background": "rgb(255,255,255)",
+      "borderColor": "rgb(255,255,255)",
+      "rect": [
+        8.49146,
+        9.25371,
+        81.10182,
+        80.90915
+      ]
+    },
+    {
+      "type": "triangle",
+      "background": "rgb(0,0,0)",
+      "borderColor": "#979797",
+      "rotation": 4.71239,
+      "rect": [
+        58.28705,
+        41.42124,
+        43.48786,
+        16.57409
+      ]
+    },
+    {
+      "type": "triangle",
+      "background": "rgb(0,0,0)",
+      "borderColor": "#979797",
+      "rotation": 1.5708,
+      "rect": [
+        -0.41477,
+        41.71295,
+        43.48786,
+        16.57409
+      ]
+    },
+    {
+      "type": "oval",
+      "background": "rgba(255,255,255,0)",
+      "borderWidth": 10,
+      "borderColor": "rgb(255,0,0)",
+      "rect": [
+        8.49146,
+        9.25371,
+        83.01709,
+        81.49257
+      ]
+    },
+    {
+      "type": "text",
+      "text": {
+        "func": "attr@width",
+        "value": "3"
+      },
+      "align": "center",
+      "color": "rgb(0,0,0)",
+      "font": "bold 50px 黑体",
+      "rect": [
+        13.04211,
+        32.08522,
+        56.09113,
+        35.82956
+      ]
+    },
+    {
+      "type": "text",
+      "text": {
+        "func": "attr@maxwidth",
+        "value": "m"
+      },
+      "align": "center",
+      "color": "rgb(0,0,0)",
+      "font": "bold 12px 黑体",
+      "scaleX": 2,
+      "scaleY": 2,
+      "rect": [
+        47.91667,
+        40.98049,
+        42.43314,
+        35.82956
+      ]
+    }
+  ],
+  "prefix": ""
+}

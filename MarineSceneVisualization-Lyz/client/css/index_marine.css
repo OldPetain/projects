@@ -1,0 +1,370 @@
+/* ... 从 index_marine.html 提取的完整 CSS 内容 ... */
+html, body { margin: 0; padding: 0; width: 100%; height: 100%; overflow: hidden; background: #000; user-select: none; }
+#graph3d { width: 100%; height: 100%; }
+
+#loadingMask { position: fixed; top: 0; left: 0; right: 0; bottom: 0; background: #000; z-index: 9999; display: flex; flex-direction: column; align-items: center; justify-content: center; color: #00e5ff; font-family: Arial, sans-serif; transition: opacity 0.5s; }
+.spinner { width: 50px; height: 50px; border: 5px solid rgba(0, 229, 255, 0.3); border-top: 5px solid #00e5ff; border-radius: 50%; animation: spin 1s linear infinite; margin-bottom: 20px; }
+@keyframes spin { 0% { transform: rotate(0deg); } 100% { transform: rotate(360deg); } }
+.loading-text { font-size: 18px; letter-spacing: 2px; }
+
+/* 配置面板 */
+#configPanel {
+    position: fixed; top: 0; left: 0; width: 100%; height: 100%;
+    background: rgba(5, 10, 15, 0.98);
+    z-index: 10000;
+    display: flex; flex-direction: column; align-items: center; justify-content: flex-start;
+    font-family: "Microsoft YaHei", Arial, sans-serif;
+    color: #fff;
+    padding-top: 50px;
+    overflow-y: auto;
+}
+
+.config-container {
+    display: flex; gap: 20px; flex-wrap: wrap; justify-content: center;
+    max-width: 1400px; width: 90%;
+    margin-bottom: 30px;
+}
+
+.config-box {
+    width: 380px;
+    padding: 20px;
+    background: rgba(0, 40, 60, 0.8);
+    border: 1px solid #00e5ff;
+    border-radius: 10px;
+    box-shadow: 0 0 20px rgba(0, 229, 255, 0.1);
+    position: relative;
+}
+
+.config-header {
+    font-size: 18px; color: #00e5ff; margin-bottom: 15px;
+    border-bottom: 1px solid rgba(0, 229, 255, 0.3);
+    padding-bottom: 10px; display: flex; justify-content: space-between; align-items: center;
+}
+
+.delete-fleet-btn {
+    background: #ff4081; border: none; color: white; border-radius: 4px;
+    cursor: pointer; padding: 2px 8px; font-size: 12px;
+}
+
+.form-group {
+    display: flex; justify-content: space-between; align-items: center;
+    margin-bottom: 10px; font-size: 14px;
+}
+
+.form-input {
+    width: 50px; padding: 4px;
+    background: rgba(0, 0, 0, 0.5); border: 1px solid #555;
+    color: #00e5ff; text-align: center; font-size: 14px; font-weight: bold;
+    border-radius: 4px; outline: none; transition: border-color 0.3s;
+}
+.form-input-radius { width: 70px; }
+.form-input-long { width: 120px; }
+.form-input:focus { border-color: #00e5ff; box-shadow: 0 0 5px #00e5ff; }
+.form-input.error { border-color: #ff4081; background: rgba(255, 64, 129, 0.1); }
+
+.color-select { background: #000; color: white; border: 1px solid #555; padding: 4px; border-radius: 4px; }
+
+.action-bar { width: 100%; display: flex; flex-direction: column; align-items: center; gap: 15px; padding-bottom: 50px; }
+
+.add-fleet-btn {
+    background: transparent; border: 1px dashed #00e5ff; color: #00e5ff;
+    padding: 10px 30px; border-radius: 5px; cursor: pointer; font-size: 16px;
+    transition: all 0.3s;
+}
+.add-fleet-btn:hover { background: rgba(0, 229, 255, 0.1); }
+
+.start-btn {
+    width: 300px; padding: 12px;
+    background: linear-gradient(90deg, #005f73, #0a9396);
+    border: none; border-radius: 5px; color: white;
+    font-size: 18px; letter-spacing: 5px; cursor: pointer;
+    transition: all 0.3s; text-transform: uppercase; font-weight: bold;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+}
+.start-btn:hover { background: linear-gradient(90deg, #0a9396, #94d2bd); color: #000; box-shadow: 0 0 20px rgba(0, 229, 255, 0.6); }
+
+.start-btn-formation {
+    background: linear-gradient(90deg, #6200ea, #b388ff);
+}
+.start-btn-formation:hover {
+    background: linear-gradient(90deg, #7c4dff, #d1c4e9);
+    box-shadow: 0 0 20px rgba(179, 136, 255, 0.6);
+}
+
+/* Dashboard Styles - 瘦身后的左上角面板 */
+.dashboard, .vehicle-panel, .log-panel, .vehicle-detail-panel {
+    transition: transform 0.3s cubic-bezier(0.25, 0.8, 0.25, 1), opacity 0.3s;
+    transform-origin: center;
+}
+.toggle-btn {
+    position: absolute; top: 5px; width: 24px; height: 24px;
+    background: rgba(255, 255, 255, 0.15); border: 1px solid #555; color: #00e5ff;
+    border-radius: 4px; cursor: pointer; display: flex; align-items: center;
+    justify-content: center; font-size: 12px; z-index: 100; pointer-events: auto; transition: all 0.2s;
+}
+.toggle-btn:hover { background: rgba(0, 229, 255, 0.3); color: #fff; }
+
+.dashboard {
+    position: absolute; top: 20px; left: 20px;
+    background: rgba(0, 0, 0, 0.6); padding: 10px; border-radius: 8px;
+    color: white; font-family: Arial, sans-serif; min-width: 240px;
+    z-index: 10; transform-origin: left top;
+}
+.dashboard .toggle-btn { right: 5px; }
+.dashboard.panel-collapsed { transform: translateX(calc(-100% + 40px)); }
+
+.dashboard h3 { margin: 0 0 10px 0; font-size: 16px; color: #00e5ff; border-bottom: 1px solid #555; padding-bottom: 5px; padding-right: 30px; }
+
+.fleet-selector { width: 100%; padding: 5px; background: #222; border: 1px solid #00e5ff; color: white; border-radius: 4px; margin-bottom: 10px; font-size: 14px; outline: none; }
+
+.status-item { margin-bottom: 8px; font-size: 14px; display: flex; align-items: center; justify-content: space-between;}
+.highlight { color: #00e5ff; font-weight: bold; margin: 0 5px; }
+
+.sonar-switch {
+    appearance: none; -webkit-appearance: none;
+    width: 36px; height: 18px;
+    background: #333; border-radius: 10px; border: 1px solid #555;
+    position: relative; cursor: pointer; outline: none; margin-left: 5px;
+    transition: background 0.3s;
+}
+.sonar-switch::after {
+    content: ''; position: absolute; top: 1px; left: 1px;
+    width: 14px; height: 14px; background: #888; border-radius: 50%;
+    transition: transform 0.3s, background 0.3s;
+}
+.sonar-switch:checked { background: rgba(0, 229, 255, 0.2); border-color: #00e5ff; }
+.sonar-switch:checked::after { transform: translateX(18px); background: #00e5ff; }
+
+/* 左下角：列表面板 */
+.vehicle-panel {
+    position: absolute; bottom: 80px; left: 20px; width: 240px; max-height: 300px;
+    background: rgba(0, 0, 0, 0.7); border: 1px solid #444; border-radius: 8px; padding: 10px;
+    display: flex; flex-direction: column;
+    color: white; font-family: Arial, sans-serif; z-index: 10; transform-origin: left bottom;
+}
+.vehicle-panel.panel-collapsed { transform: translateX(calc(-100% + 40px)); }
+#vehicleList { overflow-y: auto; flex: 1; padding-right: 5px; }
+.vehicle-panel h3 { margin: 0 0 10px 0; font-size: 16px; color: #00e5ff; border-bottom: 1px solid #555; padding-bottom: 5px; padding-right: 30px; }
+.vehicle-panel .toggle-btn { right: 5px; }
+
+/* 载具列表项样式 */
+.vehicle-item { display: flex; flex-direction: column; background: rgba(255, 255, 255, 0.05); margin-bottom: 8px; padding: 8px; border-radius: 4px; border-left: 3px solid #666; transition: all 0.2s; }
+.vehicle-item:hover { background: rgba(255, 255, 255, 0.1); }
+.vehicle-info { display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 5px; font-size: 13px; }
+.vehicle-name { font-weight: bold; color: #fff; }
+.vehicle-type { color: #aaa; font-size: 12px; margin-top: 2px; }
+.vehicle-stats { text-align: right; }
+.vehicle-speed { color: #00e5ff; font-family: monospace; }
+.btn-group { display: flex; gap: 5px; }
+.v-btn { flex: 1; border: none; padding: 4px 0; border-radius: 3px; cursor: pointer; font-size: 12px; color: white; transition: background 0.2s; }
+.btn-fixed { background: #2196F3; } .btn-fixed:hover { background: #1976D2; }
+.btn-follow { background: #4CAF50; } .btn-follow:hover { background: #388E3C; }
+.btn-follow.active { background: #f44336; animation: pulse 1s infinite; }
+
+/* 新增：合并后的载具详细信息面板 (原声呐+通信) */
+.vehicle-detail-panel {
+    position: absolute; top: 20px; right: 20px; width: 240px; max-height: 600px;
+    background: rgba(5, 15, 25, 0.9); border: 1px solid #00e5ff; border-radius: 8px;
+    display: none; flex-direction: column; color: #fff; font-family: "Courier New", monospace;
+    z-index: 15; box-shadow: 0 0 20px rgba(0, 229, 255, 0.2);
+    padding: 0;
+    overflow: hidden;
+}
+
+.v-detail-header {
+    background: rgba(0, 229, 255, 0.15); padding: 10px;
+    border-bottom: 1px solid #00e5ff;
+}
+.v-main-info { font-size: 16px; font-weight: bold; margin-bottom: 8px; display: flex; justify-content: space-between; align-items: center;}
+.v-sub-info { font-size: 12px; color: #aaa; line-height: 1.5; display: grid; grid-template-columns: 1fr; gap: 5px;}
+.v-info-label { color: #00e5ff; }
+
+.v-section-title {
+    padding: 8px 10px; background: rgba(255, 255, 255, 0.05);
+    font-size: 13px; font-weight: bold; border-top: 1px solid #444; border-bottom: 1px solid #444;
+    color: #ddd; display: flex; justify-content: space-between;
+}
+
+.v-list-container {
+    flex: 1; min-height: 100px; max-height: 200px; overflow-y: auto; padding: 5px;
+    background: rgba(0, 0, 0, 0.3);
+}
+
+/* 列表项样式复用 */
+.sonar-item, .comm-item { display: flex; justify-content: space-between; padding: 6px 8px; border-bottom: 1px solid rgba(255, 255, 255, 0.1); font-size: 12px; }
+.sonar-item:last-child, .comm-item:last-child { border-bottom: none; }
+.relation-foe { color: #ff4081; background: rgba(255,64,129,0.15); padding: 1px 4px; border-radius: 2px; margin-right: 5px; }
+.relation-friend { color: #00e676; background: rgba(0,230,118,0.15); padding: 1px 4px; border-radius: 2px; margin-right: 5px; }
+
+/* 日志面板 (右下角, 时间轴上方) */
+.log-panel {
+    position: absolute; bottom: 80px; right: 20px; width: 450px; height: 180px;
+    background: rgba(0, 0, 0, 0.7); border: 1px solid #555; border-radius: 8px; padding: 10px;
+    color: #ccc; font-family: Consolas, monospace; font-size: 12px; z-index: 10;
+    overflow: hidden; transform-origin: right bottom; display: flex; flex-direction: column;
+}
+.log-panel .toggle-btn { top: 5px; left: 5px; right: auto; }
+.log-panel.panel-collapsed { transform: translateX(calc(100% - 40px)); }
+.log-panel h3 { margin: 0 0 10px 0; font-size: 16px; color: #00e5ff; border-bottom: 1px solid #555; padding-bottom: 5px; padding-left: 25px; }
+.log-content { flex: 1; overflow-y: auto; display: flex; flex-direction: column; }
+.log-entry { margin-bottom: 4px; border-bottom: 1px solid rgba(255,255,255,0.1); padding-bottom: 2px; }
+.log-time { color: #888; margin-right: 5px; }
+.log-detector { color: #00e5ff; font-weight: bold; }
+.log-target { color: #ff9800; }
+.log-warn { color: #ff4081; font-weight: bold; margin: 0 5px; }
+.log-info { color: #4CAF50; font-weight: bold; margin: 0 5px; }
+
+/* 滚动条通用 */
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-thumb { background: #555; border-radius: 3px; }
+::-webkit-scrollbar-track { background: rgba(0,0,0,0.1); }
+
+/* 底部时间轴组件 */
+#timelineContainer {
+    position: absolute; bottom: 0; left: 0; width: 100%; height: 60px;
+    background: rgba(10, 20, 30, 0.95); border-top: 1px solid #00e5ff;
+    z-index: 50; display: flex; align-items: center; padding: 0 20px;
+    box-sizing: border-box; font-family: "Consolas", monospace;
+}
+
+.play-control-btn {
+    width: 40px; height: 40px; border-radius: 50%;
+    background: #00e5ff; border: none; outline: none; cursor: pointer;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 20px; color: #000; margin-right: 20px; box-shadow: 0 0 10px rgba(0, 229, 255, 0.5);
+    transition: all 0.2s;
+}
+.play-control-btn:hover { background: #fff; transform: scale(1.1); }
+.play-control-btn.paused { background: #ff9800; box-shadow: 0 0 10px rgba(255, 152, 0, 0.5); }
+
+.timeline-track-container {
+    flex: 1; height: 40px; display: flex; align-items: center; position: relative; margin-right: 20px; cursor: pointer;
+}
+
+.timeline-track {
+    width: 100%; height: 6px; background: #333; border-radius: 3px; position: relative;
+}
+
+.timeline-progress {
+    position: absolute; top: 0; left: 0; height: 100%; width: 0%;
+    background: linear-gradient(90deg, #005f73, #00e5ff); border-radius: 3px;
+}
+
+.timeline-thumb {
+    position: absolute; top: 50%; left: 0%; width: 16px; height: 16px;
+    background: #fff; border: 2px solid #00e5ff; border-radius: 50%;
+    transform: translate(-50%, -50%); box-shadow: 0 0 10px #00e5ff;
+    pointer-events: none; transition: left 0.1s linear;
+}
+
+.timeline-hover-tooltip {
+    position: absolute; top: -30px; left: 0; transform: translateX(-50%);
+    background: #000; color: #00e5ff; padding: 2px 6px; border: 1px solid #00e5ff;
+    border-radius: 4px; font-size: 12px; display: none; pointer-events: none;
+}
+
+.time-display {
+    font-size: 18px; color: #00e5ff; font-weight: bold; width: 100px; text-align: center;
+}
+
+.live-badge {
+    font-size: 10px; background: #ff0000; color: #fff; padding: 2px 4px; border-radius: 2px;
+    margin-right: 10px; opacity: 0; transition: opacity 0.3s;
+}
+.live-badge.active { opacity: 1; animation: pulseRed 1s infinite; }
+
+@keyframes pulseRed { 0% { opacity: 0.5; } 50% { opacity: 1; } 100% { opacity: 0.5; } }
+
+/* --- 新增：剧本选择模态框样式 --- */
+.modal-overlay {
+    position: fixed; top: 0; left: 0; width: 100%; height: 100%;
+    background: rgba(0, 0, 0, 0.85); z-index: 20000;
+    display: none; align-items: center; justify-content: center;
+    backdrop-filter: blur(5px);
+}
+
+.scenario-modal {
+    width: 800px; max-height: 80vh; background: #0a141e;
+    border: 1px solid #00e5ff; border-radius: 8px;
+    box-shadow: 0 0 30px rgba(0, 229, 255, 0.3);
+    display: flex; flex-direction: column; overflow: hidden;
+    font-family: "Microsoft YaHei", sans-serif;
+}
+
+.modal-header {
+    padding: 15px 20px; background: rgba(0, 229, 255, 0.1);
+    border-bottom: 1px solid #00e5ff; color: #00e5ff;
+    font-size: 18px; font-weight: bold; display: flex; justify-content: space-between; align-items: center;
+}
+
+.close-modal-btn {
+    background: none; border: none; color: #fff; font-size: 24px; cursor: pointer;
+}
+.close-modal-btn:hover { color: #ff4081; }
+
+.modal-body {
+    padding: 20px; overflow-y: auto; display: flex; gap: 20px;
+}
+
+.scenario-list-section { flex: 2; border-right: 1px solid #333; padding-right: 20px; }
+.upload-section { flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 15px; }
+
+.section-title { color: #aaa; margin-bottom: 15px; font-size: 14px; border-left: 3px solid #00e5ff; padding-left: 8px; }
+
+.scenario-item {
+    background: rgba(255, 255, 255, 0.05); border: 1px solid #333;
+    padding: 15px; margin-bottom: 10px; border-radius: 4px; cursor: pointer;
+    transition: all 0.2s;
+}
+.scenario-item:hover { background: rgba(0, 229, 255, 0.1); border-color: #00e5ff; }
+.s-name { color: #fff; font-size: 16px; font-weight: bold; margin-bottom: 5px; }
+.s-desc { color: #888; font-size: 12px; line-height: 1.4; }
+.s-meta { color: #00e5ff; font-size: 12px; margin-top: 5px; opacity: 0.7; }
+
+.upload-box {
+    width: 100%; height: 150px; border: 2px dashed #444; border-radius: 8px;
+    display: flex; flex-direction: column; align-items: center; justify-content: center;
+    color: #666; cursor: pointer; transition: all 0.3s;
+}
+.upload-box:hover { border-color: #00e5ff; color: #00e5ff; background: rgba(0, 229, 255, 0.05); }
+.upload-icon { font-size: 40px; margin-bottom: 10px; }
+
+.loading-list { color: #888; text-align: center; padding: 20px; font-style: italic; }
+.error-msg { color: #ff4081; padding: 10px; border: 1px solid #ff4081; background: rgba(255, 64, 129, 0.1); border-radius: 4px; margin-bottom: 10px; display: none; }
+
+/* --- 追加的仪表盘控件样式 --- */
+.model-scale-select {
+    background: #222;
+    color: #fff;
+    border: 1px solid #555;
+    padding: 2px 5px;
+    border-radius: 4px;
+    outline: none;
+    margin-left: 5px;
+}
+.speed-control {
+    display: inline-flex;
+    align-items: center;
+    background: rgba(0,0,0,0.3);
+    border-radius: 4px;
+    padding: 2px;
+    margin-left: 5px;
+}
+.speed-btn {
+    background: rgba(255,255,255,0.1);
+    border: 1px solid #555;
+    color: #fff;
+    width: 24px;
+    height: 24px;
+    border-radius: 4px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 16px;
+    line-height: 1;
+}
+.speed-btn:hover {
+    background: rgba(0, 229, 255, 0.3);
+    border-color: #00e5ff;
+}

@@ -1,0 +1,9 @@
+
+
+newmtl default
+Kd 1 1 1
+map_Kd assets/模型库/特效/天气特效/star_3010.png
+Ks 1 1 1
+Ns 50
+illum 7
+

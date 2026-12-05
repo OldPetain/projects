@@ -1,0 +1,343 @@
+{
+  "modified": "Tue May 20 2025 18:01:58 GMT+0800 (GMT+08:00)",
+  "background": "#032b3a",
+  "width": 24,
+  "height": 120,
+  "fitSize": true,
+  "comps": [
+    {
+      "type": "shape",
+      "background": "#D8D8D8",
+      "borderColor": "#979797",
+      "gradientPack": [
+        "linear",
+        0.5,
+        0,
+        0.5,
+        1,
+        0,
+        "rgb(255,196,102)",
+        1,
+        "rgba(139,130,126,0.6)"
+      ],
+      "pixelPerfect": true,
+      "layoutH": "center",
+      "layoutV": "topbottom",
+      "scaleX": 0.375,
+      "scaleY": 0.375,
+      "points": [
+        22,
+        210,
+        22,
+        -78,
+        -10,
+        -78,
+        -10,
+        210
+      ]
+    },
+    {
+      "type": "shape",
+      "background": "#D8D8D8",
+      "borderColor": "#979797",
+      "gradientPack": [
+        "linear",
+        0.5,
+        0,
+        0.5,
+        1,
+        0,
+        "rgb(189,114,49)",
+        1,
+        "rgba(109,80,103,0.6)"
+      ],
+      "pixelPerfect": true,
+      "layoutH": "center",
+      "layoutV": "topbottom",
+      "scaleX": 0.375,
+      "scaleY": 0.375,
+      "points": [
+        34,
+        210,
+        34,
+        -78,
+        2,
+        -78,
+        2,
+        210
+      ]
+    },
+    {
+      "type": "shape",
+      "background": "rgb(255,196,102)",
+      "borderColor": "#979797",
+      "pixelPerfect": true,
+      "layoutH": "center",
+      "layoutV": "top",
+      "scaleX": 0.375,
+      "scaleY": 0.375,
+      "points": [
+        22,
+        16.65886,
+        -10,
+        0.65886,
+        -10,
+        17.80172
+      ]
+    },
+    {
+      "type": "shape",
+      "background": "rgb(189,114,49)",
+      "borderColor": "#979797",
+      "pixelPerfect": true,
+      "layoutH": "center",
+      "layoutV": "top",
+      "scaleX": -0.375,
+      "scaleY": 0.375,
+      "points": [
+        34,
+        16.65886,
+        2,
+        0.65886,
+        2,
+        17.80172
+      ]
+    },
+    {
+      "type": "shape",
+      "background": "#D8D8D8",
+      "borderWidth": 1.3,
+      "borderColor": "#979797",
+      "gradientPack": [
+        "linear",
+        0.5,
+        0,
+        0.5,
+        1,
+        0,
+        "rgba(207,69,0,0.40)",
+        1,
+        "rgb(255,213,145)"
+      ],
+      "borderGradientPack": [
+        "linear",
+        0.5,
+        0,
+        0.5,
+        1,
+        0,
+        "rgba(153,72,32,0.40)",
+        1,
+        "rgb(255,248,237)"
+      ],
+      "pixelPerfect": true,
+      "layoutH": "center",
+      "layoutV": "top",
+      "scaleX": 0.375,
+      "scaleY": 0.375,
+      "points": [
+        12.00001,
+        -10,
+        44,
+        6,
+        12.00001,
+        22,
+        -20,
+        6,
+        12.00001,
+        -10
+      ],
+      "segments": [
+        1,
+        2,
+        2,
+        2,
+        2,
+        5
+      ]
+    },
+    {
+      "type": "shape",
+      "borderWidth": 1.3,
+      "borderColor": "#979797",
+      "borderGradientPack": [
+        "linear",
+        0.5,
+        0.21074,
+        0.5,
+        1,
+        0,
+        "rgba(255,255,255,0.00)",
+        1,
+        "rgba(255,255,255,0.5)"
+      ],
+      "pixelPerfect": true,
+      "layoutH": "center",
+      "layoutV": "top",
+      "shadow": true,
+      "shadowColor": "rgb(6,36,66)",
+      "shadowBlur": 0.5,
+      "shadowOffsetX": 0,
+      "shadowOffsetY": 2,
+      "composite": "lighter",
+      "scaleX": 0.2,
+      "scaleY": 0.2,
+      "points": [
+        12.00001,
+        -12,
+        44,
+        4,
+        12.00001,
+        20,
+        -20,
+        4,
+        12.00001,
+        -12
+      ],
+      "segments": [
+        1,
+        2,
+        2,
+        2,
+        2,
+        5
+      ]
+    },
+    {
+      "type": "oval",
+      "background": "#D8D8D8",
+      "borderColor": "#979797",
+      "gradientPack": [
+        "radial",
+        0.5,
+        0.5,
+        0.5,
+        0,
+        "white",
+        0.16055,
+        "rgba(255,255,255,0.49)",
+        0.34862,
+        "rgba(255,255,255,0.15)",
+        0.53211,
+        "rgba(255,255,255,0.05)",
+        1,
+        "rgba(255,255,255,0.00)"
+      ],
+      "pixelPerfect": true,
+      "opacity": 0.2,
+      "layoutH": "center",
+      "layoutV": "top",
+      "composite": "lighter",
+      "rect": [
+        2,
+        2,
+        20,
+        20
+      ]
+    },
+    {
+      "type": "oval",
+      "background": "#D8D8D8",
+      "borderColor": "#979797",
+      "gradientPack": [
+        "radial",
+        0.5,
+        0.5,
+        0.5,
+        0,
+        "white",
+        0.13761,
+        "rgba(255,255,255,0.49)",
+        0.31193,
+        "rgba(255,255,255,0.15)",
+        0.54128,
+        "rgba(255,255,255,0.05)",
+        1,
+        "rgba(255,255,255,0.00)"
+      ],
+      "pixelPerfect": true,
+      "opacity": 0.1,
+      "layoutH": "center",
+      "layoutV": "top",
+      "composite": "lighter",
+      "scaleX": 0.8,
+      "scaleY": 0.15,
+      "rect": [
+        2,
+        2,
+        20,
+        20
+      ]
+    },
+    {
+      "type": "oval",
+      "background": "#D8D8D8",
+      "borderColor": "#979797",
+      "gradientPack": [
+        "radial",
+        0.5,
+        0.5,
+        0.5,
+        0,
+        "white",
+        0.13761,
+        "rgba(255,255,255,0.49)",
+        0.31193,
+        "rgba(255,255,255,0.15)",
+        0.54128,
+        "rgba(255,255,255,0.05)",
+        1,
+        "rgba(255,255,255,0.00)"
+      ],
+      "pixelPerfect": true,
+      "opacity": 0.5,
+      "layoutH": "center",
+      "layoutV": "top",
+      "composite": "lighter",
+      "scaleX": 1.1,
+      "scaleY": 0.15,
+      "rotation": 1.0472,
+      "rect": [
+        2,
+        2,
+        20,
+        20
+      ]
+    },
+    {
+      "type": "oval",
+      "background": "#D8D8D8",
+      "borderColor": "#979797",
+      "gradientPack": [
+        "radial",
+        0.5,
+        0.5,
+        0.5,
+        0,
+        "white",
+        0.13761,
+        "rgba(255,255,255,0.49)",
+        0.31193,
+        "rgba(255,255,255,0.15)",
+        0.54128,
+        "rgba(255,255,255,0.05)",
+        1,
+        "rgba(255,255,255,0.00)"
+      ],
+      "pixelPerfect": true,
+      "opacity": 0.3,
+      "layoutH": "center",
+      "layoutV": "top",
+      "composite": "lighter",
+      "scaleX": 0.8,
+      "scaleY": 0.12,
+      "rotation": 2.0944,
+      "rect": [
+        2,
+        2,
+        20,
+        20
+      ]
+    }
+  ]
+}

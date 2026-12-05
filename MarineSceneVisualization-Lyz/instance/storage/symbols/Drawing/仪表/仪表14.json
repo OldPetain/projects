@@ -1,0 +1,256 @@
+{
+  "modified": "Wed Apr 23 2025 16:33:26 GMT+0800 (中国标准时间)",
+  "background": "#141414",
+  "dataBindings": [
+    {
+      "attr": "value",
+      "valueType": "Number",
+      "name": "drawing.value",
+      "extraInfo": {
+        "span": 3
+      }
+    }
+  ],
+  "xAlignmentGuides": [
+    -116
+  ],
+  "width": 200,
+  "height": 200,
+  "comps": [
+    {
+      "type": "oval",
+      "background": "#D8D8D8",
+      "borderWidth": 1,
+      "borderColor": "#979797",
+      "gradientPack": [
+        "linear",
+        0,
+        0,
+        1,
+        1,
+        0,
+        "rgb(12,24,69)",
+        1,
+        "rgb(56,100,176)"
+      ],
+      "borderGradientPack": [
+        "linear",
+        0,
+        0,
+        1,
+        1,
+        0,
+        "rgb(222,245,255)",
+        0.5,
+        "rgba(36,84,166,0.00)",
+        1,
+        "rgba(191,233,255,0.50)"
+      ],
+      "rect": [
+        0,
+        0,
+        200,
+        200
+      ]
+    },
+    {
+      "type": "oval",
+      "borderWidth": 1,
+      "borderColor": "rgba(255,255,255,0.1)",
+      "borderGradientPack": [
+        "radial",
+        1,
+        0.5,
+        0.5,
+        0,
+        "rgb(255,255,255)",
+        1,
+        "rgba(255,255,255,0)"
+      ],
+      "rect": [
+        15,
+        15,
+        170,
+        170
+      ]
+    },
+    {
+      "type": "oval",
+      "background": "rgba(0,0,0,0.2)",
+      "borderColor": "rgba(255,255,255,0.1)",
+      "gradientPack": [
+        "linear",
+        0,
+        0,
+        1,
+        1,
+        0,
+        "rgb(56,100,176)",
+        1,
+        "rgb(12,24,69)"
+      ],
+      "rect": [
+        16,
+        16,
+        168,
+        168
+      ]
+    },
+    {
+      "type": "oval",
+      "background": "rgba(0,0,0,0.2)",
+      "borderWidth": 1,
+      "borderColor": "rgba(255,255,255,0.1)",
+      "gradientPack": [
+        "radial",
+        0,
+        0,
+        1.11389,
+        0.22477,
+        "rgb(64,159,255)",
+        1,
+        "rgba(14,66,156,0.60)"
+      ],
+      "borderGradientPack": [
+        "linear",
+        0.3,
+        0,
+        0.7,
+        1,
+        0,
+        "rgb(255,255,255)",
+        0.5,
+        "rgba(255,255,255,0)",
+        1,
+        "rgba(255,255,255,0.3)"
+      ],
+      "shadow": true,
+      "shadowColor": "rgb(150,201,255)",
+      "shadowBlur": 12,
+      "shadowOffsetX": 0,
+      "shadowOffsetY": 0,
+      "shadowInset": true,
+      "rect": [
+        52,
+        52,
+        96,
+        96
+      ]
+    },
+    {
+      "type": "ht.drawing.gauge",
+      "pixelPerfect": true,
+      "displayName": "gauge",
+      "rect": [
+        0,
+        0,
+        200,
+        200
+      ],
+      "value": {
+        "func": "attr@value"
+      },
+      "startAngle": -4.18879,
+      "endAngle": 1.0472,
+      "ticks": [
+        {
+          "position": "inside",
+          "radius": 0.98,
+          "length": 2,
+          "width": 1,
+          "interval": 5,
+          "color": "rgb(92,165,255)"
+        }
+      ],
+      "labels": [
+        {
+          "radius": 0.62,
+          "font": "8px D-DIN-PRO-Medium",
+          "color": "rgb(255,255,255)",
+          "interval": 5,
+          "getColor": "__ht__function(info, data, view) {var opacity = 1-Math.abs(info.value-data.a(\"value\"))/100 *5\nopacity = opacity<0?0:opacity\nreturn \"rgba(255,255,255,\" + opacity + \")\"}"
+        }
+      ],
+      "lines": [],
+      "transition": {
+        "enabled": true,
+        "duration": 200
+      },
+      "pointerIcon": "symbols/Drawing/仪表/指针14.json",
+      "pointerWidth": 200,
+      "pointerHeight": 200,
+      "pointerOffsetX": -100,
+      "pointerColor": null,
+      "valueLineWidth": 0,
+      "valueLineColor": "rgba(0,0,0,0)"
+    },
+    {
+      "type": "oval",
+      "background": "rgba(0,0,0,0.2)",
+      "borderColor": "rgba(255,255,255,0.1)",
+      "gradientPack": [
+        "radial",
+        0,
+        0,
+        1,
+        0,
+        "rgb(255,255,255)",
+        1,
+        "rgba(255,255,255,0)"
+      ],
+      "borderGradientPack": [
+        "linear",
+        0,
+        0,
+        1,
+        1,
+        0,
+        "rgb(255,255,255)",
+        0.5,
+        "rgba(255,255,255,0)",
+        1,
+        "rgba(255,255,255,0.3)"
+      ],
+      "opacity": 0.6,
+      "anchorY": 0,
+      "rect": [
+        60,
+        52,
+        80,
+        80
+      ]
+    },
+    {
+      "type": "text",
+      "text": {
+        "func": "__ht__function(data, view) {\nvar value = data.a(\"value\")\nreturn Math.round(value)\n}",
+        "value": "30"
+      },
+      "align": "center",
+      "gradientPack": [
+        "linear",
+        0,
+        0,
+        1,
+        1,
+        0,
+        "rgb(255,255,255)",
+        1,
+        "rgba(255,255,255,0.6)"
+      ],
+      "font": "bold 32px D-DIN-PRO-Bold",
+      "borderWidth": 0.5,
+      "borderColor": "rgb(255,255,255)",
+      "shadow": true,
+      "shadowColor": "rgb(19,52,110)",
+      "shadowOffsetX": 0,
+      "shadowOffsetY": 6,
+      "rect": [
+        68,
+        80,
+        64,
+        40
+      ]
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "modified": "Thu Sep 12 2024 18:17:20 GMT+0800 (中国标准时间)",
+  "background": "rgb(0,0,0)",
+  "animation": {},
+  "width": 16,
+  "height": 16,
+  "comps": [
+    {
+      "type": "shape",
+      "borderWidth": 1.2,
+      "borderColor": "rgb(255,255,255)",
+      "pixelPerfect": true,
+      "anchorX": 1,
+      "anchorY": 0,
+      "points": [
+        2,
+        7,
+        2,
+        2,
+        14,
+        2,
+        14,
+        14,
+        9,
+        14
+      ]
+    },
+    {
+      "type": "rect",
+      "background": "rgb(255,255,255)",
+      "borderWidth": 1.2,
+      "borderColor": "rgb(255,255,255)",
+      "rect": [
+        2,
+        9,
+        5,
+        5
+      ]
+    },
+    {
+      "type": "shape",
+      "borderWidth": 1.2,
+      "borderColor": "rgb(255,255,255)",
+      "pixelPerfect": true,
+      "anchorX": 1,
+      "anchorY": 0,
+      "points": [
+        6,
+        6,
+        10,
+        6,
+        10,
+        10
+      ]
+    }
+  ]
+}

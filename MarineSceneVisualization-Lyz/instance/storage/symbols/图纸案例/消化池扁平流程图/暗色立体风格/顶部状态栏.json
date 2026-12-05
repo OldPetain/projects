@@ -1,0 +1,91 @@
+{
+  "modified": "Thu Jan 20 2022 17:47:42 GMT+0800 (GMT+08:00)",
+  "width": 1920,
+  "height": 66,
+  "comps": [
+    {
+      "type": "shape",
+      "background": "#1c1f47",
+      "pixelPerfect": true,
+      "points": [
+        0,
+        0,
+        1920,
+        0,
+        1920,
+        0,
+        1920,
+        0,
+        1920,
+        66,
+        1920,
+        66,
+        1920,
+        66,
+        0,
+        66,
+        0,
+        66,
+        0,
+        66,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "segments": [
+        1,
+        2,
+        3,
+        2,
+        3,
+        2,
+        3,
+        2,
+        3,
+        5
+      ]
+    },
+    {
+      "type": "text",
+      "text": "ADMIN01",
+      "color": "#b3b8f9",
+      "font": "16px HarmonyOS_Sans_SC, \"HarmonyOS Sans SC\"",
+      "pixelPerfect": true,
+      "rect": [
+        1690.005,
+        24.253,
+        74.15996,
+        21.504
+      ]
+    },
+    {
+      "type": "text",
+      "text": "当前用户",
+      "color": "#636ad4",
+      "font": "16px HarmonyOS_Sans_SC, \"HarmonyOS Sans SC\"",
+      "pixelPerfect": true,
+      "rect": [
+        1606.005,
+        24.253,
+        68,
+        21.504
+      ]
+    },
+    {
+      "type": "text",
+      "text": "2022-01-18",
+      "color": "#b3b8f9",
+      "font": "16px HarmonyOS_Sans_SC, \"HarmonyOS Sans SC\"",
+      "pixelPerfect": true,
+      "rect": [
+        1469.005,
+        24.253,
+        92.57596,
+        21.504
+      ]
+    }
+  ]
+}

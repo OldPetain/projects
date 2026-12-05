@@ -1,0 +1,123 @@
+{
+  "modified": "Thu Nov 28 2019 14:32:52 GMT+0800 (中国标准时间)",
+  "width": 128,
+  "height": 16,
+  "boundExtend": 24,
+  "comps": [
+    {
+      "type": "roundRect",
+      "background": "#32D3EB",
+      "borderColor": "#979797",
+      "gradientColor": "rgba(67,175,222,0.00)",
+      "cornerRadius": 0.5,
+      "opacity": 0.5,
+      "shadow": true,
+      "shadowColor": "#32D3EB",
+      "shadowOffsetX": 0,
+      "shadowOffsetY": 0,
+      "rotation": -3.14159,
+      "rect": [
+        -13.42232,
+        4.45477,
+        145.24335,
+        1
+      ]
+    },
+    {
+      "type": "roundRect",
+      "background": "#32D3EB",
+      "borderColor": "#979797",
+      "gradientColor": "rgba(67,175,222,0.00)",
+      "cornerRadius": 0.5,
+      "opacity": 0.5,
+      "shadow": true,
+      "shadowColor": "#32D3EB",
+      "shadowOffsetX": 0,
+      "shadowOffsetY": 0,
+      "rotation": -3.14159,
+      "rect": [
+        -13.42232,
+        10.54534,
+        145.24335,
+        1
+      ]
+    },
+    {
+      "type": "shape",
+      "background": "#60ACFC",
+      "gradient": "linear.west",
+      "gradientColor": "#32D3EB",
+      "shadow": true,
+      "shadowColor": "#32D3EB",
+      "shadowOffsetX": 0,
+      "shadowOffsetY": 0,
+      "points": [
+        17.04827,
+        5.05549,
+        17.04827,
+        5.05549,
+        40.41095,
+        3.48885,
+        43.06363,
+        3.74846,
+        45.71632,
+        4.00808,
+        45.71632,
+        5.76718,
+        43.06363,
+        6.09394,
+        40.41095,
+        6.42069,
+        17.04827,
+        5.05549,
+        17.04827,
+        5.05549
+      ],
+      "segments": [
+        1,
+        4,
+        4,
+        4
+      ]
+    },
+    {
+      "type": "shape",
+      "background": "#60ACFC",
+      "gradient": "linear.west",
+      "gradientColor": "#32D3EB",
+      "shadow": true,
+      "shadowColor": "#32D3EB",
+      "shadowOffsetX": 0,
+      "shadowOffsetY": 0,
+      "points": [
+        84.48034,
+        11.14594,
+        84.48034,
+        11.14594,
+        107.84302,
+        9.57931,
+        110.4957,
+        9.83892,
+        113.14839,
+        10.09853,
+        113.14839,
+        11.85764,
+        110.4957,
+        12.18439,
+        107.84302,
+        12.51115,
+        84.48034,
+        11.14594,
+        84.48034,
+        11.14594
+      ],
+      "segments": [
+        1,
+        4,
+        4,
+        4
+      ]
+    }
+  ],
+  "prefix": ""
+}

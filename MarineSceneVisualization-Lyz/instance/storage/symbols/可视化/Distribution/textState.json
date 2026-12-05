@@ -1,0 +1,164 @@
+{
+  "modified": "Thu Apr 08 2021 10:09:04 GMT+0800 (中国标准时间)",
+  "background": "rgb(61,61,61)",
+  "dataBindings": [
+    {
+      "attr": "value",
+      "valueType": "String"
+    }
+  ],
+  "stateEnum": [
+    {
+      "value": "normal",
+      "label": "正常"
+    },
+    {
+      "value": "warn",
+      "label": "警告"
+    },
+    {
+      "value": "alert",
+      "label": "故障"
+    }
+  ],
+  "state": "normal",
+  "width": 150,
+  "height": 19,
+  "comps": [
+    {
+      "type": "text",
+      "text": {
+        "func": "attr@value",
+        "value": "商业应急照明商业"
+      },
+      "color": "#ffffff",
+      "font": "18px Arial",
+      "pixelPerfect": true,
+      "state": "normal",
+      "rect": [
+        -0.06131,
+        0,
+        127.06131,
+        19
+      ]
+    },
+    {
+      "type": "shape",
+      "background": "#FFD900",
+      "fillRule": "evenodd",
+      "pixelPerfect": true,
+      "state": "warn",
+      "points": [
+        8.5,
+        1,
+        3.83704,
+        1,
+        0,
+        4.83704,
+        0,
+        9.5,
+        0,
+        14.16296,
+        3.83704,
+        18,
+        8.5,
+        18,
+        13.16296,
+        18,
+        17,
+        14.16296,
+        17,
+        9.5,
+        17,
+        4.83704,
+        13.16296,
+        1,
+        8.5,
+        1
+      ],
+      "segments": [
+        1,
+        4,
+        4,
+        4,
+        4
+      ]
+    },
+    {
+      "type": "text",
+      "text": {
+        "func": "attr@value",
+        "value": "商业应急照明商业"
+      },
+      "color": "#ffffff",
+      "font": "18px Arial",
+      "pixelPerfect": true,
+      "state": "warn",
+      "rect": [
+        22.93869,
+        0,
+        127.06131,
+        19
+      ]
+    },
+    {
+      "type": "shape",
+      "background": "#e02020",
+      "fillRule": "evenodd",
+      "pixelPerfect": true,
+      "state": "alert",
+      "points": [
+        8.5,
+        1,
+        3.83704,
+        1,
+        0,
+        4.83704,
+        0,
+        9.5,
+        0,
+        14.16296,
+        3.83704,
+        18,
+        8.5,
+        18,
+        13.16296,
+        18,
+        17,
+        14.16296,
+        17,
+        9.5,
+        17,
+        4.83704,
+        13.16296,
+        1,
+        8.5,
+        1
+      ],
+      "segments": [
+        1,
+        4,
+        4,
+        4,
+        4
+      ]
+    },
+    {
+      "type": "text",
+      "text": {
+        "func": "attr@value",
+        "value": "商业应急照明商业"
+      },
+      "color": "#ffffff",
+      "font": "18px Arial",
+      "pixelPerfect": true,
+      "state": "alert",
+      "rect": [
+        22.93869,
+        0,
+        127.06131,
+        19
+      ]
+    }
+  ]
+}

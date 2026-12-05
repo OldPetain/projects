@@ -1,0 +1,155 @@
+{
+  "modified": "Mon May 12 2025 09:55:29 GMT+0800 (中国标准时间)",
+  "background": "rgba(0, 0, 0, 1)",
+  "dataBindings": [
+    {
+      "attr": "name",
+      "valueType": "Multiline"
+    },
+    {
+      "attr": "dataModel",
+      "valueType": "DataModel",
+      "name": "drawing.datamodel",
+      "extraInfo": {
+        "dragToChildEnabled": false,
+        "buildDataModelPropertises": "__ht__function(properties) {\n        var properties = properties.slice(1, properties.length);\n        properties.push.apply(properties, ht.drawing.extraInfo.iconGroup.dataModel);\n        return properties;\n    }"
+      }
+    }
+  ],
+  "gridEnabled": true,
+  "gridBlockSize": 4,
+  "width": {
+    "func": "__ht__function(data, view) {\nvar size = ht.drawing.getDynamicPanelSize(data, view);\nreturn size && size.width;\n}",
+    "value": 720
+  },
+  "height": {
+    "func": "__ht__function(data, view) {\nvar size = ht.drawing.getDynamicPanelSize(data, view);\nreturn size && size.height;\n}",
+    "value": 264
+  },
+  "boundExtend": 40,
+  "fitSize": true,
+  "animation": {
+    "174679235720751": {
+      "未命名_0": {
+        "s_move": [
+          0,
+          {
+            "x": 96,
+            "y": 144,
+            "w": 192,
+            "h": 176,
+            "ax": 0.5,
+            "ay": 0.5
+          },
+          "Sine.easeInOut",
+          0,
+          100,
+          {
+            "x": 96,
+            "y": 136,
+            "w": 192,
+            "h": 176,
+            "ax": 0.5,
+            "ay": 0.5
+          },
+          "Sine.easeInOut",
+          0,
+          200,
+          {
+            "x": 96,
+            "y": 144,
+            "w": 192,
+            "h": 176,
+            "ax": 0.5,
+            "ay": 0.5
+          },
+          0,
+          0
+        ],
+        "r": true,
+        "e": 200
+      }
+    }
+  },
+  "comps": [
+    {
+      "type": "image",
+      "name": "symbols/Drawing/容器/背景.json",
+      "displayName": "背景",
+      "rect": [
+        0,
+        0,
+        720,
+        264
+      ]
+    },
+    {
+      "type": "text",
+      "text": {
+        "func": "attr@name",
+        "value": "Warehouse Management"
+      },
+      "align": "center",
+      "color": "rgb(255,255,255)",
+      "font": "20px D-DIN-PRO-Bold",
+      "layoutH": "center",
+      "layoutV": "top",
+      "rect": [
+        320,
+        4,
+        80,
+        40
+      ]
+    },
+    {
+      "type": "ht.drawing.iconGroup",
+      "pixelPerfect": true,
+      "layoutH": "leftright",
+      "layoutV": "topbottom",
+      "displayName": "iconGroup",
+      "rect": [
+        12,
+        52,
+        700,
+        200
+      ],
+      "onClick": "__ht__function(event, data, view, point, width, height) {return ht.drawing.iconGroupInteractor.onClick.apply(this, arguments);}",
+      "onDoubleClick": "__ht__function(event, data, view, point, width, height) {return ht.drawing.iconGroupInteractor.onDoubleClick.apply(this, arguments);}",
+      "onContextMenu": "__ht__function(event, data, view, point, width, height) {return ht.drawing.iconGroupInteractor.onContextMenu.apply(this, arguments);}",
+      "onDown": "__ht__function(event, data, view, point, width, height) {return ht.drawing.iconGroupInteractor.onDown.apply(this, arguments);}",
+      "onUp": "__ht__function(event, data, view, point, width, height) {return ht.drawing.iconGroupInteractor.onUp.apply(this, arguments);}",
+      "onMove": "__ht__function(event, data, view, point, width, height) {return ht.drawing.iconGroupInteractor.onMove.apply(this, arguments);}",
+      "onEnter": "__ht__function(event, data, view, point, width, height) {return ht.drawing.iconGroupInteractor.onEnter.apply(this, arguments);}",
+      "onHover": "__ht__function(event, data, view, point, width, height) {return ht.drawing.iconGroupInteractor.onHover.apply(this, arguments);}",
+      "onLeave": "__ht__function(event, data, view, point, width, height) {return ht.drawing.iconGroupInteractor.onLeave.apply(this, arguments);}",
+      "onBeginDrag": "__ht__function(event, data, view, point, width, height) {return ht.drawing.iconGroupInteractor.onBeginDrag.apply(this, arguments);}",
+      "onDrag": "__ht__function(event, data, view, point, width, height) {return ht.drawing.iconGroupInteractor.onDrag.apply(this, arguments);}",
+      "onEndDrag": "__ht__function(event, data, view, point, width, height) {return ht.drawing.iconGroupInteractor.onEndDrag.apply(this, arguments);}",
+      "onScroll": "__ht__function(event, data, view, point, width, height) {return ht.drawing.iconGroupInteractor.onScroll.apply(this, arguments);}",
+      "dataModel": {
+        "func": "attr@dataModel",
+        "value": "__ht__dataModel{\"v\":\"7.2.7\",\"p\":{\"autoAdjustIndex\":true,\"hierarchicalRendering\":false},\"d\":[{\"c\":\"ht.Data\",\"i\":80,\"p\":{\"displayName\":\"icon1\"},\"s\":{\"state\":\"available\"},\"a\":{\"name\":\"A1-01\"}},{\"c\":\"ht.Data\",\"i\":81,\"p\":{\"displayName\":\"icon2\"},\"s\":{\"state\":\"inUse\"},\"a\":{\"name\":\"A1-02\"}},{\"c\":\"ht.Data\",\"i\":82,\"p\":{\"displayName\":\"icon3\"},\"s\":{\"state\":\"inUse\"},\"a\":{\"name\":\"A1-03\"}},{\"c\":\"ht.Data\",\"i\":83,\"p\":{\"displayName\":\"icon4\"},\"s\":{\"state\":\"inUse\"},\"a\":{\"name\":\"A1-04\"}},{\"c\":\"ht.Data\",\"i\":84,\"p\":{\"displayName\":\"icon5\"},\"s\":{\"state\":\"inUse\"},\"a\":{\"name\":\"A1-05\"}},{\"c\":\"ht.Data\",\"i\":85,\"p\":{\"displayName\":\"icon6\"},\"s\":{\"state\":\"inUse\"},\"a\":{\"name\":\"A1-06\"}},{\"c\":\"ht.Data\",\"i\":86,\"p\":{\"displayName\":\"icon6_6\"},\"s\":{\"state\":\"inUse\"},\"a\":{\"name\":\"A1-07\"}},{\"c\":\"ht.Data\",\"i\":87,\"p\":{\"displayName\":\"icon6_7\"},\"s\":{\"state\":\"available\"},\"a\":{\"name\":\"A1-08\"}},{\"c\":\"ht.Data\",\"i\":88,\"p\":{\"displayName\":\"icon6_8\"},\"s\":{\"state\":\"available\"},\"a\":{\"name\":\"A1-09\"}},{\"c\":\"ht.Data\",\"i\":89,\"p\":{\"displayName\":\"icon6_9\"},\"s\":{\"state\":\"fault\"},\"a\":{\"name\":\"A1-10\"}},{\"c\":\"ht.Data\",\"i\":90,\"p\":{\"displayName\":\"icon6_10\"},\"s\":{\"state\":\"available\"},\"a\":{\"name\":\"A2-11\"}},{\"c\":\"ht.Data\",\"i\":91,\"p\":{\"displayName\":\"icon6_11\"},\"s\":{\"state\":\"inUse\"},\"a\":{\"name\":\"A2-12\"}},{\"c\":\"ht.Data\",\"i\":92,\"p\":{\"displayName\":\"icon6_12\"},\"s\":{\"state\":\"inUse\"},\"a\":{\"name\":\"A2-13\"}},{\"c\":\"ht.Data\",\"i\":93,\"p\":{\"displayName\":\"icon6_13\"},\"s\":{\"state\":\"inUse\"},\"a\":{\"name\":\"A2-14\"}},{\"c\":\"ht.Data\",\"i\":94,\"p\":{\"displayName\":\"icon6_14\"},\"s\":{\"state\":\"inUse\"},\"a\":{\"name\":\"A2-15\"}},{\"c\":\"ht.Data\",\"i\":95,\"p\":{\"displayName\":\"icon6_15\"},\"s\":{\"state\":\"available\"},\"a\":{\"name\":\"A2-16\"}},{\"c\":\"ht.Data\",\"i\":96,\"p\":{\"displayName\":\"icon6_16\"},\"s\":{\"state\":\"available\"},\"a\":{\"name\":\"A2-17\"}},{\"c\":\"ht.Data\",\"i\":97,\"p\":{\"displayName\":\"icon6_17\"},\"s\":{\"state\":\"available\"},\"a\":{\"name\":\"A2-18\"}},{\"c\":\"ht.Data\",\"i\":98,\"p\":{\"displayName\":\"icon6_18\"},\"s\":{\"state\":\"inUse\"},\"a\":{\"name\":\"A2-19\"}},{\"c\":\"ht.Data\",\"i\":99,\"p\":{\"displayName\":\"icon6_19\"},\"s\":{\"state\":\"available\"},\"a\":{\"name\":\"A2-20\"}}]}"
+      },
+      "hGap": 4,
+      "vGap": 8,
+      "iconStyle": {
+        "icon": "symbols/Drawing/容器/库位.json",
+        "blendMode": "multiply",
+        "width": 66,
+        "height": 32
+      },
+      "scrollbarStyle": {
+        "scrollbarColor": "rgba(23,139,255,0.60)",
+        "scrollbarGap": 0,
+        "scrollbarWidth": 6,
+        "scrollbarWidthAbsolute": false,
+        "scrollSpeed": 1,
+        "scrollable": false,
+        "pannable": false,
+        "autoHideScrollbar": false,
+        "momentumScroll": true
+      },
+      "toolTipEnabled": false
+    }
+  ]
+}

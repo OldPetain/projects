@@ -1,0 +1,16 @@
+{
+  "modified": "Fri May 20 2022 19:15:10 GMT+0800 (中国标准时间)",
+  "dataBindings": [
+    {
+      "attr": "soundURL",
+      "valueType": "URL",
+      "defaultValue": "assets/media/浪子心声.mp3"
+    }
+  ],
+  "snapshotURL": "symbols/可视化/basic/snapshot_sound.json",
+  "renderHTML": "__ht__function(data, gv, cache) {if (!cache.htmlView) {\n        var sound = cache.htmlView = document.createElement('audio');\n        sound.setAttribute(\"controls\",\"controls\")\n        sound.layoutHTML = function() {\n            gv.layoutHTML(data, sound);\n        };\n    }\n    if (cache.src !== data.a('soundURL')) {\n        var convertURL = ht.Default.convertURL;\n        cache.src = cache.htmlView.src = convertURL ? convertURL(data.a('soundURL')) : data.a('imageURL');\n    }\n    return cache.htmlView;}",
+  "width": 100,
+  "height": 100,
+  "pixelPerfect": false,
+  "comps": []
+}

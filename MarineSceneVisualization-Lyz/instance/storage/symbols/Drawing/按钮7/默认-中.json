@@ -1,0 +1,69 @@
+{
+  "modified": "Tue Apr 15 2025 09:42:46 GMT+0800 (中国标准时间)",
+  "background": "rgba(0, 0, 0, 1)",
+  "dataBindings": [],
+  "gridEnabled": true,
+  "gridBlockSize": 4,
+  "gridThickLinesEvery": 16,
+  "width": 40,
+  "height": 32,
+  "fitSize": true,
+  "clip": true,
+  "blendMode": "override_rgb",
+  "comps": [
+    {
+      "type": "shape",
+      "background": "rgba(88, 186, 237, 1)",
+      "borderColor": "rgba(210, 204, 237, 1)",
+      "fillRule": "evenodd",
+      "gradientPack": [
+        "linear",
+        0.5,
+        0,
+        0.5,
+        1,
+        0,
+        "rgba(0, 30, 94, 0.5)",
+        0.12844,
+        "rgba(8, 17, 61, 0.26)",
+        0.91284,
+        "rgba(8, 17, 61, 0.26)",
+        1,
+        "rgba(0, 30, 94, 0.3)"
+      ],
+      "pixelPerfect": true,
+      "shadow": true,
+      "shadowColor": "rgba(88, 186, 237, 0.8)",
+      "shadowBlur": 12,
+      "shadowOffsetX": 0,
+      "shadowOffsetY": 0,
+      "shadowInset": true,
+      "points": [
+        -40,
+        24,
+        -32,
+        32,
+        80,
+        32,
+        80,
+        8,
+        72,
+        0,
+        -40,
+        0,
+        -40,
+        24
+      ],
+      "segments": [
+        1,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        5
+      ]
+    }
+  ]
+}

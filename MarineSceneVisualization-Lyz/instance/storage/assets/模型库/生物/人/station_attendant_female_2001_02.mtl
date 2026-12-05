@@ -1,0 +1,7 @@
+newmtl lambert3SG
+illum 4
+Kd 0.00 0.00 0.00
+Ka 0.00 0.00 0.00
+Tf 1.00 1.00 1.00
+map_Kd assets/模型库/生物/人/station_attendant_female_2001_01.jpg
+Ni 1.00

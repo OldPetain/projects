@@ -1,0 +1,4 @@
+model,class_id,class_name,accuracy,precision,recall,f1,support
+ModernTCN,0,00mm,1.0,0.45045045045045046,1.0,0.6211180124223602,50
+ModernTCN,1,02mm,0.0,0.0,0.0,0.0,50
+ModernTCN,2,20mm,0.0,0.0,0.0,0.0,50

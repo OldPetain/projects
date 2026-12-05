@@ -1,0 +1,9 @@
+{
+  "modelType": "obj",
+  "mtl": "assets/submarine.mtl",
+  "cube": true,
+  "center": true,
+  "obj": "assets/submarine.obj",
+  "model3d": false,
+  "prefix": "assets/"
+}

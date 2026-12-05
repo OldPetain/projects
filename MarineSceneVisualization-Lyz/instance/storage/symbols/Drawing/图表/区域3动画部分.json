@@ -1,0 +1,33 @@
+{
+  "modified": "Thu May 08 2025 16:12:42 GMT+0800 (中国标准时间)",
+  "background": "rgb(0,0,0)",
+  "gridEnabled": true,
+  "gridBlockSize": 2,
+  "width": 24,
+  "height": 120,
+  "comps": [
+    {
+      "type": "rect",
+      "background": "#D8D8D8",
+      "borderColor": "#979797",
+      "gradientPack": [
+        "radial",
+        0.5,
+        1,
+        1,
+        0,
+        "rgb(255,47,0)",
+        1,
+        "rgba(255,47,0,0)"
+      ],
+      "opacity": 0.4,
+      "scaleX": 0.1,
+      "rect": [
+        -108,
+        0,
+        240,
+        120
+      ]
+    }
+  ]
+}

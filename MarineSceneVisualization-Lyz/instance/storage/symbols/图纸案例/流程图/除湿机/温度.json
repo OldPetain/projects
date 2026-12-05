@@ -1,0 +1,120 @@
+{
+  "modified": "Tue Dec 21 2021 17:46:14 GMT+0800 (中国标准时间)",
+  "dataBindings": [
+    {
+      "attr": "标题",
+      "valueType": "Multiline"
+    },
+    {
+      "attr": "数据",
+      "valueType": "Multiline"
+    }
+  ],
+  "width": 95,
+  "height": 58,
+  "comps": [
+    {
+      "type": "text",
+      "text": {
+        "func": "attr@标题",
+        "value": "再生温度"
+      },
+      "align": "center",
+      "color": "#bababa",
+      "font": "14px MicrosoftYaHei, \"Microsoft YaHei\"",
+      "pixelPerfect": true,
+      "rect": [
+        35.9995,
+        10.86451,
+        0.001,
+        0.001
+      ]
+    },
+    {
+      "type": "shape",
+      "gradientPack": [
+        "linear",
+        0.03471,
+        -0.0875,
+        0.96543,
+        1.08781,
+        0,
+        "#e29100",
+        1,
+        "#d66b00"
+      ],
+      "pixelPerfect": true,
+      "points": [
+        2.78379,
+        23.68759,
+        69.21621,
+        23.68759,
+        71.1335,
+        23.68759,
+        71.1335,
+        25.60487,
+        71.1335,
+        53.89236,
+        71.1335,
+        55.80965,
+        69.21621,
+        55.80965,
+        2.78379,
+        55.80965,
+        0.8665,
+        55.80965,
+        0.8665,
+        53.89236,
+        0.8665,
+        25.60487,
+        0.8665,
+        23.68759,
+        2.78379,
+        23.68759
+      ],
+      "segments": [
+        1,
+        2,
+        3,
+        2,
+        3,
+        2,
+        3,
+        2,
+        3,
+        5
+      ]
+    },
+    {
+      "type": "text",
+      "text": {
+        "func": "attr@数据",
+        "value": "34.00"
+      },
+      "align": "center",
+      "color": "#ffffff",
+      "font": "italic bold 18px Arial",
+      "pixelPerfect": true,
+      "rect": [
+        35.9995,
+        40.74812,
+        0.001,
+        0.001
+      ]
+    },
+    {
+      "type": "text",
+      "text": "℃",
+      "align": "right",
+      "color": "#bababa",
+      "font": "16px MicrosoftYaHei, \"Microsoft YaHei\"",
+      "pixelPerfect": true,
+      "rect": [
+        92.90887,
+        41.93926,
+        0.001,
+        0.001
+      ]
+    }
+  ]
+}

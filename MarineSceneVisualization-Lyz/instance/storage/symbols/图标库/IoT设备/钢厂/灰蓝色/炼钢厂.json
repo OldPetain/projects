@@ -1,0 +1,1516 @@
+{
+  "modified": "Tue Apr 08 2025 17:28:20 GMT+0800 (GMT+08:00)",
+  "background": "rgb(0,0,0)",
+  "cacheRule": true,
+  "width": 320,
+  "height": 192,
+  "clip": true,
+  "comps": [
+    {
+      "type": "shape",
+      "gradientPack": [
+        "linear",
+        0.5,
+        1,
+        0.5,
+        0,
+        0,
+        "rgba(30, 44, 64, 0)",
+        1,
+        "#1e2c40"
+      ],
+      "pixelPerfect": true,
+      "points": [
+        234,
+        33.99796,
+        320,
+        33.99796,
+        320,
+        33.99796,
+        320,
+        33.99796,
+        320,
+        184.00204,
+        320,
+        184.00204,
+        320,
+        184.00204,
+        234,
+        184.00204,
+        234,
+        184.00204,
+        234,
+        184.00204,
+        234,
+        33.99796,
+        234,
+        33.99796,
+        234,
+        33.99796
+      ],
+      "segments": [
+        1,
+        2,
+        3,
+        2,
+        3,
+        2,
+        3,
+        2,
+        3,
+        5
+      ]
+    },
+    {
+      "type": "shape",
+      "gradientPack": [
+        "linear",
+        0.5,
+        1,
+        0.5,
+        0,
+        0,
+        "rgba(30, 44, 64, 0)",
+        1,
+        "#1e2c40"
+      ],
+      "pixelPerfect": true,
+      "points": [
+        0,
+        33.99592,
+        86,
+        33.99592,
+        86,
+        33.99592,
+        86,
+        33.99592,
+        86,
+        184,
+        86,
+        184,
+        86,
+        184,
+        0,
+        184,
+        0,
+        184,
+        0,
+        184,
+        0,
+        33.99592,
+        0,
+        33.99592,
+        0,
+        33.99592
+      ],
+      "segments": [
+        1,
+        2,
+        3,
+        2,
+        3,
+        2,
+        3,
+        2,
+        3,
+        5
+      ]
+    },
+    {
+      "type": "rect",
+      "background": "rgb(252,122,71)",
+      "borderColor": "#979797",
+      "gradient": "radial.center",
+      "gradientColor": "rgb(255,191,89)",
+      "rect": [
+        94,
+        34,
+        132,
+        150
+      ]
+    },
+    {
+      "type": "rect",
+      "background": "rgb(161,62,22)",
+      "borderColor": "#979797",
+      "gradient": "linear.south",
+      "gradientColor": "rgba(161,62,22,0)",
+      "rect": [
+        94,
+        34,
+        132,
+        95
+      ]
+    },
+    {
+      "type": "shape",
+      "background": "rgb(240,54,22)",
+      "borderWidth": 2,
+      "borderColor": "rgba(209,89,42,0.6)",
+      "gradient": "linear.south",
+      "gradientColor": "rgb(255,214,89)",
+      "pixelPerfect": true,
+      "shadow": true,
+      "shadowColor": "rgb(71,20,0)",
+      "shadowBlur": 16,
+      "shadowOffsetX": 0,
+      "shadowOffsetY": 0,
+      "points": [
+        93,
+        34,
+        225,
+        34,
+        225,
+        34,
+        197.5,
+        92.09264,
+        197.5,
+        92.09264,
+        197.5,
+        132,
+        120.5,
+        132,
+        120.5,
+        92.09264,
+        120.5,
+        92.09264,
+        93,
+        34,
+        93,
+        34,
+        93,
+        34
+      ]
+    },
+    {
+      "type": "oval",
+      "background": "rgba(255,191,89,0)",
+      "borderColor": "#979797",
+      "gradient": "radial.center",
+      "gradientColor": "rgb(255,244,143)",
+      "opacity": 0.6,
+      "clipPercentage": 0.5,
+      "scaleY": 2,
+      "rect": [
+        116,
+        -10,
+        88,
+        88
+      ]
+    },
+    {
+      "type": "shape",
+      "borderWidth": 2,
+      "borderColor": "rgba(209,89,42,0.6)",
+      "gradientColor": "rgb(255,214,89)",
+      "pixelPerfect": true,
+      "shadowColor": "rgb(71,20,0)",
+      "shadowBlur": 16,
+      "shadowOffsetX": 0,
+      "shadowOffsetY": 0,
+      "points": [
+        93,
+        34,
+        225,
+        34,
+        225,
+        34,
+        197.5,
+        92.09264,
+        197.5,
+        92.09264,
+        197.5,
+        132,
+        120.5,
+        132,
+        120.5,
+        92.09264,
+        120.5,
+        92.09264,
+        93,
+        34,
+        93,
+        34,
+        93,
+        34
+      ]
+    },
+    {
+      "type": "rect",
+      "background": "rgb(222,169,62)",
+      "borderColor": "#979797",
+      "rect": [
+        0,
+        16,
+        320,
+        2
+      ]
+    },
+    {
+      "type": "shape",
+      "background": "rgb(123,171,131)",
+      "pixelPerfect": true,
+      "points": [
+        0,
+        128,
+        64,
+        183.02543,
+        64,
+        183.02543,
+        64,
+        192,
+        64,
+        192,
+        0,
+        136.97457,
+        0,
+        136.97457,
+        0,
+        128,
+        0,
+        128,
+        0,
+        128
+      ]
+    },
+    {
+      "type": "rect",
+      "background": "rgb(59,120,69)",
+      "borderColor": "#979797",
+      "gradient": "linear.south",
+      "gradientColor": "rgba(59,120,69,0)",
+      "rotation": 0.71096,
+      "rect": [
+        -11.42094,
+        156.1655,
+        84.74841,
+        1.96847
+      ]
+    },
+    {
+      "type": "shape",
+      "background": "rgb(222,169,62)",
+      "pixelPerfect": true,
+      "points": [
+        0,
+        110.35743,
+        64.58361,
+        165.8697,
+        62.62015,
+        166.96226,
+        -1.37985,
+        111.93683,
+        0,
+        110.35743,
+        0,
+        110.35743,
+        0,
+        110.35743
+      ]
+    },
+    {
+      "type": "shape",
+      "background": "rgb(222,169,62)",
+      "pixelPerfect": true,
+      "points": [
+        0.28852,
+        125.46272,
+        64,
+        180.20921,
+        64,
+        182.96226,
+        -1.09133,
+        127.04211,
+        0.28852,
+        125.46272
+      ]
+    },
+    {
+      "type": "shape",
+      "background": "rgb(222,169,62)",
+      "pixelPerfect": true,
+      "points": [
+        0,
+        116.44546,
+        64,
+        171.47089,
+        64,
+        171.47089,
+        62.62015,
+        171.47089,
+        -1.37985,
+        116.44546,
+        0,
+        116.44546,
+        0,
+        116.44546,
+        0,
+        116.44546
+      ]
+    },
+    {
+      "type": "shape",
+      "background": "rgb(222,169,62)",
+      "pixelPerfect": true,
+      "points": [
+        0,
+        120.95409,
+        64,
+        175.97952,
+        64,
+        175.97952,
+        62.62015,
+        175.97952,
+        -1.37985,
+        120.95409,
+        0,
+        120.95409,
+        0,
+        120.95409,
+        0,
+        120.95409
+      ]
+    },
+    {
+      "type": "rect",
+      "background": "rgb(222,169,62)",
+      "borderColor": "#979797",
+      "rect": [
+        46.98972,
+        152.63502,
+        2,
+        16
+      ]
+    },
+    {
+      "type": "rect",
+      "background": "rgb(222,169,62)",
+      "borderColor": "#979797",
+      "rect": [
+        31.32648,
+        138.65984,
+        2,
+        16
+      ]
+    },
+    {
+      "type": "rect",
+      "background": "rgb(222,169,62)",
+      "borderColor": "#979797",
+      "rect": [
+        15.66324,
+        125.46272,
+        2,
+        16
+      ]
+    },
+    {
+      "type": "rect",
+      "background": "rgb(222,169,62)",
+      "borderColor": "#979797",
+      "rect": [
+        62.65296,
+        165.8195,
+        2,
+        17.14276
+      ]
+    },
+    {
+      "type": "rect",
+      "background": "rgb(130,173,137)",
+      "borderColor": "#979797",
+      "rect": [
+        0,
+        18,
+        320,
+        16
+      ]
+    },
+    {
+      "type": "rect",
+      "background": "rgb(59,120,69)",
+      "borderColor": "#979797",
+      "gradient": "spread.horizontal",
+      "gradientColor": "rgba(59,120,69,0)",
+      "opacity": 0.5,
+      "rect": [
+        0,
+        20,
+        320,
+        14
+      ]
+    },
+    {
+      "type": "rect",
+      "background": "rgb(59,120,69)",
+      "borderColor": "#979797",
+      "gradient": "linear.south",
+      "gradientColor": "rgba(59,120,69,0)",
+      "rect": [
+        0,
+        20,
+        320,
+        3.75
+      ]
+    },
+    {
+      "type": "rect",
+      "background": "#f9c252",
+      "borderColor": "#979797",
+      "rect": [
+        46.98972,
+        43.25,
+        2,
+        16
+      ]
+    },
+    {
+      "type": "rect",
+      "background": "rgb(130,173,137)",
+      "borderColor": "#979797",
+      "rect": [
+        86,
+        34,
+        8,
+        150
+      ]
+    },
+    {
+      "type": "oval",
+      "background": "rgba(255,191,89,0)",
+      "borderColor": "#979797",
+      "gradient": "radial.center",
+      "gradientColor": "rgb(255,244,143)",
+      "scaleX": 1.4,
+      "scaleY": 0.7,
+      "rect": [
+        131.19428,
+        89.19428,
+        57.61143,
+        57.61143
+      ]
+    },
+    {
+      "type": "rect",
+      "background": "rgb(222,169,62)",
+      "borderColor": "#979797",
+      "rect": [
+        0,
+        0,
+        320,
+        2
+      ]
+    },
+    {
+      "type": "rect",
+      "background": "rgb(222,169,62)",
+      "borderColor": "#979797",
+      "rect": [
+        33.11111,
+        2,
+        2,
+        16
+      ]
+    },
+    {
+      "type": "rect",
+      "background": "rgb(222,169,62)",
+      "borderColor": "#979797",
+      "rect": [
+        99.33333,
+        2,
+        2,
+        16
+      ]
+    },
+    {
+      "type": "rect",
+      "background": "rgb(222,169,62)",
+      "borderColor": "#979797",
+      "rect": [
+        132.44444,
+        2,
+        2,
+        16
+      ]
+    },
+    {
+      "type": "rect",
+      "background": "rgb(222,169,62)",
+      "borderColor": "#979797",
+      "rect": [
+        198.66667,
+        2,
+        2,
+        16
+      ]
+    },
+    {
+      "type": "rect",
+      "background": "rgb(222,169,62)",
+      "borderColor": "#979797",
+      "rect": [
+        231.77778,
+        2,
+        2,
+        16
+      ]
+    },
+    {
+      "type": "rect",
+      "background": "rgb(222,169,62)",
+      "borderColor": "#979797",
+      "rect": [
+        298,
+        2,
+        2,
+        16
+      ]
+    },
+    {
+      "type": "rect",
+      "background": "rgb(222,169,62)",
+      "borderColor": "#979797",
+      "rect": [
+        66.22222,
+        2,
+        2,
+        16
+      ]
+    },
+    {
+      "type": "rect",
+      "background": "rgb(222,169,62)",
+      "borderColor": "#979797",
+      "rect": [
+        165.55556,
+        2,
+        2,
+        16
+      ]
+    },
+    {
+      "type": "rect",
+      "background": "rgb(222,169,62)",
+      "borderColor": "#979797",
+      "rect": [
+        264.88889,
+        2,
+        2,
+        16
+      ]
+    },
+    {
+      "type": "rect",
+      "background": "rgb(222,169,62)",
+      "borderColor": "#979797",
+      "rect": [
+        0,
+        6,
+        320,
+        1
+      ]
+    },
+    {
+      "type": "rect",
+      "background": "rgb(222,169,62)",
+      "borderColor": "#979797",
+      "rect": [
+        0,
+        11,
+        320,
+        1
+      ]
+    },
+    {
+      "type": "rect",
+      "background": "rgb(222,169,62)",
+      "borderColor": "#979797",
+      "rect": [
+        0,
+        16,
+        320,
+        2
+      ]
+    },
+    {
+      "type": "rect",
+      "background": "rgb(59,120,69)",
+      "borderColor": "#979797",
+      "gradient": "linear.south",
+      "gradientColor": "rgba(59,120,69,0)",
+      "rect": [
+        86,
+        34,
+        8,
+        24
+      ]
+    },
+    {
+      "type": "rect",
+      "background": "rgb(154,195,161)",
+      "borderColor": "#979797",
+      "rect": [
+        200,
+        34,
+        120,
+        8
+      ]
+    },
+    {
+      "type": "shape",
+      "background": "#f9c252",
+      "pixelPerfect": true,
+      "points": [
+        0,
+        0.39518,
+        64,
+        55.42061,
+        64,
+        55.42061,
+        62.62015,
+        57,
+        -1.37985,
+        1.97457,
+        0,
+        0.39518,
+        0,
+        0.39518,
+        0,
+        0.39518
+      ]
+    },
+    {
+      "type": "shape",
+      "background": "#f9c252",
+      "pixelPerfect": true,
+      "points": [
+        0.28852,
+        15.50046,
+        65.37985,
+        71.42061,
+        65.37985,
+        71.42061,
+        64,
+        73,
+        -1.09133,
+        17.07986,
+        0.28852,
+        15.50046
+      ]
+    },
+    {
+      "type": "rect",
+      "background": "#f9c252",
+      "borderColor": "#979797",
+      "rect": [
+        31.32648,
+        29.5,
+        2,
+        16
+      ]
+    },
+    {
+      "type": "rect",
+      "background": "#f9c252",
+      "borderColor": "#979797",
+      "rect": [
+        0,
+        2,
+        2,
+        16
+      ]
+    },
+    {
+      "type": "rect",
+      "background": "#f9c252",
+      "borderColor": "#979797",
+      "rect": [
+        15.66324,
+        15.75,
+        2,
+        16
+      ]
+    },
+    {
+      "type": "shape",
+      "background": "#f9c252",
+      "pixelPerfect": true,
+      "points": [
+        0,
+        6.4832,
+        64,
+        61.50863,
+        64,
+        61.50863,
+        62.62015,
+        61.50863,
+        -1.37985,
+        6.4832,
+        0,
+        6.4832,
+        0,
+        6.4832,
+        0,
+        6.4832
+      ]
+    },
+    {
+      "type": "shape",
+      "background": "#f9c252",
+      "pixelPerfect": true,
+      "points": [
+        0,
+        10.99183,
+        64,
+        66.01726,
+        64,
+        66.01726,
+        62.62015,
+        66.01726,
+        -1.37985,
+        10.99183,
+        0,
+        10.99183,
+        0,
+        10.99183,
+        0,
+        10.99183
+      ]
+    },
+    {
+      "type": "shape",
+      "background": "rgb(123,171,131)",
+      "pixelPerfect": true,
+      "points": [
+        0,
+        18,
+        64,
+        73.02543,
+        64,
+        73.02543,
+        64,
+        82,
+        64,
+        82,
+        0,
+        26.97457,
+        0,
+        26.97457,
+        0,
+        18,
+        0,
+        18,
+        0,
+        18
+      ]
+    },
+    {
+      "type": "rect",
+      "background": "rgb(255,211,122)",
+      "borderColor": "#979797",
+      "rect": [
+        46.98972,
+        70.11568,
+        2,
+        16
+      ]
+    },
+    {
+      "type": "rect",
+      "background": "rgb(255,211,122)",
+      "borderColor": "#979797",
+      "rect": [
+        31.32648,
+        83.23136,
+        2,
+        16
+      ]
+    },
+    {
+      "type": "rect",
+      "background": "rgb(255,211,122)",
+      "borderColor": "#979797",
+      "rect": [
+        15.66324,
+        96.34704,
+        2,
+        16
+      ]
+    },
+    {
+      "type": "rect",
+      "background": "rgb(255,211,122)",
+      "borderColor": "#979797",
+      "rect": [
+        0,
+        109.46272,
+        2,
+        16
+      ]
+    },
+    {
+      "type": "rect",
+      "background": "rgb(255,211,122)",
+      "borderColor": "#979797",
+      "rect": [
+        62.65296,
+        57,
+        2,
+        16
+      ]
+    },
+    {
+      "type": "rect",
+      "background": "rgb(255,211,122)",
+      "borderColor": "#979797",
+      "rect": [
+        92,
+        57,
+        2,
+        16
+      ]
+    },
+    {
+      "type": "rect",
+      "background": "rgb(59,120,69)",
+      "borderColor": "#979797",
+      "gradient": "linear.south",
+      "gradientColor": "rgb(123,171,131)",
+      "rotation": 0.71096,
+      "rect": [
+        -11.25293,
+        45.65252,
+        83.36144,
+        1.96847
+      ]
+    },
+    {
+      "type": "shape",
+      "background": "rgb(255,211,122)",
+      "pixelPerfect": true,
+      "scaleY": -1,
+      "points": [
+        0,
+        55.39518,
+        64,
+        110.42061,
+        64,
+        110.42061,
+        62.62015,
+        112,
+        -1.37985,
+        56.97457,
+        0,
+        55.39518,
+        0,
+        55.39518,
+        0,
+        55.39518
+      ]
+    },
+    {
+      "type": "shape",
+      "background": "rgb(255,211,122)",
+      "pixelPerfect": true,
+      "scaleY": -1,
+      "points": [
+        0.28852,
+        70.50046,
+        65.37985,
+        126.42061,
+        65.37985,
+        126.42061,
+        64,
+        128,
+        -1.09133,
+        72.07986,
+        0.28852,
+        70.50046
+      ]
+    },
+    {
+      "type": "shape",
+      "background": "rgb(255,211,122)",
+      "pixelPerfect": true,
+      "scaleY": -1,
+      "points": [
+        0,
+        61.4832,
+        64,
+        116.50863,
+        64,
+        116.50863,
+        62.62015,
+        116.50863,
+        -1.37985,
+        61.4832,
+        0,
+        61.4832,
+        0,
+        61.4832,
+        0,
+        61.4832
+      ]
+    },
+    {
+      "type": "shape",
+      "background": "rgb(255,211,122)",
+      "pixelPerfect": true,
+      "scaleY": -1,
+      "points": [
+        0,
+        65.99183,
+        64,
+        121.01726,
+        64,
+        121.01726,
+        62.62015,
+        121.01726,
+        -1.37985,
+        65.99183,
+        0,
+        65.99183,
+        0,
+        65.99183,
+        0,
+        65.99183
+      ]
+    },
+    {
+      "type": "rect",
+      "background": "rgb(154,195,161)",
+      "borderColor": "#979797",
+      "rect": [
+        64,
+        73,
+        30,
+        9
+      ]
+    },
+    {
+      "type": "rect",
+      "background": "rgb(255,211,122)",
+      "borderColor": "#979797",
+      "rect": [
+        62.65296,
+        55,
+        31.34704,
+        2
+      ]
+    },
+    {
+      "type": "rect",
+      "background": "rgb(255,211,122)",
+      "borderColor": "#979797",
+      "rect": [
+        62.65296,
+        60.73655,
+        31.34704,
+        1
+      ]
+    },
+    {
+      "type": "rect",
+      "background": "rgb(255,211,122)",
+      "borderColor": "#979797",
+      "rect": [
+        64,
+        71,
+        30,
+        2
+      ]
+    },
+    {
+      "type": "rect",
+      "background": "rgb(255,211,122)",
+      "borderColor": "#979797",
+      "rect": [
+        62.65296,
+        65.86827,
+        31.34704,
+        1
+      ]
+    },
+    {
+      "type": "shape",
+      "background": "rgb(154,195,161)",
+      "pixelPerfect": true,
+      "scaleX": -1,
+      "points": [
+        0,
+        73,
+        64,
+        128.02543,
+        64,
+        128.02543,
+        64,
+        137,
+        64,
+        137,
+        0,
+        81.97457,
+        0,
+        81.97457,
+        0,
+        73,
+        0,
+        73,
+        0,
+        73
+      ]
+    },
+    {
+      "type": "rect",
+      "background": "rgb(59,120,69)",
+      "borderColor": "#979797",
+      "gradient": "linear.south",
+      "gradientColor": "rgb(154,195,161)",
+      "rotation": 5.57396,
+      "rect": [
+        -10.81985,
+        101.65393,
+        86.35245,
+        1.96847
+      ]
+    },
+    {
+      "type": "rect",
+      "background": "rgb(59,120,69)",
+      "borderColor": "#979797",
+      "gradient": "linear.south",
+      "gradientColor": "rgb(59,120,69,0)",
+      "rect": [
+        64.47209,
+        73.76099,
+        29.52791,
+        2.40248
+      ]
+    },
+    {
+      "type": "rect",
+      "background": "rgb(216,216,216)",
+      "borderColor": "#979797",
+      "gradientPack": [
+        "linear",
+        0,
+        0.5,
+        1,
+        0.5,
+        0,
+        "rgb(93,106,126)",
+        0.033,
+        "#7f8ca2",
+        0.962,
+        "#41526c",
+        1,
+        "#283951"
+      ],
+      "rect": [
+        0,
+        184,
+        320,
+        8
+      ]
+    },
+    {
+      "type": "rect",
+      "background": "rgb(59,120,69)",
+      "borderColor": "#979797",
+      "gradient": "linear.south",
+      "gradientColor": "rgba(59,120,69,0)",
+      "rect": [
+        200,
+        35,
+        120,
+        4
+      ]
+    },
+    {
+      "type": "rect",
+      "background": "rgb(154,195,161)",
+      "borderColor": "#979797",
+      "rect": [
+        226,
+        35,
+        1,
+        7
+      ]
+    },
+    {
+      "type": "rect",
+      "background": "rgb(154,195,161)",
+      "borderColor": "#979797",
+      "rect": [
+        233,
+        35,
+        1,
+        7
+      ]
+    },
+    {
+      "type": "rect",
+      "background": "rgb(154,195,161)",
+      "borderColor": "#979797",
+      "rect": [
+        200,
+        35,
+        1,
+        7
+      ]
+    },
+    {
+      "type": "rect",
+      "background": "rgb(154,195,161)",
+      "borderColor": "#979797",
+      "rect": [
+        205,
+        35,
+        1,
+        7
+      ]
+    },
+    {
+      "type": "shape",
+      "background": "rgb(154,195,161)",
+      "pixelPerfect": true,
+      "scaleX": -1,
+      "points": [
+        200,
+        42,
+        211,
+        42,
+        211,
+        45.61022,
+        208.57752,
+        48,
+        200,
+        48,
+        200,
+        42,
+        200,
+        42,
+        200,
+        42
+      ]
+    },
+    {
+      "type": "rect",
+      "background": "rgb(59,120,69)",
+      "borderColor": "#979797",
+      "gradient": "linear.south",
+      "gradientColor": "rgba(59,120,69,0)",
+      "rect": [
+        200,
+        42,
+        11,
+        4
+      ]
+    },
+    {
+      "type": "rect",
+      "background": "rgb(154,195,161)",
+      "borderColor": "#979797",
+      "rect": [
+        210,
+        35,
+        1,
+        13
+      ]
+    },
+    {
+      "type": "rect",
+      "background": "rgb(130,173,137)",
+      "borderColor": "#979797",
+      "rect": [
+        222,
+        106,
+        56,
+        4
+      ]
+    },
+    {
+      "type": "rect",
+      "background": "rgb(130,173,137)",
+      "borderColor": "#979797",
+      "rect": [
+        222,
+        180,
+        56,
+        4
+      ]
+    },
+    {
+      "type": "rect",
+      "background": "rgb(130,173,137)",
+      "borderColor": "#979797",
+      "rect": [
+        222,
+        143,
+        56,
+        4
+      ]
+    },
+    {
+      "type": "shape",
+      "background": "rgb(130,173,137)",
+      "pixelPerfect": true,
+      "scaleX": -1,
+      "rotation": 4.71239,
+      "points": [
+        233.5,
+        102.5,
+        266.5,
+        146.21539,
+        266.5,
+        146.21539,
+        266.5,
+        150.5,
+        233.5,
+        106.78461,
+        233.5,
+        102.5,
+        233.5,
+        102.5,
+        233.5,
+        102.5
+      ]
+    },
+    {
+      "type": "shape",
+      "background": "rgb(130,173,137)",
+      "pixelPerfect": true,
+      "rotation": 4.71239,
+      "points": [
+        233.5,
+        102.5,
+        266.5,
+        146.21539,
+        266.5,
+        146.21539,
+        266.5,
+        150.5,
+        233.5,
+        106.78461,
+        233.5,
+        102.5,
+        233.5,
+        102.5,
+        233.5,
+        102.5
+      ]
+    },
+    {
+      "type": "shape",
+      "background": "rgb(130,173,137)",
+      "pixelPerfect": true,
+      "scaleX": -1,
+      "rotation": 4.71239,
+      "points": [
+        231.5,
+        141.5,
+        268.5,
+        185.21539,
+        268.5,
+        185.21539,
+        268.5,
+        189.5,
+        231.5,
+        145.78461,
+        231.5,
+        141.5,
+        231.5,
+        141.5,
+        231.5,
+        141.5
+      ]
+    },
+    {
+      "type": "shape",
+      "background": "rgb(130,173,137)",
+      "pixelPerfect": true,
+      "rotation": 4.71239,
+      "points": [
+        231.5,
+        141.5,
+        268.5,
+        185.21539,
+        268.5,
+        185.21539,
+        268.5,
+        189.5,
+        231.5,
+        145.78461,
+        231.5,
+        141.5,
+        231.5,
+        141.5,
+        231.5,
+        141.5
+      ]
+    },
+    {
+      "type": "rect",
+      "background": "rgb(130,173,137)",
+      "borderColor": "#979797",
+      "rect": [
+        222,
+        104,
+        8,
+        80
+      ]
+    },
+    {
+      "type": "rect",
+      "background": "rgb(130,173,137)",
+      "borderColor": "#979797",
+      "rect": [
+        270,
+        104,
+        8,
+        80
+      ]
+    },
+    {
+      "type": "rect",
+      "background": "rgb(154,195,161)",
+      "borderColor": "#979797",
+      "rect": [
+        226,
+        42,
+        8,
+        142
+      ]
+    },
+    {
+      "type": "rect",
+      "background": "rgb(59,120,69)",
+      "borderColor": "#979797",
+      "gradient": "linear.south",
+      "gradientColor": "rgba(59,120,69,0)",
+      "rect": [
+        226,
+        42,
+        8,
+        4
+      ]
+    },
+    {
+      "type": "shape",
+      "background": "rgb(154,195,161)",
+      "pixelPerfect": true,
+      "scaleX": -1,
+      "rotation": 4.71239,
+      "points": [
+        206,
+        70,
+        348,
+        148.32341,
+        348,
+        148.32341,
+        348,
+        156,
+        206,
+        77.67659,
+        206,
+        70,
+        206,
+        70,
+        206,
+        70
+      ]
+    },
+    {
+      "type": "shape",
+      "background": "rgb(154,195,161)",
+      "pixelPerfect": true,
+      "rotation": 4.71239,
+      "points": [
+        206,
+        70,
+        348,
+        148.32341,
+        348,
+        148.32341,
+        348,
+        156,
+        206,
+        77.67659,
+        206,
+        70,
+        206,
+        70,
+        206,
+        70
+      ]
+    },
+    {
+      "type": "shape",
+      "background": "rgb(107,35,6)",
+      "pixelPerfect": true,
+      "points": [
+        94,
+        34,
+        106,
+        34,
+        106,
+        34,
+        101.60637,
+        42,
+        94,
+        42,
+        94,
+        42,
+        94,
+        34,
+        94,
+        34,
+        94,
+        34
+      ]
+    },
+    {
+      "type": "oval",
+      "background": "rgba(64,10,0,0)",
+      "borderColor": "#979797",
+      "gradient": "radial.center",
+      "gradientColor": "rgb(64,10,0)",
+      "clipPercentage": 0.5,
+      "clipDirection": "bottom",
+      "scaleX": 2.2,
+      "scaleY": 0.1,
+      "rect": [
+        131.19428,
+        155.19633,
+        57.61143,
+        57.61143
+      ]
+    },
+    {
+      "type": "image",
+      "name": "symbols/图标库/IoT设备/钢厂/灰蓝色/铁水车.json",
+      "displayName": "板车",
+      "scaleX": 0.3,
+      "scaleY": 0.3,
+      "rect": [
+        -83,
+        23.5,
+        486,
+        255
+      ]
+    },
+    {
+      "type": "rect",
+      "background": "rgb(59,120,69)",
+      "borderColor": "#979797",
+      "gradient": "linear.south",
+      "gradientColor": "rgba(59,120,69,0)",
+      "rect": [
+        86,
+        82,
+        8,
+        24
+      ]
+    }
+  ]
+}

@@ -1,0 +1,89 @@
+{
+  "modified": "Thu Sep 24 2020 13:23:56 GMT+0800 (中国标准时间)",
+  "dataBindings": [
+    {
+      "attr": "namec",
+      "valueType": "Color"
+    },
+    {
+      "attr": "name2",
+      "valueType": "String"
+    },
+    {
+      "attr": "name",
+      "valueType": "String"
+    }
+  ],
+  "width": 177,
+  "height": 177,
+  "comps": [
+    {
+      "type": "text",
+      "text": {
+        "func": "attr@name2",
+        "value": "门急诊大楼"
+      },
+      "align": "center",
+      "color": "#32D3EB",
+      "font": "bold 20px sans-serif, Arial",
+      "rect": [
+        46.02313,
+        95.50678,
+        84.95374,
+        28.04564
+      ]
+    },
+    {
+      "type": "shape",
+      "background": "#32D3EB",
+      "borderColor": "#32D3EB",
+      "borderJoin": "bevel",
+      "rotation": 3.92699,
+      "points": [
+        20.97961,
+        105.5296,
+        28.97961,
+        105.5296,
+        28.97961,
+        113.5296
+      ]
+    },
+    {
+      "type": "shape",
+      "background": "#32D3EB",
+      "borderColor": "#32D3EB",
+      "borderJoin": "bevel",
+      "rotation": 0.7854,
+      "points": [
+        144.30537,
+        105.5296,
+        152.30537,
+        105.5296,
+        152.30537,
+        113.5296
+      ]
+    },
+    {
+      "type": "shape",
+      "borderWidth": 1,
+      "borderColor": "#32D3EB",
+      "borderJoin": "bevel",
+      "points": [
+        54.0522,
+        127.76532,
+        123.15921,
+        127.76532,
+        88.59398,
+        127.76532,
+        88.59398,
+        167.96868
+      ],
+      "segments": [
+        1,
+        2,
+        1,
+        2
+      ]
+    }
+  ]
+}

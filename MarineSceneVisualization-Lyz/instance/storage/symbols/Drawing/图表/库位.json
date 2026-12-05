@@ -1,0 +1,219 @@
+{
+  "modified": "Thu May 15 2025 09:48:40 GMT+0800 (中国标准时间)",
+  "background": "rgba(0, 0, 0, 1)",
+  "dataBindings": [
+    {
+      "attr": "percent",
+      "valueType": "Number",
+      "fixed": true
+    },
+    {
+      "attr": "hasData",
+      "valueType": "Boolean"
+    },
+    {
+      "attr": "name",
+      "valueType": "Multiline"
+    },
+    {
+      "attr": "showClean",
+      "valueType": "Boolean"
+    }
+  ],
+  "xAlignmentGuides": [
+    -195
+  ],
+  "width": 68,
+  "height": 48,
+  "comps": [
+    {
+      "type": "roundRect",
+      "borderWidth": 1,
+      "borderColor": "rgba(228, 231, 237, 0.10)",
+      "dashColor": "#2C3E50",
+      "gradientPack": [
+        "linear",
+        0.5,
+        0,
+        0.5,
+        1,
+        0,
+        "rgb(6,16,36)",
+        1,
+        "rgb(13,28,54)"
+      ],
+      "cornerRadius": {
+        "func": "attr@radius",
+        "value": 3.5
+      },
+      "pixelPerfect": true,
+      "layoutH": "leftright",
+      "layoutV": "topbottom",
+      "shadowColor": "rgb(0,13,36)",
+      "shadowBlur": 12,
+      "shadowOffsetX": 0,
+      "shadowOffsetY": 6,
+      "anchorY": 0,
+      "rect": [
+        0.5,
+        0.5,
+        67,
+        47
+      ]
+    },
+    {
+      "type": "roundRect",
+      "borderWidth": 1,
+      "borderColor": "rgba(228, 231, 237, 0.10)",
+      "dashColor": "#2C3E50",
+      "gradientPack": [
+        "linear",
+        0.5,
+        0,
+        0.5,
+        1,
+        0,
+        "rgb(6,16,36)",
+        1,
+        "rgb(13,28,54)"
+      ],
+      "cornerRadius": {
+        "func": "attr@radius",
+        "value": 3.5
+      },
+      "pixelPerfect": true,
+      "layoutH": "leftright",
+      "layoutV": "topbottom",
+      "shadowColor": "rgba(77,157,255,0.65)",
+      "shadowBlur": 24,
+      "shadowOffsetX": 0,
+      "shadowOffsetY": 0,
+      "shadowInset": true,
+      "anchorY": 0,
+      "rect": [
+        0.5,
+        0.5,
+        67,
+        47
+      ]
+    },
+    {
+      "type": "roundRect",
+      "background": "rgba(255, 88, 69, 1)",
+      "borderColor": "rgba(151, 151, 151, 1)",
+      "gradientPack": [
+        "linear",
+        0.5,
+        0,
+        0.5,
+        1,
+        0,
+        "rgba(87,174,255,0.94)",
+        0.83945,
+        "rgba(53,118,230,0.90)",
+        1,
+        "rgba(68,138,235,0.91)"
+      ],
+      "borderGradientPack": [
+        "linear",
+        0,
+        0,
+        1,
+        1,
+        0,
+        "rgba(132, 200, 255, 0.40)",
+        0.5,
+        "rgba(89, 183, 255, 0)",
+        1,
+        "rgba(133, 202, 255, 0.4)"
+      ],
+      "cornerRadius": 3.5,
+      "opacity": {
+        "func": "__ht__function(data, view) {\nreturn data.a(\"percent\") /100\n}"
+      },
+      "layoutH": "leftright",
+      "layoutV": "topbottom",
+      "shadowColor": "rgb(135,201,255)",
+      "shadowBlur": 8,
+      "shadowOffsetX": 0,
+      "shadowOffsetY": 0,
+      "anchorY": 0,
+      "rect": [
+        0.5,
+        0.5,
+        67,
+        47
+      ]
+    },
+    {
+      "type": "text",
+      "text": {
+        "func": "attr@name",
+        "value": "组串"
+      },
+      "align": "center",
+      "color": "rgb(184,224,255)",
+      "font": "12px D-DIN-PRO-Medium",
+      "visible": {
+        "func": "attr@hasData"
+      },
+      "layoutH": "center",
+      "layoutV": "top",
+      "rect": [
+        -6,
+        8.5,
+        80,
+        12
+      ]
+    },
+    {
+      "type": "ht.drawing.textBox",
+      "visible": {
+        "func": "attr@hasData"
+      },
+      "layoutH": "center",
+      "layoutV": "center",
+      "displayName": "textBox",
+      "rect": [
+        -14,
+        23.5,
+        96,
+        16
+      ],
+      "onClick": "__ht__function(event, data, view, point, width, height) {\nreturn ht.drawing.textBoxInteractor.onClick.apply(this, arguments);\n}",
+      "onDoubleClick": "__ht__function(event, data, view, point, width, height) {\nreturn ht.drawing.textBoxInteractor.onDoubleClick.apply(this, arguments);\n}",
+      "onContextMenu": "__ht__function(event, data, view, point, width, height) {\nreturn ht.drawing.textBoxInteractor.onContextMenu.apply(this, arguments);\n}",
+      "onDown": "__ht__function(event, data, view, point, width, height) {\nreturn ht.drawing.textBoxInteractor.onDown.apply(this, arguments);\n}",
+      "onUp": "__ht__function(event, data, view, point, width, height) {\nreturn ht.drawing.textBoxInteractor.onUp.apply(this, arguments);\n}",
+      "onMove": "__ht__function(event, data, view, point, width, height) {\nreturn ht.drawing.textBoxInteractor.onMove.apply(this, arguments);\n}",
+      "onEnter": "__ht__function(event, data, view, point, width, height) {\nreturn ht.drawing.textBoxInteractor.onEnter.apply(this, arguments);\n}",
+      "onHover": "__ht__function(event, data, view, point, width, height) {\nreturn ht.drawing.textBoxInteractor.onHover.apply(this, arguments);\n}",
+      "onLeave": "__ht__function(event, data, view, point, width, height) {\nreturn ht.drawing.textBoxInteractor.onLeave.apply(this, arguments);\n}",
+      "onBeginDrag": "__ht__function(event, data, view, point, width, height) {\nreturn ht.drawing.textBoxInteractor.onBeginDrag.apply(this, arguments);\n}",
+      "onDrag": "__ht__function(event, data, view, point, width, height) {\nreturn ht.drawing.textBoxInteractor.onDrag.apply(this, arguments);\n}",
+      "onEndDrag": "__ht__function(event, data, view, point, width, height) {\nreturn ht.drawing.textBoxInteractor.onEndDrag.apply(this, arguments);\n}",
+      "onScroll": "__ht__function(event, data, view, point, width, height) {\nreturn ht.drawing.textBoxInteractor.onScroll.apply(this, arguments);\n}",
+      "content": {
+        "func": "__ht__function(data, view) {\nreturn data.a(\"percent\")+\"{unit|%}\"\n}",
+        "value": "20{unit|%}"
+      },
+      "font": "14px D-DIN-PRO-Medium",
+      "color": "rgba(255, 255, 255, 1)",
+      "align": "center",
+      "lineHeight": 14,
+      "rich": [
+        {
+          "styleName": "unit",
+          "type": "text",
+          "font": "10px D-DIN-PRO-Medium",
+          "color": "rgba(255, 255, 255, 0.6)",
+          "vAlign": "bottom",
+          "lineHeight": 14,
+          "shadowBlur": 6,
+          "shadowOffsetX": 3,
+          "shadowOffsetY": 3
+        }
+      ]
+    }
+  ]
+}

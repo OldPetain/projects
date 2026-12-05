@@ -1,0 +1,55 @@
+{
+  "modified": "Wed Aug 21 2024 14:47:02 GMT+0800 (GMT+08:00)",
+  "dataBindings": [
+    {
+      "attr": "ht.background",
+      "valueType": "Color"
+    },
+    {
+      "attr": "ht.text",
+      "valueType": "Multiline"
+    }
+  ],
+  "width": 194.75668,
+  "height": 45.8251,
+  "fitSize": true,
+  "comps": [
+    {
+      "type": "roundRect",
+      "background": {
+        "func": "attr@ht.background",
+        "value": "rgba(222,177,42,0.60)"
+      },
+      "borderColor": "#979797",
+      "cornerRadius": 22.91255,
+      "pixelPerfect": true,
+      "layoutH": "leftright",
+      "layoutV": "topbottom",
+      "rect": [
+        0,
+        0,
+        194.75668,
+        45.8251
+      ]
+    },
+    {
+      "type": "text",
+      "text": {
+        "func": "attr@ht.text",
+        "value": "Gold Medal"
+      },
+      "align": "center",
+      "color": "rgb(255,255,255)",
+      "font": "bold 24px Arial",
+      "layoutH": "center",
+      "layoutV": "center",
+      "displayName": "",
+      "rect": [
+        24.07843,
+        1.6604,
+        139.6352,
+        44.1647
+      ]
+    }
+  ]
+}

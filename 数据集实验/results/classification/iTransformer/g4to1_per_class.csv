@@ -1,0 +1,4 @@
+model,class_id,class_name,accuracy,precision,recall,f1,support
+iTransformer,0,00mm,0.0,0.0,0.0,0.0,50
+iTransformer,1,02mm,1.0,0.8928571428571429,1.0,0.9433962264150945,50
+iTransformer,2,20mm,0.94,0.5,0.94,0.6527777777777778,50

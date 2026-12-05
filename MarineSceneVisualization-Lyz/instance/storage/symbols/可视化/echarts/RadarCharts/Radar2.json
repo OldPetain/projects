@@ -1,0 +1,83 @@
+{
+  "modified": "Sun Feb 18 2024 10:22:13 GMT+0800 (GMT+08:00)",
+  "dataBindings": [
+    {
+      "attr": "series0.data0.value",
+      "valueType": "Object",
+      "defaultValue": [
+        925,
+        345,
+        846,
+        742,
+        264,
+        813
+      ],
+      "group": "chart"
+    },
+    {
+      "attr": "chart.radar",
+      "valueType": "Object",
+      "name": "雷达图坐标系",
+      "defaultValue": {
+        "indicator": [
+          {
+            "name": "防御",
+            "max": 1000
+          },
+          {
+            "name": "速度",
+            "max": 1000
+          },
+          {
+            "name": "穿透",
+            "max": 1000
+          },
+          {
+            "name": "攻击",
+            "max": 1000
+          },
+          {
+            "name": "闪躲",
+            "max": 1000
+          }
+        ]
+      }
+    },
+    {
+      "attr": "series0.data1.value",
+      "valueType": "Object",
+      "defaultValue": [
+        145,
+        247,
+        654,
+        475,
+        576,
+        756
+      ]
+    },
+    {
+      "attr": "chart.text",
+      "valueType": "String",
+      "defaultValue": "多线雷达图",
+      "name": "主标题"
+    },
+    {
+      "attr": "chart.subtext",
+      "valueType": "String",
+      "defaultValue": "一个简单的多线雷达图",
+      "name": "副标题"
+    },
+    {
+      "attr": "chart.backgroundColor",
+      "valueType": "Color",
+      "name": "背景色",
+      "defaultValue": "#fff"
+    }
+  ],
+  "snapshotURL": "assets/2D/snapshot/RadarCharts/Radar2.png",
+  "renderHTML": "__ht__function(data, gv, cache) {var option = {\r\n    color: [\r\n        \"rgb(238,102,102)\",\r\n        \"#5B8FF9\"\r\n    ],\r\n    title: {\r\n    },\r\n    backgroundColor: 'transparent',\r\n    tooltip: {\r\n\r\n    },\r\n    legend: {\r\n        left: 'left',\r\n        top: 'middle',\r\n        orient: 'vertical',\r\n        data: ['红方', '蓝方']\r\n    },\r\n    radar: {\r\n        // shape: 'circle',\r\n        indicator: [\r\n            { name: '防御', max: 1000 },\r\n            { name: '速度', max: 1000 },\r\n            { name: '穿透', max: 1000 },\r\n            { name: '攻击', max: 1000 },\r\n            { name: '闪躲', max: 1000 }\r\n        ]\r\n    },\r\n    series: [\r\n        {\r\n            type: 'radar',\r\n            data: [\r\n                {\r\n                    value: [4200, 3000, 20000, 35000, 50000, 18000],\r\n                    name: '红方',\r\n                    areaStyle: {\r\n                        color: 'rgba(238,102,102,0.2)'\r\n                    }\r\n                },\r\n                {\r\n                    value: [5000, 14000, 28000, 26000, 42000, 21000],\r\n                    name: '蓝方',\r\n                    areaStyle: {\r\n                        color: 'rgba(91,143,249,0.2)'\r\n                    }\r\n\r\n                }\r\n            ]\r\n        }\r\n    ]\r\n};\r\n\r\nif (!cache.htmlView) {\r\n    cache.htmlView = document.createElement('div');\r\n    cache.htmlView.style.position = 'absolute';\r\n    cache.htmlChart = echarts.init(cache.htmlView);\r\n\r\n    // layoutHTML will be called when the data needs to be drawing\r\n    cache.htmlView.layoutHTML = function () {\r\n        gv.layoutHTML(data, cache.htmlView, false);\r\n        cache.htmlChart.resize();\r\n    };\r\n}\r\n\r\n// update data\r\noption.series[0].data[0].value = data.a('series0.data0.value');\r\noption.series[0].data[1].value = data.a('series0.data1.value');\r\ndata.a('chart.text') && (option.title.text = data.a('chart.text'));\r\ndata.a('chart.subtext') && (option.title.subtext = data.a('chart.subtext'));\r\ndata.a('chart.backgroundColor') && (option.backgroundColor = data.a('chart.backgroundColor'));\r\noption.radar = data.a('chart.radar');\r\ncache.htmlChart.setOption(option);\r\n\r\n// html for showing\r\nreturn cache.htmlView;}",
+  "width": 500,
+  "height": 376,
+  "pixelPerfect": false,
+  "comps": []
+}

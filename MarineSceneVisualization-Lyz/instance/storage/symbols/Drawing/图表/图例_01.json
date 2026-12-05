@@ -1,0 +1,144 @@
+{
+  "modified": "Wed May 21 2025 14:54:48 GMT+0800 (GMT+08:00)",
+  "background": "rgb(0,0,0)",
+  "dataBindings": [],
+  "width": 160,
+  "height": 44,
+  "fitSize": true,
+  "clip": true,
+  "comps": [
+    {
+      "type": "shape",
+      "gradientPack": [
+        "linear",
+        0,
+        0.5,
+        1,
+        0.5,
+        0,
+        "rgba(22,81,245,0.00)",
+        1,
+        "rgb(101,167,247)"
+      ],
+      "opacity": 0.2,
+      "layoutH": "right",
+      "layoutV": "center",
+      "points": [
+        138,
+        44.00148,
+        160,
+        22.00148,
+        160,
+        0.00148,
+        44,
+        0.00148,
+        0,
+        44.00148,
+        138,
+        44.00148
+      ]
+    },
+    {
+      "type": "shape",
+      "fillRule": "evenodd",
+      "gradientPack": [
+        "linear",
+        0,
+        0.5,
+        1,
+        0.5,
+        0,
+        "rgba(22,81,245,0.00)",
+        1,
+        "rgb(101,167,247)"
+      ],
+      "pixelPerfect": true,
+      "opacity": 0.2,
+      "layoutH": "right",
+      "layoutV": "center",
+      "points": [
+        142,
+        40,
+        138,
+        44,
+        10,
+        44,
+        14,
+        40
+      ]
+    },
+    {
+      "type": "image",
+      "color": {
+        "func": "attr@color",
+        "value": "rgb(255,156,156)"
+      },
+      "name": "symbols/Drawing/染色.json",
+      "layoutH": "left",
+      "layoutV": "center",
+      "displayName": "染色",
+      "rect": [
+        0.5,
+        0.5,
+        174,
+        22
+      ]
+    },
+    {
+      "type": "text",
+      "text": {
+        "func": "attr@name",
+        "value": "运行"
+      },
+      "color": {
+        "func": "attr@color",
+        "value": "rgb(156,225,255)"
+      },
+      "font": "16px D-DIN-PRO-Medium,D-DIN-PRO-500-Medium",
+      "layoutH": "left",
+      "layoutV": "center",
+      "anchorX": 0,
+      "rect": [
+        21.969,
+        0,
+        56,
+        22
+      ]
+    },
+    {
+      "type": "text",
+      "text": {
+        "func": "attr@name",
+        "value": "运行"
+      },
+      "color": "rgb(255,255,255)",
+      "font": "16px D-DIN-PRO-Medium,D-DIN-PRO-500-Medium",
+      "opacity": 0.2,
+      "layoutH": "left",
+      "layoutV": "center",
+      "anchorX": 0,
+      "rect": [
+        21.969,
+        0,
+        56,
+        22
+      ]
+    },
+    {
+      "type": "text",
+      "text": {
+        "func": "attr@value",
+        "value": "123"
+      },
+      "align": "right",
+      "color": "rgb(255,255,255)",
+      "font": "18px D-DIN-PRO-Medium,D-DIN-PRO-500-Medium",
+      "rect": [
+        92,
+        18.91742,
+        50,
+        25.97902
+      ]
+    }
+  ]
+}

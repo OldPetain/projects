@@ -1,0 +1,4 @@
+model,class_id,class_name,accuracy,precision,recall,f1,support
+Informer,0,00mm,1.0,1.0,1.0,1.0,50
+Informer,1,02mm,0.38,1.0,0.38,0.5507246376811594,50
+Informer,2,20mm,1.0,0.6172839506172839,1.0,0.7633587786259542,50

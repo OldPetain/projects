@@ -1,0 +1,122 @@
+{
+  "modified": "Fri May 16 2025 17:41:50 GMT+0800 (中国标准时间)",
+  "background": "rgba(0, 0, 0, 1)",
+  "dataBindings": [],
+  "xAlignmentGuides": [
+    55.2
+  ],
+  "width": 320,
+  "height": 80,
+  "boundExtend": 40,
+  "fitSize": true,
+  "comps": [
+    {
+      "type": "image",
+      "name": "symbols/Drawing/布局/纹理.json",
+      "opacity": 0.4,
+      "layoutH": "leftright",
+      "layoutV": "topbottom",
+      "displayName": "纹理",
+      "rect": [
+        -4,
+        -4,
+        328,
+        88
+      ]
+    },
+    {
+      "type": "ht.drawing.commonAnimation",
+      "layoutH": "left",
+      "layoutV": "top",
+      "displayName": "commonAnimation",
+      "rect": [
+        -16,
+        -16,
+        32,
+        32
+      ],
+      "image": "symbols/Drawing/布局/闪烁2.json",
+      "padding": [
+        4
+      ],
+      "rotateStep": 0.00349,
+      "opacityEnabled": true,
+      "opacityStep": 0.013
+    },
+    {
+      "type": "ht.drawing.commonAnimation",
+      "opacity": 0.5,
+      "layoutH": "left",
+      "layoutV": "top",
+      "displayName": "commonAnimation",
+      "scaleY": -1,
+      "rect": [
+        -14,
+        -8,
+        20,
+        20
+      ],
+      "image": "symbols/Drawing/布局/闪烁2.json",
+      "padding": [
+        4
+      ],
+      "rotateStep": -0.01745,
+      "opacityEnabled": true,
+      "opacityStep": 0.007
+    },
+    {
+      "type": "ht.drawing.commonAnimation",
+      "layoutH": "right",
+      "layoutV": "bottom",
+      "displayName": "commonAnimation",
+      "rect": [
+        314,
+        72,
+        16,
+        16
+      ],
+      "image": "symbols/Drawing/布局/闪烁2.json",
+      "padding": [
+        4
+      ],
+      "rotateStep": -0.00262,
+      "opacityEnabled": true
+    },
+    {
+      "type": "ht.drawing.commonAnimation",
+      "opacity": 0.5,
+      "layoutH": "right",
+      "layoutV": "bottom",
+      "displayName": "commonAnimation",
+      "scaleY": -1,
+      "rect": [
+        304,
+        64,
+        28,
+        28
+      ],
+      "image": "symbols/Drawing/布局/闪烁2.json",
+      "padding": [
+        4
+      ],
+      "rotateStep": -0.00698,
+      "opacityEnabled": true,
+      "opacityStep": 0.006
+    },
+    {
+      "type": "image",
+      "name": "symbols/Drawing/布局/纹理.json",
+      "opacity": 0.4,
+      "layoutH": "leftright",
+      "layoutV": "topbottom",
+      "displayName": "纹理",
+      "rotation": 3.14159,
+      "rect": [
+        -4,
+        -4,
+        328,
+        88
+      ]
+    }
+  ]
+}

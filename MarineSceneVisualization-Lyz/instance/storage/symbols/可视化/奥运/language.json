@@ -1,0 +1,44 @@
+{
+  "modified": "Tue Aug 20 2024 16:46:46 GMT+0800 (GMT+08:00)",
+  "background": "rgb(61,61,61)",
+  "dataBindings": [
+    {
+      "attr": "language",
+      "valueType": "Multiline",
+      "defaultValue": "ZN"
+    }
+  ],
+  "width": 79.69641,
+  "height": 67.88751,
+  "comps": [
+    {
+      "type": "oval",
+      "background": "rgb(255,255,255)",
+      "borderColor": "#979797",
+      "pixelPerfect": true,
+      "rect": [
+        5.90445,
+        0,
+        67.88751,
+        67.88751
+      ]
+    },
+    {
+      "type": "text",
+      "text": {
+        "func": "attr@language",
+        "value": "ZH"
+      },
+      "align": "center",
+      "color": "rgb(141,141,166)",
+      "font": "bold 22px Arial",
+      "displayName": "",
+      "rect": [
+        0,
+        14.07555,
+        79.69641,
+        44.1647
+      ]
+    }
+  ]
+}

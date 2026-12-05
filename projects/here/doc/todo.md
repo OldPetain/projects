@@ -1,0 +1,17 @@
+# TODO List
+
+## Urgent
+
+## High Priority
+
+- 修复非 terminal 的 stdin 支持
+
+## Medium Priority
+
+- 修复 `riscv32` 支持
+- 让 ram size 可配置
+- 将 linux kernel 加入 CI
+
+## Low Priority
+
+- instr_dict.json 中的 slli 等位移操作的问题

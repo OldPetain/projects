@@ -1,0 +1,32 @@
+{
+  "modified": "Tue Apr 15 2025 14:21:04 GMT+0800 (中国标准时间)",
+  "background": "rgb(0,0,0)",
+  "width": 16,
+  "height": 16,
+  "comps": [
+    {
+      "type": "nStar",
+      "background": "#D8D8D8",
+      "borderColor": "#979797",
+      "gradientPack": [
+        "radial",
+        0.5,
+        0.5,
+        0.5,
+        0,
+        "rgb(115,192,255)",
+        1,
+        "rgb(26,143,232)"
+      ],
+      "starSide": 5,
+      "cornerRadius": 0.89751,
+      "starRatio": 0.56032,
+      "rect": [
+        -0.5,
+        -0.5,
+        17,
+        17
+      ]
+    }
+  ]
+}

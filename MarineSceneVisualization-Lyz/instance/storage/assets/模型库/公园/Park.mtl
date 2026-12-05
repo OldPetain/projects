@@ -1,0 +1,230 @@
+# 3ds Max Wavefront OBJ Exporter v0.97b - (c)2007 guruware
+# File Created: 06.12.2023 08:37:00
+
+newmtl BG
+	Ns 66.438560
+	Ni 1.500000
+	d 1.000000
+	Tr 0.000000
+	Tf 1.000000 1.000000 1.000000 
+	illum 2
+	Ka 0.000000 0.000000 0.000000
+	Kd 0.800000 0.800000 0.800000
+	Ks 0.000000 0.000000 0.000000
+	Ke 0.800000 0.800000 0.800000
+	map_Ka C:\Users\mayn\Desktop\Park\mt_koi_map71_box.png
+	map_Kd C:\Users\mayn\Desktop\Park\mt_koi_map71_box.png
+
+newmtl Star
+	Ns 66.438560
+	Ni 1.500000
+	d 1.000000
+	Tr 0.000000
+	Tf 1.000000 1.000000 1.000000 
+	illum 2
+	Ka 0.000000 0.000000 0.000000
+	Kd 0.800000 0.800000 0.800000
+	Ks 0.000000 0.000000 0.000000
+	Ke 0.800000 0.800000 0.800000
+	map_Ka C:\Users\mayn\Desktop\Park\mt_koi_map71_sky_star.png
+	map_Kd C:\Users\mayn\Desktop\Park\mt_koi_map71_sky_star.png
+	map_d C:\Users\mayn\Desktop\Park\mt_koi_map71_sky_star.png
+
+newmtl Tree
+	Ns 66.438560
+	Ni 1.500000
+	d 1.000000
+	Tr 0.000000
+	Tf 1.000000 1.000000 1.000000 
+	illum 2
+	Ka 0.000000 0.000000 0.000000
+	Kd 0.800000 0.800000 0.800000
+	Ks 0.000000 0.000000 0.000000
+	Ke 0.800000 0.800000 0.800000
+	map_Ka C:\Users\mayn\Desktop\Park\mt_koi_map71_tree_00_00.png
+	map_Kd C:\Users\mayn\Desktop\Park\mt_koi_map71_tree_00_00.png
+
+newmtl Fountain
+	Ns 66.438560
+	Ni 1.500000
+	d 1.000000
+	Tr 0.000000
+	Tf 1.000000 1.000000 1.000000 
+	illum 2
+	Ka 0.000000 0.000000 0.000000
+	Kd 0.800000 0.800000 0.800000
+	Ks 0.000000 0.000000 0.000000
+	Ke 0.800000 0.800000 0.800000
+	map_Ka C:\Users\mayn\Desktop\Park\mt_koi_map71_hunsui_00.png
+	map_Kd C:\Users\mayn\Desktop\Park\mt_koi_map71_hunsui_00.png
+
+newmtl Water
+	Ns 66.438560
+	Ni 1.500000
+	d 1.000000
+	Tr 0.000000
+	Tf 1.000000 1.000000 1.000000 
+	illum 2
+	Ka 0.000000 0.000000 0.000000
+	Kd 0.800000 0.800000 0.800000
+	Ks 0.000000 0.000000 0.000000
+	Ke 0.800000 0.800000 0.800000
+	map_Ka C:\Users\mayn\Desktop\Park\mt_koi_map71_water_00.png
+	map_Kd C:\Users\mayn\Desktop\Park\mt_koi_map71_water_00.png
+
+newmtl ikegaki_002
+	Ns 66.438560
+	Ni 1.500000
+	d 1.000000
+	Tr 0.000000
+	Tf 1.000000 1.000000 1.000000 
+	illum 2
+	Ka 0.000000 0.000000 0.000000
+	Kd 0.800000 0.800000 0.800000
+	Ks 0.000000 0.000000 0.000000
+	Ke 0.800000 0.800000 0.800000
+	map_Ka C:\Users\mayn\Desktop\Park\mt_koi_map71_ikegaki_00.png
+	map_Kd C:\Users\mayn\Desktop\Park\mt_koi_map71_ikegaki_00.png
+
+newmtl road
+	Ns 66.438560
+	Ni 1.500000
+	d 1.000000
+	Tr 0.000000
+	Tf 1.000000 1.000000 1.000000 
+	illum 2
+	Ka 0.000000 0.000000 0.000000
+	Kd 0.800000 0.800000 0.800000
+	Ks 0.000000 0.000000 0.000000
+	Ke 0.800000 0.800000 0.800000
+	map_Ka C:\Users\mayn\Desktop\Park\mt_koi_map71_shadow_00.png
+	map_Kd C:\Users\mayn\Desktop\Park\mt_koi_map71_shadow_00.png
+	map_d C:\Users\mayn\Desktop\Park\mt_koi_map71_shadow_00.png
+
+newmtl Lightpole
+	Ns 50.391872
+	Ni 1.500000
+	d 1.000000
+	Tr 0.000000
+	Tf 1.000000 1.000000 1.000000 
+	illum 2
+	Ka 0.000000 0.000000 0.000000
+	Kd 0.876471 0.876471 0.876471
+	Ks 0.219118 0.219118 0.219118
+	Ke 0.000000 0.000000 0.000000
+	map_refl Map__1_Reflect_Refract.tga
+
+newmtl Chair
+	Ns 66.438560
+	Ni 1.500000
+	d 1.000000
+	Tr 0.000000
+	Tf 1.000000 1.000000 1.000000 
+	illum 2
+	Ka 0.000000 0.000000 0.000000
+	Kd 0.800000 0.800000 0.800000
+	Ks 0.000000 0.000000 0.000000
+	Ke 0.800000 0.800000 0.800000
+	map_Ka C:\Users\mayn\Desktop\Park\mt_koi_map71_isu_00_00.png
+	map_Kd C:\Users\mayn\Desktop\Park\mt_koi_map71_isu_00_00.png
+
+newmtl Tree_Branch
+	Ns 66.438560
+	Ni 1.500000
+	d 1.000000
+	Tr 0.000000
+	Tf 1.000000 1.000000 1.000000 
+	illum 2
+	Ka 0.000000 0.000000 0.000000
+	Kd 0.800000 0.800000 0.800000
+	Ks 0.000000 0.000000 0.000000
+	Ke 0.800000 0.800000 0.800000
+	map_Ka C:\Users\mayn\Desktop\Park\mt_koi_map71_ki_02_01.png
+	map_Kd C:\Users\mayn\Desktop\Park\mt_koi_map71_ki_02_01.png
+
+newmtl Grass_001
+	Ns 66.438560
+	Ni 1.500000
+	d 1.000000
+	Tr 0.000000
+	Tf 1.000000 1.000000 1.000000 
+	illum 2
+	Ka 0.000000 0.000000 0.000000
+	Kd 0.800000 0.800000 0.800000
+	Ks 0.000000 0.000000 0.000000
+	Ke 0.800000 0.800000 0.800000
+	map_Ka C:\Users\mayn\Desktop\Park\mt_koi_map71_isigaki_00.png
+	map_Kd C:\Users\mayn\Desktop\Park\mt_koi_map71_isigaki_00.png
+
+newmtl Road
+	Ns 66.438560
+	Ni 1.500000
+	d 1.000000
+	Tr 0.000000
+	Tf 1.000000 1.000000 1.000000 
+	illum 2
+	Ka 0.000000 0.000000 0.000000
+	Kd 0.800000 0.800000 0.800000
+	Ks 0.000000 0.000000 0.000000
+	Ke 0.800000 0.800000 0.800000
+	map_Ka C:\Users\mayn\Desktop\Park\mt_koi_map71_asufa00.png
+	map_Kd C:\Users\mayn\Desktop\Park\mt_koi_map71_asufa00.png
+
+newmtl Grass
+	Ns 66.438560
+	Ni 1.500000
+	d 1.000000
+	Tr 0.000000
+	Tf 1.000000 1.000000 1.000000 
+	illum 2
+	Ka 0.000000 0.000000 0.000000
+	Kd 0.800000 0.800000 0.800000
+	Ks 0.000000 0.000000 0.000000
+	Ke 0.800000 0.800000 0.800000
+	map_Ka C:\Users\mayn\Desktop\Park\mt_koi_map71_sibahu_00.png
+	map_Kd C:\Users\mayn\Desktop\Park\mt_koi_map71_sibahu_00.png
+
+newmtl koi
+	Ns 66.438560
+	Ni 1.500000
+	d 1.000000
+	Tr 0.000000
+	Tf 1.000000 1.000000 1.000000 
+	illum 2
+	Ka 0.000000 0.000000 0.000000
+	Kd 0.800000 0.800000 0.800000
+	Ks 0.000000 0.000000 0.000000
+	Ke 0.800000 0.800000 0.800000
+	map_Ka C:\Users\mayn\Desktop\Park\mt_koi_map71_kusa_00.png
+	map_Kd C:\Users\mayn\Desktop\Park\mt_koi_map71_kusa_00.png
+	map_d C:\Users\mayn\Desktop\Park\mt_koi_map71_kusa_00.png
+
+newmtl Background_Tree
+	Ns 66.438560
+	Ni 1.500000
+	d 1.000000
+	Tr 0.000000
+	Tf 1.000000 1.000000 1.000000 
+	illum 2
+	Ka 0.000000 0.000000 0.000000
+	Kd 0.800000 0.800000 0.800000
+	Ks 0.000000 0.000000 0.000000
+	Ke 0.800000 0.800000 0.800000
+	map_Ka C:\Users\mayn\Desktop\Park\mt_koi_map71_tree_kakiwari_00.png
+	map_Kd C:\Users\mayn\Desktop\Park\mt_koi_map71_tree_kakiwari_00.png
+	map_d C:\Users\mayn\Desktop\Park\mt_koi_map71_tree_kakiwari_00.png
+
+newmtl Tree_Leaves
+	Ns 66.438560
+	Ni 1.500000
+	d 1.000000
+	Tr 0.000000
+	Tf 1.000000 1.000000 1.000000 
+	illum 2
+	Ka 0.000000 0.000000 0.000000
+	Kd 0.800000 0.800000 0.800000
+	Ks 0.000000 0.000000 0.000000
+	Ke 0.800000 0.800000 0.800000
+	map_Ka C:\Users\mayn\Desktop\Park\mt_koi_map71_tree_leaf01.png
+	map_Kd C:\Users\mayn\Desktop\Park\mt_koi_map71_tree_leaf01.png
+	map_d C:\Users\mayn\Desktop\Park\mt_koi_map71_tree_leaf01.png

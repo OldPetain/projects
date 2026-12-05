@@ -1,0 +1,79 @@
+{
+  "modified": "Thu Apr 21 2022 13:41:18 GMT+0800 (中国标准时间)",
+  "dataBindings": [
+    {
+      "attr": "pct",
+      "valueType": "Multiline",
+      "defaultValue": "15"
+    },
+    {
+      "attr": "name",
+      "valueType": "Multiline"
+    }
+  ],
+  "width": 121,
+  "height": 26,
+  "comps": [
+    {
+      "type": "text",
+      "text": {
+        "func": "__ht__function(data, view) {\nvar pct = data.a('pct');\r\nreturn Number(pct).toFixed(0);\n}",
+        "value": "15"
+      },
+      "align": "center",
+      "color": "rgb(242,75,78)",
+      "font": "16px MicrosoftYaHei, \"Microsoft YaHei\"",
+      "pixelPerfect": true,
+      "rect": [
+        74.01379,
+        11.2172,
+        31.001,
+        0.001
+      ]
+    },
+    {
+      "type": "text",
+      "text": {
+        "func": "attr@name",
+        "value": "阀开度"
+      },
+      "align": "right",
+      "color": "#e2e2e2",
+      "font": "16px MicrosoftYaHei, \"Microsoft YaHei\"",
+      "pixelPerfect": true,
+      "rect": [
+        79.35869,
+        10.2172,
+        0.001,
+        0.001
+      ]
+    },
+    {
+      "type": "text",
+      "text": "%",
+      "align": "center",
+      "color": "#e2e2e2",
+      "font": "16px MicrosoftYaHei, \"Microsoft YaHei\"",
+      "pixelPerfect": true,
+      "rect": [
+        110.92843,
+        11.2172,
+        0.001,
+        0.001
+      ]
+    },
+    {
+      "type": "image",
+      "name": "symbols/图纸案例/流程图/空调/进度条.json",
+      "displayName": "进度条",
+      "scaleX": 0.95,
+      "scaleY": 0.95,
+      "rect": [
+        28.59703,
+        20.11713,
+        76,
+        6
+      ]
+    }
+  ]
+}

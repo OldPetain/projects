@@ -1,0 +1,73 @@
+{
+  "modified": "Sun Feb 18 2024 10:19:49 GMT+0800 (GMT+08:00)",
+  "dataBindings": [
+    {
+      "attr": "yAxis.data",
+      "valueType": "Object",
+      "defaultValue": [
+        "大连",
+        "北京",
+        "天津",
+        "青岛",
+        "成都",
+        "上海",
+        "厦门"
+      ],
+      "group": "chart"
+    },
+    {
+      "attr": "series0.data",
+      "valueType": "Object",
+      "defaultValue": [
+        150,
+        230,
+        224,
+        218,
+        135,
+        147,
+        260
+      ]
+    },
+    {
+      "attr": "series1.data",
+      "valueType": "Object",
+      "defaultValue": [
+        253,
+        145,
+        156,
+        319,
+        278,
+        98,
+        45
+      ]
+    },
+    {
+      "attr": "colors",
+      "valueType": "Object"
+    },
+    {
+      "attr": "chart.text",
+      "valueType": "String",
+      "defaultValue": "百分比堆叠条形图",
+      "name": "主标题"
+    },
+    {
+      "attr": "chart.subtext",
+      "valueType": "String",
+      "defaultValue": "一个简单的百分比堆叠条形图",
+      "name": "副标题"
+    },
+    {
+      "attr": "chart.backgroundColor",
+      "valueType": "Color",
+      "name": "背景色",
+      "defaultValue": "#fff"
+    }
+  ],
+  "snapshotURL": "assets/2D/snapshot/BarCharts/PercentStackedBar.png",
+  "renderHTML": "__ht__function(data, gv, cache) {var option = {\r\n    title: {\r\n    },\r\n    backgroundColor: 'transparent',\r\n    tooltip: {\r\n        trigger: 'axis',\r\n        axisPointer: {\r\n            type: 'shadow' // 'shadow' as default; can also be 'line' or 'shadow'\r\n        },\r\n        formatter: function (params) {\r\n            var html = params[0].name;\r\n            console.log(params);\r\n            params.forEach(function (series) {\r\n                html += '<br/>' + series.marker + series.seriesName + ' : ' + series.value + '%';\r\n            })\r\n            return html;\r\n        }\r\n    },\r\n    legend: {},\r\n    grid: {\r\n        left: '3%',\r\n        right: '4%',\r\n        bottom: '3%',\r\n        containLabel: true\r\n    },\r\n    xAxis: {\r\n        show: false,\r\n        max: 100,\r\n\r\n    },\r\n    yAxis: {\r\n        type: 'category',\r\n        data: []\r\n    },\r\n    series: [\r\n        {\r\n            name: '2008',\r\n            type: 'bar',\r\n            stack: 'total',\r\n            label: {\r\n                show: true,\r\n                formatter: '{c}%'\r\n            },\r\n            emphasis: {\r\n                focus: 'series'\r\n            },\r\n            data: []\r\n        },\r\n        {\r\n            name: '2022',\r\n            type: 'bar',\r\n            stack: 'total',\r\n            label: {\r\n                show: true,\r\n                formatter: '{c}%'\r\n            },\r\n            emphasis: {\r\n                focus: 'series'\r\n            },\r\n            data: []\r\n        }\r\n    ]\r\n};\r\n\r\nif (!cache.htmlView) {\r\n    cache.htmlView = document.createElement('div');\r\n    cache.htmlView.style.position = 'absolute';\r\n    cache.htmlChart = echarts.init(cache.htmlView);\r\n\r\n    // layoutHTML will be called when the data needs to be drawing\r\n    cache.htmlView.layoutHTML = function () {\r\n        gv.layoutHTML(data, cache.htmlView, false);\r\n        cache.htmlChart.resize();\r\n    };\r\n}\r\n\r\n// update data\r\n\r\noption.yAxis.data = data.a('yAxis.data');\r\nvar data0 = ht.Default.clone(data.a('series0.data'));\r\nvar data1 = ht.Default.clone(data.a('series1.data'));\r\nif (cache.data0 !== ht.Default.stringify(data0) || cache.data1 !== ht.Default.stringify(data1)) {\r\n    cache.data0 = ht.Default.stringify(data0)\r\n    cache.data1 = ht.Default.stringify(data1)\r\n    var eachData = data0.length > data1.length ? ht.Default.clone(data0) : ht.Default.clone(data1);\r\n    for (var i = 0; i < eachData.length; i++) {\r\n        data0[i] = data0[i] || 0;\r\n        data1[i] = data1[i] || 0;\r\n        var total = (parseFloat(data0[i]) + parseFloat(data1[i])).toFixed(2);\r\n        data0[i] = Math.round(data0[i] / total * 100)\r\n        data1[i] = 100 - data0[i];\r\n    }\r\n    option.series[0].data = data0;\r\n    option.series[1].data = data1;\r\n    cache.series0 = ht.Default.stringify(data0)\r\n    cache.series1 = ht.Default.stringify(data1)\r\n}\r\nelse {\r\n    option.series[0].data = ht.Default.parse(cache.series0);\r\n    option.series[1].data = ht.Default.parse(cache.series1);\r\n}\r\n\r\ndata.a('chart.text') && (option.title.text = data.a('chart.text'));\r\ndata.a('chart.subtext') && (option.title.subtext = data.a('chart.subtext'));\r\ndata.a('chart.backgroundColor') && (option.backgroundColor = data.a('chart.backgroundColor'));\r\ndata.a('colors') && (option.color = data.a('colors'));\r\n\r\ncache.htmlChart.setOption(option);\r\n\r\n// html for showing\r\nreturn cache.htmlView;}",
+  "width": 500,
+  "height": 376,
+  "pixelPerfect": false,
+  "comps": []
+}

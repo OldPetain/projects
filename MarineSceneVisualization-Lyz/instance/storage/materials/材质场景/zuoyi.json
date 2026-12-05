@@ -1,0 +1,9 @@
+{
+  "diffuse": [
+    0.25098,
+    0.25098,
+    0.25098
+  ],
+  "envMapIntensity": 0.63,
+  "type": "pbr"
+}

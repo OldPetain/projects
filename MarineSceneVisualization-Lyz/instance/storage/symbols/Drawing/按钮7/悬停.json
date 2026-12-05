@@ -1,0 +1,91 @@
+{
+  "modified": "Tue Apr 15 2025 09:44:17 GMT+0800 (中国标准时间)",
+  "background": "rgba(0, 0, 0, 1)",
+  "dataBindings": [],
+  "gridEnabled": true,
+  "gridBlockSize": 4,
+  "gridThickLinesEvery": 16,
+  "width": 120,
+  "height": 32,
+  "fitSize": true,
+  "clip": true,
+  "blendMode": "override_rgb",
+  "comps": [
+    {
+      "type": "image",
+      "name": "symbols/Drawing/按钮7/悬停-左.json",
+      "layoutH": "left",
+      "layoutV": "center",
+      "displayName": "默认-左",
+      "rect": [
+        0,
+        0,
+        24,
+        32
+      ]
+    },
+    {
+      "type": "image",
+      "name": "symbols/Drawing/按钮7/悬停-右.json",
+      "layoutH": "right",
+      "layoutV": "center",
+      "displayName": "默认-右",
+      "rect": [
+        96,
+        0,
+        24,
+        32
+      ]
+    },
+    {
+      "type": "image",
+      "name": "symbols/Drawing/按钮7/悬停-中.json",
+      "layoutH": "leftright",
+      "layoutV": "center",
+      "displayName": "默认-中",
+      "rect": [
+        24,
+        0,
+        72,
+        32
+      ]
+    },
+    {
+      "type": "shape",
+      "background": "rgba(181, 229, 255, 1)",
+      "borderColor": "rgba(151, 151, 151, 1)",
+      "pixelPerfect": true,
+      "layoutH": "center",
+      "layoutV": "bottom",
+      "scaleY": -1,
+      "points": [
+        84,
+        30,
+        82,
+        32,
+        38,
+        32,
+        36,
+        30
+      ]
+    },
+    {
+      "type": "shape",
+      "background": "rgba(181, 229, 255, 1)",
+      "borderColor": "rgba(151, 151, 151, 1)",
+      "pixelPerfect": true,
+      "layoutH": "center",
+      "layoutV": "top",
+      "points": [
+        84,
+        0,
+        82,
+        2,
+        38,
+        2,
+        36,
+        0
+      ]
+    }
+  ]
+}

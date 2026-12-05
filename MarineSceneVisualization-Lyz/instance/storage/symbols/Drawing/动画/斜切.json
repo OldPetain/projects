@@ -1,0 +1,234 @@
+{
+  "modified": "Wed May 07 2025 14:50:55 GMT+0800 (中国标准时间)",
+  "background": "rgb(0,0,0)",
+  "dataBindings": [
+    {
+      "attr": "offsetX",
+      "valueType": "Number",
+      "fixed": true,
+      "defaultValue": 0
+    },
+    {
+      "attr": "offsetY",
+      "valueType": "Number",
+      "fixed": true,
+      "defaultValue": 0
+    },
+    {
+      "attr": "handleEvent",
+      "valueType": "Function",
+      "name": "drawing.handleevent",
+      "group": "drawing.title.function",
+      "extraInfo": {
+        "arguments": [
+          [
+            "DrawingButtonEvent",
+            "event",
+            "drawing.arg.event"
+          ],
+          [
+            "ht.Node",
+            "data",
+            "drawing.arg.data"
+          ],
+          [
+            "ht.graph.GraphView | ht.graph3d.Graph3dView",
+            "view",
+            "drawing.arg.view"
+          ]
+        ]
+      }
+    }
+  ],
+  "width": 150,
+  "height": 150,
+  "fitSize": true,
+  "comps": [
+    {
+      "type": "roundRect",
+      "background": "rgba(0,92,184,0.01)",
+      "borderWidth": 1,
+      "borderColor": "rgba(166,195,255,0.10)",
+      "dashColor": "#2C3E50",
+      "cornerRadius": 2,
+      "pixelPerfect": true,
+      "shadow": true,
+      "shadowColor": "rgba(77,157,255,0.5)",
+      "shadowBlur": 24,
+      "shadowOffsetX": 0,
+      "shadowOffsetY": 0,
+      "shadowInset": true,
+      "rect": [
+        0,
+        0,
+        150,
+        150
+      ]
+    },
+    {
+      "type": "shape",
+      "borderWidth": 1,
+      "borderColor": "rgb(133,202,255)",
+      "dashColor": "#2C3E50",
+      "pixelPerfect": true,
+      "points": [
+        0,
+        6,
+        0,
+        2,
+        0,
+        1.44772,
+        0.19526,
+        0.97631,
+        0.58579,
+        0.58579,
+        0.97631,
+        0.19526,
+        1.44772,
+        0,
+        2,
+        0,
+        6,
+        0
+      ],
+      "segments": [
+        1,
+        2,
+        4,
+        4,
+        2
+      ]
+    },
+    {
+      "type": "shape",
+      "borderWidth": 1,
+      "borderColor": "rgb(133,202,255)",
+      "dashColor": "#2C3E50",
+      "pixelPerfect": true,
+      "layoutH": "right",
+      "layoutV": "top",
+      "points": [
+        144,
+        0,
+        148,
+        0,
+        148.55228,
+        0,
+        149.02369,
+        0.19526,
+        149.41421,
+        0.58579,
+        149.80474,
+        0.97631,
+        150,
+        1.44772,
+        150,
+        2,
+        150,
+        6
+      ],
+      "segments": [
+        1,
+        2,
+        4,
+        4,
+        2
+      ]
+    },
+    {
+      "type": "shape",
+      "borderWidth": 1,
+      "borderColor": "rgb(133,202,255)",
+      "dashColor": "#2C3E50",
+      "pixelPerfect": true,
+      "layoutH": "right",
+      "layoutV": "bottom",
+      "points": [
+        150,
+        144,
+        150,
+        148,
+        150,
+        148.55228,
+        149.80474,
+        149.02369,
+        149.41421,
+        149.41421,
+        149.02369,
+        149.80474,
+        148.55228,
+        150,
+        148,
+        150,
+        144,
+        150
+      ],
+      "segments": [
+        1,
+        2,
+        4,
+        4,
+        2
+      ]
+    },
+    {
+      "type": "shape",
+      "borderWidth": 1,
+      "borderColor": "rgb(133,202,255)",
+      "dashColor": "#2C3E50",
+      "pixelPerfect": true,
+      "layoutH": "left",
+      "layoutV": "bottom",
+      "points": [
+        6,
+        150,
+        2,
+        150,
+        1.44772,
+        150,
+        0.97631,
+        149.80474,
+        0.58579,
+        149.41421,
+        0.19526,
+        149.02369,
+        0,
+        148.55228,
+        0,
+        148,
+        0,
+        144
+      ],
+      "segments": [
+        1,
+        2,
+        4,
+        4,
+        2
+      ]
+    },
+    {
+      "type": "roundRect",
+      "borderWidth": 1,
+      "borderColor": "#85caff",
+      "borderPattern": [
+        2
+      ],
+      "dashColor": "#2C3E50",
+      "cornerRadius": 2,
+      "pixelPerfect": true,
+      "opacity": 0.4,
+      "shadowColor": "rgba(77,157,255,0.5)",
+      "shadowBlur": 24,
+      "shadowOffsetX": 0,
+      "shadowOffsetY": 0,
+      "shadowInset": true,
+      "rect": [
+        5,
+        5,
+        140,
+        140
+      ]
+    }
+  ]
+}

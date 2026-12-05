@@ -1,0 +1,189 @@
+{
+  "modified": "Fri May 16 2025 17:42:08 GMT+0800 (中国标准时间)",
+  "background": "rgba(0, 0, 0, 1)",
+  "dataBindings": [],
+  "xAlignmentGuides": [
+    55.2
+  ],
+  "width": 320,
+  "height": 80,
+  "boundExtend": 40,
+  "fitSize": true,
+  "comps": [
+    {
+      "type": "rect",
+      "background": "rgba(216, 216, 216, 1)",
+      "borderColor": "rgba(151, 151, 151, 1)",
+      "dashColor": "rgba(44, 47, 80, 1)",
+      "gradientPack": [
+        "radial",
+        0.5,
+        1,
+        0.83968,
+        0,
+        "rgba(51,131,212,0.80)",
+        0.11927,
+        "rgba(48,123,211,0.62)",
+        0.27523,
+        "rgba(47,117,210,0.51)",
+        0.47248,
+        "rgba(45,111,208,0.40)",
+        0.74312,
+        "rgba(44,107,211,0.27)",
+        1,
+        "rgba(42,103,209,0.20)"
+      ],
+      "pixelPerfect": true,
+      "layoutH": "leftright",
+      "layoutV": "topbottom",
+      "anchorY": 0,
+      "scaleY": 0.4,
+      "rect": [
+        1,
+        1,
+        318,
+        195
+      ]
+    },
+    {
+      "type": "image",
+      "name": "symbols/Drawing/布局/纹理.json",
+      "opacity": 0.2,
+      "layoutH": "leftright",
+      "layoutV": "topbottom",
+      "displayName": "纹理",
+      "rect": [
+        0,
+        0,
+        320,
+        80
+      ]
+    },
+    {
+      "type": "rect",
+      "background": "rgba(87, 140, 255, 1)",
+      "borderColor": "rgba(151, 151, 151, 1)",
+      "dashColor": "rgba(44, 47, 80, 1)",
+      "gradientPack": [
+        "linear",
+        0.5,
+        0,
+        0.5,
+        1,
+        0,
+        "rgb(13,146,255)",
+        1,
+        "rgba(0, 81, 255, 0.00)"
+      ],
+      "pixelPerfect": true,
+      "opacity": 0.3,
+      "layoutH": "leftright",
+      "layoutV": "top",
+      "anchorY": 0,
+      "rect": [
+        1,
+        1,
+        318,
+        8
+      ]
+    },
+    {
+      "type": "rect",
+      "background": "rgb(133,202,255)",
+      "borderColor": "rgba(151, 151, 151, 1)",
+      "dashColor": "rgba(44, 47, 80, 1)",
+      "pixelPerfect": true,
+      "layoutH": "leftright",
+      "layoutV": "top",
+      "anchorY": 0,
+      "rect": [
+        1,
+        1,
+        318,
+        1
+      ]
+    },
+    {
+      "type": "ht.drawing.commonAnimation",
+      "layoutH": "left",
+      "layoutV": "top",
+      "displayName": "commonAnimation",
+      "rect": [
+        -14,
+        -24,
+        48,
+        48
+      ],
+      "image": "symbols/Drawing/布局/闪烁2.json",
+      "padding": [
+        4
+      ],
+      "rotateEnabled": false,
+      "rotateStep": 0.01745,
+      "opacityEnabled": true,
+      "opacityStep": 0.015
+    },
+    {
+      "type": "ht.drawing.commonAnimation",
+      "opacity": 0.5,
+      "layoutH": "left",
+      "layoutV": "top",
+      "displayName": "commonAnimation",
+      "scaleY": -1,
+      "rect": [
+        6,
+        -14,
+        28,
+        28
+      ],
+      "image": "symbols/Drawing/布局/闪烁2.json",
+      "padding": [
+        4
+      ],
+      "rotateEnabled": false,
+      "rotateStep": -0.02618,
+      "opacityEnabled": true
+    },
+    {
+      "type": "ht.drawing.commonAnimation",
+      "layoutH": "right",
+      "layoutV": "bottom",
+      "displayName": "commonAnimation",
+      "rect": [
+        296,
+        46,
+        48,
+        48
+      ],
+      "image": "symbols/Drawing/布局/闪烁2.json",
+      "padding": [
+        4
+      ],
+      "rotateEnabled": false,
+      "rotateStep": 0.01745,
+      "opacityEnabled": true,
+      "opacityStep": 0.015
+    },
+    {
+      "type": "ht.drawing.commonAnimation",
+      "opacity": 0.5,
+      "layoutH": "right",
+      "layoutV": "bottom",
+      "displayName": "commonAnimation",
+      "scaleY": -1,
+      "rect": [
+        296,
+        56,
+        28,
+        28
+      ],
+      "image": "symbols/Drawing/布局/闪烁2.json",
+      "padding": [
+        4
+      ],
+      "rotateEnabled": false,
+      "rotateStep": -0.02618,
+      "opacityEnabled": true
+    }
+  ]
+}

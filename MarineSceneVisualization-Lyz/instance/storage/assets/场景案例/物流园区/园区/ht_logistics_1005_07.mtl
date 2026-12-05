@@ -1,0 +1,73 @@
+
+
+
+newmtl Material__84
+	Ns 10.0000
+	Ni 1.5000
+	d 1.0000
+	Tr 0.0000
+	Tf 1.0000 1.0000 1.0000 
+	illum 2
+	Ka 0.5880 0.5880 0.5880
+	Kd 0.5880 0.5880 0.5880
+	Ks 0.0000 0.0000 0.0000
+	Ke 0.0000 0.0000 0.0000
+	map_Ka assets/场景案例/物流园区/园区/logistics_1005_01_08.jpg
+	map_Kd assets/场景案例/物流园区/园区/logistics_1005_01_08.jpg
+
+newmtl Material__648223
+	Ns 10.0000
+	Ni 1.5000
+	d 1.0000
+	Tr 0.0000
+	Tf 1.0000 1.0000 1.0000 
+	illum 2
+	Ka 0.5880 0.5880 0.5880
+	Kd 0.5880 0.5880 0.5880
+	Ks 0.0000 0.0000 0.0000
+	Ke 0.0000 0.0000 0.0000
+	map_Ka assets/场景案例/物流园区/园区/logistics_1005_01_12.jpg
+	map_Kd assets/场景案例/物流园区/园区/logistics_1005_01_12.jpg
+
+newmtl Material__649
+	Ns 10.0000
+	Ni 1.5000
+	d 1.0000
+	Tr 0.0000
+	Tf 1.0000 1.0000 1.0000 
+	illum 2
+	Ka 0.5880 0.5880 0.5880
+	Kd 0.5880 0.5880 0.5880
+	Ks 0.0000 0.0000 0.0000
+	Ke 0.0000 0.0000 0.0000
+	map_Ka assets/场景案例/物流园区/园区/logistics_1005_01_11.jpg
+	map_Kd assets/场景案例/物流园区/园区/logistics_1005_01_11.jpg
+
+newmtl Material__648
+	Ns 10.0000
+	Ni 1.5000
+	d 1.0000
+	Tr 0.0000
+	Tf 1.0000 1.0000 1.0000 
+	illum 2
+	Ka 0.5880 0.5880 0.5880
+	Kd 0.5880 0.5880 0.5880
+	Ks 0.0000 0.0000 0.0000
+	Ke 0.0000 0.0000 0.0000
+	map_Ka assets/场景案例/物流园区/园区/logistics_1005_01_10.png
+	map_Kd assets/场景案例/物流园区/园区/logistics_1005_01_10.png
+
+newmtl Material__648222
+	Ns 10.0000
+	Ni 1.5000
+	d 1.0000
+	Tr 0.0000
+	Tf 1.0000 1.0000 1.0000 
+	illum 2
+	Ka 0.5880 0.5880 0.5880
+	Kd 0.5880 0.5880 0.5880
+	Ks 0.0000 0.0000 0.0000
+	Ke 0.0000 0.0000 0.0000
+	map_Ka assets/场景案例/物流园区/园区/logistics_1005_01_10.png
+	map_Kd assets/场景案例/物流园区/园区/logistics_1005_01_10.png
+	map_d logistics_1005_01_10.png

@@ -1,0 +1,45 @@
+{
+  "modified": "Thu May 15 2025 09:27:23 GMT+0800 (中国标准时间)",
+  "background": "rgb(0,0,0)",
+  "dataBindings": [
+    {
+      "attr": "icon",
+      "valueType": "Image"
+    }
+  ],
+  "cacheRule": true,
+  "textureCache": true,
+  "width": 175,
+  "height": 175,
+  "comps": [
+    {
+      "type": "image",
+      "name": "symbols/Drawing/图表/底座大.json",
+      "pixelPerfect": true,
+      "prefix": "782",
+      "displayName": "底座大",
+      "rect": [
+        0,
+        0,
+        175,
+        175
+      ]
+    },
+    {
+      "type": "image",
+      "color": "rgb(235,238,255)",
+      "name": {
+        "func": "attr@icon",
+        "value": "symbols/Drawing/模型.json"
+      },
+      "displayName": "模型",
+      "rotation": 0.17453,
+      "rect": [
+        35.5,
+        6,
+        104,
+        104
+      ]
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "modified": "Tue May 06 2025 18:51:01 GMT+0800 (中国标准时间)",
+  "background": "rgb(0,0,0)",
+  "width": 200,
+  "height": 200,
+  "comps": [
+    {
+      "type": "nStar",
+      "background": "#D8D8D8",
+      "borderWidth": 4,
+      "borderColor": "#979797",
+      "gradientPack": [
+        "radial",
+        0.5,
+        0.5,
+        0.5,
+        0,
+        "rgb(120,196,255)",
+        1,
+        "rgba(82,145,255,0.6)"
+      ],
+      "borderGradientPack": [
+        "radial",
+        0.5,
+        0.5,
+        0.5,
+        0.6035,
+        "rgba(82,145,255,0.6)",
+        0.86978,
+        "rgb(163,208,255)"
+      ],
+      "starSide": 5,
+      "cornerRadius": 12,
+      "starRatio": 0.55,
+      "rect": [
+        0,
+        0,
+        200,
+        200
+      ]
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "map": "assets/材质库/metal-金属/上漆金属/上漆金属_01_d.jpg",
+  "alphaTest": 0,
+  "envMap": "assets/模型库/通用/材质贴图/环境-HDR/Default.hdr",
+  "roughnessMap": "assets/材质库/metal-金属/上漆金属/上漆金属_01_r.jpg",
+  "type": "pbr"
+}

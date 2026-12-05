@@ -1,0 +1,4 @@
+model,class_id,class_name,accuracy,precision,recall,f1,support
+PatchTST,0,00mm,0.0,0.0,0.0,0.0,50
+PatchTST,1,02mm,0.36,1.0,0.36,0.5294117647058824,50
+PatchTST,2,20mm,1.0,0.3787878787878788,1.0,0.5494505494505495,50

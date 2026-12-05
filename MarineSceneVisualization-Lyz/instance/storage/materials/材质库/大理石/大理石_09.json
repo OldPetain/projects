@@ -1,0 +1,16 @@
+{
+  "map": "assets/材质库/marble-大理石/marble_polished_wizmcbbv/wizmcbbv_1K_d.jpg",
+  "alphaTest": 0.38,
+  "aoMap": "assets/材质库/marble-大理石/marble_polished_wizmcbbv/wizmcbbv_1K_m.jpg",
+  "normalScale": [
+    1,
+    -1
+  ],
+  "envMap": "assets/模型库/通用/材质贴图/环境-HDR/Default.hdr",
+  "roughnessMap": "assets/材质库/marble-大理石/marble_polished_wizmcbbv/wizmcbbv_1K_m.jpg",
+  "uvScale": [
+    1,
+    2
+  ],
+  "type": "pbr"
+}

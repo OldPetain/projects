@@ -1,0 +1,9 @@
+# Local Windows proxy for frontend dependency downloads.
+services:
+  web:
+    environment:
+      HTTP_PROXY: http://192.168.224.1:7897
+      HTTPS_PROXY: http://192.168.224.1:7897
+      NO_PROXY: localhost,127.0.0.1,::1,backend,postgres,redis,web
+      npm_config_proxy: http://192.168.224.1:7897
+      npm_config_https_proxy: http://192.168.224.1:7897

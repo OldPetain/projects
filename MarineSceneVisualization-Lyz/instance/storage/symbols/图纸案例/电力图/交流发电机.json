@@ -1,0 +1,194 @@
+{
+  "modified": "Fri Dec 03 2021 15:36:09 GMT+0800 (中国标准时间)",
+  "background": "rgb(0,0,0)",
+  "stateEnum": [
+    {
+      "value": "不运行"
+    },
+    {
+      "value": "运行"
+    },
+    {
+      "value": "白"
+    }
+  ],
+  "state": "不运行",
+  "width": 64,
+  "height": 64,
+  "comps": [
+    {
+      "type": "oval",
+      "borderWidth": 1,
+      "borderColor": "rgb(124,145,155)",
+      "state": "不运行",
+      "rect": [
+        8,
+        3.10894,
+        48,
+        48
+      ]
+    },
+    {
+      "type": "shape",
+      "borderWidth": 1,
+      "borderColor": "rgb(124,145,155)",
+      "state": "不运行",
+      "points": [
+        32,
+        64,
+        32,
+        51.10894
+      ]
+    },
+    {
+      "type": "shape",
+      "borderWidth": 1,
+      "borderColor": "rgb(124,145,155)",
+      "state": "不运行",
+      "points": [
+        21.73136,
+        39.17469,
+        27.37345,
+        42.72262,
+        34.87878,
+        33.42757,
+        42.26864,
+        39.17469
+      ],
+      "segments": [
+        1,
+        4
+      ]
+    },
+    {
+      "type": "text",
+      "text": "G",
+      "align": "center",
+      "color": "rgb(124,145,155)",
+      "font": "24px arial, sans-serif",
+      "state": "不运行",
+      "rect": [
+        7,
+        3.10894,
+        50,
+        48
+      ]
+    },
+    {
+      "type": "oval",
+      "borderWidth": 1,
+      "borderColor": "rgb(242,83,75)",
+      "state": "运行",
+      "rect": [
+        8,
+        3.10894,
+        48,
+        48
+      ]
+    },
+    {
+      "type": "shape",
+      "borderWidth": 1,
+      "borderColor": "rgb(242,83,75)",
+      "state": "运行",
+      "points": [
+        32,
+        64,
+        32,
+        51.10894
+      ]
+    },
+    {
+      "type": "shape",
+      "borderWidth": 1,
+      "borderColor": "rgb(242,83,75)",
+      "state": "运行",
+      "points": [
+        21.73136,
+        39.17469,
+        27.37345,
+        42.72262,
+        34.87878,
+        33.42757,
+        42.26864,
+        39.17469
+      ],
+      "segments": [
+        1,
+        4
+      ]
+    },
+    {
+      "type": "text",
+      "text": "G",
+      "align": "center",
+      "color": "rgb(242,83,75)",
+      "font": "24px arial, sans-serif",
+      "state": "运行",
+      "rect": [
+        7,
+        3.10894,
+        50,
+        48
+      ]
+    },
+    {
+      "type": "oval",
+      "borderWidth": 1,
+      "borderColor": "rgb(255,255,255)",
+      "state": "白",
+      "rect": [
+        8,
+        3.10894,
+        48,
+        48
+      ]
+    },
+    {
+      "type": "shape",
+      "borderWidth": 1,
+      "borderColor": "rgb(255,255,255)",
+      "state": "白",
+      "points": [
+        32,
+        64,
+        32,
+        51.10894
+      ]
+    },
+    {
+      "type": "shape",
+      "borderWidth": 1,
+      "borderColor": "rgb(255,255,255)",
+      "state": "白",
+      "points": [
+        21.73136,
+        39.17469,
+        27.37345,
+        42.72262,
+        34.87878,
+        33.42757,
+        42.26864,
+        39.17469
+      ],
+      "segments": [
+        1,
+        4
+      ]
+    },
+    {
+      "type": "text",
+      "text": "G",
+      "align": "center",
+      "color": "rgb(255,255,255)",
+      "font": "24px arial, sans-serif",
+      "state": "白",
+      "rect": [
+        7,
+        3.10894,
+        50,
+        48
+      ]
+    }
+  ]
+}

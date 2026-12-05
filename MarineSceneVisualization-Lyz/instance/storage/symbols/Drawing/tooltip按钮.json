@@ -1,0 +1,102 @@
+{
+  "modified": "Mon Mar 04 2024 14:44:32 GMT+0800 (中国标准时间)",
+  "dataBindings": [
+    {
+      "attr": "name",
+      "valueType": "Multiline"
+    }
+  ],
+  "animation": {},
+  "width": 200,
+  "height": 200,
+  "fitSize": true,
+  "clip": true,
+  "comps": [
+    {
+      "type": "roundRect",
+      "background": "rgb(0,13,48)",
+      "borderColor": "#979797",
+      "gradientPack": [
+        "linear",
+        0.5,
+        0.5,
+        0.5,
+        1,
+        0.5,
+        "rgba(39,80,138,0.30)",
+        0.8,
+        "rgba(45,87,146,0.36)",
+        0.9,
+        "rgba(56,103,161,0.45)",
+        1,
+        "rgba(75,129,184,0.60)"
+      ],
+      "cornerRadius": 4,
+      "visible": false,
+      "pixelPerfect": true,
+      "opacity": 0.8,
+      "layoutH": "leftright",
+      "layoutV": "topbottom",
+      "rect": [
+        0,
+        0,
+        200,
+        200
+      ]
+    },
+    {
+      "type": "rect",
+      "background": "#D8D8D8",
+      "borderColor": "#979797",
+      "gradientPack": [
+        "radial",
+        1,
+        0,
+        1.4,
+        0,
+        "rgb(105,230,255)",
+        1,
+        "rgba(117,207,255,0.00)"
+      ],
+      "visible": false,
+      "opacity": 0.2,
+      "layoutH": "leftright",
+      "layoutV": "topbottom",
+      "rect": [
+        0,
+        0,
+        200,
+        200
+      ]
+    },
+    {
+      "type": "image",
+      "name": "symbols/Drawing/tooltip.json",
+      "displayName": "tooltip",
+      "rect": [
+        0,
+        0,
+        200,
+        200
+      ]
+    },
+    {
+      "type": "text",
+      "text": {
+        "func": "attr@toolTip",
+        "value": "文本"
+      },
+      "align": "center",
+      "color": "rgb(255,255,255)",
+      "font": "14px arial, sans-serif",
+      "layoutH": "leftright",
+      "layoutV": "center",
+      "rect": [
+        0,
+        84,
+        200,
+        32
+      ]
+    }
+  ]
+}

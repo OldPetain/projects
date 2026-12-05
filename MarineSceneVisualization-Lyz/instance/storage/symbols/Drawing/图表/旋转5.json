@@ -1,0 +1,88 @@
+{
+  "modified": "Thu May 08 2025 16:05:06 GMT+0800 (中国标准时间)",
+  "background": "rgba(0, 0, 0, 1)",
+  "dataBindings": [],
+  "cacheRule": true,
+  "width": 32,
+  "height": 32,
+  "comps": [
+    {
+      "type": "oval",
+      "borderWidth": 0.5,
+      "borderColor": "rgba(133, 133, 133, 1)",
+      "gradientPack": [
+        "radial",
+        0.5,
+        0.36126,
+        0.87305,
+        0.56881,
+        "rgba(255,255,255,0.00)",
+        1,
+        "rgb(255,255,255)"
+      ],
+      "borderGradientPack": [
+        "linear",
+        0.22579,
+        1,
+        0.5,
+        0,
+        0,
+        "rgb(255,255,255)",
+        0.55505,
+        "rgba(255,255,255,0.00)"
+      ],
+      "layoutH": "leftright",
+      "layoutV": "top",
+      "shadowColor": "rgb(255,255,255)",
+      "shadowBlur": 2,
+      "shadowOffsetX": 2,
+      "shadowOffsetY": -1,
+      "shadowInset": true,
+      "rect": [
+        0.25,
+        0.25,
+        31.5,
+        31.5
+      ]
+    },
+    {
+      "type": "oval",
+      "borderColor": "rgba(133, 133, 133, 1)",
+      "gradientPack": [
+        "radial",
+        0.5,
+        0,
+        0.87305,
+        0,
+        "rgb(255,255,255)",
+        0.43119,
+        "rgba(255,255,255,0.00)"
+      ],
+      "borderGradientPack": [
+        "linear",
+        0.22579,
+        1,
+        0.5,
+        0,
+        0,
+        "rgb(255,255,255)",
+        0.55505,
+        "rgba(255,255,255,0.00)"
+      ],
+      "opacity": 0.4,
+      "layoutH": "leftright",
+      "layoutV": "top",
+      "shadowColor": "rgb(255,255,255)",
+      "shadowBlur": 2,
+      "shadowOffsetX": 2,
+      "shadowOffsetY": -1,
+      "composite": "soft-light",
+      "rect": [
+        0.25,
+        0.25,
+        31.5,
+        31.5
+      ]
+    }
+  ]
+}

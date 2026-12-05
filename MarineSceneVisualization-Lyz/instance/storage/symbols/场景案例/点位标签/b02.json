@@ -1,0 +1,312 @@
+{
+  "modified": "Fri Feb 05 2021 18:29:58 GMT+0800 (GMT+08:00)",
+  "background": "rgb(0,0,0)",
+  "width": 104,
+  "height": 77,
+  "comps": [
+    {
+      "type": "text",
+      "text": "vehicle",
+      "color": "#4dd8ff",
+      "font": "12px ArialMT, Arial",
+      "pixelPerfect": true,
+      "scaleX": 0.33295,
+      "scaleY": 0.33295,
+      "rect": [
+        16.31118,
+        68.26123,
+        0.01,
+        0.01
+      ]
+    },
+    {
+      "type": "text",
+      "text": "T",
+      "color": "#4dd8ff",
+      "font": "12px ArialMT, Arial",
+      "pixelPerfect": true,
+      "scaleX": 0.33295,
+      "scaleY": 0.33295,
+      "rect": [
+        16.31118,
+        62.94736,
+        0.01,
+        0.01
+      ]
+    },
+    {
+      "type": "text",
+      "text": "ruck",
+      "color": "#4dd8ff",
+      "font": "12px ArialMT, Arial",
+      "pixelPerfect": true,
+      "scaleX": 0.33295,
+      "scaleY": 0.33295,
+      "rect": [
+        18.59854,
+        62.94736,
+        0.01,
+        0.01
+      ]
+    },
+    {
+      "type": "text",
+      "text": "information",
+      "color": "#4dd8ff",
+      "font": "12px ArialMT, Arial",
+      "pixelPerfect": true,
+      "scaleX": 0.33295,
+      "scaleY": 0.33295,
+      "rect": [
+        16.31118,
+        44.54859,
+        0.01,
+        0.01
+      ]
+    },
+    {
+      "type": "text",
+      "text": "collection",
+      "color": "#4dd8ff",
+      "font": "12px ArialMT, Arial",
+      "pixelPerfect": true,
+      "scaleX": 0.33295,
+      "scaleY": 0.33295,
+      "rect": [
+        16.31118,
+        39.22474,
+        0.01,
+        0.01
+      ]
+    },
+    {
+      "type": "text",
+      "text": "data",
+      "color": "#4dd8ff",
+      "font": "12px ArialMT, Arial",
+      "pixelPerfect": true,
+      "scaleX": 0.33295,
+      "scaleY": 0.33295,
+      "rect": [
+        16.31118,
+        33.50134,
+        0.01,
+        0.01
+      ]
+    },
+    {
+      "type": "text",
+      "text": "support",
+      "color": "#4dd8ff",
+      "font": "12px ArialMT, Arial",
+      "pixelPerfect": true,
+      "scaleX": 0.33295,
+      "scaleY": 0.33295,
+      "rect": [
+        16.31118,
+        28.17748,
+        0.01,
+        0.01
+      ]
+    },
+    {
+      "type": "text",
+      "text": "PLC ",
+      "color": "#4dd8ff",
+      "font": "12px ArialMT, Arial",
+      "pixelPerfect": true,
+      "scaleX": 0.33295,
+      "scaleY": 0.33295,
+      "rect": [
+        16.31118,
+        15.85171,
+        0.01,
+        0.01
+      ]
+    },
+    {
+      "type": "text",
+      "text": "component",
+      "color": "#4dd8ff",
+      "font": "12px ArialMT, Arial",
+      "pixelPerfect": true,
+      "scaleX": 0.33295,
+      "scaleY": 0.33295,
+      "rect": [
+        16.31118,
+        10.52785,
+        0.01,
+        0.01
+      ]
+    },
+    {
+      "type": "text",
+      "text": "vehicle",
+      "color": "#4dd8ff",
+      "font": "12px ArialMT, Arial",
+      "pixelPerfect": true,
+      "scaleX": 0.33295,
+      "scaleY": 0.33295,
+      "rect": [
+        74.68383,
+        68.26123,
+        0.01,
+        0.01
+      ]
+    },
+    {
+      "type": "text",
+      "text": "T",
+      "color": "#4dd8ff",
+      "font": "12px ArialMT, Arial",
+      "pixelPerfect": true,
+      "scaleX": 0.33295,
+      "scaleY": 0.33295,
+      "rect": [
+        77.28083,
+        62.94736,
+        0.01,
+        0.01
+      ]
+    },
+    {
+      "type": "text",
+      "text": "ruck",
+      "color": "#4dd8ff",
+      "font": "12px ArialMT, Arial",
+      "pixelPerfect": true,
+      "scaleX": 0.33295,
+      "scaleY": 0.33295,
+      "rect": [
+        79.56819,
+        62.94736,
+        0.01,
+        0.01
+      ]
+    },
+    {
+      "type": "text",
+      "text": "information",
+      "color": "#4dd8ff",
+      "font": "12px ArialMT, Arial",
+      "pixelPerfect": true,
+      "scaleX": 0.33295,
+      "scaleY": 0.33295,
+      "rect": [
+        67.36227,
+        44.54859,
+        0.01,
+        0.01
+      ]
+    },
+    {
+      "type": "text",
+      "text": "collection",
+      "color": "#4dd8ff",
+      "font": "12px ArialMT, Arial",
+      "pixelPerfect": true,
+      "scaleX": 0.33295,
+      "scaleY": 0.33295,
+      "rect": [
+        70.46869,
+        39.22474,
+        0.01,
+        0.01
+      ]
+    },
+    {
+      "type": "text",
+      "text": "data",
+      "color": "#4dd8ff",
+      "font": "12px ArialMT, Arial",
+      "pixelPerfect": true,
+      "scaleX": 0.33295,
+      "scaleY": 0.33295,
+      "rect": [
+        79.34844,
+        33.50134,
+        0.01,
+        0.01
+      ]
+    },
+    {
+      "type": "text",
+      "text": "support",
+      "color": "#4dd8ff",
+      "font": "12px ArialMT, Arial",
+      "pixelPerfect": true,
+      "scaleX": 0.33295,
+      "scaleY": 0.33295,
+      "rect": [
+        73.79485,
+        28.17748,
+        0.01,
+        0.01
+      ]
+    },
+    {
+      "type": "text",
+      "text": "PLC ",
+      "color": "#4dd8ff",
+      "font": "12px ArialMT, Arial",
+      "pixelPerfect": true,
+      "scaleX": 0.33295,
+      "scaleY": 0.33295,
+      "rect": [
+        78.23972,
+        15.85171,
+        0.01,
+        0.01
+      ]
+    },
+    {
+      "type": "text",
+      "text": "component",
+      "color": "#4dd8ff",
+      "font": "12px ArialMT, Arial",
+      "pixelPerfect": true,
+      "scaleX": 0.33295,
+      "scaleY": 0.33295,
+      "rect": [
+        67.35229,
+        10.52785,
+        0.01,
+        0.01
+      ]
+    },
+    {
+      "type": "shape",
+      "borderWidth": 0.24971,
+      "borderColor": "#4dd8ff",
+      "pixelPerfect": true,
+      "opacity": 0.4,
+      "points": [
+        2.19746,
+        76.8713,
+        0,
+        76.8713,
+        0,
+        0,
+        2.19746,
+        0
+      ]
+    },
+    {
+      "type": "shape",
+      "borderWidth": 0.24971,
+      "borderColor": "#4dd8ff",
+      "pixelPerfect": true,
+      "opacity": 0.4,
+      "points": [
+        100.72378,
+        0,
+        102.92124,
+        0,
+        102.92124,
+        76.8713,
+        100.72378,
+        76.8713
+      ]
+    }
+  ]
+}

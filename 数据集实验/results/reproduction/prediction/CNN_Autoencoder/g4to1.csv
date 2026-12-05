@@ -1,0 +1,2 @@
+model,accuracy,precision,recall,f1,auc,fpr,fnr,threshold,duration
+CNN_Autoencoder,0.6666666666666666,0.6666666666666666,1.0,0.8,0.8794767346724408,1.0,0.0,1.2851423,320.6482512950897

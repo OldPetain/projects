@@ -1,0 +1,35 @@
+{
+  "modified": "Wed Apr 16 2025 09:54:24 GMT+0800 (中国标准时间)",
+  "background": "rgb(0,0,0)",
+  "width": 12,
+  "height": 12,
+  "interactive": true,
+  "pixelPerfect": false,
+  "comps": [
+    {
+      "type": "roundRect",
+      "borderWidth": 1,
+      "borderColor": "rgb(61,171,255)",
+      "borderGradientPack": [
+        "linear",
+        0.5,
+        0,
+        0.5,
+        1,
+        0,
+        "rgb(108,183,240)",
+        1,
+        "rgb(47,120,194)"
+      ],
+      "cornerRadius": 1.5,
+      "layoutH": "center",
+      "layoutV": "center",
+      "rect": [
+        0.5,
+        0.5,
+        11,
+        11
+      ]
+    }
+  ]
+}

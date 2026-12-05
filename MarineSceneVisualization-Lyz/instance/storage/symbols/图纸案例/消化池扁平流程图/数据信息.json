@@ -1,0 +1,87 @@
+{
+  "modified": "Tue Feb 08 2022 10:13:48 GMT+0800 (GMT+08:00)",
+  "dataBindings": [],
+  "width": 59,
+  "height": 17,
+  "animation": {
+    "animationVersion": "0.16"
+  },
+  "comps": [
+    {
+      "type": "shape",
+      "background": "#ffffff",
+      "pixelPerfect": true,
+      "points": [
+        0,
+        0,
+        59,
+        0,
+        59,
+        0,
+        59,
+        0,
+        59,
+        17,
+        59,
+        17,
+        59,
+        17,
+        0,
+        17,
+        0,
+        17,
+        0,
+        17,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "segments": [
+        1,
+        2,
+        3,
+        2,
+        3,
+        2,
+        3,
+        2,
+        3,
+        5
+      ]
+    },
+    {
+      "type": "text",
+      "text": {
+        "func": "__ht__function(data, view) {\nlet num = data.a('tnum1');\r\nif(num !== undefined) {\r\n    num = Math.ceil(num)/10;\r\n    num = num.toFixed(1);\r\n} else {\r\n    num = 0;\r\n}\r\nreturn num;\n}",
+        "value": "49"
+      },
+      "color": "#3e3a31",
+      "font": "14px D-DINExp, \"D-DIN Exp\"",
+      "pixelPerfect": true,
+      "displayName": "48.2",
+      "rect": [
+        4.91996,
+        8.49899,
+        0.001,
+        0.001
+      ]
+    },
+    {
+      "type": "text",
+      "text": "Hz",
+      "align": "right",
+      "color": "#3e3a31",
+      "font": "14px D-DINExp, \"D-DIN Exp\"",
+      "pixelPerfect": true,
+      "rect": [
+        54.07904,
+        8.499,
+        0.001,
+        0.001
+      ]
+    }
+  ]
+}

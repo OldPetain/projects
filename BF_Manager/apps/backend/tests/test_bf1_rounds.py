@@ -1,0 +1,739 @@
+"""对局：单局战绩编码、生涯差分跟踪器，以及落库后的三种查询。"""
+
+from __future__ import annotations
+
+import json
+from collections import Counter
+from datetime import UTC, datetime, timedelta
+
+import pytest
+from app.api.errors import NotFoundError
+from app.core import ea_metrics
+from app.domain.games.bf1 import round_weapons as rw
+from app.domain.games.bf1.blaze_catalog import catalog
+from app.domain.games.bf1.blaze_stats import STAT
+from app.domain.games.bf1.round_stats import (
+    DEATHS,
+    FINISHED,
+    KILLS,
+    KIT_BASE,
+    LEFT_EARLY,
+    LOSSES,
+    PROBE_NAMES,
+    RECHECK_NAMES,
+    ROUND_STATS,
+    ROUNDS,
+    SCORE,
+    SUSPECT,
+    WINS,
+    decode_entries,
+    diff,
+    encode_entry,
+    pack_pids,
+    to_vector,
+    unpack_pids,
+)
+from app.models.bf1.game_instance import Bf1GameInstance
+from app.models.bf1.rounds import Bf1PlayerRoundDay
+from app.services.bf1 import round_service
+from app.services.bf1.match_tracker import (
+    MISSING_RETRY,
+    RECHECK_AFTER,
+    ClosedRound,
+    MatchTracker,
+    RoundLine,
+)
+from app.services.bf1.server_roster_service import QUEUE, TEAM1, TEAM2
+from sqlalchemy import select
+
+N = len(ROUND_STATS)
+
+
+def test_entry_codec_roundtrip_and_sparse() -> None:
+    delta = [0] * N
+    delta[KILLS], delta[DEATHS], delta[SCORE], delta[N - 1] = 23, 17, 5840, 1620
+    blob = encode_entry(123456, 2, SUSPECT, delta) + encode_entry(7, 1, FINISHED, [0] * N)
+    assert decode_entries(blob) == [
+        (123456, 2, SUSPECT, {KILLS: 23, DEATHS: 17, SCORE: 5840, N - 1: 1620}, None),
+        (7, 1, FINISHED, {}, None),
+    ]
+    # 3 字节 id + 1 字节队伍状态 + 1 字节个数 + 4 项（间隔与值共 2–4 字节）
+    assert len(encode_entry(123456, 2, SUSPECT, delta)) <= 20
+    # 武器载具接在核心后面；读到了但全是 0 的（空 dict）和没读到的（None）要分得开
+    with_weapons = encode_entry(8, 2, LEFT_EARLY, delta, {0: 3, 1795: 600}) + encode_entry(
+        9, 1, FINISHED, [0] * N, {}
+    )
+    assert decode_entries(with_weapons) == [
+        (8, 2, LEFT_EARLY, {KILLS: 23, DEATHS: 17, SCORE: 5840, N - 1: 1620}, {0: 3, 1795: 600}),
+        (9, 1, FINISHED, {}, {}),
+    ]
+
+
+def test_pids_pack_and_vector_diff() -> None:
+    pids = [1005811915302, 1003517866915, 1601233727, 1003517866915]
+    assert unpack_pids(pack_pids(pids)) == sorted(set(pids))
+    assert len(pack_pids(pids)) < 8 * 3
+    v = to_vector({"kills": 3.0, "c___kak_g": 1.6, "nonexistent": 9})
+    assert (v[KILLS], v[6], len(v)) == (3, 2, N)
+    assert diff([1, 2], [1, 1]) == [0, 1]
+    assert diff([1, 0], [1, 1]) is None
+
+
+class Career:
+    """假的 Blaze：按 pid 存生涯向量，fetch 按统计名返回。"""
+
+    def __init__(self) -> None:
+        self.vec: dict[int, list[int]] = {}
+        # 核心以外的统计（武器载具、哨兵），没写的按 0
+        self.extra: dict[int, dict[str, float]] = {}
+        self.calls: list[tuple[list[int], dict[str, list[str]]]] = []
+        self.fail = False
+        self.fail_categories: set[str] = set()
+
+    def add(self, pid: int, **kw: int) -> None:
+        v = self.vec.setdefault(pid, [100] * N)
+        idx = {"k": KILLS, "d": DEATHS, "s": SCORE, "w": WINS, "l": LOSSES, "r": ROUNDS}
+        for k, n in kw.items():
+            v[idx[k]] += n
+
+    def settle(self, winners: list[int], losers: list[int]) -> None:
+        for p in winners:
+            self.add(p, k=10, d=5, s=3000, w=1, r=1)
+        for p in losers:
+            self.add(p, k=4, d=9, s=1500, l=1, r=1)
+
+    def use(self, pid: int, **stats: float) -> None:
+        extra = self.extra.setdefault(pid, {})
+        for name, v in stats.items():
+            extra[name] = extra.get(name, 0.0) + v
+
+    async def fetch(self, pids: list[int], names: dict[str, list[str]]) -> dict:
+        if self.fail or names.keys() & self.fail_categories:
+            raise RuntimeError("blaze down")
+        self.calls.append((pids, names))
+        wanted = {n for ns in names.values() for n in ns}
+        core = {name: i for i, (_, name) in enumerate(ROUND_STATS)}
+        return {
+            p: {
+                name: float(self.vec[p][core[name]])
+                if name in core
+                else self.extra.get(p, {}).get(name, 0.0)
+                for name in wanted
+            }
+            for p in pids
+            if p in self.vec
+        }
+
+
+MAP = {1: ("MP_Amiens", "Conquest0")}
+
+
+def _roster(**slots: int) -> dict:
+    return {1: {int(k[1:]): (v, k) for k, v in slots.items()}}
+
+
+async def test_tracker_full_round_with_leaver_and_settlement() -> None:
+    career, tr = Career(), MatchTracker()
+    for p in (1, 2, 3, 4, 5, 6):
+        career.add(p)
+    t0 = 1_800_000_000
+    assert (
+        await tr.tick(_roster(p1=TEAM1, p2=TEAM1, p3=TEAM2, p4=TEAM2), MAP, t0, career.fetch) == []
+    )
+    # 5 进服排队后上场；3 中途退出，退出时立刻写入（不加局数）
+    career.add(3, k=3, d=2, s=500)
+    await tr.tick(_roster(p1=TEAM1, p2=TEAM1, p4=TEAM2, p5=QUEUE), MAP, t0 + 60, career.fetch)
+    await tr.tick(_roster(p1=TEAM1, p2=TEAM1, p4=TEAM2, p5=TEAM2), MAP, t0 + 120, career.fetch)
+    # 结算：探测到后先不收尾；同一轮进来的 6 属于下一局。5 在结算前一刻换到了 1 队
+    career.settle(winners=[1, 2], losers=[4, 5])
+    switched = _roster(p1=TEAM1, p2=TEAM1, p4=TEAM2, p5=TEAM1, p6=TEAM1)
+    assert await tr.tick(switched, {1: ("MP_Desert", "Conquest0")}, t0 + 180, career.fetch) == []
+    # 收尾这一轮换图重新分了队，不能拿来当上一局的队伍
+    scrambled = _roster(p1=TEAM2, p2=TEAM1, p4=TEAM1, p5=TEAM1, p6=TEAM2)
+    [closed] = await tr.tick(scrambled, {1: ("MP_Desert", "Conquest0")}, t0 + 240, career.fetch)
+    roster = _roster(p1=TEAM1, p2=TEAM1, p4=TEAM2, p5=TEAM2, p6=TEAM1)
+
+    assert (closed.game_id, closed.ended_at, closed.winner) == (1, t0 + 180, 1)
+    assert (closed.observed_start, closed.settled) == (False, True)
+    assert (closed.map_name, closed.game_mode) == ("MP_Amiens", "Conquest0")
+    lines = {ln.pid: ln for ln in closed.lines}
+    assert sorted(lines) == [1, 2, 3, 4, 5]
+    assert (lines[1].status, lines[1].team, lines[1].delta[KILLS], lines[1].delta[WINS]) == (
+        FINISHED,
+        1,
+        10,
+        1,
+    )
+    assert (lines[5].status, lines[5].team, lines[5].delta[LOSSES]) == (FINISHED, 2, 1)
+    assert (lines[2].team, lines[4].team) == (1, 2)
+    assert (lines[3].status, lines[3].delta[KILLS], lines[3].delta[ROUNDS]) == (LEFT_EARLY, 3, 0)
+
+    # 下一局：在服的人带着结算后的值作基线，开局可见
+    career.settle(winners=[4, 5], losers=[1, 2, 6])
+    assert await tr.tick(roster, MAP, t0 + 300, career.fetch) == []
+    [second] = await tr.tick(roster, MAP, t0 + 360, career.fetch)
+    assert (second.started_at, second.observed_start, second.winner) == (t0 + 180, True, 2)
+    assert {ln.pid: ln.delta[KILLS] for ln in second.lines} == {1: 4, 2: 4, 4: 10, 5: 10, 6: 4}
+
+
+async def test_tracker_recheck_drops_late_settlement_from_other_server() -> None:
+    career, tr = Career(), MatchTracker()
+    for p in (1, 2, 3):
+        career.add(p)
+    t0 = 1_800_000_000
+    await tr.tick(_roster(p1=TEAM1, p2=TEAM2), MAP, t0, career.fetch)
+    await tr.tick(_roster(p1=TEAM1, p2=TEAM2, p3=TEAM2), MAP, t0 + 60, career.fetch)
+    # 3 上一台服的结算几分钟后才写入：复查时换基线
+    career.add(3, l=1, r=1, s=200)
+    await tr.tick(_roster(p1=TEAM1, p2=TEAM2, p3=TEAM2), MAP, t0 + 60 + RECHECK_AFTER, career.fetch)
+    career.settle(winners=[1], losers=[2, 3])
+    t = t0 + 120 + RECHECK_AFTER
+    await tr.tick(_roster(p1=TEAM1, p2=TEAM2, p3=TEAM2), MAP, t, career.fetch)
+    [closed] = await tr.tick(_roster(p1=TEAM1, p2=TEAM2, p3=TEAM2), MAP, t + 60, career.fetch)
+    lines = {ln.pid: ln for ln in closed.lines}
+    assert (lines[3].status, lines[3].delta[ROUNDS], lines[3].delta[SCORE]) == (FINISHED, 1, 1500)
+
+
+async def test_tracker_single_late_write_is_not_a_settlement() -> None:
+    career, tr = Career(), MatchTracker()
+    for p in (1, 2, 3, 4):
+        career.add(p)
+    t0 = 1_800_000_000
+    roster = _roster(p1=TEAM1, p2=TEAM1, p3=TEAM2, p4=TEAM2)
+    await tr.tick(roster, MAP, t0, career.fetch)
+    career.add(1, w=1, r=1)  # 只有一个人局数 +1
+    await tr.tick(roster, MAP, t0 + 60, career.fetch)
+    assert tr.rounds[1].settle_seen_at is None
+
+
+async def test_tracker_vanished_server_and_failures() -> None:
+    career, tr = Career(), MatchTracker()
+    for p in (1, 2):
+        career.add(p)
+    t0 = 1_800_000_000
+    await tr.tick(_roster(p1=TEAM1, p2=TEAM2), MAP, t0, career.fetch)
+    # 查询失败：状态保留，下一轮重试
+    career.fail = True
+    career.add(1, k=2, s=100)
+    assert await tr.tick({}, {}, t0 + 60, career.fetch) == []
+    career.fail = False
+    [closed] = await tr.tick({}, {}, t0 + 120, career.fetch)
+    assert (closed.settled, closed.winner, [ln.pid for ln in closed.lines]) == (False, None, [1])
+    assert 1 not in tr.rounds
+    # 断档太久：丢掉状态从头来
+    await tr.tick(_roster(p1=TEAM1), MAP, t0 + 180, career.fetch)
+    await tr.tick(_roster(p1=TEAM1), MAP, t0 + 1000, career.fetch)
+    assert tr.rounds[1].started_at == t0 + 1000
+
+
+def _closed(game_id: int, ended: int, lines: list[RoundLine]) -> ClosedRound:
+    return ClosedRound(
+        game_id=game_id,
+        started_at=ended - 1800,
+        ended_at=ended,
+        observed_start=True,
+        settled=True,
+        map_name="MP_Amiens",
+        game_mode="Conquest0",
+        winner=1,
+        lines=lines,
+    )
+
+
+def _delta(kills: int, *, win: bool | None, seconds: int = 1200) -> list[int]:
+    d = [0] * N
+    d[KILLS], d[DEATHS], d[SCORE] = kills, 5, kills * 300
+    d[KIT_BASE + 2] = seconds  # 突击兵在场秒数
+    if win is not None:
+        d[WINS if win else LOSSES], d[ROUNDS] = 1, 1
+    return d
+
+
+async def test_save_and_query_rounds(test_session) -> None:
+    now = datetime.now(UTC)
+    t1 = int((now - timedelta(hours=2)).timestamp())
+    t2 = int((now - timedelta(hours=1)).timestamp())
+    test_session.add_all(
+        [
+            Bf1GameInstance(
+                game_id=10, server_id=99, name="old", first_seen=now, last_seen=now - timedelta(1)
+            ),
+            Bf1GameInstance(game_id=11, server_id=99, name="mine", first_seen=now, last_seen=now),
+        ]
+    )
+    await test_session.commit()
+    a, b = 1005811915302, 1003517866915
+    await round_service.save_rounds(
+        test_session,
+        [
+            _closed(10, t1, [RoundLine(a, 1, FINISHED, _delta(20, win=True))]),
+            _closed(
+                11,
+                t2,
+                [
+                    RoundLine(a, 1, FINISHED, _delta(30, win=True)),
+                    RoundLine(b, 2, LEFT_EARLY, _delta(2, win=None, seconds=0)),
+                ],
+            ),
+        ],
+    )
+    # 同一天的两局追加在同一行
+    rows = (await test_session.scalars(select(Bf1PlayerRoundDay))).all()
+    assert len([r for r in rows if r.pid == a]) in (1, 2)  # 两局跨 UTC 零点时会落在两行
+
+    page = await round_service.list_server_rounds(test_session, 11)
+    # 重启前的局也指向这台服现在的 gameId，前端靠它跳到服务器详情
+    assert [(r.game_id, r.server_game_id, r.server_name, r.player_count) for r in page.items] == [
+        (11, 11, "mine", 2),
+        (10, 11, "old", 1),
+    ]
+    assert page.next_before is None
+    first = await round_service.list_server_rounds(test_session, 10, limit=1)
+    assert first.next_before == t2 and len(first.items) == 1
+
+    detail = await round_service.get_round(test_session, page.items[0].id)
+    assert detail.map_display_name and detail.team1_faction
+    pa, pb = detail.players
+    assert (pa.persona_id, pa.won, pa.kills, pa.kit, pa.spm, pa.kd) == (
+        a,
+        True,
+        30,
+        "assault",
+        450,
+        6.0,
+    )
+    assert (pb.persona_id, pb.status, pb.won, pb.seconds, pb.spm) == (b, "left", None, 0, None)
+    # 没死过时 KD 就是击杀数，不再是 None（前端曾显示成 ∞）
+    assert round_service._player(1, 1, FINISHED, {KILLS: 9}, None).kd == 9
+    assert round_service._player(1, 1, FINISHED, {}, None).kd == 0
+
+    mine = await round_service.list_player_rounds(test_session, a, limit=1)
+    assert [i.player.kills for i in mine.items] == [30]
+    # 列表也带阵营，玩家对局页据此显示所在队伍的旗帜
+    assert mine.items[0].round.team1_faction == detail.team1_faction
+    rest = await round_service.list_player_rounds(test_session, a, before=mine.next_before)
+    assert [i.player.kills for i in rest.items] == [20] and rest.next_before is None
+
+    with pytest.raises(NotFoundError):
+        await round_service.get_round(test_session, 12345)
+
+
+async def test_tracker_caps_queries_and_prioritizes_leavers(monkeypatch) -> None:
+    from app.services.bf1 import match_tracker
+
+    monkeypatch.setattr(match_tracker, "MAX_QUERY_PER_TICK", 3)
+    career, tr = Career(), MatchTracker()
+    for p in range(1, 7):
+        career.add(p)
+    t0 = 1_800_000_000
+    await tr.tick(_roster(p1=TEAM1, p2=TEAM1, p3=TEAM2), MAP, t0, career.fetch)
+    # 4、5、6 进服，1 离开：离开的人先查，新进服的只查得下两个，剩下的下一轮补
+    career.add(1, k=1, s=50)
+    roster = _roster(p2=TEAM1, p3=TEAM2, p4=TEAM1, p5=TEAM2, p6=TEAM2)
+    await tr.tick(roster, MAP, t0 + 60, career.fetch)
+    stats_calls = [pids for pids, names in career.calls if len(names["player_statcategory"]) > 1]
+    assert stats_calls[-1] == [1, 4, 5]
+    await tr.tick(roster, MAP, t0 + 120, career.fetch)
+    assert all(s.base is not None for s in tr.rounds[1].seats.values())
+
+
+def _probe_calls(career: Career) -> list[list[int]]:
+    return [pids for pids, names in career.calls if names == PROBE_NAMES]
+
+
+async def test_tracker_probe_two_stages() -> None:
+    career, tr = Career(), MatchTracker()
+    for p in (1, 2, 3, 4):
+        career.add(p)
+    t0 = 1_800_000_000
+    roster = _roster(p1=TEAM1, p2=TEAM1, p3=TEAM2, p4=TEAM2)
+    await tr.tick(roster, MAP, t0, career.fetch)
+    # 没结算：第一段 2 人都没变，不补查
+    await tr.tick(roster, MAP, t0 + 60, career.fetch)
+    assert _probe_calls(career) == [[1, 2]]
+    # 只有 1 个人 +1：同一轮补查另外 2 人，4 人里 1 人不过半
+    career.add(1, w=1, r=1)
+    await tr.tick(roster, MAP, t0 + 120, career.fetch)
+    assert _probe_calls(career)[1:] == [[1, 2], [3, 4]]
+    assert tr.rounds[1].settle_seen_at is None
+    # 正常结算：第一段 2 人都 +1 就够了
+    career.settle(winners=[2, 3], losers=[4])
+    career.add(1, l=1, r=1)
+    await tr.tick(roster, MAP, t0 + 180, career.fetch)
+    assert _probe_calls(career)[3:] == [[1, 2]]
+    assert tr.rounds[1].settle_seen_at == t0 + 180
+
+
+async def test_tracker_reuses_vector_after_hop_and_rechecks_lightly(monkeypatch) -> None:
+    events: Counter[str] = Counter()
+    monkeypatch.setattr(ea_metrics, "count_event", lambda name, n=1: events.update({name: n}))
+    career, tr = Career(), MatchTracker()
+    for p in (1, 2, 3):
+        career.add(p)
+    t0 = 1_800_000_000
+    maps = {1: MAP[1], 2: MAP[1]}
+    await tr.tick({1: {1: (TEAM1, "p1"), 2: (TEAM2, "p2")}}, maps, t0, career.fetch)
+    # 1 中途退出（立刻写入），下一轮查到终值；再下一轮出现在 2 号服，3 从离线直接进 2 号服
+    career.add(1, k=2, s=300)
+    await tr.tick({1: {2: (TEAM2, "p2")}}, maps, t0 + 60, career.fetch)
+    rosters = {1: {2: (TEAM2, "p2")}, 2: {1: (TEAM1, "p1"), 3: (TEAM2, "p3")}}
+    await tr.tick(rosters, maps, t0 + 120, career.fetch)
+    seat = tr.rounds[2].seats[1]
+    assert (seat.hop, tr.rounds[2].seats[3].hop) == (True, False)
+    assert (seat.base, seat.base_at) == (career.vec[1], t0 + 60)
+    assert (events["join_hop"], events["join_fresh"], events["join_reused"]) == (1, 3, 1)
+    # 1 进 2 号服没有再查基线
+    assert events["want_join"] == 3
+    # 1 带着之前那局迟到的胜负；复查只查局数胜负，变了的才在同一轮重查全量
+    career.add(1, w=1, r=1)
+    calls = len(career.calls)
+    for t in range(t0 + 180, t0 + 121 + RECHECK_AFTER, 60):
+        await tr.tick(rosters, maps, t, career.fetch)
+    light = [pids for pids, names in career.calls[calls:] if names == RECHECK_NAMES]
+    assert sorted(p for pids in light for p in pids) == [1, 2, 3]
+    assert (events["recheck_changed_hop"], events["recheck_same_fresh"]) == (1, 2)
+    assert events["want_recheck"] == 1 and events["recheck_light"] == 3
+    assert tr.rounds[2].seats[1].base == career.vec[1]
+
+
+async def test_tracker_does_not_reuse_vector_from_before_leaving() -> None:
+    career, tr = Career(), MatchTracker()
+    for p in (1, 2):
+        career.add(p)
+    t0 = 1_800_000_000
+    maps = {1: MAP[1], 2: MAP[1]}
+    await tr.tick({1: {1: (TEAM1, "p1"), 2: (TEAM2, "p2")}}, maps, t0, career.fetch)
+    # 1 退出时写入，同一轮就出现在 2 号服：手上只有离开前的基线，不能拿来用
+    career.add(1, k=5, s=900)
+    rosters = {1: {2: (TEAM2, "p2")}, 2: {1: (TEAM1, "p1")}}
+    await tr.tick(rosters, maps, t0 + 60, career.fetch)
+    assert tr.rounds[2].seats[1].base == career.vec[1]
+
+
+async def test_tracker_backs_off_when_ea_has_no_data(monkeypatch) -> None:
+    events: Counter[str] = Counter()
+    monkeypatch.setattr(ea_metrics, "count_event", lambda name, n=1: events.update({name: n}))
+    career, tr = Career(), MatchTracker()
+    career.add(1)  # 3 在 EA 那边没有数据
+    t0 = 1_800_000_000
+    roster = _roster(p1=TEAM1, p3=TEAM2)
+    await tr.tick(roster, MAP, t0, career.fetch)
+    assert events["stats_missing"] == 1 and tr.rounds[1].seats[3].retry_at == t0 + MISSING_RETRY
+    # 退避期间不再查他
+    for t in range(t0 + 60, t0 + MISSING_RETRY, 60):
+        await tr.tick(roster, MAP, t, career.fetch)
+    assert all(3 not in pids for pids, _ in career.calls[1:])
+    assert events["want_join"] == 2
+    # 到点再查，这回有了
+    career.add(3)
+    await tr.tick(roster, MAP, t0 + MISSING_RETRY, career.fetch)
+    assert tr.rounds[1].seats[3].base == career.vec[3]
+    assert events["want_join"] == 3 and events["stats_missing"] == 1
+
+
+async def test_tracker_dump_and_load_continue_the_round() -> None:
+    career, tr = Career(), MatchTracker()
+    for p in (1, 2, 3, 4):
+        career.add(p)
+    t0 = 1_800_000_000
+    roster = _roster(p1=TEAM1, p2=TEAM1, p3=TEAM2, p4=TEAM2)
+    await tr.tick(roster, MAP, t0, career.fetch)
+    await tr.tick(roster, MAP, t0 + 60, career.fetch)
+    # 换进程：导出成 JSON 再导入，接着跟到结算
+    restored = MatchTracker()
+    restored.load(json.loads(json.dumps(tr.dump())))
+    assert restored.dump() == tr.dump()
+    base_calls = len(career.calls)
+    career.settle(winners=[1, 2], losers=[3, 4])
+    await restored.tick(roster, MAP, t0 + 120, career.fetch)
+    [closed] = await restored.tick(roster, MAP, t0 + 180, career.fetch)
+    assert closed.observed_start is False and closed.winner == 1
+    assert {ln.pid: ln.delta[WINS] for ln in closed.lines} == {1: 1, 2: 1, 3: 0, 4: 0}
+    # 不用重查基线：导入后只有探测和收尾的查询
+    assert all(len(pids) <= 4 for pids, _ in career.calls[base_calls:])
+
+
+async def test_save_and_restore_tracker_state(monkeypatch) -> None:
+    store: dict[str, str] = {}
+
+    class Redis:
+        async def set(self, key: str, value: str, ex: int) -> None:
+            store[key] = value
+
+        async def getdel(self, key: str) -> str | None:
+            return store.pop(key, None)
+
+    async def fake_redis() -> Redis:
+        return Redis()
+
+    monkeypatch.setattr(round_service, "get_redis", fake_redis)
+    career, tr = Career(), MatchTracker()
+    career.add(1)
+    now = int(datetime.now(UTC).timestamp())
+    await tr.tick(_roster(p1=TEAM1), MAP, now - 30, career.fetch)
+    await round_service.save_tracker_state(tracker=tr)
+    fresh = MatchTracker()
+    await round_service.restore_tracker_state(tracker=fresh)
+    assert fresh.dump() == tr.dump() and not store
+    # 太旧的状态不用
+    tr.last_tick = now - 10_000
+    await round_service.save_tracker_state(tracker=tr)
+    stale = MatchTracker()
+    await round_service.restore_tracker_state(tracker=stale)
+    assert stale.rounds == {} and stale.last_tick is None
+
+
+def test_weapon_slots_cover_catalog_and_snapshot_codec() -> None:
+    names = [name for cat, ns in rw.slots_by_category().items() for name in ns.values()]
+    catalog_names = [
+        n
+        for kind in ("weapons", "vehicles")
+        for e in catalog(kind).values()
+        for n in e["stats"].values()
+    ]
+    # 目录里每个统计名都有且只有一个槽位
+    assert sorted(names) == sorted(catalog_names) and len(set(names)) == len(names)
+    assert set(rw.slots_by_category()) == {STAT, *rw.ALWAYS, *rw.GATES}
+    # 每个有哨兵的类别都配了抽查间隔，加了新类别忘记配会在跟踪器里 KeyError
+    from app.services.bf1 import match_tracker
+
+    assert set(match_tracker.AUDIT_EVERY) == set(rw.GATES)
+    full = rw.full_names()
+    assert all(len(ns) == len(set(ns)) for ns in full.values())
+    assert set(rw.slots_by_category()[STAT].values()) <= set(full[STAT])
+    assert {n for _, n in rw.GATE_NAMES} <= {n for ns in full.values() for n in ns}
+
+    blob = rw.pack([1, 2, 3], {5: 100, 1800: 7})
+    assert rw.unpack(blob) == ([1, 2, 3], {5: 100, 1800: 7})
+    later = rw.pack([1, 2, 4], {5: 130, 9: 2, 1800: 7})
+    assert rw.diff(later, blob) == {5: 30, 9: 2}
+    assert rw.diff(blob, later) is None
+    kills_slot = 2 * len(rw.METRICS) + rw.KILLS_METRIC
+    assert rw.kills({kills_slot: 4, kills_slot + 1: 600, 0: 2}) == 6
+    # 战马的击杀已经记在骑乘时用的武器上，对账不重复加
+    horse = rw.items().index("v:horse") * len(rw.METRICS) + rw.KILLS_METRIC
+    assert rw.kills({kills_slot: 4, horse: 4}) == 4
+    assert set(rw.items()) >= rw.SHARED_KILLS
+
+
+def test_catalog_names_are_simplified() -> None:
+    # EA 只给繁体，目录加载时转简体
+    texts = [
+        e[f]
+        for kind in ("weapons", "vehicles")
+        for e in catalog(kind).values()
+        for f in ("name", "category")
+        if e.get(f)
+    ]
+    assert not [t for t in texts if set(t) & set("槍彈擊戰馬輕衝機車")]
+    assert catalog("vehicles")["horse"]["name"] == "战马"
+
+
+def test_round_weapons_flag_shared_kills() -> None:
+    horse = rw.items().index("v:horse") * len(rw.METRICS)
+    gun, _ = _slot("player_weapons1")
+    weapons = round_service._weapons({horse + rw.KILLS_METRIC: 3, gun: 3})
+    assert weapons is not None
+    assert {(w.name, w.shared_kills) for w in weapons} == {
+        ("战马", True),
+        (rw_entry(gun)["name"], False),
+    }
+
+
+def _slot(cat: str, metric: str = "kills", nth: int = 0) -> tuple[int, str]:
+    """某类别里第 nth 个有该指标的槽位和统计名"""
+    found = [
+        (slot, name)
+        for slot, name in sorted(rw.slots_by_category()[cat].items())
+        if rw.METRICS[slot % len(rw.METRICS)] == metric
+    ]
+    return found[nth]
+
+
+def rw_entry(slot: int) -> dict:
+    key, _ = rw.slot_item(slot)
+    prefix, code = key.split(":", 1)
+    return catalog("weapons" if prefix == "w" else "vehicles")[code]
+
+
+def _gate(cat: str, i: int = 0) -> str:
+    return rw.GATES[cat][i][1]
+
+
+class MemoryStore:
+    def __init__(self) -> None:
+        self.rows: dict[int, tuple[list[int], bytes, int]] = {}
+
+    async def load(self, pids: list[int]) -> dict[int, tuple[list[int], bytes, int]]:
+        return {p: self.rows[p] for p in pids if p in self.rows}
+
+    async def save(self, snapshots: dict[int, tuple[list[int], bytes, int]]) -> None:
+        self.rows.update(snapshots)
+
+
+def _weapon_reads(career: Career, since: int = 0) -> dict[str, list[int]]:
+    """各武器类别被读过的人"""
+    out: dict[str, list[int]] = {}
+    for pids, names in career.calls[since:]:
+        [(cat, _)] = names.items() if len(names) == 1 else [(None, None)]
+        if cat in (*rw.ALWAYS, *rw.GATES):
+            out.setdefault(cat, []).extend(pids)
+    return out
+
+
+def _events(monkeypatch) -> Counter[str]:
+    events: Counter[str] = Counter()
+    monkeypatch.setattr(ea_metrics, "count_event", lambda name, n=1: events.update({name: n}))
+    return events
+
+
+async def test_tracker_records_weapons_with_two_stage_reads(monkeypatch) -> None:
+    from app.services.bf1 import match_tracker
+
+    monkeypatch.setattr(match_tracker, "AUDIT_EVERY", dict.fromkeys(rw.GATES, 10**12))  # 不抽查
+    events = _events(monkeypatch)
+    career, tr, store = Career(), MatchTracker(), MemoryStore()
+    for p in (1, 2, 3, 4):
+        career.add(p)
+    t0 = 1_800_000_000
+    roster = _roster(p1=TEAM1, p2=TEAM1, p3=TEAM2, p4=TEAM2)
+    await tr.tick(roster, MAP, t0, career.fetch, store)
+    # 没有任何旧快照：7 个武器类别都读，读完存起来
+    assert _weapon_reads(career) == {cat: [1, 2, 3, 4] for cat in (*rw.ALWAYS, *rw.GATES)}
+    assert sorted(store.rows) == [1, 2, 3, 4]
+    assert all(s.base_w is not None for s in tr.rounds[1].seats.values())
+
+    mg, mg_name = _slot("player_weapons1")
+    rifle, rifle_name = _slot("player_weapons2")
+    bomber, bomber_name = _slot("player_statcategory4", "seconds")
+    tank, tank_name = _slot(STAT, "seconds")
+    career.use(1, **{mg_name: 10, bomber_name: 100, _gate("player_statcategory4"): 100})
+    career.use(2, **{rifle_name: 10, tank_name: 50})
+    career.use(3, **{mg_name: 3})
+    career.settle(winners=[1, 2], losers=[3, 4])
+    calls = len(career.calls)
+    await tr.tick(roster, MAP, t0 + 60, career.fetch, store)
+    [closed] = await tr.tick(roster, MAP, t0 + 120, career.fetch, store)
+
+    # 核心都变了：武器 1–5 类四人都读；轰炸机哨兵只有 1 变了，第 4 类只读他；第 3 类谁都不读
+    reads = _weapon_reads(career, calls)
+    assert all(sorted(reads[cat]) == [1, 2, 3, 4] for cat in rw.ALWAYS)
+    assert reads["player_statcategory4"] == [1] and "player_statcategory3" not in reads
+    weapons = {ln.pid: ln.weapons for ln in closed.lines}
+    assert weapons == {1: {mg: 10, bomber: 100}, 2: {rifle: 10, tank: 50}, 3: {mg: 3}, 4: {}}
+    # 对账：1、2 的武器击杀等于核心击杀；3、4 的击杀有一部分不在目录里
+    assert (events["weapons_kills_match"], events["weapons_kills_diff"]) == (2, 2)
+    assert (events["weapons_gate_read_4"], events["weapons_gate_skip_4"]) == (1, 3)
+    assert events["weapons_gate_skip_3"] == 4
+    # 下一局的基线带着武器载具快照，导出导入不丢
+    assert all(s.base_w is not None for s in tr.rounds[1].seats.values())
+    restored = MatchTracker()
+    restored.load(json.loads(json.dumps(tr.dump())))
+    assert restored.dump() == tr.dump()
+    assert restored.rounds[1].seats[1].base_w == tr.rounds[1].seats[1].base_w
+
+
+async def test_tracker_reuses_stored_weapons_and_audits_gates(monkeypatch) -> None:
+    from app.services.bf1 import match_tracker
+
+    monkeypatch.setattr(match_tracker, "AUDIT_EVERY", dict.fromkeys(rw.GATES, 10**12))
+    events = _events(monkeypatch)
+    career, store = Career(), MemoryStore()
+    for p in (1, 2):
+        career.add(p)
+    t0 = 1_800_000_000
+    await MatchTracker().tick(_roster(p1=TEAM1, p2=TEAM2), MAP, t0, career.fetch, store)
+    # 一小时后换了进程：1 期间没打过，2 在别处打过一局
+    mg, mg_name = _slot("player_weapons1")
+    career.add(2, k=3, s=400)
+    career.use(2, **{mg_name: 3})
+    tr = MatchTracker()
+    calls = len(career.calls)
+    t = t0 + 3600
+    await tr.tick(_roster(p1=TEAM1, p2=TEAM2), MAP, t, career.fetch, store)
+    reads = _weapon_reads(career, calls)
+    assert reads == {cat: [2] for cat in rw.ALWAYS}  # 1 全部沿用；2 的冷门类别哨兵没变也沿用
+    assert (events["join_core_same"], events["join_core_changed"]) == (1, 1)
+    assert (events["weapons_store_hit"], events["weapons_reused"]) == (2, 1)
+    assert tr.rounds[1].seats[1].base_w == store.rows[1][1]
+    assert rw.unpack(tr.rounds[1].seats[2].base_w)[1][mg] == 3
+
+    # 抽查：2 开了飞船但哨兵都没动（哨兵漏了），抽中照读时能发现并用上真实值
+    monkeypatch.setattr(match_tracker, "AUDIT_EVERY", dict.fromkeys(rw.GATES, 1))
+    airship, airship_name = _slot("player_statcategory3", "seconds", 1)
+    base_w = tr.rounds[1].seats[2].base_w
+    career.add(2, k=1, s=100)
+    career.use(2, **{mg_name: 1, airship_name: 30})
+    await tr.tick(_roster(p1=TEAM1), MAP, t + 60, career.fetch, store)
+    seat = tr.rounds[1].seats[2]
+    assert seat.left and rw.diff(seat.end_w, base_w) == {mg: 1, airship: 30}
+    assert (events["weapons_audit_miss_3"], events["weapons_audit_ok_4"]) == (1, 1)
+
+
+async def test_tracker_weapons_failures_and_cap(monkeypatch) -> None:
+    from app.services.bf1 import match_tracker
+
+    events = _events(monkeypatch)
+    career, tr, store = Career(), MatchTracker(), MemoryStore()
+    for p in (1, 2, 3):
+        career.add(p)
+    t0 = 1_800_000_000
+    # 一个武器类别读失败：这一轮的人没有武器载具快照，核心照常
+    career.fail_categories = {"player_weapons3"}
+    await tr.tick(_roster(p1=TEAM1, p2=TEAM2), MAP, t0, career.fetch, store)
+    seats = tr.rounds[1].seats
+    assert all(s.base is not None and s.base_w is None for s in seats.values())
+    assert events["weapons_failed"] == 2 and store.rows == {}
+    # 这局的行没有武器载具数据（不是「没用武器」）
+    career.fail_categories = set()
+    career.settle(winners=[1], losers=[2])
+    await tr.tick(_roster(p1=TEAM1, p2=TEAM2), MAP, t0 + 60, career.fetch, store)
+    [closed] = await tr.tick(_roster(p1=TEAM1, p2=TEAM2), MAP, t0 + 120, career.fetch, store)
+    assert [ln.weapons for ln in closed.lines] == [None, None]
+    assert all(s.base_w is not None for s in tr.rounds[1].seats.values())
+
+    # 超出每轮上限：离开的人优先，新进服的这一局没有武器载具数据
+    monkeypatch.setattr(match_tracker, "MAX_WEAPONS_PER_TICK", 1)
+    career.add(1, k=2, s=300)
+    await tr.tick(_roster(p2=TEAM2, p3=TEAM1), MAP, t0 + 180, career.fetch, store)
+    seats = tr.rounds[1].seats
+    assert seats[1].end_w is not None and seats[3].base is not None and seats[3].base_w is None
+    assert events["weapons_skipped"] == 1
+
+
+async def test_snapshot_store_and_weapon_entries(test_session) -> None:
+    store = round_service.SnapshotStore(test_session)
+    now = int(datetime.now(UTC).timestamp())
+    await store.save({1: ([1, 0, 300], b"\x01\x02", now - 60), 2: ([5], b"", now - 60)})
+    await store.save({1: ([2, 0, 300], b"\x03", now)})
+    assert await store.load([1, 2, 3]) == {1: ([2, 0, 300], b"\x03", now), 2: ([5], b"", now - 60)}
+    # 过期清理也清快照
+    await round_service.purge_expired(
+        test_session, datetime.fromtimestamp(now, UTC) + round_service.SNAPSHOT_RETENTION
+    )
+    assert await store.load([1, 2]) == {1: ([2, 0, 300], b"\x03", now)}
+
+    a, b = 1005811915302, 1003517866915
+    mg, _ = _slot("player_weapons1")
+    mg_seconds, _ = _slot("player_weapons1", "seconds")
+    tank = next(
+        slot
+        for slot in sorted(rw.slots_by_category()[STAT])
+        if rw.slot_item(slot)[0].startswith("v:") and rw.slot_item(slot)[1] == "kills"
+    )
+    lines = [
+        RoundLine(a, 1, FINISHED, _delta(3, win=True), {mg: 1, mg_seconds: 300, tank: 2}),
+        RoundLine(b, 2, FINISHED, _delta(1, win=False)),
+    ]
+    await round_service.save_rounds(test_session, [_closed(10, now, lines)])
+    row = await test_session.get(Bf1PlayerRoundDay, (a, datetime.fromtimestamp(now, UTC).date()))
+    [(rid, _, _, stats, weapons)] = decode_entries(row.data)
+    assert stats[KILLS] == 3 and weapons == {mg: 1, mg_seconds: 300, tank: 2}
+    # 接口按条目合并：载具击杀多排在前；没有数据的人是 None
+    detail = await round_service.get_round(test_session, rid)
+    players = {p.persona_id: p for p in detail.players}
+    first, second = players[a].weapons
+    assert (first.kind, first.kills, first.name) == ("vehicle", 2, rw_entry(tank)["name"])
+    assert (second.kind, second.kills, second.seconds) == ("weapon", 1, 300)
+    assert second.image and second.image.startswith("http")
+    assert players[b].weapons is None

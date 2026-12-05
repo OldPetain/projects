@@ -1,0 +1,109 @@
+{
+  "modified": "Mon Oct 21 2019 18:43:39 GMT+0800 (中国标准时间)",
+  "dataBindings": [],
+  "width": 256,
+  "height": 512,
+  "attachStyle": "close",
+  "comps": [
+    {
+      "type": "rect",
+      "background": {
+        "func": "attr@leftbgColor",
+        "value": "rgb(51,153,255)"
+      },
+      "borderColor": "#979797",
+      "shadow": true,
+      "shadowColor": "rgb(51,153,255)",
+      "shadowOffsetX": 0,
+      "shadowOffsetY": 0,
+      "rect": [
+        0,
+        0,
+        2,
+        512
+      ]
+    },
+    {
+      "type": "rect",
+      "background": {
+        "func": "attr@rbgColor",
+        "value": "rgb(51,153,255)"
+      },
+      "borderColor": "#979797",
+      "shadow": true,
+      "shadowColor": "rgb(51,153,255)",
+      "shadowOffsetX": 0,
+      "shadowOffsetY": 0,
+      "rect": [
+        254,
+        0,
+        2,
+        512
+      ]
+    },
+    {
+      "type": "rect",
+      "background": {
+        "func": "attr@bbgColor",
+        "value": "rgba(49,210,235,0.79)"
+      },
+      "borderColor": "#979797",
+      "gradient": "linear.north",
+      "gradientColor": "rgba(49,210,235,0.00)",
+      "opacity": 0.5,
+      "shadow": true,
+      "shadowColor": "rgb(51,153,255)",
+      "shadowOffsetX": 0,
+      "shadowOffsetY": 0,
+      "rect": {
+        "func": "attr@rect",
+        "value": [
+          7.69501,
+          402.81323,
+          240.60998,
+          109.23997
+        ]
+      }
+    },
+    {
+      "type": "oval",
+      "background": {
+        "func": "attr@bottombgColor",
+        "value": "#32D3EB"
+      },
+      "borderColor": "#979797",
+      "shadow": true,
+      "shadowColor": "#32D3EB",
+      "shadowOffsetX": 0,
+      "shadowOffsetY": 0,
+      "displayName": "椭圆形",
+      "rotation": 1.5708,
+      "rect": [
+        127,
+        391.74823,
+        2,
+        240.60998
+      ]
+    },
+    {
+      "type": "oval",
+      "background": {
+        "func": "attr@topbgColor",
+        "value": "#32D3EB"
+      },
+      "borderColor": "#979797",
+      "shadow": true,
+      "shadowColor": "#32D3EB",
+      "shadowOffsetX": 0,
+      "shadowOffsetY": 0,
+      "rotation": 1.5708,
+      "rect": [
+        127,
+        -120.30499,
+        2,
+        240.60998
+      ]
+    }
+  ],
+  "prefix": ""
+}

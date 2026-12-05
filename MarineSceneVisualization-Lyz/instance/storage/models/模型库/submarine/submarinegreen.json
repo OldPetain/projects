@@ -1,0 +1,37 @@
+{
+  "modelType": "fbx",
+  "cube": true,
+  "center": true,
+  "url": "assets/模型库/submarine/submarine.fbx",
+  "path": "assets/模型库/submarine/",
+  "matDef": {
+    "410ae5e5-b221-4f30-a27a-12d96b0e15b9": {
+      "type": "pbr",
+      "diffuse": [
+        0.58431,
+        0.58431,
+        0.58431
+      ],
+      "map": {
+        "texture": true,
+        "uuid": "BB3643D5-3D2C-4948-9075-3135B7D8A126"
+      },
+      "rimColor": [
+        0,
+        1,
+        0.02745
+      ],
+      "uUvMatrix": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ]
+    }
+  }
+}

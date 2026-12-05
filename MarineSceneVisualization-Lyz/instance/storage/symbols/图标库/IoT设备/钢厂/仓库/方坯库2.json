@@ -1,0 +1,228 @@
+{
+  "modified": "Tue Apr 08 2025 17:22:49 GMT+0800 (GMT+08:00)",
+  "textureCache": true,
+  "width": 200,
+  "height": 200,
+  "comps": [
+    {
+      "type": "image",
+      "name": "symbols/图标库/IoT设备/钢厂/仓库/方坯3.json",
+      "displayName": "方坯3",
+      "rect": [
+        14.64696,
+        80.12827,
+        102.8846,
+        79.93342
+      ]
+    },
+    {
+      "type": "image",
+      "name": "symbols/图标库/IoT设备/钢厂/仓库/方坯3.json",
+      "displayName": "方坯3",
+      "rect": [
+        37.24429,
+        93.24077,
+        102.8846,
+        79.93342
+      ]
+    },
+    {
+      "type": "image",
+      "name": "symbols/图标库/IoT设备/钢厂/仓库/方坯3.json",
+      "displayName": "方坯3",
+      "rect": [
+        59.84164,
+        106.35327,
+        102.8846,
+        79.93342
+      ]
+    },
+    {
+      "type": "image",
+      "name": "symbols/图标库/IoT设备/钢厂/仓库/方坯3.json",
+      "displayName": "方坯3",
+      "rect": [
+        82.43898,
+        119.46578,
+        102.8846,
+        79.93342
+      ]
+    },
+    {
+      "type": "image",
+      "name": "symbols/图标库/IoT设备/钢厂/仓库/方坯2.json",
+      "displayName": "方坯2",
+      "rect": [
+        82.46844,
+        59.68786,
+        102.8846,
+        79.93342
+      ]
+    },
+    {
+      "type": "image",
+      "name": "symbols/图标库/IoT设备/钢厂/仓库/方坯2.json",
+      "displayName": "方坯2",
+      "rect": [
+        59.86128,
+        72.87819,
+        102.8846,
+        79.93342
+      ]
+    },
+    {
+      "type": "image",
+      "name": "symbols/图标库/IoT设备/钢厂/仓库/方坯2.json",
+      "displayName": "方坯2",
+      "rect": [
+        37.25411,
+        86.06852,
+        102.8846,
+        79.93342
+      ]
+    },
+    {
+      "type": "image",
+      "name": "symbols/图标库/IoT设备/钢厂/仓库/方坯2.json",
+      "displayName": "方坯2",
+      "rect": [
+        14.64696,
+        99.25886,
+        102.8846,
+        79.93342
+      ]
+    },
+    {
+      "type": "image",
+      "name": "symbols/图标库/IoT设备/钢厂/仓库/方坯3.json",
+      "displayName": "方坯3",
+      "rect": [
+        14.64696,
+        39.81537,
+        102.8846,
+        79.93342
+      ]
+    },
+    {
+      "type": "image",
+      "name": "symbols/图标库/IoT设备/钢厂/仓库/方坯3.json",
+      "displayName": "方坯3",
+      "rect": [
+        37.24429,
+        52.92787,
+        102.8846,
+        79.93342
+      ]
+    },
+    {
+      "type": "image",
+      "name": "symbols/图标库/IoT设备/钢厂/仓库/方坯3.json",
+      "displayName": "方坯3",
+      "rect": [
+        59.84164,
+        66.04038,
+        102.8846,
+        79.93342
+      ]
+    },
+    {
+      "type": "image",
+      "name": "symbols/图标库/IoT设备/钢厂/仓库/方坯3.json",
+      "displayName": "方坯3",
+      "rect": [
+        82.43898,
+        79.15288,
+        102.8846,
+        79.93342
+      ]
+    },
+    {
+      "type": "image",
+      "name": "symbols/图标库/IoT设备/钢厂/仓库/方坯2.json",
+      "displayName": "方坯2",
+      "rect": [
+        82.46844,
+        19.60439,
+        102.8846,
+        79.93342
+      ]
+    },
+    {
+      "type": "image",
+      "name": "symbols/图标库/IoT设备/钢厂/仓库/方坯2.json",
+      "displayName": "方坯2",
+      "rect": [
+        59.86128,
+        32.79473,
+        102.8846,
+        79.93342
+      ]
+    },
+    {
+      "type": "image",
+      "name": "symbols/图标库/IoT设备/钢厂/仓库/方坯2.json",
+      "displayName": "方坯2",
+      "rect": [
+        37.25411,
+        45.98506,
+        102.8846,
+        79.93342
+      ]
+    },
+    {
+      "type": "image",
+      "name": "symbols/图标库/IoT设备/钢厂/仓库/方坯2.json",
+      "displayName": "方坯2",
+      "rect": [
+        14.64696,
+        59.1754,
+        102.8846,
+        79.93342
+      ]
+    },
+    {
+      "type": "image",
+      "name": "symbols/图标库/IoT设备/钢厂/仓库/方坯1.json",
+      "displayName": "方坯1",
+      "rect": [
+        14.64696,
+        0.19485,
+        102.8846,
+        79.93342
+      ]
+    },
+    {
+      "type": "image",
+      "name": "symbols/图标库/IoT设备/钢厂/仓库/方坯1.json",
+      "displayName": "方坯1",
+      "rect": [
+        37.24429,
+        13.19195,
+        102.8846,
+        79.93342
+      ]
+    },
+    {
+      "type": "image",
+      "name": "symbols/图标库/IoT设备/钢厂/仓库/方坯1.json",
+      "displayName": "方坯1",
+      "rect": [
+        59.84164,
+        26.18906,
+        102.8846,
+        79.93342
+      ]
+    },
+    {
+      "type": "image",
+      "name": "symbols/图标库/IoT设备/钢厂/仓库/方坯1.json",
+      "displayName": "方坯1",
+      "rect": [
+        82.43898,
+        39.18617,
+        102.8846,
+        79.93342
+      ]
+    }
+  ]
+}

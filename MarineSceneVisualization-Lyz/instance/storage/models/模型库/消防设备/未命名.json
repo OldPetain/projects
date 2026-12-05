@@ -1,0 +1,24 @@
+{
+  "modelType": "fbx",
+  "cube": true,
+  "center": true,
+  "url": "assets/模型库/公园/Park.FBX",
+  "path": "assets/模型库/公园/",
+  "assetsURIMap": {
+    "mt_koi_map71_asufa00.png": "assets/模型库/公园/mt_koi_map71_asufa00.png",
+    "mt_koi_map71_box.png": "assets/模型库/公园/mt_koi_map71_box.png",
+    "mt_koi_map71_hunsui_00.png": "assets/模型库/公园/mt_koi_map71_hunsui_00.png",
+    "mt_koi_map71_ikegaki_00.png": "assets/模型库/公园/mt_koi_map71_ikegaki_00.png",
+    "mt_koi_map71_isigaki_00.png": "assets/模型库/公园/mt_koi_map71_isigaki_00.png",
+    "mt_koi_map71_isu_00_00.png": "assets/模型库/公园/mt_koi_map71_isu_00_00.png",
+    "mt_koi_map71_ki_02_01.png": "assets/模型库/公园/mt_koi_map71_ki_02_01.png",
+    "mt_koi_map71_kusa_00.png": "assets/模型库/公园/mt_koi_map71_kusa_00.png",
+    "mt_koi_map71_shadow_00.png": "assets/模型库/公园/mt_koi_map71_shadow_00.png",
+    "mt_koi_map71_sibahu_00.png": "assets/模型库/公园/mt_koi_map71_sibahu_00.png",
+    "mt_koi_map71_sky_star.png": "assets/模型库/公园/mt_koi_map71_sky_star.png",
+    "mt_koi_map71_tree_00_00.png": "assets/模型库/公园/mt_koi_map71_tree_00_00.png",
+    "mt_koi_map71_tree_kakiwari_00.png": "assets/模型库/公园/mt_koi_map71_tree_kakiwari_00.png",
+    "mt_koi_map71_tree_leaf01.png": "assets/模型库/公园/mt_koi_map71_tree_leaf01.png",
+    "mt_koi_map71_water_00.png": "assets/模型库/公园/mt_koi_map71_water_00.png"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "diffuse": [
+    0.41961,
+    0.41961,
+    0.41961
+  ],
+  "opacity": 0.75,
+  "alphaTest": 0,
+  "aoMap": "assets/场景案例/材质场景/gcc_ao_02.jpg",
+  "roughness": 0.125,
+  "metalness": 0.35,
+  "enableTransmission": true,
+  "cullFace": true,
+  "transparent": true,
+  "type": "pbr"
+}

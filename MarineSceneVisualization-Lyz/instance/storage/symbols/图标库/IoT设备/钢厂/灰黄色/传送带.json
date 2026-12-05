@@ -1,0 +1,676 @@
+{
+  "modified": "Tue Apr 08 2025 17:24:05 GMT+0800 (GMT+08:00)",
+  "background": "rgb(0,0,0)",
+  "width": 400,
+  "height": 35,
+  "fitSize": true,
+  "comps": [
+    {
+      "type": "roundRect",
+      "borderWidth": 1,
+      "borderColor": "rgb(128,128,128)",
+      "dashPattern": [
+        16,
+        8
+      ],
+      "dashColor": "#5f9fd3",
+      "dashWidth": 6,
+      "cornerRadius": 16,
+      "pixelPerfect": true,
+      "layoutH": "leftright",
+      "layoutV": "center",
+      "anchorX": 0,
+      "rect": [
+        1.75,
+        1.5,
+        397,
+        32
+      ]
+    },
+    {
+      "type": "roundRect",
+      "borderWidth": 2,
+      "borderColor": "rgb(125,125,125)",
+      "dashPattern": [
+        16,
+        8
+      ],
+      "dashColor": "#5f9fd3",
+      "dashWidth": 6,
+      "cornerRadius": 13.5,
+      "pixelPerfect": true,
+      "layoutH": "leftright",
+      "layoutV": "center",
+      "anchorX": 0,
+      "rect": [
+        4,
+        4,
+        392,
+        27
+      ]
+    },
+    {
+      "type": "shape",
+      "background": "#1d4aa0",
+      "gradient": "linear.north",
+      "gradientColor": "rgb(118,164,219)",
+      "gradientPack": [
+        "linear",
+        0.5,
+        0,
+        0.5,
+        1,
+        0,
+        "rgb(214,214,214)",
+        1,
+        "rgb(128,128,128)"
+      ],
+      "pixelPerfect": true,
+      "layoutH": "right",
+      "layoutV": "center",
+      "points": [
+        395,
+        17.5,
+        395,
+        10.64271,
+        389.35729,
+        5,
+        382.5,
+        5,
+        375.64271,
+        5,
+        370,
+        10.64271,
+        370,
+        17.5,
+        370,
+        24.35731,
+        375.64271,
+        30,
+        382.5,
+        30,
+        389.35729,
+        30,
+        395,
+        24.35731,
+        395,
+        17.5
+      ],
+      "segments": [
+        1,
+        4,
+        4,
+        4,
+        4
+      ]
+    },
+    {
+      "type": "shape",
+      "background": "#1d4aa0",
+      "gradient": "linear.north",
+      "gradientColor": "rgb(118,164,219)",
+      "gradientPack": [
+        "linear",
+        0.5,
+        0,
+        0.5,
+        1,
+        0,
+        "rgb(128,128,128)",
+        1,
+        "rgb(214,214,214)"
+      ],
+      "pixelPerfect": true,
+      "layoutH": "right",
+      "layoutV": "center",
+      "points": [
+        393,
+        17.5,
+        393,
+        11.73988,
+        388.26012,
+        7,
+        382.5,
+        7,
+        376.73988,
+        7,
+        372,
+        11.73988,
+        372,
+        17.5,
+        372,
+        23.26014,
+        376.73988,
+        28,
+        382.5,
+        28,
+        388.26012,
+        28,
+        393,
+        23.26014,
+        393,
+        17.5
+      ],
+      "segments": [
+        1,
+        4,
+        4,
+        4,
+        4
+      ]
+    },
+    {
+      "type": "shape",
+      "background": "#1d4aa0",
+      "gradient": "linear.north",
+      "gradientColor": "rgb(118,164,219)",
+      "gradientPack": [
+        "linear",
+        0.5,
+        0,
+        0.5,
+        1,
+        0,
+        "rgb(214,214,214)",
+        1,
+        "rgb(128,128,128)"
+      ],
+      "pixelPerfect": true,
+      "layoutH": "right",
+      "layoutV": "center",
+      "points": [
+        387.5,
+        17.5,
+        387.5,
+        14.75708,
+        385.24292,
+        12.5,
+        382.5,
+        12.5,
+        379.75708,
+        12.5,
+        377.5,
+        14.75708,
+        377.5,
+        17.5,
+        377.5,
+        20.24292,
+        379.75708,
+        22.5,
+        382.5,
+        22.5,
+        385.24292,
+        22.5,
+        387.5,
+        20.24292,
+        387.5,
+        17.5
+      ],
+      "segments": [
+        1,
+        4,
+        4,
+        4,
+        4
+      ]
+    },
+    {
+      "type": "shape",
+      "background": "#1d4aa0",
+      "gradient": "linear.north",
+      "gradientColor": "rgb(118,164,219)",
+      "gradientPack": [
+        "linear",
+        0.5,
+        0,
+        0.5,
+        1,
+        0,
+        "rgb(214,214,214)",
+        1,
+        "rgb(128,128,128)"
+      ],
+      "pixelPerfect": true,
+      "layoutH": "right",
+      "layoutV": "center",
+      "points": [
+        385.5,
+        17.5,
+        385.5,
+        15.85425,
+        384.14575,
+        14.5,
+        382.5,
+        14.5,
+        380.85425,
+        14.5,
+        379.5,
+        15.85425,
+        379.5,
+        17.5,
+        379.5,
+        19.14575,
+        380.85425,
+        20.5,
+        382.5,
+        20.5,
+        384.14575,
+        20.5,
+        385.5,
+        19.14575,
+        385.5,
+        17.5
+      ],
+      "segments": [
+        1,
+        4,
+        4,
+        4,
+        4
+      ]
+    },
+    {
+      "type": "shape",
+      "background": "#1d4aa0",
+      "gradient": "linear.north",
+      "gradientColor": "rgb(118,164,219)",
+      "gradientPack": [
+        "linear",
+        0.5,
+        0,
+        0.5,
+        1,
+        0,
+        "rgb(214,214,214)",
+        1,
+        "rgb(128,128,128)"
+      ],
+      "pixelPerfect": true,
+      "layoutH": "left",
+      "layoutV": "center",
+      "points": [
+        30,
+        17.5,
+        30,
+        10.64271,
+        24.35729,
+        5,
+        17.5,
+        5,
+        10.64271,
+        5,
+        5,
+        10.64271,
+        5,
+        17.5,
+        5,
+        24.35731,
+        10.64271,
+        30,
+        17.5,
+        30,
+        24.35729,
+        30,
+        30,
+        24.35731,
+        30,
+        17.5
+      ],
+      "segments": [
+        1,
+        4,
+        4,
+        4,
+        4
+      ]
+    },
+    {
+      "type": "shape",
+      "background": "#1d4aa0",
+      "gradient": "linear.north",
+      "gradientColor": "rgb(118,164,219)",
+      "gradientPack": [
+        "linear",
+        0.5,
+        0,
+        0.5,
+        1,
+        0,
+        "rgb(128,128,128)",
+        1,
+        "rgb(214,214,214)"
+      ],
+      "pixelPerfect": true,
+      "layoutH": "left",
+      "layoutV": "center",
+      "points": [
+        28,
+        17.5,
+        28,
+        11.73988,
+        23.26012,
+        7,
+        17.5,
+        7,
+        11.73987,
+        7,
+        7,
+        11.73988,
+        7,
+        17.5,
+        7,
+        23.26014,
+        11.73987,
+        28,
+        17.5,
+        28,
+        23.26012,
+        28,
+        28,
+        23.26014,
+        28,
+        17.5
+      ],
+      "segments": [
+        1,
+        4,
+        4,
+        4,
+        4
+      ]
+    },
+    {
+      "type": "shape",
+      "background": "#1d4aa0",
+      "gradient": "linear.north",
+      "gradientColor": "rgb(118,164,219)",
+      "gradientPack": [
+        "linear",
+        0.5,
+        0,
+        0.5,
+        1,
+        0,
+        "rgb(214,214,214)",
+        1,
+        "rgb(128,128,128)"
+      ],
+      "pixelPerfect": true,
+      "layoutH": "left",
+      "layoutV": "center",
+      "points": [
+        22.5,
+        17.5,
+        22.5,
+        14.75708,
+        20.24291,
+        12.5,
+        17.5,
+        12.5,
+        14.75708,
+        12.5,
+        12.5,
+        14.75708,
+        12.5,
+        17.5,
+        12.5,
+        20.24292,
+        14.75708,
+        22.5,
+        17.5,
+        22.5,
+        20.24291,
+        22.5,
+        22.5,
+        20.24292,
+        22.5,
+        17.5
+      ],
+      "segments": [
+        1,
+        4,
+        4,
+        4,
+        4
+      ]
+    },
+    {
+      "type": "shape",
+      "background": "#1d4aa0",
+      "gradient": "linear.north",
+      "gradientColor": "rgb(118,164,219)",
+      "gradientPack": [
+        "linear",
+        0.5,
+        0,
+        0.5,
+        1,
+        0,
+        "rgb(214,214,214)",
+        1,
+        "rgb(128,128,128)"
+      ],
+      "pixelPerfect": true,
+      "layoutH": "left",
+      "layoutV": "center",
+      "points": [
+        20.5,
+        17.5,
+        20.5,
+        15.85425,
+        19.14575,
+        14.5,
+        17.5,
+        14.5,
+        15.85425,
+        14.5,
+        14.5,
+        15.85425,
+        14.5,
+        17.5,
+        14.5,
+        19.14575,
+        15.85425,
+        20.5,
+        17.5,
+        20.5,
+        19.14575,
+        20.5,
+        20.5,
+        19.14575,
+        20.5,
+        17.5
+      ],
+      "segments": [
+        1,
+        4,
+        4,
+        4,
+        4
+      ]
+    },
+    {
+      "type": "ht.drawing.commonAnimation",
+      "layoutH": "left",
+      "layoutV": "center",
+      "displayName": "commonAnimation",
+      "rect": [
+        8.5,
+        8.5,
+        18,
+        18
+      ],
+      "image": {
+        "modified": "Tue Mar 25 2025 17:40:04 GMT+0800 (中国标准时间)",
+        "width": 18,
+        "height": 18,
+        "comps": [
+          {
+            "type": "shape",
+            "background": "rgb(0,0,0)",
+            "pixelPerfect": true,
+            "opacity": 0.4,
+            "points": "__ht__list[\n  {\n    \"x\": 10.6875,\n    \"y\": 1.6875\n  },\n  {\n    \"x\": 10.6875,\n    \"y\": 0.76177\n  },\n  {\n    \"x\": 9.92573,\n    \"y\": 0\n  },\n  {\n    \"x\": 9,\n    \"y\": 0\n  },\n  {\n    \"x\": 8.07426,\n    \"y\": 0\n  },\n  {\n    \"x\": 7.3125,\n    \"y\": 0.76177\n  },\n  {\n    \"x\": 7.3125,\n    \"y\": 1.6875\n  },\n  {\n    \"x\": 7.3125,\n    \"y\": 2.61323\n  },\n  {\n    \"x\": 8.07426,\n    \"y\": 3.375\n  },\n  {\n    \"x\": 9,\n    \"y\": 3.375\n  },\n  {\n    \"x\": 9.92573,\n    \"y\": 3.375\n  },\n  {\n    \"x\": 10.6875,\n    \"y\": 2.61323\n  },\n  {\n    \"x\": 10.6875,\n    \"y\": 1.6875\n  },\n  {\n    \"x\": 3.375,\n    \"y\": 9\n  },\n  {\n    \"x\": 3.375,\n    \"y\": 8.07427\n  },\n  {\n    \"x\": 2.61323,\n    \"y\": 7.3125\n  },\n  {\n    \"x\": 1.6875,\n    \"y\": 7.3125\n  },\n  {\n    \"x\": 0.76176,\n    \"y\": 7.3125\n  },\n  {\n    \"x\": 0,\n    \"y\": 8.07427\n  },\n  {\n    \"x\": 0,\n    \"y\": 9\n  },\n  {\n    \"x\": 0,\n    \"y\": 9.92573\n  },\n  {\n    \"x\": 0.76176,\n    \"y\": 10.6875\n  },\n  {\n    \"x\": 1.6875,\n    \"y\": 10.6875\n  },\n  {\n    \"x\": 2.61323,\n    \"y\": 10.6875\n  },\n  {\n    \"x\": 3.375,\n    \"y\": 9.92573\n  },\n  {\n    \"x\": 3.375,\n    \"y\": 9\n  },\n  {\n    \"x\": 10.6875,\n    \"y\": 16.3125\n  },\n  {\n    \"x\": 10.6875,\n    \"y\": 15.38677\n  },\n  {\n    \"x\": 9.92573,\n    \"y\": 14.625\n  },\n  {\n    \"x\": 9,\n    \"y\": 14.625\n  },\n  {\n    \"x\": 8.07426,\n    \"y\": 14.625\n  },\n  {\n    \"x\": 7.3125,\n    \"y\": 15.38677\n  },\n  {\n    \"x\": 7.3125,\n    \"y\": 16.3125\n  },\n  {\n    \"x\": 7.3125,\n    \"y\": 17.23823\n  },\n  {\n    \"x\": 8.07426,\n    \"y\": 18\n  },\n  {\n    \"x\": 9,\n    \"y\": 18\n  },\n  {\n    \"x\": 9.92573,\n    \"y\": 18\n  },\n  {\n    \"x\": 10.6875,\n    \"y\": 17.23823\n  },\n  {\n    \"x\": 10.6875,\n    \"y\": 16.3125\n  },\n  {\n    \"x\": 18,\n    \"y\": 9\n  },\n  {\n    \"x\": 18,\n    \"y\": 8.07427\n  },\n  {\n    \"x\": 17.23823,\n    \"y\": 7.3125\n  },\n  {\n    \"x\": 16.3125,\n    \"y\": 7.3125\n  },\n  {\n    \"x\": 15.38676,\n    \"y\": 7.3125\n  },\n  {\n    \"x\": 14.625,\n    \"y\": 8.07427\n  },\n  {\n    \"x\": 14.625,\n    \"y\": 9\n  },\n  {\n    \"x\": 14.625,\n    \"y\": 9.92573\n  },\n  {\n    \"x\": 15.38676,\n    \"y\": 10.6875\n  },\n  {\n    \"x\": 16.3125,\n    \"y\": 10.6875\n  },\n  {\n    \"x\": 17.23823,\n    \"y\": 10.6875\n  },\n  {\n    \"x\": 18,\n    \"y\": 9.92573\n  },\n  {\n    \"x\": 18,\n    \"y\": 9\n  }\n]",
+            "segments": "__ht__list[\n  1,\n  4,\n  4,\n  4,\n  4,\n  1,\n  4,\n  4,\n  4,\n  4,\n  1,\n  4,\n  4,\n  4,\n  4,\n  1,\n  4,\n  4,\n  4,\n  4\n]",
+            "unionRect": {
+              "x": 0,
+              "y": 0,
+              "width": 18,
+              "height": 18
+            }
+          }
+        ]
+      },
+      "padding": [
+        0
+      ]
+    },
+    {
+      "type": "ht.drawing.commonAnimation",
+      "layoutH": "right",
+      "layoutV": "center",
+      "displayName": "commonAnimation",
+      "rect": [
+        373.5,
+        8.5,
+        18,
+        18
+      ],
+      "image": {
+        "modified": "Tue Mar 25 2025 17:40:04 GMT+0800 (中国标准时间)",
+        "width": 18,
+        "height": 18,
+        "comps": [
+          {
+            "type": "shape",
+            "background": "rgb(0,0,0)",
+            "pixelPerfect": true,
+            "opacity": 0.4,
+            "points": "__ht__list[\n  {\n    \"x\": 10.6875,\n    \"y\": 1.6875\n  },\n  {\n    \"x\": 10.6875,\n    \"y\": 0.76177\n  },\n  {\n    \"x\": 9.92573,\n    \"y\": 0\n  },\n  {\n    \"x\": 9,\n    \"y\": 0\n  },\n  {\n    \"x\": 8.07426,\n    \"y\": 0\n  },\n  {\n    \"x\": 7.3125,\n    \"y\": 0.76177\n  },\n  {\n    \"x\": 7.3125,\n    \"y\": 1.6875\n  },\n  {\n    \"x\": 7.3125,\n    \"y\": 2.61323\n  },\n  {\n    \"x\": 8.07426,\n    \"y\": 3.375\n  },\n  {\n    \"x\": 9,\n    \"y\": 3.375\n  },\n  {\n    \"x\": 9.92573,\n    \"y\": 3.375\n  },\n  {\n    \"x\": 10.6875,\n    \"y\": 2.61323\n  },\n  {\n    \"x\": 10.6875,\n    \"y\": 1.6875\n  },\n  {\n    \"x\": 3.375,\n    \"y\": 9\n  },\n  {\n    \"x\": 3.375,\n    \"y\": 8.07427\n  },\n  {\n    \"x\": 2.61323,\n    \"y\": 7.3125\n  },\n  {\n    \"x\": 1.6875,\n    \"y\": 7.3125\n  },\n  {\n    \"x\": 0.76176,\n    \"y\": 7.3125\n  },\n  {\n    \"x\": 0,\n    \"y\": 8.07427\n  },\n  {\n    \"x\": 0,\n    \"y\": 9\n  },\n  {\n    \"x\": 0,\n    \"y\": 9.92573\n  },\n  {\n    \"x\": 0.76176,\n    \"y\": 10.6875\n  },\n  {\n    \"x\": 1.6875,\n    \"y\": 10.6875\n  },\n  {\n    \"x\": 2.61323,\n    \"y\": 10.6875\n  },\n  {\n    \"x\": 3.375,\n    \"y\": 9.92573\n  },\n  {\n    \"x\": 3.375,\n    \"y\": 9\n  },\n  {\n    \"x\": 10.6875,\n    \"y\": 16.3125\n  },\n  {\n    \"x\": 10.6875,\n    \"y\": 15.38677\n  },\n  {\n    \"x\": 9.92573,\n    \"y\": 14.625\n  },\n  {\n    \"x\": 9,\n    \"y\": 14.625\n  },\n  {\n    \"x\": 8.07426,\n    \"y\": 14.625\n  },\n  {\n    \"x\": 7.3125,\n    \"y\": 15.38677\n  },\n  {\n    \"x\": 7.3125,\n    \"y\": 16.3125\n  },\n  {\n    \"x\": 7.3125,\n    \"y\": 17.23823\n  },\n  {\n    \"x\": 8.07426,\n    \"y\": 18\n  },\n  {\n    \"x\": 9,\n    \"y\": 18\n  },\n  {\n    \"x\": 9.92573,\n    \"y\": 18\n  },\n  {\n    \"x\": 10.6875,\n    \"y\": 17.23823\n  },\n  {\n    \"x\": 10.6875,\n    \"y\": 16.3125\n  },\n  {\n    \"x\": 18,\n    \"y\": 9\n  },\n  {\n    \"x\": 18,\n    \"y\": 8.07427\n  },\n  {\n    \"x\": 17.23823,\n    \"y\": 7.3125\n  },\n  {\n    \"x\": 16.3125,\n    \"y\": 7.3125\n  },\n  {\n    \"x\": 15.38676,\n    \"y\": 7.3125\n  },\n  {\n    \"x\": 14.625,\n    \"y\": 8.07427\n  },\n  {\n    \"x\": 14.625,\n    \"y\": 9\n  },\n  {\n    \"x\": 14.625,\n    \"y\": 9.92573\n  },\n  {\n    \"x\": 15.38676,\n    \"y\": 10.6875\n  },\n  {\n    \"x\": 16.3125,\n    \"y\": 10.6875\n  },\n  {\n    \"x\": 17.23823,\n    \"y\": 10.6875\n  },\n  {\n    \"x\": 18,\n    \"y\": 9.92573\n  },\n  {\n    \"x\": 18,\n    \"y\": 9\n  }\n]",
+            "segments": "__ht__list[\n  1,\n  4,\n  4,\n  4,\n  4,\n  1,\n  4,\n  4,\n  4,\n  4,\n  1,\n  4,\n  4,\n  4,\n  4,\n  1,\n  4,\n  4,\n  4,\n  4\n]",
+            "unionRect": {
+              "x": 0,
+              "y": 0,
+              "width": 18,
+              "height": 18
+            }
+          }
+        ]
+      },
+      "padding": [
+        0
+      ]
+    },
+    {
+      "type": "ht.drawing.marquee",
+      "layoutH": "leftright",
+      "layoutV": "center",
+      "displayName": "marquee",
+      "rect": [
+        17.5,
+        0.5,
+        365,
+        2
+      ],
+      "onClick": "__ht__function(event, data, view, point, width, height) {return ht.drawing.marqueeInteractor.onClick.apply(this, arguments);}",
+      "onDoubleClick": "__ht__function(event, data, view, point, width, height) {return ht.drawing.marqueeInteractor.onDoubleClick.apply(this, arguments);}",
+      "onContextMenu": "__ht__function(event, data, view, point, width, height) {return ht.drawing.marqueeInteractor.onContextMenu.apply(this, arguments);}",
+      "onDown": "__ht__function(event, data, view, point, width, height) {return ht.drawing.marqueeInteractor.onDown.apply(this, arguments);}",
+      "onUp": "__ht__function(event, data, view, point, width, height) {return ht.drawing.marqueeInteractor.onUp.apply(this, arguments);}",
+      "onMove": "__ht__function(event, data, view, point, width, height) {return ht.drawing.marqueeInteractor.onMove.apply(this, arguments);}",
+      "onEnter": "__ht__function(event, data, view, point, width, height) {return ht.drawing.marqueeInteractor.onEnter.apply(this, arguments);}",
+      "onHover": "__ht__function(event, data, view, point, width, height) {return ht.drawing.marqueeInteractor.onHover.apply(this, arguments);}",
+      "onLeave": "__ht__function(event, data, view, point, width, height) {return ht.drawing.marqueeInteractor.onLeave.apply(this, arguments);}",
+      "onBeginDrag": "__ht__function(event, data, view, point, width, height) {return ht.drawing.marqueeInteractor.onBeginDrag.apply(this, arguments);}",
+      "onDrag": "__ht__function(event, data, view, point, width, height) {return ht.drawing.marqueeInteractor.onDrag.apply(this, arguments);}",
+      "onEndDrag": "__ht__function(event, data, view, point, width, height) {return ht.drawing.marqueeInteractor.onEndDrag.apply(this, arguments);}",
+      "onScroll": "__ht__function(event, data, view, point, width, height) {return ht.drawing.marqueeInteractor.onScroll.apply(this, arguments);}",
+      "iconConfig": [
+        {
+          "icon": "symbols/图标库/IoT设备/钢厂/灰黄色/传送带块.json",
+          "width": 12,
+          "height": 2,
+          "gap": 0
+        }
+      ],
+      "direction": "right",
+      "connect": true,
+      "connectGap": 2,
+      "speed": 0.5
+    },
+    {
+      "type": "ht.drawing.commonAnimation",
+      "clipPercentage": 0.5,
+      "clipDirection": "right",
+      "layoutH": "left",
+      "layoutV": "center",
+      "displayName": "commonAnimation",
+      "rect": [
+        0,
+        0,
+        35,
+        35
+      ],
+      "image": "symbols/图标库/IoT设备/钢厂/灰黄色/传送带转角.json",
+      "padding": [
+        0
+      ],
+      "rotateStep": 0.02723
+    },
+    {
+      "type": "ht.drawing.commonAnimation",
+      "clipPercentage": 0.5,
+      "clipDirection": "left",
+      "layoutH": "right",
+      "layoutV": "center",
+      "displayName": "commonAnimation",
+      "rect": [
+        365,
+        0,
+        35,
+        35
+      ],
+      "image": "symbols/图标库/IoT设备/钢厂/灰黄色/传送带转角.json",
+      "padding": [
+        0
+      ],
+      "rotateStep": 0.02723
+    },
+    {
+      "type": "ht.drawing.marquee",
+      "layoutH": "leftright",
+      "layoutV": "center",
+      "displayName": "marquee",
+      "rect": [
+        17.5,
+        32.5,
+        365,
+        2
+      ],
+      "onClick": "__ht__function(event, data, view, point, width, height) {return ht.drawing.marqueeInteractor.onClick.apply(this, arguments);}",
+      "onDoubleClick": "__ht__function(event, data, view, point, width, height) {return ht.drawing.marqueeInteractor.onDoubleClick.apply(this, arguments);}",
+      "onContextMenu": "__ht__function(event, data, view, point, width, height) {return ht.drawing.marqueeInteractor.onContextMenu.apply(this, arguments);}",
+      "onDown": "__ht__function(event, data, view, point, width, height) {return ht.drawing.marqueeInteractor.onDown.apply(this, arguments);}",
+      "onUp": "__ht__function(event, data, view, point, width, height) {return ht.drawing.marqueeInteractor.onUp.apply(this, arguments);}",
+      "onMove": "__ht__function(event, data, view, point, width, height) {return ht.drawing.marqueeInteractor.onMove.apply(this, arguments);}",
+      "onEnter": "__ht__function(event, data, view, point, width, height) {return ht.drawing.marqueeInteractor.onEnter.apply(this, arguments);}",
+      "onHover": "__ht__function(event, data, view, point, width, height) {return ht.drawing.marqueeInteractor.onHover.apply(this, arguments);}",
+      "onLeave": "__ht__function(event, data, view, point, width, height) {return ht.drawing.marqueeInteractor.onLeave.apply(this, arguments);}",
+      "onBeginDrag": "__ht__function(event, data, view, point, width, height) {return ht.drawing.marqueeInteractor.onBeginDrag.apply(this, arguments);}",
+      "onDrag": "__ht__function(event, data, view, point, width, height) {return ht.drawing.marqueeInteractor.onDrag.apply(this, arguments);}",
+      "onEndDrag": "__ht__function(event, data, view, point, width, height) {return ht.drawing.marqueeInteractor.onEndDrag.apply(this, arguments);}",
+      "onScroll": "__ht__function(event, data, view, point, width, height) {return ht.drawing.marqueeInteractor.onScroll.apply(this, arguments);}",
+      "iconConfig": [
+        {
+          "icon": "symbols/图标库/IoT设备/钢厂/灰黄色/传送带块.json",
+          "width": 12,
+          "height": 2,
+          "gap": 0
+        }
+      ],
+      "connect": true,
+      "connectGap": 2,
+      "speed": 0.5
+    }
+  ]
+}

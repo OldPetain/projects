@@ -1,0 +1,2 @@
+model,accuracy,precision,recall,f1,auc,fpr,fnr,threshold,duration
+Transformer_Autoencoder,0.6666666666666666,0.6666666666666666,1.0,0.8,0.45670368469511013,1.0,0.0,1.1105431,3740.882695198059

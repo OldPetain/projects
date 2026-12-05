@@ -1,0 +1,70 @@
+{
+  "modified": "Mon Apr 14 2025 19:00:25 GMT+0800 (中国标准时间)",
+  "background": "rgb(140,140,140)",
+  "dataBindings": [],
+  "width": 168,
+  "height": 40,
+  "boundExtend": 20,
+  "fitSize": true,
+  "comps": [
+    {
+      "type": "roundRect",
+      "background": "rgba(0,0,0,0.40)",
+      "borderColor": "#979797",
+      "cornerRadius": 20,
+      "shadowColor": "rgba(7,31,61,0.4)",
+      "shadowBlur": 8,
+      "shadowOffsetX": 0,
+      "shadowOffsetY": 10,
+      "rect": [
+        0,
+        0,
+        168,
+        40
+      ]
+    },
+    {
+      "type": "roundRect",
+      "background": "#D8D8D8",
+      "borderColor": "#979797",
+      "gradientPack": [
+        "linear",
+        0.5,
+        0,
+        0.5,
+        1,
+        0,
+        "rgba(255,255,255,0.00)",
+        1,
+        "rgba(255,255,255,0.80)"
+      ],
+      "borderGradientPack": [
+        "linear",
+        0,
+        0,
+        1,
+        1,
+        0,
+        "rgba(140,221,255,0.70)",
+        0.15652,
+        "rgba(68,150,232,0)",
+        0.76522,
+        "rgba(118,199,249,0)",
+        1,
+        "rgba(27,109,224,0.4)"
+      ],
+      "cornerRadius": 18,
+      "pixelPerfect": true,
+      "opacity": 0.6,
+      "layoutH": "leftright",
+      "layoutV": "top",
+      "anchorY": 0,
+      "rect": [
+        2,
+        2,
+        164,
+        36
+      ]
+    }
+  ]
+}

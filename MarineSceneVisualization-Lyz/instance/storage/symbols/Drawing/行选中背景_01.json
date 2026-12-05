@@ -1,0 +1,114 @@
+{
+  "modified": "Sun Sep 29 2024 14:40:33 GMT+0800 (中国标准时间)",
+  "background": "rgb(0,0,0)",
+  "dataBindings": [
+    {
+      "attr": "name",
+      "valueType": "Multiline"
+    }
+  ],
+  "animation": {},
+  "width": 160,
+  "height": 36,
+  "fitSize": true,
+  "comps": [
+    {
+      "type": "roundRect",
+      "background": "rgb(13,41,43)",
+      "borderWidth": 1.2,
+      "borderColor": "#979797",
+      "gradientPack": [
+        "linear",
+        0.5,
+        0,
+        0.5,
+        1,
+        0,
+        "rgba(255,255,255,0.4)",
+        0.58696,
+        "rgba(255,255,255,0)",
+        1,
+        "rgba(255,255,255,0.20)"
+      ],
+      "borderGradientPack": [
+        "linear",
+        0.5,
+        0,
+        0.5,
+        1,
+        0,
+        "rgba(255,255,255,0.6)",
+        0.7,
+        "rgba(255,255,255,0.00)"
+      ],
+      "cornerRadius": 4,
+      "pixelPerfect": true,
+      "layoutH": "leftright",
+      "layoutV": "topbottom",
+      "rect": [
+        0.5,
+        0.5,
+        159,
+        35
+      ]
+    },
+    {
+      "type": "oval",
+      "background": "#D8D8D8",
+      "borderColor": "#979797",
+      "gradientPack": [
+        "linear",
+        0.5,
+        0,
+        0.5,
+        1,
+        0,
+        "rgb(148,255,218)",
+        1,
+        "rgb(125,255,227)"
+      ],
+      "layoutH": "left",
+      "layoutV": "center",
+      "shadow": true,
+      "shadowColor": "rgb(0,251,255)",
+      "shadowBlur": 3,
+      "shadowOffsetX": 0,
+      "shadowOffsetY": 0,
+      "rect": [
+        7,
+        16,
+        4,
+        4
+      ]
+    },
+    {
+      "type": "oval",
+      "background": "#D8D8D8",
+      "borderColor": "#979797",
+      "gradientPack": [
+        "linear",
+        0.5,
+        0,
+        0.5,
+        1,
+        0,
+        "rgb(148,255,218)",
+        1,
+        "rgb(125,255,227)"
+      ],
+      "layoutH": "right",
+      "layoutV": "center",
+      "shadow": true,
+      "shadowColor": "rgb(0,251,255)",
+      "shadowBlur": 3,
+      "shadowOffsetX": 0,
+      "shadowOffsetY": 0,
+      "rect": [
+        149,
+        16,
+        4,
+        4
+      ]
+    }
+  ]
+}

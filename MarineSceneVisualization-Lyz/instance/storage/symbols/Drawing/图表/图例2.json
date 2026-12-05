@@ -1,0 +1,197 @@
+{
+  "modified": "Fri Apr 18 2025 16:27:48 GMT+0800 (中国标准时间)",
+  "background": "rgb(0,0,0)",
+  "dataBindings": [
+    {
+      "attr": "color",
+      "valueType": "Color"
+    },
+    {
+      "attr": "name",
+      "valueType": "Multiline"
+    },
+    {
+      "attr": "percent",
+      "valueType": "Multiline"
+    },
+    {
+      "attr": "value",
+      "valueType": "Multiline"
+    }
+  ],
+  "width": 312,
+  "height": 24,
+  "fitSize": true,
+  "comps": [
+    {
+      "type": "roundRect",
+      "background": "#D8D8D8",
+      "borderColor": "#979797",
+      "gradientPack": [
+        "linear",
+        0,
+        0.5,
+        1,
+        0.5,
+        0,
+        "rgba(39,123,227,0.80)",
+        1,
+        "rgba(37,94,217,0.00)"
+      ],
+      "cornerRadius": 2,
+      "pixelPerfect": true,
+      "opacity": 0.38,
+      "layoutH": "leftright",
+      "layoutV": "topbottom",
+      "rect": [
+        1,
+        0,
+        311,
+        24
+      ],
+      "onDoubleClick": "__ht__function(event, data, view, point, width, height) {var onDoubleFunc = data.a(\"onDoubleFunc\");\r\nonDoubleFunc && onDoubleFunc(data);}"
+    },
+    {
+      "type": "roundRect",
+      "background": {
+        "func": "attr@color",
+        "value": "rgb(190,176,255)"
+      },
+      "borderColor": "#979797",
+      "cornerRadius": 1,
+      "pixelPerfect": true,
+      "layoutH": "left",
+      "layoutV": "center",
+      "rect": [
+        0,
+        6,
+        2,
+        12
+      ]
+    },
+    {
+      "type": "text",
+      "text": {
+        "func": "attr@name",
+        "value": "工艺异常"
+      },
+      "color": "rgb(171,220,255)",
+      "font": "14px 思源",
+      "pixelPerfect": true,
+      "layoutH": "left",
+      "layoutV": "center",
+      "rect": [
+        13.44784,
+        3.90594,
+        49.33571,
+        16.18812
+      ]
+    },
+    {
+      "type": "text",
+      "text": {
+        "func": "attr@percent",
+        "value": "5%"
+      },
+      "align": "right",
+      "color": {
+        "func": "attr@color",
+        "value": "rgb(255,255,255)"
+      },
+      "font": "16px D-DIN-PRO-Medium",
+      "pixelPerfect": true,
+      "layoutH": "right",
+      "layoutV": "center",
+      "rect": [
+        220,
+        2,
+        40,
+        20
+      ]
+    },
+    {
+      "type": "text",
+      "text": {
+        "func": "attr@value",
+        "value": "300"
+      },
+      "align": "right",
+      "color": {
+        "func": "attr@color",
+        "value": "rgb(255,255,255)"
+      },
+      "font": "16px D-DIN-PRO-Medium",
+      "pixelPerfect": true,
+      "layoutH": "right",
+      "layoutV": "center",
+      "rect": [
+        271.52971,
+        2,
+        40.47029,
+        20
+      ]
+    },
+    {
+      "type": "text",
+      "text": {
+        "func": "attr@percent",
+        "value": "5%"
+      },
+      "align": "right",
+      "color": "rgb(255,255,255)",
+      "gradientPack": [
+        "linear",
+        0.5,
+        0,
+        0.5,
+        1,
+        0,
+        "rgba(255,255,255,0)",
+        1,
+        "rgb(255,255,255)"
+      ],
+      "font": "16px D-DIN-PRO-Medium",
+      "pixelPerfect": true,
+      "opacity": 0.6,
+      "layoutH": "right",
+      "layoutV": "center",
+      "rect": [
+        220,
+        2,
+        40,
+        20
+      ]
+    },
+    {
+      "type": "text",
+      "text": {
+        "func": "attr@value",
+        "value": "300"
+      },
+      "align": "right",
+      "color": "rgb(255,255,255)",
+      "gradientPack": [
+        "linear",
+        0.5,
+        0,
+        0.5,
+        1,
+        0,
+        "rgba(255,255,255,0)",
+        1,
+        "rgb(255,255,255)"
+      ],
+      "font": "16px D-DIN-PRO-Medium",
+      "pixelPerfect": true,
+      "opacity": 0.6,
+      "layoutH": "right",
+      "layoutV": "center",
+      "rect": [
+        271.52971,
+        2,
+        40.47029,
+        20
+      ]
+    }
+  ]
+}

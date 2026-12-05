@@ -1,0 +1,71 @@
+{
+  "modified": "Sun Feb 18 2024 10:22:05 GMT+0800 (GMT+08:00)",
+  "dataBindings": [
+    {
+      "attr": "series0.data0.value",
+      "valueType": "Object",
+      "group": "chart",
+      "defaultValue": [
+        925,
+        345,
+        846,
+        742,
+        264,
+        813
+      ]
+    },
+    {
+      "attr": "chart.radar",
+      "valueType": "Object",
+      "name": "雷达图坐标系",
+      "defaultValue": {
+        "indicator": [
+          {
+            "name": "防御",
+            "max": 1000
+          },
+          {
+            "name": "速度",
+            "max": 1000
+          },
+          {
+            "name": "穿透",
+            "max": 1000
+          },
+          {
+            "name": "攻击",
+            "max": 1000
+          },
+          {
+            "name": "闪躲",
+            "max": 1000
+          }
+        ]
+      }
+    },
+    {
+      "attr": "chart.text",
+      "valueType": "String",
+      "defaultValue": "单线雷达图",
+      "name": "主标题"
+    },
+    {
+      "attr": "chart.subtext",
+      "valueType": "String",
+      "defaultValue": "一个简单的单线雷达图",
+      "name": "副标题"
+    },
+    {
+      "attr": "chart.backgroundColor",
+      "valueType": "Color",
+      "name": "背景色",
+      "defaultValue": "#fff"
+    }
+  ],
+  "snapshotURL": "assets/2D/snapshot/RadarCharts/Radar1.png",
+  "renderHTML": "__ht__function(data, gv, cache) {var option = {\r\n    title: {\r\n    },\r\n    backgroundColor: 'transparent',\r\n    tooltip: {\r\n        trigger: 'item'\r\n    },\r\n    radar: {\r\n        indicator: [\r\n            { name: '防御', max: 1000 },\r\n            { name: '速度', max: 1000 },\r\n            { name: '穿透', max: 1000 },\r\n            { name: '攻击', max: 1000 },\r\n            { name: '闪躲', max: 1000 }\r\n        ]\r\n    },\r\n    series: [\r\n        {\r\n            type: 'radar',\r\n            name:'红方',\r\n            data: [\r\n                {\r\n                    value: []\r\n                }\r\n            ],\r\n            areaStyle: {\r\n                color: 'rgba(91,143,249,0.2)'\r\n            }\r\n        }\r\n    ]\r\n};\r\n\r\nif (!cache.htmlView) {\r\n    cache.htmlView = document.createElement('div');\r\n    cache.htmlView.style.position = 'absolute';\r\n    cache.htmlChart = echarts.init(cache.htmlView);\r\n\r\n    // layoutHTML will be called when the data needs to be drawing\r\n    cache.htmlView.layoutHTML = function () {\r\n        gv.layoutHTML(data, cache.htmlView, false);\r\n        cache.htmlChart.resize();\r\n    };\r\n}\r\n\r\n// update data\r\n// option.xAxis.data = data.a('xAxis.data');\r\noption.series[0].data[0].value = data.a('series0.data0.value');\r\ndata.a('chart.text') && (option.title.text = data.a('chart.text'));\r\ndata.a('chart.subtext') && (option.title.subtext = data.a('chart.subtext'));\r\ndata.a('chart.backgroundColor') && (option.backgroundColor = data.a('chart.backgroundColor'));\r\noption.radar = data.a('chart.radar');\r\ncache.htmlChart.setOption(option);\r\n\r\n// html for showing\r\nreturn cache.htmlView;}",
+  "width": 500,
+  "height": 376,
+  "pixelPerfect": false,
+  "comps": []
+}

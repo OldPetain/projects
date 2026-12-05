@@ -1,0 +1,2 @@
+model,accuracy,precision,recall,f1,auc,fpr,fnr,threshold,duration
+LSTM_Autoencoder,0.6666666666666666,0.6666666666666666,1.0,0.8,0.9981796608631373,1.0,0.0,1.250114,427.4263663291931

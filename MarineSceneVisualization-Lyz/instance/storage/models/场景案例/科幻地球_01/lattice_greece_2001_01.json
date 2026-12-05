@@ -1,0 +1,21 @@
+{
+  "modelType": "obj",
+  "obj": "assets/场景案例/科幻地球_01/lattice_greece_2001_01.obj",
+  "mtl": "assets/场景案例/科幻地球_01/lattice_greece_2001_01.mtl",
+  "image": "",
+  "prefix": "",
+  "center": false,
+  "reverseFlipMtls": "*",
+  "ignoreImage": false,
+  "ignoreColor": false,
+  "s3": [
+    1,
+    1,
+    1
+  ],
+  "r3": [
+    0,
+    0,
+    0
+  ]
+}

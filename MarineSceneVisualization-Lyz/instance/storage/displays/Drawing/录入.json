@@ -1,0 +1,4264 @@
+{
+  "v": "8.0.5-dev7",
+  "p": {
+    "layers": [
+      {
+        "name": "0",
+        "visible": true,
+        "selectable": true,
+        "movable": true,
+        "editable": true
+      }
+    ],
+    "autoAdjustIndex": true,
+    "hierarchicalRendering": true
+  },
+  "a": {
+    "width": 1920,
+    "height": 1080,
+    "zoomable": false,
+    "pannable": false
+  },
+  "d": [
+    {
+      "c": "ht.Node",
+      "i": 3,
+      "p": {
+        "displayName": "sl_0210121_40570_43",
+        "image": "assets/2D/背景.png",
+        "position": {
+          "x": 960,
+          "y": 540
+        },
+        "width": 1920,
+        "height": 1080,
+        "tall": 20
+      },
+      "s": {
+        "2d.editable": false,
+        "2d.movable": false,
+        "opacity": 1,
+        "layout.h": "leftright",
+        "layout.v": "topbottom",
+        "select.width": 0
+      }
+    },
+    {
+      "c": "ht.Block",
+      "i": 51,
+      "p": {
+        "host": {
+          "__i": 3
+        },
+        "position": {
+          "x": 960,
+          "y": 536
+        },
+        "width": 1600,
+        "height": 752
+      },
+      "s": {
+        "layout.h": "center",
+        "layout.v": "center",
+        "2d.selectable": false,
+        "select.width": 0,
+        "2d.editable": false,
+        "2d.movable": false
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 37,
+      "p": {
+        "displayName": "背景1",
+        "parent": {
+          "__i": 51
+        },
+        "image": "symbols/Drawing/背景1.json",
+        "position": {
+          "x": 552,
+          "y": 340
+        },
+        "width": 784,
+        "height": 360,
+        "tall": 20
+      },
+      "s": {
+        "opacity": 1,
+        "select.width": 0,
+        "2d.editable": false,
+        "2d.movable": false
+      },
+      "a": {
+        "showTitle": 1,
+        "title": "输入框",
+        "seriesModel": {
+          "__dm": "{\"v\":\"8.0.5-dev7\",\"p\":{\"autoAdjustIndex\":true,\"hierarchicalRendering\":false},\"d\":[{\"c\":\"ht.Data\",\"i\":4656543,\"p\":{\"name\":\"value\",\"displayName\":\"监视负荷\"},\"s\":{\"lineStyle\":{\"width\":1.5,\"pattern\":[0],\"dashOffset\":0,\"cap\":\"butt\",\"join\":\"round\",\"shadowBlur\":6,\"shadowOffsetX\":3,\"shadowOffsetY\":3},\"smooth\":0.4,\"areaStyle\":{\"color\":[\"linear\",0.5,1,0.5,0,0,\"rgba(66,169,237,0)\",1,\"rgba(99,245,255,0.3)\"],\"origin\":\"auto\"},\"type\":\"bar\",\"barStyle\":{\"image\":\"symbols/Drawing/柱图/柱形图.json\",\"containerVisible\":false,\"containerOpacity\":0.15,\"areaImage\":\"symbols/Drawing/柱图/柱形图_01.json\",\"shadowBlur\":6,\"shadowOffsetX\":3,\"shadowOffsetY\":3},\"labelStyle\":{\"visible\":true,\"useStack\":true,\"position\":\"top\",\"font\":\"18px fx-led\",\"color\":[\"linear\",0.5,0,0.5,1,0,\"rgb(255,255,255)\",1,\"rgba(255,255,255,0.6)\"],\"offsetX\":0,\"offsetY\":0,\"shadowBlur\":6,\"shadowOffsetX\":3,\"shadowOffsetY\":3}}}]}"
+        },
+        "radius": 8
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 23,
+      "p": {
+        "displayName": "select",
+        "parent": {
+          "__i": 51
+        },
+        "image": "ht.drawing.autoComplete",
+        "host": {
+          "__i": 37
+        },
+        "position": {
+          "x": 716.00001,
+          "y": 260.00001
+        },
+        "width": 295.99998,
+        "height": 40,
+        "tall": 20
+      },
+      "s": {
+        "layout.h": "scale",
+        "layout.v": "scale",
+        "opacity": 1,
+        "select.width": 0,
+        "2d.editable": false,
+        "2d.movable": false
+      },
+      "a": {
+        "dropdownIconStyle": {
+          "icon": "drawing.singleArrow",
+          "color": "rgb(133,202,255)",
+          "width": 14,
+          "height": 14,
+          "rightGap": 8,
+          "cursor": "pointer"
+        },
+        "background": [
+          "linear",
+          0.5,
+          0.5,
+          0.5,
+          1,
+          0,
+          "rgba(0,41,99,0.15)",
+          1,
+          "rgba(0,145,255,0.15)"
+        ],
+        "labelStyle": {
+          "color": "rgb(255,255,255)",
+          "font": "14px SourceHanSansCN-Regular",
+          "align": "left"
+        },
+        "placeholderLabelColor": "rgba(255,255,255,0.6)",
+        "padding": [
+          0,
+          0,
+          0,
+          8
+        ],
+        "dropdownProperties": {
+          "box.align": "left",
+          "box.borderWidth": 1,
+          "box.borderColor": "rgba(92,176,255,0.20)",
+          "box.cornerRadius": 4,
+          "box.background": [
+            "linear",
+            0.5,
+            0,
+            0.5,
+            1,
+            0,
+            "rgb(21,38,61)",
+            1,
+            "rgb(13,22,46)"
+          ],
+          "box.shadow": true,
+          "box.shadowColor": "rgba(9,18,41,0.80)",
+          "box.shadowBlur": 12,
+          "box.shadowOffsetX": 0,
+          "box.shadowOffsetY": 4,
+          "image": "ht.drawing.list",
+          "rowHeight": 36,
+          "rowBackgroundPattern": [],
+          "rowPadding": [
+            0,
+            20
+          ],
+          "transition": {
+            "enabled": false,
+            "duration": 500
+          },
+          "checkMode": false,
+          "checkIconStyle": {
+            "checkIcon": "drawing.check",
+            "uncheckIcon": "drawing.uncheck",
+            "width": 15,
+            "height": 15,
+            "rightGap": 6,
+            "offsetX": 0,
+            "offsetY": 0
+          },
+          "labelStyle": {
+            "color": "rgb(133,202,255)",
+            "font": "14px SourceHanSansCN-Regular",
+            "align": "left",
+            "overflow": "clip",
+            "shadowBlur": 6,
+            "shadowOffsetX": 3,
+            "shadowOffsetY": 3
+          },
+          "hoverStyle": {
+            "labelColor": "rgb(255,255,255)",
+            "background": [
+              "linear",
+              0.5,
+              0,
+              0.5,
+              1,
+              0,
+              "rgba(64,159,255,0.4)",
+              1,
+              "rgba(10,77,194,0.2)"
+            ]
+          },
+          "selectStyle": {
+            "labelColor": "rgb(255,255,255)",
+            "background": [
+              "linear",
+              0.5,
+              0,
+              0.5,
+              1,
+              0,
+              "rgba(64,159,255,0.8)",
+              1,
+              "rgba(10,77,194,0.4)"
+            ]
+          },
+          "disabledStyle": {
+            "labelColor": "rgba(181,204,255,0.40)",
+            "background": "rgba(209,230,255,0.04)",
+            "cursor": "not-allowed"
+          },
+          "iconStyle": {
+            "width": 12,
+            "height": 12,
+            "rightGap": 6,
+            "offsetX": 0,
+            "offsetY": 0
+          },
+          "badgeStyle": {
+            "width": 16,
+            "height": 16,
+            "gap": 6,
+            "rightGap": 10
+          },
+          "rowDragStyle": {
+            "cursor": "move",
+            "draggingRowOpacity": "0.5",
+            "dropLineColor": "rgb(63,131,255)"
+          },
+          "separatorStyle": {
+            "width": 0.8,
+            "color": "rgba(145,175,255,0.30)",
+            "cap": "round",
+            "padding": [
+              8,
+              20
+            ]
+          },
+          "titleStyle": {
+            "color": "rgb(164,190,222)",
+            "indent": 0,
+            "rowHeight": 40,
+            "background": [
+              "linear",
+              0.5,
+              0,
+              0.5,
+              1,
+              0,
+              "rgba(191,233,255,0.20)",
+              0.08261,
+              "rgba(178,219,255,0.12)",
+              0.9,
+              "rgba(168,200,255,0.10)",
+              1,
+              "rgba(56,64,105,0.20)"
+            ]
+          },
+          "emptyStyle": {
+            "image": "drawing.emptyList",
+            "width": 130,
+            "height": 135
+          },
+          "scrollbarStyle": {
+            "scrollbarColor": "rgba(133,202,255,0.2)",
+            "scrollbarGap": 0,
+            "scrollbarWidth": 4,
+            "scrollbarWidthAbsolute": false,
+            "scrollbarInteractiveSize": 6,
+            "scrollSpeed": 1,
+            "scrollable": true,
+            "pannable": true,
+            "autoHideScrollbar": false,
+            "momentumScroll": true,
+            "stopPropagation": false,
+            "resetWhenClear": true
+          }
+        },
+        "borderStyle": {
+          "color": "rgba(133,202,255,0.2)",
+          "width": 1,
+          "dashOffset": 0,
+          "cap": "butt",
+          "join": "round",
+          "cornerRadius": [
+            3
+          ]
+        },
+        "hoverStyle": {
+          "borderColor": "rgba(133,202,255,0.6)",
+          "cursor": "pointer"
+        },
+        "selectStyle": {
+          "borderColor": "rgb(133,202,255)"
+        },
+        "disabled": false,
+        "disabledStyle": {
+          "borderColor": "rgba(201,231,255,0.10)",
+          "background": [
+            "linear",
+            0.5,
+            0,
+            0.5,
+            1,
+            0,
+            "rgba(157,178,194,0.15)",
+            1,
+            "rgba(123,147,166,0.10)"
+          ],
+          "labelColor": "rgba(161,184,199,0.3)",
+          "dropdownIconColor": "rgba(145,177,201,0.5)",
+          "cursor": "not-allowed"
+        },
+        "placeholder": "文本框(自动完成)",
+        "dropdownData": [
+          {
+            "label": "未处理",
+            "value": "1"
+          }
+        ],
+        "clearButtonStyle": {
+          "icon": "symbols/Drawing/删除按钮.json",
+          "width": 0,
+          "height": 16,
+          "rightGap": 0
+        },
+        "getOptions": "__ht__function(value) {var res = [];\r\nif (!value || value.indexOf('@') >= 0) {\r\n    return null;\r\n} else {\r\n    res = ['hightopo.com', '163.com', 'qq.com'].map(function(domain){ \r\n        return value + '@' + domain;\r\n    });\r\n}\r\nreturn res;}"
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 26,
+      "p": {
+        "displayName": "inputNumber",
+        "parent": {
+          "__i": 51
+        },
+        "image": "ht.drawing.input",
+        "host": {
+          "__i": 37
+        },
+        "position": {
+          "x": 388,
+          "y": 260
+        },
+        "width": 295.99998,
+        "height": 40,
+        "tall": 20
+      },
+      "s": {
+        "pixelPerfect": false,
+        "opacity": 1,
+        "type": "ht.drawing.inputNumber",
+        "layout.h": "scale",
+        "layout.v": "scale",
+        "select.width": 0,
+        "2d.editable": false,
+        "2d.movable": false
+      },
+      "a": {
+        "placeholder": "文本框",
+        "placeholderLabelColor": "rgba(255,255,255,0.6)",
+        "background": [
+          "linear",
+          0.5,
+          0.5,
+          0.5,
+          1,
+          0,
+          "rgba(0,41,99,0.15)",
+          1,
+          "rgba(0,145,255,0.15)"
+        ],
+        "padding": [
+          0,
+          0,
+          0,
+          8
+        ],
+        "labelStyle": {
+          "color": "rgb(255,255,255)",
+          "font": "14px SourceHanSansCN-Regular",
+          "align": "left",
+          "textOverflow": "clip"
+        },
+        "borderStyle": {
+          "color": "rgba(133,202,255,0.2)",
+          "width": 1,
+          "dashOffset": 0,
+          "cap": "butt",
+          "join": "round",
+          "cornerRadius": [
+            3
+          ]
+        },
+        "buttonStyle": {
+          "icon": "drawing.triangle",
+          "color": "rgb(99,164,255)",
+          "activeColor": "rgb(148,226,255)",
+          "disabledColor": "rgba(145,175,255,0.30)",
+          "width": 0,
+          "height": 12,
+          "gap": 1,
+          "rightGap": 0
+        },
+        "clearButtonStyle": {
+          "icon": "symbols/Drawing/删除按钮.json",
+          "width": 0,
+          "height": 16,
+          "rightGap": 0
+        },
+        "hoverStyle": {
+          "borderColor": "rgba(133,202,255,0.6)",
+          "cursor": "text"
+        },
+        "selectStyle": {
+          "borderColor": "rgb(133,202,255)"
+        },
+        "disabledStyle": {
+          "borderColor": "rgba(201,221,255,0.10)",
+          "background": "rgba(184,203,255,0.05)",
+          "labelColor": "rgba(130,138,161,0.38)",
+          "cursor": "not-allowed"
+        },
+        "disabled": false,
+        "enterEndable": true,
+        "escCancelable": true,
+        "selectTextOnFocus": true,
+        "step": 1
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 27,
+      "p": {
+        "displayName": "inputPassword",
+        "parent": {
+          "__i": 51
+        },
+        "image": "ht.drawing.inputPassword",
+        "host": {
+          "__i": 37
+        },
+        "position": {
+          "x": 716.00001,
+          "y": 324.00001
+        },
+        "width": 295.99998,
+        "height": 40,
+        "tall": 20
+      },
+      "s": {
+        "pixelPerfect": false,
+        "opacity": 1,
+        "type": "ht.drawing.inputNumber",
+        "layout.h": "scale",
+        "layout.v": "scale",
+        "select.width": 0,
+        "2d.editable": false,
+        "2d.movable": false
+      },
+      "a": {
+        "placeholder": "密码输入",
+        "placeholderLabelColor": "rgba(255,255,255,0.6)",
+        "background": [
+          "linear",
+          0.5,
+          0.5,
+          0.5,
+          1,
+          0,
+          "rgba(0,41,99,0.15)",
+          1,
+          "rgba(0,145,255,0.15)"
+        ],
+        "padding": [
+          0,
+          0,
+          0,
+          8
+        ],
+        "labelStyle": {
+          "color": "rgb(255,255,255)",
+          "font": "14px SourceHanSansCN-Regular",
+          "align": "left",
+          "textOverflow": "clip"
+        },
+        "borderStyle": {
+          "color": "rgba(133,202,255,0.2)",
+          "width": 1,
+          "dashOffset": 0,
+          "cap": "butt",
+          "join": "round",
+          "cornerRadius": [
+            3
+          ]
+        },
+        "buttonStyle": {
+          "icon": "drawing.triangle",
+          "color": "rgb(99,164,255)",
+          "activeColor": "rgb(148,226,255)",
+          "disabledColor": "rgba(145,175,255,0.30)",
+          "width": 0,
+          "height": 12,
+          "gap": 1,
+          "rightGap": 0
+        },
+        "clearButtonStyle": {
+          "icon": "symbols/Drawing/删除按钮.json",
+          "width": 16,
+          "height": 16,
+          "rightGap": 0
+        },
+        "hoverStyle": {
+          "borderColor": "rgba(133,202,255,0.6)",
+          "cursor": "pointer"
+        },
+        "selectStyle": {
+          "borderColor": "rgb(133,202,255)"
+        },
+        "disabledStyle": {
+          "borderColor": "rgba(201,221,255,0.10)",
+          "background": "rgba(184,203,255,0.05)",
+          "labelColor": "rgba(130,138,161,0.38)",
+          "cursor": "not-allowed"
+        },
+        "disabled": false,
+        "enterEndable": true,
+        "escCancelable": true,
+        "selectTextOnFocus": true,
+        "step": 1,
+        "visibilityToggleStyle": {
+          "togglable": true,
+          "visibleIcon": "symbols/Drawing/可见.json",
+          "invisibleIcon": "symbols/Drawing/隐藏.json",
+          "width": 14,
+          "height": 14,
+          "rightGap": 8,
+          "cursor": "pointer"
+        },
+        "warnStyle": {
+          "borderColor": "rgb(255,120,80)",
+          "background": [
+            "linear",
+            0.5,
+            0.5,
+            0.5,
+            1,
+            0,
+            "rgba(0,41,99,0.15)",
+            1,
+            "rgba(255,55,0,0.15)"
+          ]
+        },
+        "warning": false,
+        "handleEvent": "__ht__function(event, data, view) {if (event.kind == \"change\") {\n    if (event.newValue !== \"hightopo\") {\n        data.a(\"warning\", true)\n        setTimeout(() => {\n            data.a(\"warning\", false)\n        }, 1000);\n    }\n}}"
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 28,
+      "p": {
+        "displayName": "textarea",
+        "parent": {
+          "__i": 51
+        },
+        "image": "ht.drawing.textarea",
+        "host": {
+          "__i": 37
+        },
+        "position": {
+          "x": 387.99999,
+          "y": 407.99999
+        },
+        "width": 295.99998,
+        "height": 80,
+        "tall": 20
+      },
+      "s": {
+        "pixelPerfect": false,
+        "opacity": 1,
+        "type": "ht.drawing.inputNumber",
+        "layout.h": "scale",
+        "layout.v": "scale",
+        "select.width": 0,
+        "2d.editable": false,
+        "2d.movable": false
+      },
+      "a": {
+        "placeholder": "多行文本",
+        "placeholderLabelColor": "rgba(255,255,255,0.6)",
+        "background": [
+          "linear",
+          0.5,
+          0.5,
+          0.5,
+          1,
+          0,
+          "rgba(0,41,99,0.15)",
+          1,
+          "rgba(0,145,255,0.15)"
+        ],
+        "padding": [
+          4,
+          0,
+          0,
+          8
+        ],
+        "labelStyle": {
+          "color": "rgb(255,255,255)",
+          "font": "14px SourceHanSansCN-Regular",
+          "align": "left",
+          "textOverflow": "clip"
+        },
+        "borderStyle": {
+          "color": "rgba(133,202,255,0.2)",
+          "width": 1,
+          "dashOffset": 0,
+          "cap": "butt",
+          "join": "round",
+          "cornerRadius": [
+            3
+          ]
+        },
+        "buttonStyle": {
+          "icon": "drawing.triangle",
+          "color": "rgb(99,164,255)",
+          "activeColor": "rgb(148,226,255)",
+          "disabledColor": "rgba(145,175,255,0.30)",
+          "width": 0,
+          "height": 12,
+          "gap": 1,
+          "rightGap": 0
+        },
+        "clearButtonStyle": {
+          "icon": "symbols/Drawing/删除按钮.json",
+          "width": 0,
+          "height": 16,
+          "rightGap": 0
+        },
+        "hoverStyle": {
+          "borderColor": "rgba(133,202,255,0.6)",
+          "cursor": "pointer"
+        },
+        "selectStyle": {
+          "borderColor": "rgb(133,202,255)"
+        },
+        "disabledStyle": {
+          "borderColor": "rgba(201,221,255,0.10)",
+          "background": "rgba(184,203,255,0.05)",
+          "labelColor": "rgba(130,138,161,0.38)",
+          "cursor": "not-allowed"
+        },
+        "disabled": false,
+        "enterEndable": true,
+        "escCancelable": true,
+        "selectTextOnFocus": true,
+        "step": 1
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 29,
+      "p": {
+        "displayName": "inputNumber",
+        "parent": {
+          "__i": 51
+        },
+        "image": "ht.drawing.inputNumber",
+        "host": {
+          "__i": 37
+        },
+        "position": {
+          "x": 387.99998,
+          "y": 324
+        },
+        "width": 295.99998,
+        "height": 40,
+        "tall": 20
+      },
+      "s": {
+        "pixelPerfect": false,
+        "opacity": 1,
+        "type": "ht.drawing.inputNumber",
+        "layout.h": "scale",
+        "layout.v": "scale",
+        "select.width": 0,
+        "2d.editable": false,
+        "2d.movable": false
+      },
+      "a": {
+        "placeholder": "数字输入框",
+        "placeholderLabelColor": "rgba(255,255,255,0.6)",
+        "background": [
+          "linear",
+          0.5,
+          0.5,
+          0.5,
+          1,
+          0,
+          "rgba(0,41,99,0.15)",
+          1,
+          "rgba(0,145,255,0.15)"
+        ],
+        "padding": [
+          0,
+          0,
+          0,
+          8
+        ],
+        "labelStyle": {
+          "color": "rgb(255,255,255)",
+          "font": "14px SourceHanSansCN-Regular",
+          "align": "left",
+          "textOverflow": "clip"
+        },
+        "borderStyle": {
+          "color": "rgba(133,202,255,0.2)",
+          "width": 1,
+          "dashOffset": 0,
+          "cap": "butt",
+          "join": "round",
+          "cornerRadius": [
+            3
+          ]
+        },
+        "buttonStyle": {
+          "icon": "drawing.singleArrow",
+          "color": "rgb(133,202,255)",
+          "width": 14,
+          "height": 14,
+          "rightGap": 8,
+          "cursor": "pointer"
+        },
+        "clearButtonStyle": {
+          "icon": "symbols/Drawing/删除按钮.json",
+          "width": 0,
+          "height": 16,
+          "rightGap": 0
+        },
+        "hoverStyle": {
+          "borderColor": "rgba(133,202,255,0.6)",
+          "cursor": "pointer"
+        },
+        "selectStyle": {
+          "borderColor": "rgb(133,202,255)"
+        },
+        "disabledStyle": {
+          "borderColor": "rgba(201,221,255,0.10)",
+          "background": "rgba(184,203,255,0.05)",
+          "labelColor": "rgba(130,138,161,0.38)",
+          "cursor": "not-allowed"
+        },
+        "disabled": false,
+        "enterEndable": true,
+        "escCancelable": true,
+        "selectTextOnFocus": true,
+        "step": 1
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 13,
+      "p": {
+        "displayName": "背景1",
+        "parent": {
+          "__i": 51
+        },
+        "image": "symbols/Drawing/背景1.json",
+        "position": {
+          "x": 1368,
+          "y": 340
+        },
+        "width": 784,
+        "height": 360,
+        "tall": 20
+      },
+      "s": {
+        "opacity": 1,
+        "select.width": 0,
+        "2d.editable": false,
+        "2d.movable": false
+      },
+      "a": {
+        "showTitle": 1,
+        "title": "选择",
+        "seriesModel": {
+          "__dm": "{\"v\":\"8.0.5-dev7\",\"p\":{\"autoAdjustIndex\":true,\"hierarchicalRendering\":false},\"d\":[{\"c\":\"ht.Data\",\"i\":4656544,\"p\":{\"name\":\"value\",\"displayName\":\"监视负荷\"},\"s\":{\"lineStyle\":{\"width\":1.5,\"pattern\":[0],\"dashOffset\":0,\"cap\":\"butt\",\"join\":\"round\",\"shadowBlur\":6,\"shadowOffsetX\":3,\"shadowOffsetY\":3},\"smooth\":0.4,\"areaStyle\":{\"color\":[\"linear\",0.5,1,0.5,0,0,\"rgba(66,169,237,0)\",1,\"rgba(99,245,255,0.3)\"],\"origin\":\"auto\"},\"type\":\"bar\",\"barStyle\":{\"image\":\"symbols/Drawing/柱图/柱形图.json\",\"containerVisible\":false,\"containerOpacity\":0.15,\"areaImage\":\"symbols/Drawing/柱图/柱形图_01.json\",\"shadowBlur\":6,\"shadowOffsetX\":3,\"shadowOffsetY\":3},\"labelStyle\":{\"visible\":true,\"useStack\":true,\"position\":\"top\",\"font\":\"18px fx-led\",\"color\":[\"linear\",0.5,0,0.5,1,0,\"rgb(255,255,255)\",1,\"rgba(255,255,255,0.6)\"],\"offsetX\":0,\"offsetY\":0,\"shadowBlur\":6,\"shadowOffsetX\":3,\"shadowOffsetY\":3}}}]}"
+        },
+        "radius": 8
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 20,
+      "p": {
+        "displayName": "datePicker",
+        "parent": {
+          "__i": 51
+        },
+        "image": "ht.drawing.datePicker",
+        "host": {
+          "__i": 13
+        },
+        "position": {
+          "x": 1532.00001,
+          "y": 260.00001
+        },
+        "width": 295.99998,
+        "height": 40,
+        "tall": 20
+      },
+      "s": {
+        "opacity": 1,
+        "type": "ht.drawing.datePicker",
+        "layout.h": "scale",
+        "layout.v": "scale",
+        "select.width": 0,
+        "2d.editable": false,
+        "2d.movable": false
+      },
+      "a": {
+        "placeholder": "日期选择器",
+        "placeholderLabelColor": "rgba(255,255,255,0.6)",
+        "background": [
+          "linear",
+          0.5,
+          0.5,
+          0.5,
+          1,
+          0,
+          "rgba(0,41,99,0.15)",
+          1,
+          "rgba(0,145,255,0.15)"
+        ],
+        "padding": [
+          0,
+          0,
+          0,
+          8
+        ],
+        "labelStyle": {
+          "color": "rgb(255,255,255)",
+          "font": "14px SourceHanSansCN-Regular",
+          "align": "left"
+        },
+        "borderStyle": {
+          "color": "rgba(133,202,255,0.2)",
+          "width": 1,
+          "dashOffset": 0,
+          "cap": "butt",
+          "join": "round",
+          "cornerRadius": [
+            3
+          ]
+        },
+        "dropdownIconStyle": {
+          "icon": {
+            "modified": "Wed Jul 24 2024 14:48:38 GMT+0800 (中国标准时间)",
+            "background": "rgb(0,0,0)",
+            "width": 16,
+            "height": 16,
+            "comps": [
+              {
+                "type": "roundRect",
+                "borderWidth": 1.3,
+                "borderColor": "rgb(255,255,255)",
+                "cornerRadius": 1,
+                "rect": [
+                  0.66474,
+                  2.27068,
+                  14.66324,
+                  12.21937
+                ]
+              },
+              {
+                "type": "shape",
+                "borderWidth": 1.3,
+                "borderColor": "rgb(255,255,255)",
+                "points": "__ht__list[\n  {\n    \"x\": 0.66474,\n    \"y\": 5.93649\n  },\n  {\n    \"x\": 15.32798,\n    \"y\": 5.93649\n  }\n]",
+                "unionRect": {
+                  "x": 0.66474,
+                  "y": 5.93649,
+                  "width": 14.66324,
+                  "height": 0
+                }
+              },
+              {
+                "type": "shape",
+                "borderWidth": 1.3,
+                "borderColor": "rgb(255,255,255)",
+                "borderCap": "round",
+                "rotation": 1.5708,
+                "points": "__ht__list[\n  {\n    \"x\": 3.10862,\n    \"y\": 2.27068\n  },\n  {\n    \"x\": 5.55248,\n    \"y\": 2.27068\n  }\n]",
+                "unionRect": {
+                  "x": 3.10862,
+                  "y": 2.27068,
+                  "width": 2.44386,
+                  "height": 0
+                }
+              },
+              {
+                "type": "shape",
+                "borderWidth": 1.3,
+                "borderColor": "rgb(255,255,255)",
+                "borderCap": "round",
+                "rotation": 1.5708,
+                "points": "__ht__list[\n  {\n    \"x\": 10.44024,\n    \"y\": 2.27068\n  },\n  {\n    \"x\": 12.88411,\n    \"y\": 2.27068\n  }\n]",
+                "unionRect": {
+                  "x": 10.44024,
+                  "y": 2.27068,
+                  "width": 2.44387,
+                  "height": 0
+                }
+              },
+              {
+                "type": "shape",
+                "borderWidth": 1.3,
+                "borderColor": "rgb(255,255,255)",
+                "borderCap": "round",
+                "rotation": 1.5708,
+                "points": "__ht__list[\n  {\n    \"x\": 4.02506,\n    \"y\": 8.38036\n  },\n  {\n    \"x\": 4.63604,\n    \"y\": 8.38036\n  }\n]",
+                "unionRect": {
+                  "x": 4.02506,
+                  "y": 8.38036,
+                  "width": 0.61098,
+                  "height": 0
+                }
+              },
+              {
+                "type": "shape",
+                "borderWidth": 1.3,
+                "borderColor": "rgb(255,255,255)",
+                "borderCap": "round",
+                "rotation": 1.5708,
+                "points": "__ht__list[\n  {\n    \"x\": 7.69088,\n    \"y\": 8.38036\n  },\n  {\n    \"x\": 8.30184,\n    \"y\": 8.38036\n  }\n]",
+                "unionRect": {
+                  "x": 7.69088,
+                  "y": 8.38036,
+                  "width": 0.61096,
+                  "height": 0
+                }
+              },
+              {
+                "type": "shape",
+                "borderWidth": 1.3,
+                "borderColor": "rgb(255,255,255)",
+                "borderCap": "round",
+                "rotation": 1.5708,
+                "points": "__ht__list[\n  {\n    \"x\": 11.35669,\n    \"y\": 8.38036\n  },\n  {\n    \"x\": 11.96766,\n    \"y\": 8.38036\n  }\n]",
+                "unionRect": {
+                  "x": 11.35669,
+                  "y": 8.38036,
+                  "width": 0.61097,
+                  "height": 0
+                }
+              },
+              {
+                "type": "shape",
+                "borderWidth": 1.3,
+                "borderColor": "rgb(255,255,255)",
+                "borderCap": "round",
+                "rotation": 1.5708,
+                "points": "__ht__list[\n  {\n    \"x\": 4.02506,\n    \"y\": 11.79332\n  },\n  {\n    \"x\": 4.63604,\n    \"y\": 11.79332\n  }\n]",
+                "unionRect": {
+                  "x": 4.02506,
+                  "y": 11.79332,
+                  "width": 0.61098,
+                  "height": 0
+                }
+              },
+              {
+                "type": "shape",
+                "borderWidth": 1.3,
+                "borderColor": "rgb(255,255,255)",
+                "borderCap": "round",
+                "rotation": 1.5708,
+                "points": "__ht__list[\n  {\n    \"x\": 7.69088,\n    \"y\": 11.79332\n  },\n  {\n    \"x\": 8.30184,\n    \"y\": 11.79332\n  }\n]",
+                "unionRect": {
+                  "x": 7.69088,
+                  "y": 11.79332,
+                  "width": 0.61096,
+                  "height": 0
+                }
+              },
+              {
+                "type": "shape",
+                "borderWidth": 1.3,
+                "borderColor": "rgb(255,255,255)",
+                "borderCap": "round",
+                "rotation": 1.5708,
+                "points": "__ht__list[\n  {\n    \"x\": 11.35669,\n    \"y\": 11.79332\n  },\n  {\n    \"x\": 11.96766,\n    \"y\": 11.79332\n  }\n]",
+                "unionRect": {
+                  "x": 11.35669,
+                  "y": 11.79332,
+                  "width": 0.61097,
+                  "height": 0
+                }
+              }
+            ]
+          },
+          "color": "rgb(133,202,255)",
+          "width": 14,
+          "height": 14,
+          "rightGap": 8,
+          "cursor": "pointer"
+        },
+        "clearButtonStyle": {
+          "icon": "symbols/Drawing/删除按钮.json",
+          "width": 16,
+          "height": 16,
+          "rightGap": 6,
+          "cursor": "pointer",
+          "showWhenHover": true
+        },
+        "hoverStyle": {
+          "borderColor": "rgba(133,202,255,0.6)",
+          "cursor": "pointer"
+        },
+        "selectStyle": {
+          "borderColor": "rgb(133,202,255)",
+          "cursor": "text"
+        },
+        "disabledStyle": {
+          "borderColor": "rgba(201,231,255,0.10)",
+          "background": [
+            "linear",
+            0.5,
+            0,
+            0.5,
+            1,
+            0,
+            "rgba(157,178,194,0.15)",
+            1,
+            "rgba(123,147,166,0.10)"
+          ],
+          "labelColor": "rgba(161,184,199,0.3)",
+          "dropdownIconColor": "rgba(145,177,201,0.5)",
+          "cursor": "not-allowed"
+        },
+        "prefixStyle": {
+          "textFont": "12px sans-serif, Arial",
+          "textColor": "rgb(0,0,0)",
+          "textLeftGap": 6,
+          "textRightGap": 6,
+          "textBackground": "rgb(247,247,247)",
+          "iconWidth": 12,
+          "iconHeight": 12,
+          "iconLeftGap": 6,
+          "iconRightGap": 6
+        },
+        "disabled": false,
+        "readonly": true,
+        "enterEndable": true,
+        "escCancelable": true,
+        "selectTextOnFocus": false,
+        "dropdownProperties": {
+          "box.align": "left",
+          "box.borderWidth": 1,
+          "box.borderColor": "rgba(92,176,255,0.20)",
+          "box.cornerRadius": 4,
+          "box.background": [
+            "linear",
+            0.5,
+            0,
+            0.5,
+            1,
+            0,
+            "rgb(21,38,61)",
+            1,
+            "rgb(13,22,46)"
+          ],
+          "box.shadow": true,
+          "box.shadowColor": "rgba(9,18,41,0.80)",
+          "box.shadowBlur": 12,
+          "box.shadowOffsetX": 0,
+          "box.shadowOffsetY": 4,
+          "pickerType": "date",
+          "pickerWidth": 280,
+          "pickerBackground": "rgba(207,223,255,0.08)",
+          "pickerCornerRadius": 4,
+          "pickerPadding": [
+            4,
+            12,
+            4,
+            12
+          ],
+          "confirm": true,
+          "multiple": false,
+          "autoSetValue": false,
+          "cursorControl": false,
+          "locales": {
+            "language": "zh"
+          },
+          "headStyle": {
+            "height": 40,
+            "yearIconWidth": 14,
+            "yearIconHeight": 14,
+            "yearIconColor": "rgba(92,176,255,0.20)",
+            "monthIconWidth": 14,
+            "monthIconHeight": 14,
+            "monthIconColor": "rgba(92,176,255,0.20)",
+            "previousYearIconVisible": true,
+            "previousYearIconLeftGap": 0,
+            "nextYearIconVisible": true,
+            "nextYearIconRightGap": 0,
+            "previousMonthIconVisible": true,
+            "previousMonthIconLeftGap": 10,
+            "nextMonthIconVisible": true,
+            "nextMonthIconRightGap": 10,
+            "labelColor": "rgb(133,202,255)",
+            "labelFont": "14px SourceHanSansCN-Regular",
+            "yearLabelOffsetX": 0,
+            "monthLabelOffsetX": 0,
+            "bottomLineWidth": 1,
+            "bottomLineColor": "rgba(133,202,255,0.15)"
+          },
+          "bodyStyle": {
+            "height": 240,
+            "todayMarkColor": "#7bc3fa",
+            "cellWidth": 32,
+            "cellHeight": 32,
+            "weekHeight": 32,
+            "weekLabelColor": "rgba(133,202,255,0.6)",
+            "weekLabelFont": "12px SourceHanSansCN-Regular",
+            "weekBottomGap": 0,
+            "weekBottomLineWidth": 0,
+            "dateCellCornerRadius": 4,
+            "dateBorderWidth": 0,
+            "dateLabelColor": "rgba(255,255,255,0.8)",
+            "dateLabelFont": "14px SourceHanSansCN-Regular",
+            "otherDateLabelColor": "rgba(255,255,255,0.2)",
+            "otherDateLabelFont": "14px SourceHanSansCN-Regular",
+            "monthCellCornerRadius": 4,
+            "monthCellExtend": 8,
+            "monthBorderWidth": 0,
+            "monthLabelColor": "rgba(255,255,255,0.8)",
+            "monthLabelFont": "14px SourceHanSansCN-Regular",
+            "yearCellCornerRadius": 4,
+            "yearCellExtend": 10,
+            "yearBorderWidth": 0,
+            "yearLabelColor": "rgba(255,255,255,0.8)",
+            "yearLabelFont": "14px SourceHanSansCN-Regular"
+          },
+          "bottomStyle": {
+            "height": 40,
+            "topLineWidth": 0,
+            "switchButtonWidth": 72,
+            "switchButtonHeight": 24,
+            "switchButtonOffsetX": 0,
+            "switchButtonProperties": {
+              "background": [
+                "linear",
+                0.5,
+                0,
+                0.5,
+                1,
+                0,
+                "rgba(255,255,255,0.2)",
+                1,
+                "rgba(255,255,255,0.1)"
+              ],
+              "labelStyle": {
+                "visible": true,
+                "color": "rgb(255,255,255)",
+                "font": "12px SourceHanSansCN-Regular"
+              },
+              "borderStyle": {
+                "width": 0,
+                "dashOffset": 0,
+                "cap": "butt",
+                "join": "round",
+                "cornerRadius": [
+                  4
+                ]
+              },
+              "hoverStyle": {
+                "background": [
+                  "linear",
+                  0.5,
+                  0,
+                  0.5,
+                  0.925,
+                  0,
+                  "rgba(255,255,255,0.4)",
+                  0.9913,
+                  "rgba(255,255,255,0.2)"
+                ]
+              },
+              "activeStyle": {
+                "background": [
+                  "linear",
+                  0.5,
+                  0,
+                  0.5,
+                  0.925,
+                  0,
+                  "rgba(255,255,255,0.2)",
+                  0.9913,
+                  "rgba(255,255,255,0.4)"
+                ]
+              },
+              "disabledStyle": {
+                "labelColor": "rgba(79,135,255,0.30)",
+                "borderColor": "rgba(209,247,255,0.17)",
+                "background": "rgba(120,165,255,0.14)",
+                "cursor": "not-allowed"
+              }
+            },
+            "okButtonVisible": true,
+            "okButtonWidth": 60,
+            "okButtonHeight": 24,
+            "okButtonOffsetX": 0,
+            "okButtonProperties": {
+              "background": [
+                "linear",
+                0.5,
+                0,
+                0.5,
+                1,
+                0,
+                "rgba(133,202,255,0.8)",
+                1,
+                "rgba(56,120,232,0.6)"
+              ],
+              "labelStyle": {
+                "visible": true,
+                "color": "rgb(255,255,255)",
+                "font": "12px SourceHanSansCN-Regular"
+              },
+              "borderStyle": {
+                "width": 0,
+                "dashOffset": 0,
+                "cap": "butt",
+                "join": "round",
+                "cornerRadius": [
+                  4
+                ]
+              },
+              "hoverStyle": {
+                "background": [
+                  "linear",
+                  0.5,
+                  0,
+                  0.5,
+                  1,
+                  0,
+                  "rgb(133,202,255)",
+                  1,
+                  "rgba(56,120,232,0.8)"
+                ]
+              },
+              "activeStyle": {
+                "background": [
+                  "linear",
+                  0.5,
+                  0,
+                  0.5,
+                  1,
+                  0,
+                  "rgba(56,120,232,0.8)",
+                  1,
+                  "rgb(133,202,255)"
+                ]
+              },
+              "disabledStyle": {
+                "labelColor": "rgba(79,135,255,0.30)",
+                "borderColor": "rgba(209,247,255,0.17)",
+                "background": "rgba(120,165,255,0.14)",
+                "cursor": "not-allowed"
+              }
+            },
+            "clearButtonVisible": true,
+            "clearButtonWidth": 60,
+            "clearButtonHeight": 24,
+            "clearButtonOffsetX": -15,
+            "clearButtonProperties": {
+              "background": [
+                "linear",
+                0.5,
+                0,
+                0.5,
+                1,
+                0,
+                "rgba(255,255,255,0.2)",
+                1,
+                "rgba(255,255,255,0.1)"
+              ],
+              "labelStyle": {
+                "visible": true,
+                "color": "rgb(255,255,255)",
+                "font": "12px SourceHanSansCN-Regular"
+              },
+              "borderStyle": {
+                "width": 0,
+                "dashOffset": 0,
+                "cap": "butt",
+                "join": "round",
+                "cornerRadius": [
+                  4
+                ]
+              },
+              "hoverStyle": {
+                "background": [
+                  "linear",
+                  0.5,
+                  0,
+                  0.5,
+                  0.925,
+                  0,
+                  "rgba(255,255,255,0.4)",
+                  0.9913,
+                  "rgba(255,255,255,0.2)"
+                ]
+              },
+              "activeStyle": {
+                "background": [
+                  "linear",
+                  0.5,
+                  0,
+                  0.5,
+                  0.925,
+                  0,
+                  "rgba(255,255,255,0.2)",
+                  0.9913,
+                  "rgba(255,255,255,0.4)"
+                ]
+              },
+              "disabledStyle": {
+                "labelColor": "rgba(79,135,255,0.30)",
+                "borderColor": "rgba(209,247,255,0.17)",
+                "background": "rgba(120,165,255,0.14)",
+                "cursor": "not-allowed"
+              }
+            }
+          },
+          "timeStyle": {
+            "type": "list",
+            "hourVisible": true,
+            "minuteVisible": true,
+            "secondVisible": true,
+            "isDefaultNow": true,
+            "tbLineVisible": false,
+            "listProperties": {
+              "rowHeight": 28,
+              "rowBackgroundPattern": [],
+              "rowClipRadius": [
+                4
+              ],
+              "rowPadding": [
+                0,
+                0
+              ],
+              "transition": {
+                "enabled": false,
+                "duration": 500
+              },
+              "checkMode": false,
+              "checkIconStyle": {
+                "checkIcon": "drawing.check",
+                "uncheckIcon": "drawing.uncheck",
+                "width": 15,
+                "height": 15,
+                "rightGap": 6,
+                "offsetX": 0,
+                "offsetY": 0
+              },
+              "labelStyle": {
+                "color": "rgba(255,255,255,0.8)",
+                "font": "14px SourceHanSansCN-Regular",
+                "align": "center",
+                "overflow": "clip"
+              },
+              "hoverStyle": {
+                "labelColor": "rgb(255,255,255)",
+                "background": [
+                  "linear",
+                  0.5,
+                  0,
+                  0.5,
+                  1,
+                  0,
+                  "rgba(64,159,255,0.4)",
+                  1,
+                  "rgba(10,77,194,0.2)"
+                ]
+              },
+              "selectStyle": {
+                "labelColor": "rgb(255,255,255)",
+                "background": [
+                  "linear",
+                  0.5,
+                  0,
+                  0.5,
+                  1,
+                  0,
+                  "rgba(64,159,255,0.8)",
+                  1,
+                  "rgba(10,77,194,0.4)"
+                ]
+              },
+              "disabledStyle": {
+                "labelColor": "rgba(181,204,255,0.40)",
+                "background": "rgba(209,230,255,0.04)",
+                "cursor": "not-allowed"
+              },
+              "iconStyle": {
+                "width": 12,
+                "height": 12,
+                "rightGap": 6,
+                "offsetX": 0,
+                "offsetY": 0
+              },
+              "badgeStyle": {
+                "width": 16,
+                "height": 16,
+                "gap": 6,
+                "rightGap": 10
+              },
+              "separatorStyle": {
+                "width": 1,
+                "color": "rgba(145,175,255,0.30)",
+                "cap": "round",
+                "padding": [
+                  8,
+                  20
+                ]
+              },
+              "rowDragStyle": {
+                "cursor": "move",
+                "draggingRowOpacity": "0.5",
+                "dropLineColor": "rgb(63,131,255)"
+              },
+              "emptyStyle": {
+                "image": "drawing.emptyList",
+                "width": 130,
+                "height": 135
+              },
+              "titleStyle": {
+                "color": "rgb(164,190,222)",
+                "indent": 0,
+                "rowHeight": 40,
+                "background": [
+                  "linear",
+                  0.5,
+                  0,
+                  0.5,
+                  1,
+                  0,
+                  "rgba(191,233,255,0.20)",
+                  0.08261,
+                  "rgba(178,219,255,0.12)",
+                  0.9,
+                  "rgba(168,200,255,0.10)",
+                  1,
+                  "rgba(56,64,105,0.20)"
+                ]
+              },
+              "scrollbarStyle": {
+                "scrollbarColor": "rgba(133,202,255,0.2)",
+                "scrollbarGap": 0,
+                "scrollbarWidth": 4,
+                "scrollbarWidthAbsolute": false,
+                "scrollbarInteractiveSize": 6,
+                "scrollSpeed": 1,
+                "scrollable": true,
+                "pannable": true,
+                "autoHideScrollbar": false,
+                "momentumScroll": true,
+                "stopPropagation": false,
+                "resetWhenClear": false
+              }
+            },
+            "listGap": 5
+          },
+          "optionStyle": {
+            "visible": true,
+            "width": 96,
+            "list": [
+              {
+                "label": "最近一周",
+                "onClick": "__ht__function (picker) {\n            var end = new Date();\n            var start = new Date();\n            start.setTime(start.getTime() - 3600 * 1000 * 24 * 7);\n            picker.setDate([start, end]);\n        }"
+              },
+              {
+                "label": "最近一月",
+                "onClick": "__ht__function (picker) {\n            var end = new Date();\n            var start = new Date();\n            start.setTime(start.getTime() - 3600 * 1000 * 24 * 30);\n            picker.setDate([start, end]);\n        }"
+              },
+              {
+                "label": "最近三月",
+                "onClick": "__ht__function (picker) {\n            var end = new Date();\n            var start = new Date();\n            start.setTime(start.getTime() - 3600 * 1000 * 24 * 90);\n            picker.setDate([start, end]);\n        }"
+              }
+            ],
+            "listProperties": {
+              "rowHeight": 36,
+              "rowBackgroundPattern": [],
+              "rowClipRadius": [
+                4
+              ],
+              "rowPadding": [],
+              "transition": {
+                "enabled": false,
+                "duration": 500
+              },
+              "checkMode": false,
+              "checkIconStyle": {
+                "checkIcon": "drawing.check",
+                "uncheckIcon": "drawing.uncheck",
+                "width": 15,
+                "height": 15,
+                "rightGap": 6,
+                "offsetX": 0,
+                "offsetY": 0
+              },
+              "labelStyle": {
+                "color": "rgb(133,202,255)",
+                "font": "14px SourceHanSansCN-Regular",
+                "align": "center",
+                "overflow": "clip"
+              },
+              "hoverStyle": {
+                "labelColor": "#acd9fb",
+                "background": [
+                  "linear",
+                  0.5,
+                  0,
+                  0.5,
+                  1,
+                  0,
+                  "rgba(64,159,255,0.4)",
+                  1,
+                  "rgba(10,77,194,0.2)"
+                ]
+              },
+              "selectStyle": {
+                "labelColor": "rgb(255,255,255)",
+                "background": [
+                  "linear",
+                  0.5,
+                  0,
+                  0.5,
+                  1,
+                  0,
+                  "rgba(64,159,255,0.8)",
+                  1,
+                  "rgba(10,77,194,0.4)"
+                ]
+              },
+              "disabledStyle": {
+                "labelColor": "rgba(181,204,255,0.40)",
+                "background": "rgba(209,230,255,0.04)",
+                "cursor": "not-allowed"
+              },
+              "iconStyle": {
+                "width": 12,
+                "height": 12,
+                "rightGap": 6,
+                "offsetX": 0,
+                "offsetY": 0
+              },
+              "badgeStyle": {
+                "width": 16,
+                "height": 16,
+                "gap": 6,
+                "rightGap": 10
+              },
+              "separatorStyle": {
+                "width": 0.8,
+                "color": "rgba(145,175,255,0.30)",
+                "cap": "round",
+                "padding": [
+                  8,
+                  20
+                ]
+              },
+              "rowDragStyle": {
+                "cursor": "move",
+                "draggingRowOpacity": "0.5",
+                "dropLineColor": "rgb(63,131,255)"
+              },
+              "emptyStyle": {
+                "image": "drawing.emptyList",
+                "width": 130,
+                "height": 135
+              },
+              "titleStyle": {
+                "color": "rgb(164,190,222)",
+                "indent": 0,
+                "rowHeight": 40,
+                "background": [
+                  "linear",
+                  0.5,
+                  0,
+                  0.5,
+                  1,
+                  0,
+                  "rgba(191,233,255,0.20)",
+                  0.08261,
+                  "rgba(178,219,255,0.12)",
+                  0.9,
+                  "rgba(168,200,255,0.10)",
+                  1,
+                  "rgba(56,64,105,0.20)"
+                ]
+              },
+              "scrollbarStyle": {
+                "scrollbarColor": "rgba(133,202,255,0.2)",
+                "scrollbarGap": 0,
+                "scrollbarWidth": 4,
+                "scrollbarWidthAbsolute": false,
+                "scrollbarInteractiveSize": 6,
+                "scrollSpeed": 1,
+                "scrollable": true,
+                "pannable": true,
+                "autoHideScrollbar": false,
+                "momentumScroll": true,
+                "stopPropagation": false,
+                "resetWhenClear": true
+              }
+            },
+            "splitLineWidth": 1,
+            "splitLineColor": "rgba(133,202,255,0.15)",
+            "splitLineLeftGap": 0,
+            "splitLineRightGap": 12
+          },
+          "hoverStyle": {
+            "cursor": "pointer",
+            "headIconColor": "rgb(133,202,255)",
+            "headLabelColor": "rgb(133,202,255)",
+            "dateCellBackground": [
+              "linear",
+              0.5,
+              0,
+              0.5,
+              1,
+              0,
+              "rgba(92,176,255,0.20)",
+              1,
+              "rgba(56,120,232,0.3)"
+            ],
+            "dateLabelColor": "rgba(255,255,255,0.8)",
+            "dateLabelFont": "14px SourceHanSansCN-Regular",
+            "dateBorderWidth": 0,
+            "monthCellBackground": [
+              "linear",
+              0.5,
+              0,
+              0.5,
+              1,
+              0,
+              "rgba(92,176,255,0.20)",
+              1,
+              "rgba(56,120,232,0.3)"
+            ],
+            "monthLabelColor": "rgba(255,255,255,0.8)",
+            "monthLabelFont": "14px SourceHanSansCN-Regular",
+            "monthBorderWidth": 0,
+            "yearCellBackground": [
+              "linear",
+              0.5,
+              0,
+              0.5,
+              1,
+              0,
+              "rgba(92,176,255,0.20)",
+              1,
+              "rgba(56,120,232,0.3)"
+            ],
+            "yearLabelColor": "rgba(255,255,255,0.8)",
+            "yearLabelFont": "14px SourceHanSansCN-Regular",
+            "yearBorderWidth": 0
+          },
+          "selectStyle": {
+            "dateCellBackground": [
+              "linear",
+              0.5,
+              0,
+              0.5,
+              1,
+              0,
+              "rgba(133,202,255,0.8)",
+              1,
+              "rgba(56,120,232,0.6)"
+            ],
+            "dateLabelColor": "rgb(255,255,255)",
+            "dateLabelFont": "14px SourceHanSansCN-Regular",
+            "dateBorderWidth": 0,
+            "rangeDateBackground": [
+              "linear",
+              0.5,
+              0,
+              0.5,
+              1,
+              0,
+              "rgba(133,202,255,0.8)",
+              1,
+              "rgba(56,120,232,0.6)"
+            ],
+            "rangeDateLabelColor": "rgb(255,255,255)",
+            "rangeDateLabelFont": "14px SourceHanSansCN-Regular",
+            "inRangeDateBackground": [
+              "linear",
+              0.5,
+              0,
+              0.5,
+              1,
+              0,
+              "rgba(92,176,255,0.20)",
+              1,
+              "rgba(56,120,232,0.3)"
+            ],
+            "monthCellBackground": [
+              "linear",
+              0.5,
+              0,
+              0.5,
+              1,
+              0,
+              "rgba(133,202,255,0.8)",
+              1,
+              "rgba(56,120,232,0.6)"
+            ],
+            "monthLabelColor": "rgb(255,255,255)",
+            "monthLabelFont": "14px SourceHanSansCN-Regular",
+            "monthBorderWidth": 0,
+            "yearCellBackground": [
+              "linear",
+              0.5,
+              0,
+              0.5,
+              1,
+              0,
+              "rgba(133,202,255,0.8)",
+              1,
+              "rgba(56,120,232,0.6)"
+            ],
+            "yearLabelColor": "rgb(255,255,255)",
+            "yearLabelFont": "14px SourceHanSansCN-Regular",
+            "yearBorderWidth": 0
+          },
+          "disabledStyle": {
+            "cursor": "not-allowed",
+            "dateLabelColor": "rgba(204,104,104,0.52)",
+            "dateBorderWidth": 0,
+            "dateLabelFont": "14px SourceHanSansCN-Regular",
+            "monthLabelColor": "rgba(204,104,104,0.52)",
+            "monthLabelFont": "14px SourceHanSansCN-Regular",
+            "monthBorderWidth": 0,
+            "yearLabelColor": "rgba(204,104,104,0.52)",
+            "yearLabelFont": "14px SourceHanSansCN-Regular",
+            "yearBorderWidth": 0
+          },
+          "rangeDateGap": 24,
+          "rangeDateSplitLineWidth": 0,
+          "rangeFormatSeparator": " ~ ",
+          "rangeStartDateByNow": true
+        },
+        "mbDropdownProperties": {
+          "box.height": 230,
+          "box.maskColor": "rgba(0,0,0,0.6)",
+          "box.borderWidth": 0,
+          "box.cornerRadius": [
+            16,
+            0,
+            0,
+            16
+          ],
+          "box.background": "rgb(255,255,255)",
+          "box.shadow": false,
+          "box.shadowColor": "rgba(0,0,0,0.80)",
+          "box.shadowBlur": 6,
+          "box.shadowOffsetX": 0,
+          "box.shadowOffsetY": 2,
+          "pickerType": "date",
+          "startYear": 1899,
+          "endYear": 2099,
+          "startHour": 0,
+          "endHour": 23,
+          "format": "YYYY-MM-DD",
+          "selectOffset": 2,
+          "lineHeight": 36,
+          "backgrounds": [],
+          "topMaskColor": [
+            "linear",
+            0.5,
+            0,
+            0.5,
+            1,
+            0,
+            "rgba(255,255,255,0.95)",
+            1,
+            "rgba(255,255,255,0.6)"
+          ],
+          "bottomMaskColor": [
+            "linear",
+            0.5,
+            0,
+            0.5,
+            1,
+            0,
+            "rgba(255,255,255,0.6)",
+            1,
+            "rgba(255,255,255,0.95)"
+          ],
+          "labelStyle": {
+            "font": "14px SourceHanSansCN-Regular",
+            "color": "rgba(0,0,0,0.9)"
+          },
+          "selectStyle": {
+            "labelColor": "rgba(0,0,0,0.9)",
+            "labelFont": "18px SourceHanSansCN-Regular",
+            "borderWidth": 0.5,
+            "borderColor": "rgba(0,0,0,0.1)"
+          },
+          "disabledStyle": {
+            "labelColor": "rgba(181,204,255,0.40)"
+          },
+          "cancleButtonLabel": "取消",
+          "cancleButtonBackground": null,
+          "cancleButtonLabelStyle": {
+            "visible": true,
+            "color": "rgb(0,0,0)",
+            "font": "12px sans-serif, Arial",
+            "shadowBlur": 6,
+            "shadowOffsetX": 3,
+            "shadowOffsetY": 3
+          },
+          "cancleButtonIconStyle": {
+            "position": "left",
+            "width": 20,
+            "height": 20,
+            "gap": 5
+          },
+          "cancleButtonBorderStyle": {
+            "color": "rgba(0,138,255,0.00)",
+            "width": 1,
+            "dashOffset": 0,
+            "cap": "butt",
+            "join": "round",
+            "cornerRadius": [
+              3
+            ]
+          },
+          "cancleButtonHoverStyle": {
+            "background": "rgba(0,0,0,0.1)",
+            "cursor": "pointer"
+          },
+          "cancleButtonActiveStyle": {
+            "background": "rgba(0,0,0,0.1)"
+          },
+          "okButtonLabel": "确认",
+          "okButtonBackground": "rgb(51,153,255)",
+          "okButtonLabelStyle": {
+            "visible": true,
+            "color": "rgb(255,255,255)",
+            "font": "12px sans-serif, Arial",
+            "shadowBlur": 6,
+            "shadowOffsetX": 3,
+            "shadowOffsetY": 3
+          },
+          "okButtonIconStyle": {
+            "position": "left",
+            "width": 20,
+            "height": 20,
+            "gap": 5
+          },
+          "okButtonBorderStyle": {
+            "color": "rgba(0,138,255,0.00)",
+            "width": 1,
+            "dashOffset": 0,
+            "cap": "butt",
+            "join": "round",
+            "cornerRadius": [
+              3
+            ]
+          },
+          "okButtonHoverStyle": {
+            "background": "rgba(51,153,255,0.7)",
+            "cursor": "pointer"
+          },
+          "okButtonActiveStyle": {
+            "background": "rgba(51,153,255,0.7)"
+          }
+        }
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 21,
+      "p": {
+        "displayName": "select",
+        "parent": {
+          "__i": 51
+        },
+        "image": "ht.drawing.select",
+        "host": {
+          "__i": 13
+        },
+        "position": {
+          "x": 1204,
+          "y": 260
+        },
+        "width": 295.99998,
+        "height": 40,
+        "tall": 20
+      },
+      "s": {
+        "layout.h": "scale",
+        "layout.v": "scale",
+        "opacity": 1,
+        "select.width": 0,
+        "2d.editable": false,
+        "2d.movable": false
+      },
+      "a": {
+        "dropdownIconStyle": {
+          "icon": "drawing.singleArrow",
+          "color": "rgb(133,202,255)",
+          "width": 14,
+          "height": 14,
+          "rightGap": 8,
+          "cursor": "pointer"
+        },
+        "background": [
+          "linear",
+          0.5,
+          0.5,
+          0.5,
+          1,
+          0,
+          "rgba(0,41,99,0.15)",
+          1,
+          "rgba(0,145,255,0.15)"
+        ],
+        "labelStyle": {
+          "color": "rgb(255,255,255)",
+          "font": "14px SourceHanSansCN-Regular",
+          "align": "left"
+        },
+        "placeholderLabelColor": "rgba(255,255,255,0.6)",
+        "padding": [
+          0,
+          0,
+          0,
+          8
+        ],
+        "dropdownProperties": {
+          "box.align": "left",
+          "box.borderWidth": 1,
+          "box.borderColor": "rgba(92,176,255,0.20)",
+          "box.cornerRadius": 4,
+          "box.background": [
+            "linear",
+            0.5,
+            0,
+            0.5,
+            1,
+            0,
+            "rgb(21,38,61)",
+            1,
+            "rgb(13,22,46)"
+          ],
+          "box.shadow": true,
+          "box.shadowColor": "rgba(9,18,41,0.80)",
+          "box.shadowBlur": 12,
+          "box.shadowOffsetX": 0,
+          "box.shadowOffsetY": 4,
+          "image": "ht.drawing.list",
+          "rowHeight": 36,
+          "rowBackgroundPattern": [],
+          "rowPadding": [
+            0,
+            20
+          ],
+          "transition": {
+            "enabled": false,
+            "duration": 500
+          },
+          "checkMode": false,
+          "checkIconStyle": {
+            "checkIcon": "drawing.check",
+            "uncheckIcon": "drawing.uncheck",
+            "width": 15,
+            "height": 15,
+            "rightGap": 6,
+            "offsetX": 0,
+            "offsetY": 0
+          },
+          "labelStyle": {
+            "color": "rgb(133,202,255)",
+            "font": "14px SourceHanSansCN-Regular",
+            "align": "left",
+            "overflow": "clip"
+          },
+          "hoverStyle": {
+            "labelColor": "rgb(255,255,255)",
+            "background": [
+              "linear",
+              0.5,
+              0,
+              0.5,
+              1,
+              0,
+              "rgba(64,159,255,0.4)",
+              1,
+              "rgba(10,77,194,0.2)"
+            ]
+          },
+          "selectStyle": {
+            "labelColor": "rgb(255,255,255)",
+            "background": [
+              "linear",
+              0.5,
+              0,
+              0.5,
+              1,
+              0,
+              "rgba(64,159,255,0.8)",
+              1,
+              "rgba(10,77,194,0.4)"
+            ]
+          },
+          "disabledStyle": {
+            "labelColor": "rgba(181,204,255,0.40)",
+            "background": "rgba(209,230,255,0.04)",
+            "cursor": "not-allowed"
+          },
+          "iconStyle": {
+            "width": 12,
+            "height": 12,
+            "rightGap": 6,
+            "offsetX": 0,
+            "offsetY": 0
+          },
+          "badgeStyle": {
+            "width": 16,
+            "height": 16,
+            "gap": 6,
+            "rightGap": 10
+          },
+          "rowDragStyle": {
+            "cursor": "move",
+            "draggingRowOpacity": "0.5",
+            "dropLineColor": "rgb(63,131,255)"
+          },
+          "separatorStyle": {
+            "width": 0.8,
+            "color": "rgba(145,175,255,0.30)",
+            "cap": "round",
+            "padding": [
+              8,
+              20
+            ]
+          },
+          "titleStyle": {
+            "color": "rgb(164,190,222)",
+            "indent": 0,
+            "rowHeight": 40,
+            "background": [
+              "linear",
+              0.5,
+              0,
+              0.5,
+              1,
+              0,
+              "rgba(191,233,255,0.20)",
+              0.08261,
+              "rgba(178,219,255,0.12)",
+              0.9,
+              "rgba(168,200,255,0.10)",
+              1,
+              "rgba(56,64,105,0.20)"
+            ]
+          },
+          "emptyStyle": {
+            "image": "drawing.emptyList",
+            "width": 130,
+            "height": 135
+          },
+          "scrollbarStyle": {
+            "scrollbarColor": "rgba(133,202,255,0.2)",
+            "scrollbarGap": 0,
+            "scrollbarWidth": 4,
+            "scrollbarWidthAbsolute": false,
+            "scrollbarInteractiveSize": 6,
+            "scrollSpeed": 1,
+            "scrollable": true,
+            "pannable": true,
+            "autoHideScrollbar": false,
+            "momentumScroll": true,
+            "stopPropagation": false,
+            "resetWhenClear": true
+          }
+        },
+        "borderStyle": {
+          "color": "rgba(133,202,255,0.2)",
+          "width": 1,
+          "dashOffset": 0,
+          "cap": "butt",
+          "join": "round",
+          "cornerRadius": [
+            3
+          ]
+        },
+        "hoverStyle": {
+          "borderColor": "rgba(133,202,255,0.6)",
+          "cursor": "pointer"
+        },
+        "selectStyle": {
+          "borderColor": "rgb(133,202,255)",
+          "cursor": "text"
+        },
+        "disabled": false,
+        "disabledStyle": {
+          "borderColor": "rgba(201,231,255,0.10)",
+          "background": [
+            "linear",
+            0.5,
+            0,
+            0.5,
+            1,
+            0,
+            "rgba(157,178,194,0.15)",
+            1,
+            "rgba(123,147,166,0.10)"
+          ],
+          "labelColor": "rgba(161,184,199,0.3)",
+          "dropdownIconColor": "rgba(145,177,201,0.5)",
+          "cursor": "not-allowed"
+        },
+        "placeholder": "下拉框",
+        "dropdownData": [
+          {
+            "value": "1",
+            "label": "选项1"
+          },
+          {
+            "value": "2",
+            "label": "选项2"
+          },
+          {
+            "value": "3",
+            "label": "选项3"
+          },
+          {
+            "value": "4",
+            "label": "选项4"
+          }
+        ],
+        "clearButtonStyle": {
+          "icon": "symbols/Drawing/删除按钮.json",
+          "width": 0,
+          "height": 16,
+          "rightGap": 0
+        }
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 22,
+      "p": {
+        "displayName": "select",
+        "parent": {
+          "__i": 51
+        },
+        "image": "ht.drawing.cascader",
+        "host": {
+          "__i": 13
+        },
+        "position": {
+          "x": 1203.99998,
+          "y": 324
+        },
+        "width": 295.99998,
+        "height": 40,
+        "tall": 20
+      },
+      "s": {
+        "layout.h": "scale",
+        "layout.v": "scale",
+        "opacity": 1,
+        "select.width": 0,
+        "2d.editable": false,
+        "2d.movable": false
+      },
+      "a": {
+        "dropdownIconStyle": {
+          "icon": "drawing.singleArrow",
+          "color": "rgb(133,202,255)",
+          "width": 14,
+          "height": 14,
+          "rightGap": 8,
+          "cursor": "pointer"
+        },
+        "background": [
+          "linear",
+          0.5,
+          0.5,
+          0.5,
+          1,
+          0,
+          "rgba(0,41,99,0.15)",
+          1,
+          "rgba(0,145,255,0.15)"
+        ],
+        "labelStyle": {
+          "color": "rgb(255,255,255)",
+          "font": "14px SourceHanSansCN-Regular",
+          "align": "left"
+        },
+        "placeholderLabelColor": "rgba(255,255,255,0.6)",
+        "padding": [
+          0,
+          0,
+          0,
+          8
+        ],
+        "dropdownProperties": {
+          "box.gap": 0,
+          "box.triggerByHover": false,
+          "box.align": "left",
+          "box.borderWidth": 1,
+          "box.borderColor": "rgba(92,176,255,0.20)",
+          "box.cornerRadius": 4,
+          "box.background": [
+            "linear",
+            0.5,
+            0,
+            0.5,
+            1,
+            0,
+            "rgb(21,38,61)",
+            1,
+            "rgb(13,22,46)"
+          ],
+          "box.shadow": true,
+          "box.shadowColor": "rgba(9,18,41,0.80)",
+          "box.shadowBlur": 12,
+          "box.shadowOffsetX": 0,
+          "box.shadowOffsetY": 4,
+          "image": "ht.drawing.list",
+          "rowHeight": 36,
+          "rowBackgroundPattern": [],
+          "rowPadding": [
+            0,
+            20
+          ],
+          "transition": {
+            "enabled": false,
+            "duration": 500
+          },
+          "checkMode": false,
+          "checkIconStyle": {
+            "checkIcon": "drawing.check",
+            "uncheckIcon": "drawing.uncheck",
+            "width": 15,
+            "height": 15,
+            "rightGap": 6,
+            "offsetX": 0,
+            "offsetY": 0
+          },
+          "labelStyle": {
+            "color": "rgb(133,202,255)",
+            "font": "14px SourceHanSansCN-Regular",
+            "align": "left",
+            "overflow": "clip"
+          },
+          "hoverStyle": {
+            "labelColor": "rgb(255,255,255)",
+            "background": [
+              "linear",
+              0.5,
+              0,
+              0.5,
+              1,
+              0,
+              "rgba(64,159,255,0.4)",
+              1,
+              "rgba(10,77,194,0.2)"
+            ]
+          },
+          "selectStyle": {
+            "labelColor": "rgb(255,255,255)",
+            "background": [
+              "linear",
+              0.5,
+              0,
+              0.5,
+              1,
+              0,
+              "rgba(64,159,255,0.8)",
+              1,
+              "rgba(10,77,194,0.4)"
+            ]
+          },
+          "disabledStyle": {
+            "labelColor": "rgba(181,204,255,0.40)",
+            "background": "rgba(209,230,255,0.04)",
+            "cursor": "not-allowed"
+          },
+          "iconStyle": {
+            "width": 12,
+            "height": 12,
+            "rightGap": 6,
+            "offsetX": 0,
+            "offsetY": 0
+          },
+          "badgeStyle": {
+            "width": 14,
+            "height": 14,
+            "gap": 6,
+            "rightGap": 8,
+            "float": false
+          },
+          "rowDragStyle": {
+            "cursor": "move",
+            "draggingRowOpacity": "0.5",
+            "dropLineColor": "rgb(63,131,255)"
+          },
+          "separatorStyle": {
+            "width": 0.8,
+            "color": "rgba(145,175,255,0.30)",
+            "cap": "round",
+            "padding": [
+              8,
+              20
+            ]
+          },
+          "titleStyle": {
+            "color": "rgb(164,190,222)",
+            "indent": 0,
+            "rowHeight": 40,
+            "background": [
+              "linear",
+              0.5,
+              0,
+              0.5,
+              1,
+              0,
+              "rgba(191,233,255,0.20)",
+              0.08261,
+              "rgba(178,219,255,0.12)",
+              0.9,
+              "rgba(168,200,255,0.10)",
+              1,
+              "rgba(56,64,105,0.20)"
+            ]
+          },
+          "emptyStyle": {
+            "image": "drawing.emptyList",
+            "width": 130,
+            "height": 135
+          },
+          "scrollbarStyle": {
+            "scrollbarColor": "rgba(133,202,255,0.2)",
+            "scrollbarGap": 0,
+            "scrollbarWidth": 4,
+            "scrollbarWidthAbsolute": false,
+            "scrollbarInteractiveSize": 6,
+            "scrollSpeed": 1,
+            "scrollable": true,
+            "pannable": true,
+            "autoHideScrollbar": false,
+            "momentumScroll": true,
+            "stopPropagation": false,
+            "resetWhenClear": true
+          }
+        },
+        "borderStyle": {
+          "color": "rgba(133,202,255,0.2)",
+          "width": 1,
+          "dashOffset": 0,
+          "cap": "butt",
+          "join": "round",
+          "cornerRadius": [
+            3
+          ]
+        },
+        "hoverStyle": {
+          "borderColor": "rgba(133,202,255,0.6)",
+          "cursor": "pointer"
+        },
+        "selectStyle": {
+          "borderColor": "rgb(133,202,255)",
+          "cursor": "text"
+        },
+        "disabled": false,
+        "disabledStyle": {
+          "borderColor": "rgba(201,231,255,0.10)",
+          "background": [
+            "linear",
+            0.5,
+            0,
+            0.5,
+            1,
+            0,
+            "rgba(157,178,194,0.15)",
+            1,
+            "rgba(123,147,166,0.10)"
+          ],
+          "labelColor": "rgba(161,184,199,0.3)",
+          "dropdownIconColor": "rgba(145,177,201,0.5)",
+          "cursor": "not-allowed"
+        },
+        "placeholder": "请选择",
+        "dropdownData": [
+          {
+            "label": "ht",
+            "value": "ht",
+            "children": [
+              {
+                "label": "graph",
+                "value": "graph",
+                "children": [
+                  {
+                    "label": "GraphView",
+                    "value": "GraphView"
+                  }
+                ]
+              },
+              {
+                "label": "graph3d",
+                "value": "graph3d",
+                "children": [
+                  {
+                    "label": "Graph3dView",
+                    "value": "Graph3dView"
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "clearButtonStyle": {
+          "icon": "symbols/Drawing/删除按钮.json",
+          "width": 0,
+          "height": 16,
+          "rightGap": 0
+        }
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 24,
+      "p": {
+        "displayName": "select",
+        "parent": {
+          "__i": 51
+        },
+        "image": "ht.drawing.colorPicker",
+        "host": {
+          "__i": 13
+        },
+        "position": {
+          "x": 1532.00001,
+          "y": 324.00001
+        },
+        "width": 295.99998,
+        "height": 40,
+        "tall": 20
+      },
+      "s": {
+        "layout.h": "scale",
+        "layout.v": "scale",
+        "opacity": 1,
+        "select.width": 0,
+        "2d.editable": false,
+        "2d.movable": false
+      },
+      "a": {
+        "dropdownIconStyle": {
+          "icon": "drawing.singleArrow",
+          "color": "rgb(133,202,255)",
+          "width": 14,
+          "height": 14,
+          "rightGap": 8,
+          "cursor": "pointer"
+        },
+        "background": [
+          "linear",
+          0.5,
+          0.5,
+          0.5,
+          1,
+          0,
+          "rgba(0,41,99,0.15)",
+          1,
+          "rgba(0,145,255,0.15)"
+        ],
+        "labelStyle": {
+          "color": "rgb(255,255,255)",
+          "font": "14px SourceHanSansCN-Regular",
+          "align": "left"
+        },
+        "placeholderLabelColor": "rgba(255,255,255,0.6)",
+        "padding": [
+          0,
+          0,
+          0,
+          8
+        ],
+        "dropdownProperties": {
+          "box.align": "left",
+          "box.borderWidth": 1,
+          "box.borderColor": "rgba(92,176,255,0.20)",
+          "box.cornerRadius": 4,
+          "box.background": "rgb(8,58,128)",
+          "box.shadow": true,
+          "box.shadowColor": "rgba(9,18,41,0.80)",
+          "box.shadowBlur": 12,
+          "box.shadowOffsetX": 0,
+          "box.shadowOffsetY": 4
+        },
+        "borderStyle": {
+          "color": "rgba(133,202,255,0.2)",
+          "width": 1,
+          "dashOffset": 0,
+          "cap": "butt",
+          "join": "round",
+          "cornerRadius": [
+            3
+          ]
+        },
+        "hoverStyle": {
+          "borderColor": "rgba(133,202,255,0.6)",
+          "cursor": "pointer"
+        },
+        "selectStyle": {
+          "borderColor": "rgb(133,202,255)",
+          "cursor": "text"
+        },
+        "disabled": false,
+        "disabledStyle": {
+          "borderColor": "rgba(201,231,255,0.10)",
+          "background": [
+            "linear",
+            0.5,
+            0,
+            0.5,
+            1,
+            0,
+            "rgba(157,178,194,0.15)",
+            1,
+            "rgba(123,147,166,0.10)"
+          ],
+          "labelColor": "rgba(161,184,199,0.3)",
+          "dropdownIconColor": "rgba(145,177,201,0.5)",
+          "cursor": "not-allowed"
+        },
+        "placeholder": "颜色选择器",
+        "value": "",
+        "dropdownData": [
+          {
+            "label": "未处理",
+            "value": "1"
+          }
+        ],
+        "clearButtonStyle": {
+          "icon": "symbols/Drawing/删除按钮.json",
+          "width": 16,
+          "height": 16,
+          "rightGap": 6,
+          "cursor": "pointer",
+          "showWhenHover": true
+        }
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 25,
+      "p": {
+        "displayName": "select",
+        "parent": {
+          "__i": 51
+        },
+        "image": "ht.drawing.multipleSelect",
+        "host": {
+          "__i": 13
+        },
+        "position": {
+          "x": 1204,
+          "y": 388.00001
+        },
+        "width": 295.99998,
+        "height": 40,
+        "tall": 20
+      },
+      "s": {
+        "pixelPerfect": false,
+        "opacity": 1,
+        "type": "ht.drawing.multipleSelect",
+        "layout.h": "scale",
+        "layout.v": "scale",
+        "select.width": 0,
+        "2d.editable": false,
+        "2d.movable": false
+      },
+      "a": {
+        "value": [],
+        "placeholder": "多选下拉框",
+        "placeholderLabelColor": "rgba(255,255,255,0.6)",
+        "background": [
+          "linear",
+          0.5,
+          0.5,
+          0.5,
+          1,
+          0,
+          "rgba(0,41,99,0.15)",
+          1,
+          "rgba(0,145,255,0.15)"
+        ],
+        "padding": [
+          8,
+          0,
+          8,
+          8
+        ],
+        "borderStyle": {
+          "color": "rgba(133,202,255,0.2)",
+          "width": 1,
+          "dashOffset": 0,
+          "cap": "butt",
+          "join": "round",
+          "cornerRadius": [
+            3
+          ]
+        },
+        "itemStyle": {
+          "hGap": 4,
+          "vGap": 4,
+          "background": [
+            "linear",
+            0.5,
+            0,
+            0.5,
+            1,
+            0,
+            "rgba(117,200,255,0.90)",
+            0.01376,
+            "rgba(75,183,255,0.57)",
+            0.04128,
+            "rgba(74,181,251,0.28)",
+            0.11009,
+            "rgba(75,180,255,0.16)",
+            0.24771,
+            "rgba(74,183,255,0.1)",
+            0.85,
+            "rgba(74,183,255,0)",
+            0.92661,
+            "rgba(73,182,255,0.05)",
+            1,
+            "rgba(74,183,255,0.2)"
+          ],
+          "padding": [
+            4
+          ],
+          "labelStyle": {
+            "color": "rgb(255,255,255)",
+            "font": "14px SourceHanSansCN-Regular",
+            "align": "left",
+            "textOverflow": "clip"
+          },
+          "borderStyle": {
+            "color": "rgba(133,202,255,0.2)",
+            "width": 1,
+            "dashOffset": 0,
+            "cap": "butt",
+            "join": "round",
+            "cornerRadius": [
+              3
+            ]
+          },
+          "closeIconStyle": {
+            "icon": "symbols/Drawing/删除按钮.json",
+            "width": 14,
+            "height": 14,
+            "iconLabelGap": 2,
+            "cursor": "pointer"
+          }
+        },
+        "dropdownIconStyle": {
+          "icon": "drawing.singleArrow",
+          "color": "rgb(133,202,255)",
+          "width": 14,
+          "height": 14,
+          "rightGap": 8,
+          "cursor": "pointer"
+        },
+        "hoverStyle": {
+          "borderColor": "rgba(133,202,255,0.6)",
+          "cursor": "pointer"
+        },
+        "selectStyle": {
+          "borderColor": "rgb(133,202,255)"
+        },
+        "disabledStyle": {
+          "borderColor": "rgba(201,231,255,0.10)",
+          "background": [
+            "linear",
+            0.5,
+            0,
+            0.5,
+            1,
+            0,
+            "rgba(157,178,194,0.15)",
+            1,
+            "rgba(123,147,166,0.10)"
+          ],
+          "labelColor": "rgba(161,184,199,0.3)",
+          "dropdownIconColor": "rgba(145,177,201,0.5)",
+          "cursor": "not-allowed"
+        },
+        "scrollbarStyle": {
+          "scrollbarColor": "#0097f7",
+          "scrollbarGap": 0,
+          "scrollbarWidth": 5,
+          "scrollbarWidthAbsolute": false,
+          "scrollSpeed": 1,
+          "scrollable": true,
+          "pannable": true,
+          "autoHideScrollbar": false,
+          "momentumScroll": true,
+          "stopPropagation": false
+        },
+        "prefixStyle": {
+          "textFont": "12px sans-serif, Arial",
+          "textColor": "rgb(0,0,0)",
+          "textLeftGap": 6,
+          "textRightGap": 6,
+          "textBackground": "rgb(247,247,247)",
+          "iconWidth": 12,
+          "iconHeight": 12,
+          "iconLeftGap": 6,
+          "iconRightGap": 6
+        },
+        "disabled": false,
+        "invalidValueVisible": false,
+        "enterEndable": true,
+        "escCancelable": true,
+        "dropdownProperties": {
+          "box.align": "left",
+          "box.borderWidth": 1,
+          "box.borderColor": "rgba(92,176,255,0.20)",
+          "box.cornerRadius": 4,
+          "box.background": [
+            "linear",
+            0.5,
+            0,
+            0.5,
+            1,
+            0,
+            "rgb(21,38,61)",
+            1,
+            "rgb(13,22,46)"
+          ],
+          "box.shadow": true,
+          "box.shadowColor": "rgba(9,18,41,0.80)",
+          "box.shadowBlur": 12,
+          "box.shadowOffsetX": 0,
+          "box.shadowOffsetY": 4,
+          "image": "ht.drawing.list",
+          "rowHeight": 36,
+          "rowBackgroundPattern": [],
+          "rowPadding": [
+            0,
+            20
+          ],
+          "transition": {
+            "enabled": false,
+            "duration": 500
+          },
+          "checkMode": true,
+          "checkIconStyle": {
+            "checkIcon": "symbols/Drawing/单选多选/选中_01.json",
+            "uncheckIcon": "symbols/Drawing/单选多选/未选中_01.json",
+            "width": 14,
+            "height": 14,
+            "offsetX": 0,
+            "offsetY": 0,
+            "rightGap": 8
+          },
+          "labelStyle": {
+            "color": "rgb(133,202,255)",
+            "font": "14px D-DIN-PRO-Medium",
+            "align": "left",
+            "overflow": "clip"
+          },
+          "hoverStyle": {
+            "labelColor": "rgb(255,255,255)",
+            "background": [
+              "linear",
+              0.5,
+              0,
+              0.5,
+              1,
+              0,
+              "rgba(64,159,255,0.4)",
+              1,
+              "rgba(10,77,194,0.2)"
+            ]
+          },
+          "selectStyle": {
+            "labelColor": "rgb(255,255,255)",
+            "background": [
+              "linear",
+              0.5,
+              0,
+              0.5,
+              1,
+              0,
+              "rgba(64,159,255,0.8)",
+              1,
+              "rgba(10,77,194,0.4)"
+            ]
+          },
+          "disabledStyle": {
+            "labelColor": "rgba(181,204,255,0.40)",
+            "background": "rgba(209,230,255,0.04)",
+            "cursor": "not-allowed"
+          },
+          "iconStyle": {
+            "width": 12,
+            "height": 12,
+            "rightGap": 6,
+            "offsetX": 0,
+            "offsetY": 0
+          },
+          "badgeStyle": {
+            "width": 16,
+            "height": 16,
+            "gap": 6,
+            "rightGap": 10
+          },
+          "rowDragStyle": {
+            "cursor": "move",
+            "draggingRowOpacity": "0.5",
+            "dropLineColor": "rgb(63,131,255)"
+          },
+          "separatorStyle": {
+            "width": 0.8,
+            "color": "rgba(145,175,255,0.30)",
+            "cap": "round",
+            "padding": [
+              8,
+              20
+            ]
+          },
+          "titleStyle": {
+            "color": "rgb(164,190,222)",
+            "indent": 0,
+            "rowHeight": 40,
+            "background": [
+              "linear",
+              0.5,
+              0,
+              0.5,
+              1,
+              0,
+              "rgba(191,233,255,0.20)",
+              0.08261,
+              "rgba(178,219,255,0.12)",
+              0.9,
+              "rgba(168,200,255,0.10)",
+              1,
+              "rgba(56,64,105,0.20)"
+            ]
+          },
+          "emptyStyle": {
+            "image": "drawing.emptyList",
+            "width": 130,
+            "height": 135
+          },
+          "scrollbarStyle": {
+            "scrollbarColor": "rgba(133,202,255,0.2)",
+            "scrollbarGap": 0,
+            "scrollbarWidth": 4,
+            "scrollbarWidthAbsolute": false,
+            "scrollbarInteractiveSize": 6,
+            "scrollSpeed": 1,
+            "scrollable": true,
+            "pannable": true,
+            "autoHideScrollbar": false,
+            "momentumScroll": true,
+            "stopPropagation": false,
+            "resetWhenClear": true
+          }
+        },
+        "dropdownData": [
+          {
+            "label": "方阵1#",
+            "value": "1"
+          },
+          {
+            "label": "方阵2#",
+            "value": "2"
+          },
+          {
+            "label": "方阵3#",
+            "value": "3"
+          },
+          {
+            "label": "方阵4#",
+            "value": "4"
+          },
+          {
+            "label": "方阵5#",
+            "value": "5"
+          }
+        ],
+        "multipleSelect.scrollWidth": 270,
+        "multipleSelect.scrollHeight": 55.02399,
+        "multipleSelect.scrollbarColor": "#0097f7",
+        "multipleSelect.scrollbarGap": 0,
+        "multipleSelect.scrollbarWidth": 5,
+        "multipleSelect.scrollbarWidthAbsolute": false,
+        "multipleSelect.scrollSpeed": 1,
+        "multipleSelect.scrollable": true,
+        "multipleSelect.pannable": true,
+        "multipleSelect.autoHideScrollbar": false,
+        "multipleSelect.momentumScroll": true,
+        "multipleSelect.stopPropagation": false,
+        "multipleSelect.translateY": 0
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 43,
+      "p": {
+        "displayName": "checkGroup",
+        "parent": {
+          "__i": 51
+        },
+        "image": "ht.drawing.checkGroup",
+        "host": {
+          "__i": 13
+        },
+        "position": {
+          "x": 1204,
+          "y": 452
+        },
+        "width": 295.99998,
+        "height": 40,
+        "tall": 20
+      },
+      "s": {
+        "interactive": true,
+        "layout.h": "scale",
+        "layout.v": "scale",
+        "opacity": 1,
+        "select.width": 0,
+        "2d.editable": false,
+        "2d.movable": false
+      },
+      "a": {
+        "checkGroup.scrollWidth": 1299.70398,
+        "checkGroup.scrollHeight": 46,
+        "checkGroup.scrollable": false,
+        "checkGroup.pannable": true,
+        "checkGroup.scrollbarColor": "rgb(35,121,207)",
+        "checkGroup.scrollbarGap": 0,
+        "checkGroup.scrollbarWidth": 4,
+        "checkGroup.scrollbarWidthAbsolute": false,
+        "checkGroup.scrollbarInteractiveSize": 6,
+        "checkGroup.autoHideScrollbar": false,
+        "checkGroup.scrollSpeed": 1,
+        "checkGroup.momentumScroll": true,
+        "checkGroup.resetWhenClear": true,
+        "dataModel": {
+          "__dm": "{\"v\":\"8.0.5-dev7\",\"p\":{\"autoAdjustIndex\":true,\"hierarchicalRendering\":false},\"d\":[{\"c\":\"ht.Data\",\"i\":4656545,\"p\":{\"displayName\":\"单选1\"},\"s\":{\"checked\":true}},{\"c\":\"ht.Data\",\"i\":4656546,\"p\":{\"displayName\":\"单选2\"},\"s\":{\"checked\":false}},{\"c\":\"ht.Data\",\"i\":4656547,\"p\":{\"displayName\":\"单选3\"},\"s\":{\"checked\":false}}]}"
+        },
+        "checkGroup.translateY": 0,
+        "iconStyle": {
+          "orientation": "left",
+          "gap": 8,
+          "checkIcon": "symbols/Drawing/单选多选/选中_02.json",
+          "uncheckIcon": "symbols/Drawing/单选多选/未选中_02.json",
+          "width": 16,
+          "height": 16
+        },
+        "labelStyle": {
+          "color": "rgb(157,205,250)",
+          "font": "14px SourceHanSansCN-Regular"
+        },
+        "selectStyle": {
+          "labelColor": "rgb(255,255,255)"
+        },
+        "hoverStyle": {
+          "labelColor": "rgb(255,255,255)"
+        },
+        "padding": [
+          2
+        ],
+        "vGap": 10,
+        "hGap": 20,
+        "scrollbarStyle": {
+          "scrollable": false,
+          "pannable": true,
+          "scrollbarColor": "rgb(35,121,207)",
+          "scrollbarGap": 0,
+          "scrollbarWidth": 4,
+          "scrollbarWidthAbsolute": false,
+          "scrollbarInteractiveSize": 6,
+          "autoHideScrollbar": false,
+          "scrollSpeed": 1,
+          "momentumScroll": true,
+          "resetWhenClear": true
+        },
+        "gridAlign": false,
+        "vAlign": "middle",
+        "multiple": false
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 44,
+      "p": {
+        "displayName": "checkGroup",
+        "parent": {
+          "__i": 51
+        },
+        "image": "ht.drawing.checkGroup",
+        "host": {
+          "__i": 13
+        },
+        "position": {
+          "x": 1531.99998,
+          "y": 452
+        },
+        "width": 295.99998,
+        "height": 40,
+        "tall": 20
+      },
+      "s": {
+        "interactive": true,
+        "layout.h": "scale",
+        "layout.v": "scale",
+        "opacity": 1,
+        "select.width": 0,
+        "2d.editable": false,
+        "2d.movable": false
+      },
+      "a": {
+        "checkGroup.scrollWidth": 112,
+        "checkGroup.scrollHeight": 20,
+        "checkGroup.scrollable": false,
+        "checkGroup.pannable": true,
+        "checkGroup.scrollbarColor": "rgb(35,121,207)",
+        "checkGroup.scrollbarGap": 0,
+        "checkGroup.scrollbarWidth": 4,
+        "checkGroup.scrollbarWidthAbsolute": false,
+        "checkGroup.scrollbarInteractiveSize": 6,
+        "checkGroup.autoHideScrollbar": false,
+        "checkGroup.scrollSpeed": 1,
+        "checkGroup.momentumScroll": true,
+        "checkGroup.resetWhenClear": true,
+        "dataModel": {
+          "__dm": "{\"v\":\"8.0.5-dev7\",\"p\":{\"autoAdjustIndex\":true,\"hierarchicalRendering\":false},\"d\":[{\"c\":\"ht.Data\",\"i\":4656548,\"p\":{\"displayName\":\"多选1\"},\"s\":{\"checked\":true}},{\"c\":\"ht.Data\",\"i\":4656549,\"p\":{\"displayName\":\"多选2\"},\"s\":{\"checked\":false}},{\"c\":\"ht.Data\",\"i\":4656550,\"p\":{\"displayName\":\"多选3\"},\"s\":{\"checked\":false}}]}"
+        },
+        "checkGroup.translateY": 0,
+        "iconStyle": {
+          "orientation": "left",
+          "gap": 8,
+          "checkIcon": "symbols/Drawing/单选多选/选中_01.json",
+          "uncheckIcon": "symbols/Drawing/单选多选/未选中_01.json",
+          "width": 16,
+          "height": 16
+        },
+        "labelStyle": {
+          "color": "rgb(157,205,250)",
+          "font": "14px SourceHanSansCN-Regular"
+        },
+        "selectStyle": {
+          "labelColor": "rgb(255,255,255)"
+        },
+        "hoverStyle": {
+          "labelColor": "rgb(255,255,255)"
+        },
+        "padding": [
+          2
+        ],
+        "vGap": 10,
+        "hGap": 20,
+        "scrollbarStyle": {
+          "scrollable": false,
+          "pannable": true,
+          "scrollbarColor": "rgb(35,121,207)",
+          "scrollbarGap": 0,
+          "scrollbarWidth": 4,
+          "scrollbarWidthAbsolute": false,
+          "scrollbarInteractiveSize": 6,
+          "autoHideScrollbar": false,
+          "scrollSpeed": 1,
+          "momentumScroll": true,
+          "resetWhenClear": true
+        },
+        "gridAlign": false,
+        "vAlign": "middle"
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 39,
+      "p": {
+        "displayName": "背景1",
+        "parent": {
+          "__i": 51
+        },
+        "image": "symbols/Drawing/背景1.json",
+        "position": {
+          "x": 552,
+          "y": 732
+        },
+        "width": 784,
+        "height": 360,
+        "tall": 20
+      },
+      "s": {
+        "opacity": 1,
+        "select.width": 0,
+        "2d.editable": false,
+        "2d.movable": false
+      },
+      "a": {
+        "showTitle": 1,
+        "title": "评分/滑块",
+        "seriesModel": {
+          "__dm": "{\"v\":\"8.0.5-dev7\",\"p\":{\"autoAdjustIndex\":true,\"hierarchicalRendering\":false},\"d\":[{\"c\":\"ht.Data\",\"i\":4656551,\"p\":{\"name\":\"value\",\"displayName\":\"监视负荷\"},\"s\":{\"lineStyle\":{\"width\":1.5,\"pattern\":[0],\"dashOffset\":0,\"cap\":\"butt\",\"join\":\"round\",\"shadowBlur\":6,\"shadowOffsetX\":3,\"shadowOffsetY\":3},\"smooth\":0.4,\"areaStyle\":{\"color\":[\"linear\",0.5,1,0.5,0,0,\"rgba(66,169,237,0)\",1,\"rgba(99,245,255,0.3)\"],\"origin\":\"auto\"},\"type\":\"bar\",\"barStyle\":{\"image\":\"symbols/Drawing/柱图/柱形图.json\",\"containerVisible\":false,\"containerOpacity\":0.15,\"areaImage\":\"symbols/Drawing/柱图/柱形图_01.json\",\"shadowBlur\":6,\"shadowOffsetX\":3,\"shadowOffsetY\":3},\"labelStyle\":{\"visible\":true,\"useStack\":true,\"position\":\"top\",\"font\":\"18px fx-led\",\"color\":[\"linear\",0.5,0,0.5,1,0,\"rgb(255,255,255)\",1,\"rgba(255,255,255,0.6)\"],\"offsetX\":0,\"offsetY\":0,\"shadowBlur\":6,\"shadowOffsetX\":3,\"shadowOffsetY\":3}}}]}"
+        },
+        "radius": 8
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 45,
+      "p": {
+        "displayName": "rate",
+        "parent": {
+          "__i": 51
+        },
+        "image": "ht.drawing.rate",
+        "host": {
+          "__i": 39
+        },
+        "position": {
+          "x": 552.00001,
+          "y": 631.99999
+        },
+        "width": 624.00001,
+        "height": 32,
+        "tall": 20
+      },
+      "s": {
+        "layout.h": "scale",
+        "layout.v": "scale",
+        "opacity": 1,
+        "select.width": 0,
+        "2d.editable": false,
+        "2d.movable": false
+      },
+      "a": {
+        "iconStyle": {
+          "icon": "symbols/Drawing/输入/评分1_01.json",
+          "width": 16,
+          "height": 16
+        },
+        "selectStyle": {
+          "icon": "symbols/Drawing/评分2.json",
+          "getIcon": "__ht__function(info, data, view) {var img = [\n    \"symbols/Drawing/输入/评分4_01.json\",\n    \"symbols/Drawing/输入/评分3_01.json\",\n    \"symbols/Drawing/输入/评分2_01.json\",\n]\nif (info.score <= 2) return img[0]\nelse if (info.score >2 && info.score <=3) return img[1]\nelse if (info.score > 3) return img[2]}"
+        },
+        "labelStyle": {
+          "visible": true,
+          "color": "rgb(255,255,255)",
+          "font": "18px D-DIN-PRO-Medium",
+          "formatter": "  {a}"
+        },
+        "disabled": false,
+        "value": 3
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 46,
+      "p": {
+        "displayName": "slider",
+        "parent": {
+          "__i": 51
+        },
+        "image": "ht.drawing.slider",
+        "host": {
+          "__i": 39
+        },
+        "position": {
+          "x": 551.99998,
+          "y": 684
+        },
+        "width": 624.00001,
+        "height": 56,
+        "tall": 20
+      },
+      "s": {
+        "layout.h": "scale",
+        "layout.v": "scale",
+        "opacity": 1,
+        "select.width": 0,
+        "2d.editable": false,
+        "2d.movable": false
+      },
+      "a": {
+        "padding": [
+          20
+        ],
+        "barStyle": {
+          "width": 12,
+          "background": [
+            "linear",
+            0.5,
+            0,
+            0.5,
+            1,
+            0,
+            "rgba(32,102,168,0.4)",
+            0.3087,
+            "rgba(16,58,130,0.40)",
+            1,
+            "rgba(46,134,201,0.40)"
+          ],
+          "borderWidth": 0,
+          "cornerRadius": [
+            2
+          ]
+        },
+        "valueBarStyle": {
+          "width": 10,
+          "background": [
+            "linear",
+            0.5,
+            0,
+            0.5,
+            1,
+            0,
+            "rgb(92,173,255)",
+            1,
+            "rgba(10,77,194,0.6)"
+          ],
+          "borderWidth": 0
+        },
+        "included": true,
+        "vertical": false,
+        "disabled": false,
+        "min": 0,
+        "marks": [
+          {
+            "value": 0,
+            "formatter": "{a}%",
+            "font": "12px D-DIN-PRO-Medium",
+            "labelColor": "rgb(255,255,255)",
+            "gap": 16,
+            "image": "symbols/Drawing/输入/分割线.json",
+            "width": 2,
+            "height": 10,
+            "otherSide": false,
+            "signVisible": true
+          },
+          {
+            "value": 5,
+            "formatter": "{a}%",
+            "font": "12px D-DIN-PRO-Medium",
+            "labelColor": "rgb(255,255,255)",
+            "gap": 16,
+            "image": "symbols/Drawing/输入/分割线.json",
+            "width": 2,
+            "height": 10,
+            "otherSide": false,
+            "signVisible": true
+          },
+          {
+            "value": 10,
+            "formatter": "{a}%",
+            "font": "12px D-DIN-PRO-Medium",
+            "labelColor": "rgb(255,255,255)",
+            "gap": 16,
+            "image": "symbols/Drawing/输入/分割线.json",
+            "width": 2,
+            "height": 10,
+            "otherSide": false,
+            "signVisible": true
+          },
+          {
+            "value": 15,
+            "formatter": "{a}%",
+            "font": "12px D-DIN-PRO-Medium",
+            "labelColor": "rgb(255,255,255)",
+            "gap": 16,
+            "image": "symbols/Drawing/输入/分割线.json",
+            "width": 2,
+            "height": 10,
+            "otherSide": false,
+            "signVisible": true
+          },
+          {
+            "value": 20,
+            "formatter": "{a}%",
+            "font": "12px D-DIN-PRO-Medium",
+            "labelColor": "rgb(255,255,255)",
+            "gap": 16,
+            "image": "symbols/Drawing/输入/分割线.json",
+            "width": 2,
+            "height": 10,
+            "otherSide": false,
+            "signVisible": true
+          },
+          {
+            "value": 25,
+            "formatter": "{a}%",
+            "font": "12px D-DIN-PRO-Medium",
+            "labelColor": "rgb(255,255,255)",
+            "gap": 16,
+            "image": "symbols/Drawing/输入/分割线.json",
+            "width": 2,
+            "height": 10,
+            "otherSide": false,
+            "signVisible": true
+          },
+          {
+            "value": 30,
+            "formatter": "{a}%",
+            "font": "12px D-DIN-PRO-Medium",
+            "labelColor": "rgb(255,255,255)",
+            "gap": 16,
+            "image": "symbols/Drawing/输入/分割线.json",
+            "width": 2,
+            "height": 10,
+            "otherSide": false,
+            "signVisible": true
+          },
+          {
+            "value": 35,
+            "formatter": "{a}%",
+            "font": "12px D-DIN-PRO-Medium",
+            "labelColor": "rgb(255,255,255)",
+            "gap": 16,
+            "image": "symbols/Drawing/输入/分割线.json",
+            "width": 2,
+            "height": 10,
+            "otherSide": false,
+            "signVisible": true
+          },
+          {
+            "value": 40,
+            "formatter": "{a}%",
+            "font": "12px D-DIN-PRO-Medium",
+            "labelColor": "rgb(255,255,255)",
+            "gap": 16,
+            "image": "symbols/Drawing/输入/分割线.json",
+            "width": 2,
+            "height": 10,
+            "otherSide": false,
+            "signVisible": true
+          }
+        ],
+        "sliderStyle": {
+          "image": "symbols/Drawing/输入/滑块.json",
+          "width": 12,
+          "height": 24,
+          "offsetX": 0,
+          "offsetY": 0,
+          "borderWidth": 1,
+          "borderColor": "rgb(74,234,255)",
+          "cornerRadius": [
+            0.5
+          ],
+          "shadowColor": "rgba(19,47,110,0.6)",
+          "shadowBlur": 6,
+          "shadowOffsetX": 0,
+          "shadowOffsetY": 6
+        },
+        "valueTipStyle": {
+          "enabled": false,
+          "gap": 12,
+          "labelColor": "rgb(99,164,255)",
+          "font": "14px D-DIN-PRO-Medium"
+        },
+        "max": 45,
+        "value": 20,
+        "markStyle": {
+          "gap": 12,
+          "font": "14px D-DIN-PRO-Medium"
+        }
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 47,
+      "p": {
+        "displayName": "slider",
+        "parent": {
+          "__i": 51
+        },
+        "image": "ht.drawing.multipleSlider",
+        "host": {
+          "__i": 39
+        },
+        "position": {
+          "x": 552,
+          "y": 756
+        },
+        "width": 624.00001,
+        "height": 56,
+        "tall": 20
+      },
+      "s": {
+        "layout.h": "scale",
+        "layout.v": "scale",
+        "opacity": 1,
+        "select.width": 0,
+        "2d.editable": false,
+        "2d.movable": false
+      },
+      "a": {
+        "padding": [
+          20
+        ],
+        "barStyle": {
+          "width": 12,
+          "background": [
+            "linear",
+            0.5,
+            0,
+            0.5,
+            1,
+            0,
+            "rgba(32,102,168,0.4)",
+            0.3087,
+            "rgba(16,58,130,0.40)",
+            1,
+            "rgba(46,134,201,0.40)"
+          ],
+          "borderWidth": 0,
+          "cornerRadius": [
+            2
+          ]
+        },
+        "valueBarStyle": {
+          "width": 10,
+          "background": [
+            "linear",
+            0.5,
+            0,
+            0.5,
+            1,
+            0,
+            "rgba(81,173,246,1)",
+            0.25,
+            "rgb(117,214,255)",
+            0.75,
+            "rgb(31,103,204)",
+            1,
+            "rgba(66,156,243,1)"
+          ],
+          "borderWidth": 0
+        },
+        "included": true,
+        "vertical": false,
+        "disabled": false,
+        "min": 0,
+        "marks": [
+          {
+            "value": 0,
+            "formatter": "{a}%",
+            "font": "12px D-DIN-PRO-Medium",
+            "labelColor": "rgb(255,255,255)",
+            "gap": 16,
+            "image": "symbols/Drawing/输入/分割线.json",
+            "width": 2,
+            "height": 10,
+            "otherSide": false,
+            "signVisible": true
+          },
+          {
+            "value": 5,
+            "formatter": "{a}%",
+            "font": "12px D-DIN-PRO-Medium",
+            "labelColor": "rgb(255,255,255)",
+            "gap": 16,
+            "image": "symbols/Drawing/输入/分割线.json",
+            "width": 2,
+            "height": 10,
+            "otherSide": false,
+            "signVisible": true
+          },
+          {
+            "value": 10,
+            "formatter": "{a}%",
+            "font": "12px D-DIN-PRO-Medium",
+            "labelColor": "rgb(255,255,255)",
+            "gap": 16,
+            "image": "symbols/Drawing/输入/分割线.json",
+            "width": 2,
+            "height": 10,
+            "otherSide": false,
+            "signVisible": true
+          },
+          {
+            "value": 15,
+            "formatter": "{a}%",
+            "font": "12px D-DIN-PRO-Medium",
+            "labelColor": "rgb(255,255,255)",
+            "gap": 16,
+            "image": "symbols/Drawing/输入/分割线.json",
+            "width": 2,
+            "height": 10,
+            "otherSide": false,
+            "signVisible": true
+          },
+          {
+            "value": 20,
+            "formatter": "{a}%",
+            "font": "12px D-DIN-PRO-Medium",
+            "labelColor": "rgb(255,255,255)",
+            "gap": 16,
+            "image": "symbols/Drawing/输入/分割线.json",
+            "width": 2,
+            "height": 10,
+            "otherSide": false,
+            "signVisible": true
+          },
+          {
+            "value": 25,
+            "formatter": "{a}%",
+            "font": "12px D-DIN-PRO-Medium",
+            "labelColor": "rgb(255,255,255)",
+            "gap": 16,
+            "image": "symbols/Drawing/输入/分割线.json",
+            "width": 2,
+            "height": 10,
+            "otherSide": false,
+            "signVisible": true
+          },
+          {
+            "value": 30,
+            "formatter": "{a}%",
+            "font": "12px D-DIN-PRO-Medium",
+            "labelColor": "rgb(255,255,255)",
+            "gap": 16,
+            "image": "symbols/Drawing/输入/分割线.json",
+            "width": 2,
+            "height": 10,
+            "otherSide": false,
+            "signVisible": true
+          },
+          {
+            "value": 35,
+            "formatter": "{a}%",
+            "font": "12px D-DIN-PRO-Medium",
+            "labelColor": "rgb(255,255,255)",
+            "gap": 16,
+            "image": "symbols/Drawing/输入/分割线.json",
+            "width": 2,
+            "height": 10,
+            "otherSide": false,
+            "signVisible": true
+          },
+          {
+            "value": 40,
+            "formatter": "{a}%",
+            "font": "12px D-DIN-PRO-Medium",
+            "labelColor": "rgb(255,255,255)",
+            "gap": 16,
+            "image": "symbols/Drawing/输入/分割线.json",
+            "width": 2,
+            "height": 10,
+            "otherSide": false,
+            "signVisible": true
+          }
+        ],
+        "sliderStyle": {
+          "image": "symbols/Drawing/输入/滑块.json",
+          "width": 12,
+          "height": 24,
+          "offsetX": 0,
+          "offsetY": 0,
+          "borderWidth": 1,
+          "borderColor": "rgb(74,234,255)",
+          "cornerRadius": [
+            0.5
+          ],
+          "shadowColor": "rgba(19,47,110,0.6)",
+          "shadowBlur": 6,
+          "shadowOffsetX": 0,
+          "shadowOffsetY": 6
+        },
+        "valueTipStyle": {
+          "enabled": false,
+          "gap": 12,
+          "labelColor": "rgb(99,164,255)",
+          "font": "14px D-DIN-PRO-Medium"
+        },
+        "max": 45,
+        "value": 20,
+        "markStyle": {
+          "gap": 12,
+          "font": "14px D-DIN-PRO-Medium"
+        },
+        "dataModel": {
+          "__dm": "{\"v\":\"8.0.5-dev7\",\"p\":{\"autoAdjustIndex\":true,\"hierarchicalRendering\":false},\"d\":[{\"c\":\"ht.Data\",\"i\":4656552,\"p\":{\"name\":\"data\"},\"a\":{\"value\":2}},{\"c\":\"ht.Data\",\"i\":4656553,\"p\":{\"name\":\"data\"},\"a\":{\"value\":-1}},{\"c\":\"ht.Data\",\"i\":4656554,\"a\":{\"value\":7}}]}"
+        }
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 48,
+      "p": {
+        "displayName": "slider",
+        "parent": {
+          "__i": 51
+        },
+        "image": "ht.drawing.rangeSlider",
+        "host": {
+          "__i": 39
+        },
+        "position": {
+          "x": 552.00001,
+          "y": 828
+        },
+        "width": 624.00001,
+        "height": 56,
+        "tall": 20
+      },
+      "s": {
+        "layout.h": "scale",
+        "layout.v": "scale",
+        "opacity": 1,
+        "select.width": 0,
+        "2d.editable": false,
+        "2d.movable": false
+      },
+      "a": {
+        "padding": [
+          20
+        ],
+        "barStyle": {
+          "width": 12,
+          "background": [
+            "linear",
+            0.5,
+            0,
+            0.5,
+            1,
+            0,
+            "rgba(32,102,168,0.4)",
+            0.3087,
+            "rgba(16,58,130,0.40)",
+            1,
+            "rgba(46,134,201,0.40)"
+          ],
+          "borderWidth": 0,
+          "cornerRadius": [
+            2
+          ]
+        },
+        "valueBarStyle": {
+          "width": 10,
+          "background": [
+            "linear",
+            0.5,
+            0,
+            0.5,
+            1,
+            0,
+            "rgb(92,173,255)",
+            1,
+            "rgba(10,77,194,0.6)"
+          ],
+          "borderWidth": 0
+        },
+        "included": true,
+        "vertical": false,
+        "disabled": false,
+        "min": 0,
+        "marks": [
+          {
+            "value": 0,
+            "formatter": "{a}%",
+            "font": "12px D-DIN-PRO-Medium",
+            "labelColor": "rgb(255,255,255)",
+            "gap": 16,
+            "image": "symbols/Drawing/输入/分割线.json",
+            "width": 2,
+            "height": 10,
+            "otherSide": false,
+            "signVisible": true
+          },
+          {
+            "value": 5,
+            "formatter": "{a}%",
+            "font": "12px D-DIN-PRO-Medium",
+            "labelColor": "rgb(255,255,255)",
+            "gap": 16,
+            "image": "symbols/Drawing/输入/分割线.json",
+            "width": 2,
+            "height": 10,
+            "otherSide": false,
+            "signVisible": true
+          },
+          {
+            "value": 10,
+            "formatter": "{a}%",
+            "font": "12px D-DIN-PRO-Medium",
+            "labelColor": "rgb(255,255,255)",
+            "gap": 16,
+            "image": "symbols/Drawing/输入/分割线.json",
+            "width": 2,
+            "height": 10,
+            "otherSide": false,
+            "signVisible": true
+          },
+          {
+            "value": 15,
+            "formatter": "{a}%",
+            "font": "12px D-DIN-PRO-Medium",
+            "labelColor": "rgb(255,255,255)",
+            "gap": 16,
+            "image": "symbols/Drawing/输入/分割线.json",
+            "width": 2,
+            "height": 10,
+            "otherSide": false,
+            "signVisible": true
+          },
+          {
+            "value": 20,
+            "formatter": "{a}%",
+            "font": "12px D-DIN-PRO-Medium",
+            "labelColor": "rgb(255,255,255)",
+            "gap": 16,
+            "image": "symbols/Drawing/输入/分割线.json",
+            "width": 2,
+            "height": 10,
+            "otherSide": false,
+            "signVisible": true
+          },
+          {
+            "value": 25,
+            "formatter": "{a}%",
+            "font": "12px D-DIN-PRO-Medium",
+            "labelColor": "rgb(255,255,255)",
+            "gap": 16,
+            "image": "symbols/Drawing/输入/分割线.json",
+            "width": 2,
+            "height": 10,
+            "otherSide": false,
+            "signVisible": true
+          },
+          {
+            "value": 30,
+            "formatter": "{a}%",
+            "font": "12px D-DIN-PRO-Medium",
+            "labelColor": "rgb(255,255,255)",
+            "gap": 16,
+            "image": "symbols/Drawing/输入/分割线.json",
+            "width": 2,
+            "height": 10,
+            "otherSide": false,
+            "signVisible": true
+          },
+          {
+            "value": 35,
+            "formatter": "{a}%",
+            "font": "12px D-DIN-PRO-Medium",
+            "labelColor": "rgb(255,255,255)",
+            "gap": 16,
+            "image": "symbols/Drawing/输入/分割线.json",
+            "width": 2,
+            "height": 10,
+            "otherSide": false,
+            "signVisible": true
+          },
+          {
+            "value": 40,
+            "formatter": "{a}%",
+            "font": "12px D-DIN-PRO-Medium",
+            "labelColor": "rgb(255,255,255)",
+            "gap": 16,
+            "image": "symbols/Drawing/输入/分割线.json",
+            "width": 2,
+            "height": 10,
+            "otherSide": false,
+            "signVisible": true
+          }
+        ],
+        "sliderStyle": {
+          "image": "symbols/Drawing/输入/滑块.json",
+          "width": 12,
+          "height": 24,
+          "offsetX": 0,
+          "offsetY": 0,
+          "borderWidth": 1,
+          "borderColor": "rgb(74,234,255)",
+          "cornerRadius": [
+            0.5
+          ],
+          "shadowColor": "rgba(19,47,110,0.6)",
+          "shadowBlur": 6,
+          "shadowOffsetX": 0,
+          "shadowOffsetY": 6
+        },
+        "valueTipStyle": {
+          "enabled": false,
+          "gap": 12,
+          "labelColor": "rgb(99,164,255)",
+          "font": "14px D-DIN-PRO-Medium"
+        },
+        "max": 45,
+        "value": [
+          20,
+          30
+        ],
+        "markStyle": {
+          "gap": 12,
+          "font": "14px D-DIN-PRO-Medium"
+        },
+        "dataModel": {
+          "__dm": "{\"v\":\"8.0.5-dev7\",\"p\":{\"autoAdjustIndex\":true,\"hierarchicalRendering\":false},\"d\":[{\"c\":\"ht.Data\",\"i\":4656555,\"p\":{\"name\":\"data\"},\"a\":{\"value\":2}},{\"c\":\"ht.Data\",\"i\":4656556,\"p\":{\"name\":\"data\"},\"a\":{\"value\":-1}},{\"c\":\"ht.Data\",\"i\":4656557,\"a\":{\"value\":7}}]}"
+        }
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 38,
+      "p": {
+        "displayName": "背景1",
+        "parent": {
+          "__i": 51
+        },
+        "image": "symbols/Drawing/背景1.json",
+        "position": {
+          "x": 1368,
+          "y": 732
+        },
+        "width": 784,
+        "height": 360,
+        "tall": 20
+      },
+      "s": {
+        "opacity": 1,
+        "select.width": 0,
+        "2d.editable": false,
+        "2d.movable": false
+      },
+      "a": {
+        "showTitle": 1,
+        "title": "其他",
+        "seriesModel": {
+          "__dm": "{\"v\":\"8.0.5-dev7\",\"p\":{\"autoAdjustIndex\":true,\"hierarchicalRendering\":false},\"d\":[{\"c\":\"ht.Data\",\"i\":4656558,\"p\":{\"name\":\"value\",\"displayName\":\"监视负荷\"},\"s\":{\"lineStyle\":{\"width\":1.5,\"pattern\":[0],\"dashOffset\":0,\"cap\":\"butt\",\"join\":\"round\",\"shadowBlur\":6,\"shadowOffsetX\":3,\"shadowOffsetY\":3},\"smooth\":0.4,\"areaStyle\":{\"color\":[\"linear\",0.5,1,0.5,0,0,\"rgba(66,169,237,0)\",1,\"rgba(99,245,255,0.3)\"],\"origin\":\"auto\"},\"type\":\"bar\",\"barStyle\":{\"image\":\"symbols/Drawing/柱图/柱形图.json\",\"containerVisible\":false,\"containerOpacity\":0.15,\"areaImage\":\"symbols/Drawing/柱图/柱形图_01.json\",\"shadowBlur\":6,\"shadowOffsetX\":3,\"shadowOffsetY\":3},\"labelStyle\":{\"visible\":true,\"useStack\":true,\"position\":\"top\",\"font\":\"18px fx-led\",\"color\":[\"linear\",0.5,0,0.5,1,0,\"rgb(255,255,255)\",1,\"rgba(255,255,255,0.6)\"],\"offsetX\":0,\"offsetY\":0,\"shadowBlur\":6,\"shadowOffsetX\":3,\"shadowOffsetY\":3}}}]}"
+        },
+        "radius": 8
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 49,
+      "p": {
+        "displayName": "transfer",
+        "parent": {
+          "__i": 51
+        },
+        "image": "ht.drawing.transfer",
+        "host": {
+          "__i": 38
+        },
+        "position": {
+          "x": 1220,
+          "y": 752
+        },
+        "width": 424.00001,
+        "height": 256.00001,
+        "tall": 20
+      },
+      "s": {
+        "layout.h": "scale",
+        "layout.v": "scale",
+        "opacity": 1,
+        "select.width": 0,
+        "2d.editable": false,
+        "2d.movable": false
+      },
+      "a": {
+        "transfer.source.input.handleEvent": "__ht__function(e){var i;\"keyup\"!==e.kind&&\"clear\"!==e.kind||(i=\"clear\"===e.kind?\"\":e.nativeEvent.target.value,n.dm().getRoots().each(function(e){var t;(e.s(\"position\")||\"source\")===a&&(t=D.getLabel(e),e.s(\"visible\",-1!==t.indexOf(i)))})),l.properties&&l.properties.handleEvent&&l.properties.handleEvent(e,r,o)}",
+        "transfer.source.scroll.scrollWidth": 184,
+        "transfer.source.scroll.scrollHeight": 192,
+        "transfer.target.input.handleEvent": "__ht__function(e){var i;\"keyup\"!==e.kind&&\"clear\"!==e.kind||(i=\"clear\"===e.kind?\"\":e.nativeEvent.target.value,n.dm().getRoots().each(function(e){var t;(e.s(\"position\")||\"source\")===a&&(t=D.getLabel(e),e.s(\"visible\",-1!==t.indexOf(i)))})),l.properties&&l.properties.handleEvent&&l.properties.handleEvent(e,r,o)}",
+        "transfer.target.scroll.scrollWidth": 250,
+        "transfer.target.scroll.scrollHeight": 216,
+        "dataModel": {
+          "__dm": "{\"v\":\"8.0.5-dev7\",\"p\":{\"envmapType\":\"legacy\",\"autoAdjustIndex\":true,\"hierarchicalRendering\":false},\"d\":[{\"c\":\"ht.Data\",\"i\":4656559,\"p\":{\"displayName\":\"source1\"}},{\"c\":\"ht.Data\",\"i\":4656560,\"p\":{\"displayName\":\"source2\"}},{\"c\":\"ht.Data\",\"i\":4656561,\"p\":{\"displayName\":\"source3\"}},{\"c\":\"ht.Data\",\"i\":4656562,\"p\":{\"displayName\":\"source4\"}},{\"c\":\"ht.Data\",\"i\":4656563,\"p\":{\"displayName\":\"source5\"}},{\"c\":\"ht.Data\",\"i\":4656564,\"p\":{\"displayName\":\"source6\"}}]}"
+        },
+        "headStyle": {
+          "height": 40,
+          "background": [
+            "linear",
+            0.5,
+            0,
+            0.5,
+            1,
+            0,
+            "rgba(64,159,255,0.3)",
+            1,
+            "rgba(10,77,194,0.3)"
+          ],
+          "checkIconWidth": 14,
+          "checkIconHeight": 14,
+          "checkIconLeftGap": 8,
+          "checkIconRightGap": 8,
+          "sourceTitle": "Source",
+          "targetTitle": "Target",
+          "titleFont": "14px D-DIN-PRO-Medium",
+          "titleColor": "rgb(255,255,255)",
+          "selectedNumFont": "14px D-DIN-PRO-Medium",
+          "selectedNumColor": "rgb(255,255,255)",
+          "totalNumFont": "14px D-DIN-PRO-Medium",
+          "totalNumColor": "rgba(255,255,255,0.6)"
+        },
+        "bodyStyle": {
+          "disabledMaskColor": "rgba(0,23,51,0.40)",
+          "font": "14px D-DIN-PRO-Medium",
+          "color": "rgb(255,255,255)",
+          "rowHeight": 32,
+          "rowBackgroundPattern": [],
+          "rowClipRadius": [
+            4
+          ],
+          "checkIconWidth": 14,
+          "checkIconHeight": 14,
+          "checkIconLeftGap": 8,
+          "checkIconRightGap": 8
+        },
+        "checkIcon": "symbols/Drawing/单选多选/选中_01.json",
+        "uncheckIcon": "symbols/Drawing/单选多选/未选中_01.json",
+        "halfcheckIcon": "symbols/Drawing/单选多选/半选.json",
+        "inputStyle": {
+          "visible": true,
+          "height": 32,
+          "background": "rgba(6,14,31,0.20)",
+          "padding": [
+            8
+          ],
+          "properties": {
+            "placeholder": "请输入",
+            "placeholderLabelColor": "rgba(255,255,255,0.6)",
+            "background": [
+              "linear",
+              0.5,
+              0.5,
+              0.5,
+              1,
+              0,
+              "rgba(0,41,99,0.15)",
+              1,
+              "rgba(0,145,255,0.15)"
+            ],
+            "padding": [
+              0,
+              0,
+              0,
+              8
+            ],
+            "labelStyle": {
+              "color": "rgb(255,255,255)",
+              "font": "14px SourceHanSansCN-Regular",
+              "align": "left",
+              "textOverflow": "clip"
+            },
+            "borderStyle": {
+              "color": "rgba(166,228,255,0.2)",
+              "width": 1,
+              "dashOffset": 0,
+              "cap": "butt",
+              "join": "round",
+              "cornerRadius": [
+                4
+              ]
+            },
+            "hoverStyle": {
+              "borderColor": "rgba(133,202,255,0.6)",
+              "cursor": "text"
+            },
+            "selectStyle": {
+              "borderColor": "rgb(133,202,255)"
+            }
+          }
+        },
+        "transfer.source.input.background": [
+          "linear",
+          0.5,
+          0.5,
+          0.5,
+          1,
+          0,
+          "rgba(0,41,99,0.15)",
+          1,
+          "rgba(0,145,255,0.15)"
+        ],
+        "transfer.target.input.background": [
+          "linear",
+          0.5,
+          0.5,
+          0.5,
+          1,
+          0,
+          "rgba(0,41,99,0.15)",
+          1,
+          "rgba(0,145,255,0.15)"
+        ],
+        "transfer.source.input.labelStyle": {
+          "color": "rgb(255,255,255)",
+          "font": "14px SourceHanSansCN-Regular",
+          "align": "left",
+          "textOverflow": "clip"
+        },
+        "transfer.target.input.labelStyle": {
+          "color": "rgb(255,255,255)",
+          "font": "14px SourceHanSansCN-Regular",
+          "align": "left",
+          "textOverflow": "clip"
+        },
+        "transfer.source.input.borderStyle": {
+          "color": "rgba(166,228,255,0.2)",
+          "width": 1,
+          "dashOffset": 0,
+          "cap": "butt",
+          "join": "round",
+          "cornerRadius": [
+            4
+          ]
+        },
+        "transfer.target.input.borderStyle": {
+          "color": "rgba(166,228,255,0.2)",
+          "width": 1,
+          "dashOffset": 0,
+          "cap": "butt",
+          "join": "round",
+          "cornerRadius": [
+            4
+          ]
+        },
+        "emptyStyle": {
+          "image": "symbols/Drawing/empty_06.json",
+          "width": 140,
+          "height": 140
+        },
+        "disabledStyle": {
+          "cursor": "not-allowed",
+          "transferButtonColor": "rgba(255,255,255,0.30)"
+        },
+        "transferButtonStyle": {
+          "color": "rgb(255,255,255)",
+          "gap": 24,
+          "width": 32,
+          "height": 32,
+          "cornerRadius": 2,
+          "borderWidth": 0
+        },
+        "transfer.source.input.placeholder": "请输入",
+        "transfer.target.input.placeholder": "请输入",
+        "transfer.source.input.placeholderLabelColor": "rgba(255,255,255,0.6)",
+        "transfer.target.input.placeholderLabelColor": "rgba(255,255,255,0.6)",
+        "transfer.source.input.padding": [
+          0,
+          0,
+          0,
+          8
+        ],
+        "transfer.target.input.padding": [
+          0,
+          0,
+          0,
+          8
+        ],
+        "panelWidth": 184,
+        "scrollbarStyle": {
+          "scrollbarColor": "rgba(255,255,255,0.2)",
+          "scrollbarGap": 0,
+          "scrollbarWidth": 4
+        },
+        "transfer.source.scroll.scrollbarColor": "rgba(255,255,255,0.2)",
+        "transfer.source.input.hoverStyle": {
+          "borderColor": "rgba(133,202,255,0.6)",
+          "cursor": "text"
+        },
+        "transfer.target.input.hoverStyle": {
+          "borderColor": "rgba(133,202,255,0.6)",
+          "cursor": "text"
+        },
+        "transfer.source.input.selectStyle": {
+          "borderColor": "rgb(133,202,255)"
+        },
+        "transfer.target.input.selectStyle": {
+          "borderColor": "rgb(133,202,255)"
+        },
+        "transfer.source.scroll.scrollbarGap": 0,
+        "transfer.source.scroll.scrollbarWidth": 4
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 50,
+      "p": {
+        "displayName": "scrollPane",
+        "parent": {
+          "__i": 51
+        },
+        "image": "ht.drawing.scrollPane",
+        "host": {
+          "__i": 38
+        },
+        "position": {
+          "x": 1595.99998,
+          "y": 752
+        },
+        "width": 264.00001,
+        "height": 256.00001,
+        "tall": 20
+      },
+      "s": {
+        "layout.h": "scale",
+        "layout.v": "scale",
+        "opacity": 1,
+        "select.width": 0,
+        "2d.editable": false,
+        "2d.movable": false
+      },
+      "a": {
+        "dataModel": {
+          "__dm": "{\"v\":\"8.0.5-dev7\",\"p\":{\"envmapType\":\"legacy\",\"autoAdjustIndex\":true,\"hierarchicalRendering\":false},\"d\":[{\"c\":\"ht.Data\",\"i\":4656565,\"p\":{\"name\":\"folder1\",\"displayName\":\"Folder1\"}},{\"c\":\"ht.Data\",\"i\":4656566,\"p\":{\"name\":\"file1_1\",\"displayName\":\"File1_1\",\"parent\":{\"__i\":4656565}}},{\"c\":\"ht.Data\",\"i\":4656567,\"p\":{\"name\":\"file1_2\",\"displayName\":\"File1_2\",\"parent\":{\"__i\":4656565}}},{\"c\":\"ht.Data\",\"i\":4656568,\"p\":{\"name\":\"file1_3\",\"displayName\":\"File1_3\",\"parent\":{\"__i\":4656565}}},{\"c\":\"ht.Data\",\"i\":4656569,\"p\":{\"name\":\"file1_4\",\"displayName\":\"File1_4\",\"parent\":{\"__i\":4656565}}},{\"c\":\"ht.Data\",\"i\":4656570,\"p\":{\"name\":\"file1_5\",\"displayName\":\"File1_5\",\"parent\":{\"__i\":4656565}}},{\"c\":\"ht.Data\",\"i\":4656571,\"p\":{\"name\":\"folder2\",\"displayName\":\"Folder2\"},\"s\":{\"disabled\":true}},{\"c\":\"ht.Data\",\"i\":4656572,\"p\":{\"name\":\"file2_1\",\"displayName\":\"File2_1\",\"parent\":{\"__i\":4656571}}},{\"c\":\"ht.Data\",\"i\":4656573,\"p\":{\"name\":\"file2_2\",\"displayName\":\"File2_2\",\"parent\":{\"__i\":4656571}}},{\"c\":\"ht.Data\",\"i\":4656574,\"p\":{\"name\":\"file2_3\",\"displayName\":\"File2_3\",\"parent\":{\"__i\":4656571}}},{\"c\":\"ht.Data\",\"i\":4656575,\"p\":{\"name\":\"folder3\",\"displayName\":\"Folder3\"}},{\"c\":\"ht.Data\",\"i\":4656576,\"p\":{\"name\":\"file3_1\",\"displayName\":\"File3_1\",\"parent\":{\"__i\":4656575}}},{\"c\":\"ht.Data\",\"i\":4656577,\"p\":{\"name\":\"file3_2\",\"displayName\":\"File3_2\",\"parent\":{\"__i\":4656575}}},{\"c\":\"ht.Data\",\"i\":4656578,\"p\":{\"name\":\"file3_3\",\"displayName\":\"File3_3\",\"parent\":{\"__i\":4656575}}},{\"c\":\"ht.Data\",\"i\":4656579,\"p\":{\"name\":\"folder4\",\"displayName\":\"Folder4\"}},{\"c\":\"ht.Data\",\"i\":4656580,\"p\":{\"name\":\"file4_1\",\"displayName\":\"File4_1\",\"parent\":{\"__i\":4656579}}},{\"c\":\"ht.Data\",\"i\":4656581,\"p\":{\"name\":\"file4_2\",\"displayName\":\"File4_2\",\"parent\":{\"__i\":4656579}}},{\"c\":\"ht.Data\",\"i\":4656582,\"p\":{\"name\":\"file4_3\",\"displayName\":\"File4_3\",\"parent\":{\"__i\":4656579}}},{\"c\":\"ht.Data\",\"i\":4656583,\"p\":{\"name\":\"folder5\",\"displayName\":\"Folder5\"}},{\"c\":\"ht.Data\",\"i\":4656584,\"p\":{\"name\":\"file5_1\",\"displayName\":\"File5_1\",\"parent\":{\"__i\":4656583}}},{\"c\":\"ht.Data\",\"i\":4656585,\"p\":{\"name\":\"file5_2\",\"displayName\":\"File5_2\",\"parent\":{\"__i\":4656583}}},{\"c\":\"ht.Data\",\"i\":4656586,\"p\":{\"name\":\"file5_3\",\"displayName\":\"File5_3\",\"parent\":{\"__i\":4656583}}}]}"
+        },
+        "selectOffset": 2,
+        "backgrounds": [
+          "rgba(6,14,31,0.20)"
+        ],
+        "selectStyle": {
+          "labelColor": "rgb(255,255,255)",
+          "labelFont": "16px D-DIN-PRO-Bold",
+          "borderWidth": 0,
+          "background": [
+            "linear",
+            0.5,
+            0,
+            0.5,
+            1,
+            0,
+            "rgba(64,159,255,0.8)",
+            1,
+            "rgba(10,77,194,0.4)"
+          ]
+        },
+        "labelStyle": {
+          "font": "14px D-DIN-PRO-Medium",
+          "color": "rgb(157,205,250)"
+        },
+        "disabledStyle": {
+          "labelColor": "rgba(130,138,161,0.38)"
+        }
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 54,
+      "p": {
+        "displayName": "title",
+        "image": "symbols/Drawing/title.json",
+        "position": {
+          "x": 240,
+          "y": 112
+        },
+        "width": 160,
+        "height": 64,
+        "tall": 20
+      },
+      "s": {
+        "layout.h": "center",
+        "layout.v": "center",
+        "select.width": 0
+      },
+      "a": {
+        "name1Opacity": 1,
+        "name2Opacity": 1,
+        "name2": "入",
+        "nameEngOpacity": 1,
+        "nameEng": "Input",
+        "name1": "输"
+      }
+    },
+    {
+      "c": "ht.Text",
+      "i": 55,
+      "p": {
+        "position": {
+          "x": 1704,
+          "y": 130
+        },
+        "anchor": {
+          "x": 0,
+          "y": 0.5
+        },
+        "width": 56,
+        "height": 28,
+        "tall": 20
+      },
+      "s": {
+        "text": "点击右上角的 “预览” 按钮试试吧",
+        "type": "text",
+        "text.align": "right",
+        "text.color": "rgb(156,219,255)",
+        "text.font": "16px arial",
+        "pixelPerfect": false,
+        "opacity": 1,
+        "layout.h": "center",
+        "layout.v": "center"
+      },
+      "a": {
+        "text": "attr@name"
+      }
+    }
+  ],
+  "modified": "Fri May 16 2025 16:21:10 GMT+0800 (中国标准时间)",
+  "contentRect": {
+    "x": 0,
+    "y": 0,
+    "width": 1920,
+    "height": 1080
+  }
+}

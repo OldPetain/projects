@@ -1,0 +1,18 @@
+{
+  "map": "assets/材质库/concrete-混凝土/concrete_smooth_sdoheanb/sdoheanb_1K_d.jpg",
+  "alphaChannel": "R",
+  "alphaTest": 1,
+  "aoMapIntensity": 0,
+  "aoChannel": "R",
+  "aoUvChannel": 2,
+  "normalMap": "assets/材质库/concrete-混凝土/concrete_smooth_sdoheanb/sdoheanb_1K_n.jpg",
+  "normalScale": [
+    1,
+    -1
+  ],
+  "lightMapIntensity": 0,
+  "envMap": "assets/模型库/通用/材质贴图/环境-HDR/Default.hdr",
+  "roughnessMap": "assets/材质库/concrete-混凝土/concrete_smooth_sdoheanb/sdoheanb_1K_r.jpg",
+  "rimPower": -0.07,
+  "type": "pbr"
+}

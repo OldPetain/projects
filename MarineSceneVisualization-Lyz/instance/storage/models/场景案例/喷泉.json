@@ -1,0 +1,52 @@
+{
+  "modelType": "fbx",
+  "matDef": {
+    "Lime._vray_Water Fnt Fountain": {
+      "type": "pbr",
+      "transparent": true,
+      "opacity": 0.20392,
+      "diffuse": [
+        0.37647,
+        0.67451,
+        0.98823
+      ],
+      "alphaMap": "assets/模型库/喷泉/Lime._Alpha_AlphaSlot.jpg"
+    },
+    "Lime._vray_Water Fountain": {
+      "type": "pbr",
+      "transparent": true,
+      "opacity": 0.20392,
+      "diffuse": [
+        0.2,
+        0.6,
+        1
+      ]
+    },
+    "Lime._vray_Water Dr Fountain": {
+      "type": "pbr",
+      "transparent": true,
+      "opacity": 0.20392,
+      "diffuse": [
+        0.2,
+        0.6,
+        1
+      ]
+    }
+  },
+  "cube": true,
+  "center": true,
+  "url": "assets/模型库/喷泉/LimeExp_04.FBX",
+  "path": "assets/模型库/喷泉/",
+  "assetsURIMap": {
+    "Lime._Alpha_AlphaSlot.jpg": "assets/模型库/喷泉/Lime._Alpha_AlphaSlot.jpg",
+    "Lime._Bump_0_AlphaSlot.jpg": "assets/模型库/喷泉/Lime._Bump_0_AlphaSlot.jpg",
+    "Lime._Bump_1_dr_9P.jpg": "assets/模型库/喷泉/Lime._Bump_1_dr_9P.jpg",
+    "Lime._Bump_2_dr_9P.jpg": "assets/模型库/喷泉/Lime._Bump_2_dr_9P.jpg",
+    "Lime._Bump_AlphaSlot.jpg": "assets/模型库/喷泉/Lime._Bump_AlphaSlot.jpg",
+    "Lime._Bump_dr_9P.jpg": "assets/模型库/喷泉/Lime._Bump_dr_9P.jpg",
+    "Lime._Diff_Dirt_002.jpg": "assets/模型库/喷泉/Lime._Diff_Dirt_002.jpg",
+    "Lime._Diff_dr_8.jpg": "assets/模型库/喷泉/Lime._Diff_dr_8.jpg",
+    "Lime._Refl_3_dr_9P.jpg": "assets/模型库/喷泉/Lime._Refl_3_dr_9P.jpg",
+    "Lime._Refl_dr_9P.jpg": "assets/模型库/喷泉/Lime._Refl_dr_9P.jpg"
+  }
+}

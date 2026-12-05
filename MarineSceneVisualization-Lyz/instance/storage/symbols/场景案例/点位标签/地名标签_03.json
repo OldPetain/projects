@@ -1,0 +1,166 @@
+{
+  "modified": "Wed Feb 26 2020 17:55:20 GMT+0800 (中国标准时间)",
+  "background": "rgb(135,135,135)",
+  "dataBindings": [
+    {
+      "attr": "country",
+      "valueType": "String",
+      "defaultValue": "中国"
+    },
+    {
+      "attr": "confirmednumber",
+      "valueType": "String",
+      "defaultValue": "0"
+    },
+    {
+      "attr": "curednumber",
+      "valueType": "String",
+      "defaultValue": "0"
+    },
+    {
+      "attr": "deadnumber",
+      "valueType": "String",
+      "defaultValue": "0"
+    }
+  ],
+  "width": 1000,
+  "height": 150,
+  "comps": [
+    {
+      "type": "rect",
+      "background": "rgba(255,255,255,0)",
+      "borderColor": "#979797",
+      "gradient": "linear.northwest",
+      "gradientColor": "rgba(66,56,50,0.20)",
+      "rect": [
+        0,
+        11.65792,
+        485.08774,
+        126.29408
+      ]
+    },
+    {
+      "type": "rect",
+      "background": "rgba(255,255,255,0)",
+      "borderColor": "#979797",
+      "gradient": "linear.northwest",
+      "gradientColor": "rgb(255,208,181)",
+      "rect": [
+        0,
+        76,
+        991.51143,
+        3.94847
+      ]
+    },
+    {
+      "type": "shape",
+      "borderWidth": 3,
+      "borderColor": "rgb(255,209,181)",
+      "gradientColor": null,
+      "visible": false,
+      "points": [
+        17.75371,
+        78.44847,
+        589.6962,
+        78.44847
+      ]
+    },
+    {
+      "type": "text",
+      "text": {
+        "func": "attr@country",
+        "value": "中国"
+      },
+      "color": "rgb(255,209,181)",
+      "font": "47px Microsoft YaHei",
+      "rect": [
+        148.95038,
+        39.83794,
+        64.85771,
+        21.72574
+      ]
+    },
+    {
+      "type": "text",
+      "text": "现存确诊：",
+      "color": "rgb(255,209,181)",
+      "font": "25px Microsoft YaHei",
+      "rect": [
+        148.95038,
+        95.0933,
+        64.85771,
+        21.72574
+      ]
+    },
+    {
+      "type": "text",
+      "text": {
+        "func": "attr@confirmednumber",
+        "value": "0"
+      },
+      "color": "rgb(255,209,181)",
+      "font": "25px Microsoft YaHei",
+      "rect": [
+        270.45421,
+        95.0933,
+        64.85771,
+        21.72574
+      ]
+    },
+    {
+      "type": "text",
+      "text": "治愈：",
+      "color": "rgb(255,209,181)",
+      "font": "25px Microsoft YaHei",
+      "rect": [
+        374.45746,
+        95.0933,
+        64.85771,
+        21.72574
+      ]
+    },
+    {
+      "type": "text",
+      "text": {
+        "func": "attr@curednumber",
+        "value": "0"
+      },
+      "color": "rgb(255,209,181)",
+      "font": "25px Microsoft YaHei",
+      "rect": [
+        452.65889,
+        95.0933,
+        64.85771,
+        21.72574
+      ]
+    },
+    {
+      "type": "text",
+      "text": "死亡：",
+      "color": "rgb(255,209,181)",
+      "font": "25px Microsoft YaHei",
+      "rect": [
+        554.8944,
+        95.0933,
+        64.85771,
+        21.72574
+      ]
+    },
+    {
+      "type": "text",
+      "text": {
+        "func": "attr@deadnumber",
+        "value": "0"
+      },
+      "color": "rgb(255,209,181)",
+      "font": "25px Microsoft YaHei",
+      "rect": [
+        628.08597,
+        95.0933,
+        64.85771,
+        21.72574
+      ]
+    }
+  ],
+  "prefix": ""
+}

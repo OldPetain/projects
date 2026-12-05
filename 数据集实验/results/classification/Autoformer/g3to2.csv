@@ -1,0 +1,2 @@
+model,accuracy,precision,recall,f1,duration
+Autoformer,1.0,1.0,1.0,1.0,7.58289647102356

@@ -1,0 +1,194 @@
+{
+  "modified": "Mon Apr 21 2025 15:48:09 GMT+0800 (中国标准时间)",
+  "background": "#141414",
+  "dataBindings": [
+    {
+      "attr": "name1",
+      "valueType": "Multiline"
+    },
+    {
+      "attr": "name1Opacity",
+      "valueType": "Opacity"
+    },
+    {
+      "attr": "name2",
+      "valueType": "Multiline"
+    },
+    {
+      "attr": "name2Opacity",
+      "valueType": "Opacity"
+    },
+    {
+      "attr": "nameEng",
+      "valueType": "Multiline"
+    },
+    {
+      "attr": "nameEngOpacity",
+      "valueType": "Opacity"
+    }
+  ],
+  "width": 320,
+  "height": 64,
+  "boundExtend": 20,
+  "fitSize": true,
+  "comps": [
+    {
+      "type": "ht.drawing.textBox",
+      "opacity": {
+        "func": "attr@name1Opacity"
+      },
+      "layoutH": "left",
+      "layoutV": "center",
+      "shadow": true,
+      "shadowColor": "rgb(44,90,153)",
+      "shadowBlur": 12,
+      "shadowOffsetX": 0,
+      "shadowOffsetY": 0,
+      "displayName": "textBox",
+      "rect": {
+        "func": "__ht__function(data, view) {\nvar value = data.a(\"name1Opacity\")\nreturn [0,(1-value) *4,52,64]\n}",
+        "value": [
+          0,
+          0,
+          52,
+          64
+        ]
+      },
+      "onClick": "__ht__function(event, data, view, point, width, height) {\nreturn ht.drawing.textBoxInteractor.onClick.apply(this, arguments);\n}",
+      "onDoubleClick": "__ht__function(event, data, view, point, width, height) {\nreturn ht.drawing.textBoxInteractor.onDoubleClick.apply(this, arguments);\n}",
+      "onContextMenu": "__ht__function(event, data, view, point, width, height) {\nreturn ht.drawing.textBoxInteractor.onContextMenu.apply(this, arguments);\n}",
+      "onDown": "__ht__function(event, data, view, point, width, height) {\nreturn ht.drawing.textBoxInteractor.onDown.apply(this, arguments);\n}",
+      "onUp": "__ht__function(event, data, view, point, width, height) {\nreturn ht.drawing.textBoxInteractor.onUp.apply(this, arguments);\n}",
+      "onMove": "__ht__function(event, data, view, point, width, height) {\nreturn ht.drawing.textBoxInteractor.onMove.apply(this, arguments);\n}",
+      "onEnter": "__ht__function(event, data, view, point, width, height) {\nreturn ht.drawing.textBoxInteractor.onEnter.apply(this, arguments);\n}",
+      "onHover": "__ht__function(event, data, view, point, width, height) {\nreturn ht.drawing.textBoxInteractor.onHover.apply(this, arguments);\n}",
+      "onLeave": "__ht__function(event, data, view, point, width, height) {\nreturn ht.drawing.textBoxInteractor.onLeave.apply(this, arguments);\n}",
+      "onBeginDrag": "__ht__function(event, data, view, point, width, height) {\nreturn ht.drawing.textBoxInteractor.onBeginDrag.apply(this, arguments);\n}",
+      "onDrag": "__ht__function(event, data, view, point, width, height) {\nreturn ht.drawing.textBoxInteractor.onDrag.apply(this, arguments);\n}",
+      "onEndDrag": "__ht__function(event, data, view, point, width, height) {\nreturn ht.drawing.textBoxInteractor.onEndDrag.apply(this, arguments);\n}",
+      "onScroll": "__ht__function(event, data, view, point, width, height) {\nreturn ht.drawing.textBoxInteractor.onScroll.apply(this, arguments);\n}",
+      "content": {
+        "func": "attr@name1",
+        "value": "按"
+      },
+      "font": "52px SourceHanSansCN-Medium",
+      "color": [
+        "linear",
+        0.5,
+        0,
+        0.5,
+        1,
+        0,
+        "rgb(99,171,242)",
+        1,
+        "rgb(199,236,255)"
+      ],
+      "align": "center"
+    },
+    {
+      "type": "ht.drawing.textBox",
+      "opacity": {
+        "func": "attr@name2Opacity"
+      },
+      "layoutH": "left",
+      "layoutV": "center",
+      "shadow": true,
+      "shadowColor": "rgb(44,90,153)",
+      "shadowBlur": 12,
+      "shadowOffsetX": 0,
+      "shadowOffsetY": 0,
+      "displayName": "textBox",
+      "rect": {
+        "func": "__ht__function(data, view) {\nvar value = data.a(\"name2Opacity\")\nreturn [52,value * 4-4,52,64]\n}",
+        "value": [
+          52,
+          0,
+          52,
+          64
+        ]
+      },
+      "onClick": "__ht__function(event, data, view, point, width, height) {\nreturn ht.drawing.textBoxInteractor.onClick.apply(this, arguments);\n}",
+      "onDoubleClick": "__ht__function(event, data, view, point, width, height) {\nreturn ht.drawing.textBoxInteractor.onDoubleClick.apply(this, arguments);\n}",
+      "onContextMenu": "__ht__function(event, data, view, point, width, height) {\nreturn ht.drawing.textBoxInteractor.onContextMenu.apply(this, arguments);\n}",
+      "onDown": "__ht__function(event, data, view, point, width, height) {\nreturn ht.drawing.textBoxInteractor.onDown.apply(this, arguments);\n}",
+      "onUp": "__ht__function(event, data, view, point, width, height) {\nreturn ht.drawing.textBoxInteractor.onUp.apply(this, arguments);\n}",
+      "onMove": "__ht__function(event, data, view, point, width, height) {\nreturn ht.drawing.textBoxInteractor.onMove.apply(this, arguments);\n}",
+      "onEnter": "__ht__function(event, data, view, point, width, height) {\nreturn ht.drawing.textBoxInteractor.onEnter.apply(this, arguments);\n}",
+      "onHover": "__ht__function(event, data, view, point, width, height) {\nreturn ht.drawing.textBoxInteractor.onHover.apply(this, arguments);\n}",
+      "onLeave": "__ht__function(event, data, view, point, width, height) {\nreturn ht.drawing.textBoxInteractor.onLeave.apply(this, arguments);\n}",
+      "onBeginDrag": "__ht__function(event, data, view, point, width, height) {\nreturn ht.drawing.textBoxInteractor.onBeginDrag.apply(this, arguments);\n}",
+      "onDrag": "__ht__function(event, data, view, point, width, height) {\nreturn ht.drawing.textBoxInteractor.onDrag.apply(this, arguments);\n}",
+      "onEndDrag": "__ht__function(event, data, view, point, width, height) {\nreturn ht.drawing.textBoxInteractor.onEndDrag.apply(this, arguments);\n}",
+      "onScroll": "__ht__function(event, data, view, point, width, height) {\nreturn ht.drawing.textBoxInteractor.onScroll.apply(this, arguments);\n}",
+      "content": {
+        "func": "attr@name2",
+        "value": "钮"
+      },
+      "font": "52px SourceHanSansCN-Medium",
+      "color": [
+        "linear",
+        0.5,
+        0,
+        0.5,
+        1,
+        0,
+        "rgb(99,171,242)",
+        1,
+        "rgb(199,236,255)"
+      ],
+      "align": "center"
+    },
+    {
+      "type": "ht.drawing.textBox",
+      "opacity": {
+        "func": "attr@nameEngOpacity"
+      },
+      "layoutH": "left",
+      "layoutV": "center",
+      "shadow": true,
+      "shadowColor": "rgb(44,90,153)",
+      "shadowBlur": 12,
+      "shadowOffsetX": 0,
+      "shadowOffsetY": 0,
+      "displayName": "textBox",
+      "rect": [
+        114,
+        28,
+        192,
+        32
+      ],
+      "onClick": "__ht__function(event, data, view, point, width, height) {\nreturn ht.drawing.textBoxInteractor.onClick.apply(this, arguments);\n}",
+      "onDoubleClick": "__ht__function(event, data, view, point, width, height) {\nreturn ht.drawing.textBoxInteractor.onDoubleClick.apply(this, arguments);\n}",
+      "onContextMenu": "__ht__function(event, data, view, point, width, height) {\nreturn ht.drawing.textBoxInteractor.onContextMenu.apply(this, arguments);\n}",
+      "onDown": "__ht__function(event, data, view, point, width, height) {\nreturn ht.drawing.textBoxInteractor.onDown.apply(this, arguments);\n}",
+      "onUp": "__ht__function(event, data, view, point, width, height) {\nreturn ht.drawing.textBoxInteractor.onUp.apply(this, arguments);\n}",
+      "onMove": "__ht__function(event, data, view, point, width, height) {\nreturn ht.drawing.textBoxInteractor.onMove.apply(this, arguments);\n}",
+      "onEnter": "__ht__function(event, data, view, point, width, height) {\nreturn ht.drawing.textBoxInteractor.onEnter.apply(this, arguments);\n}",
+      "onHover": "__ht__function(event, data, view, point, width, height) {\nreturn ht.drawing.textBoxInteractor.onHover.apply(this, arguments);\n}",
+      "onLeave": "__ht__function(event, data, view, point, width, height) {\nreturn ht.drawing.textBoxInteractor.onLeave.apply(this, arguments);\n}",
+      "onBeginDrag": "__ht__function(event, data, view, point, width, height) {\nreturn ht.drawing.textBoxInteractor.onBeginDrag.apply(this, arguments);\n}",
+      "onDrag": "__ht__function(event, data, view, point, width, height) {\nreturn ht.drawing.textBoxInteractor.onDrag.apply(this, arguments);\n}",
+      "onEndDrag": "__ht__function(event, data, view, point, width, height) {\nreturn ht.drawing.textBoxInteractor.onEndDrag.apply(this, arguments);\n}",
+      "onScroll": "__ht__function(event, data, view, point, width, height) {\nreturn ht.drawing.textBoxInteractor.onScroll.apply(this, arguments);\n}",
+      "content": {
+        "func": "attr@nameEng",
+        "value": "Button"
+      },
+      "font": "32px D-DIN-PRO-Regular",
+      "color": [
+        "linear",
+        0.5,
+        0,
+        0.5,
+        1,
+        0,
+        "rgb(99,171,242)",
+        1,
+        "rgb(199,236,255)"
+      ],
+      "letterGap": {
+        "func": "__ht__function(data, view) {\nvar value = data.a(\"nameEngOpacity\")\nreturn (1-value)*12\n}"
+      }
+    }
+  ]
+}

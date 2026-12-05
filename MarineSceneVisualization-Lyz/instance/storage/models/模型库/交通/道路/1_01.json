@@ -1,0 +1,19 @@
+{
+  "modelType": "obj",
+  "obj": "assets/模型库/交通/道路/1_01.obj",
+  "mtl": "assets/模型库/交通/道路/1_01.mtl",
+  "image": "",
+  "prefix": "",
+  "center": true,
+  "reverseFlipMtls": "*",
+  "s3": [
+    0.025,
+    0.025,
+    0.025
+  ],
+  "r3": [
+    0,
+    0,
+    0
+  ]
+}

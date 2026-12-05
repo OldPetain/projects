@@ -1,0 +1,26 @@
+{
+  "modified": "Tue Apr 15 2025 14:21:38 GMT+0800 (中国标准时间)",
+  "background": "rgb(0,0,0)",
+  "width": 16,
+  "height": 16,
+  "comps": [
+    {
+      "type": "ht.drawing.commonAnimation",
+      "displayName": "commonAnimation",
+      "rect": [
+        0,
+        0,
+        16,
+        16
+      ],
+      "image": "symbols/Drawing/icon/星星.json",
+      "padding": [
+        0
+      ],
+      "rotateStep": 0.01745,
+      "blendColors": [
+        "rgb(133,202,255)"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,211 @@
+{
+  "modified": "Tue Apr 08 2025 17:58:02 GMT+0800 (GMT+08:00)",
+  "cacheRule": true,
+  "width": 49,
+  "height": 11,
+  "comps": [
+    {
+      "type": "image",
+      "name": "symbols/图标库/IoT设备/煤厂/煤.json",
+      "displayName": "煤",
+      "rect": [
+        19.95356,
+        5.24982,
+        6,
+        6
+      ]
+    },
+    {
+      "type": "image",
+      "name": "symbols/图标库/IoT设备/煤厂/煤2.json",
+      "displayName": "煤2",
+      "rect": [
+        13.95356,
+        8.03918,
+        6,
+        2.5
+      ]
+    },
+    {
+      "type": "image",
+      "name": "symbols/图标库/IoT设备/煤厂/煤.json",
+      "displayName": "煤",
+      "anchorX": 0.47886,
+      "anchorY": 0.54062,
+      "rect": [
+        10.29365,
+        7.33384,
+        4.55517,
+        3.91068
+      ]
+    },
+    {
+      "type": "image",
+      "name": "symbols/图标库/IoT设备/煤厂/煤2.json",
+      "displayName": "煤2",
+      "rotation": 3.6473,
+      "rect": [
+        11.20075,
+        6.78918,
+        6,
+        2.5
+      ]
+    },
+    {
+      "type": "image",
+      "name": "symbols/图标库/IoT设备/煤厂/煤.json",
+      "displayName": "煤",
+      "rotation": 4.91178,
+      "rect": [
+        16.36039,
+        4.58418,
+        4.41252,
+        5.08865
+      ]
+    },
+    {
+      "type": "image",
+      "name": "symbols/图标库/IoT设备/煤厂/煤.json",
+      "displayName": "煤",
+      "rotation": 3.94525,
+      "rect": [
+        27.99267,
+        5.70393,
+        6,
+        6
+      ]
+    },
+    {
+      "type": "image",
+      "name": "symbols/图标库/IoT设备/煤厂/煤2.json",
+      "displayName": "煤2",
+      "rect": [
+        23.75074,
+        3.99982,
+        6,
+        2.5
+      ]
+    },
+    {
+      "type": "image",
+      "name": "symbols/图标库/IoT设备/煤厂/煤2.json",
+      "displayName": "煤2",
+      "rotation": 5.39331,
+      "rect": [
+        22.81333,
+        7.32683,
+        6,
+        2.5
+      ]
+    },
+    {
+      "type": "image",
+      "name": "symbols/图标库/IoT设备/煤厂/煤.json",
+      "displayName": "煤",
+      "rotation": 3.55709,
+      "rect": [
+        32.85101,
+        7.81895,
+        7.6539,
+        2.94046
+      ]
+    },
+    {
+      "type": "image",
+      "name": "symbols/图标库/IoT设备/煤厂/煤.json",
+      "displayName": "煤",
+      "rect": [
+        0,
+        7.25689,
+        4.55517,
+        3.91068
+      ]
+    },
+    {
+      "type": "image",
+      "name": "symbols/图标库/IoT设备/煤厂/煤.json",
+      "displayName": "煤",
+      "rotation": 3.94525,
+      "rect": [
+        27.19531,
+        2.56959,
+        6,
+        3.78481
+      ]
+    },
+    {
+      "type": "image",
+      "name": "symbols/图标库/IoT设备/煤厂/煤.json",
+      "displayName": "煤",
+      "rect": [
+        39.60575,
+        5.37281,
+        6,
+        6
+      ]
+    },
+    {
+      "type": "image",
+      "name": "symbols/图标库/IoT设备/煤厂/煤2.json",
+      "displayName": "煤2",
+      "rotation": 6.28319,
+      "rect": [
+        35.09437,
+        4.33606,
+        6,
+        2.5
+      ]
+    },
+    {
+      "type": "image",
+      "name": "symbols/图标库/IoT设备/煤厂/煤.json",
+      "displayName": "煤",
+      "anchorX": 0.58005,
+      "anchorY": 0.14416,
+      "rotation": 3.14159,
+      "rect": [
+        0.47718,
+        7.41164,
+        11.24594,
+        6
+      ]
+    },
+    {
+      "type": "image",
+      "name": "symbols/图标库/IoT设备/煤厂/煤2.json",
+      "displayName": "煤2",
+      "rotation": 5.80819,
+      "rect": [
+        41.0123,
+        2.22244,
+        6,
+        2.5
+      ]
+    },
+    {
+      "type": "image",
+      "name": "symbols/图标库/IoT设备/煤厂/煤.json",
+      "displayName": "煤",
+      "anchorX": 0.47886,
+      "anchorY": 0.54062,
+      "rotation": 4.4995,
+      "rect": [
+        44.39901,
+        7.08795,
+        4.55517,
+        3.91068
+      ]
+    },
+    {
+      "type": "image",
+      "name": "symbols/图标库/IoT设备/煤厂/煤.json",
+      "displayName": "煤",
+      "rect": [
+        22.6731,
+        0,
+        6,
+        6
+      ]
+    }
+  ]
+}

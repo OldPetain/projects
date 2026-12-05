@@ -1,0 +1,546 @@
+{
+  "modified": "Fri Dec 03 2021 15:36:27 GMT+0800 (中国标准时间)",
+  "background": "rgb(0,0,0)",
+  "stateEnum": [
+    {
+      "value": "合闸"
+    },
+    {
+      "value": "断开"
+    },
+    {
+      "value": "线"
+    },
+    {
+      "value": "灰色"
+    },
+    {
+      "value": "白色"
+    }
+  ],
+  "state": "合闸",
+  "width": 32,
+  "height": 64,
+  "comps": [
+    {
+      "type": "shape",
+      "borderWidth": 1,
+      "borderColor": "rgb(212,0,0)",
+      "state": "合闸",
+      "rotation": 1.5708,
+      "points": [
+        -15.99991,
+        32.00009,
+        -11.71375,
+        32.00008,
+        -2.41359,
+        32.00004,
+        35.52642,
+        31.99991,
+        44.08845,
+        32.00009,
+        48.00009,
+        32.00009
+      ],
+      "segments": [
+        1,
+        2,
+        1,
+        2,
+        1,
+        2
+      ]
+    },
+    {
+      "type": "shape",
+      "borderWidth": 1,
+      "borderColor": "rgb(212,0,0)",
+      "state": "合闸",
+      "rotation": 2.35619,
+      "points": [
+        8,
+        7.34115,
+        8,
+        23.34115,
+        24,
+        23.34115
+      ]
+    },
+    {
+      "type": "shape",
+      "borderWidth": 1,
+      "borderColor": "rgb(212,0,0)",
+      "state": "合闸",
+      "rotation": 2.35619,
+      "points": [
+        8,
+        16.8186,
+        8,
+        32.8186,
+        24,
+        32.8186
+      ]
+    },
+    {
+      "type": "shape",
+      "borderWidth": 1,
+      "borderColor": "rgb(212,0,0)",
+      "state": "合闸",
+      "rotation": -0.7854,
+      "points": [
+        8,
+        40.65885,
+        8,
+        56.65885,
+        24,
+        56.65885
+      ]
+    },
+    {
+      "type": "shape",
+      "borderWidth": 1,
+      "borderColor": "rgb(212,0,0)",
+      "state": "合闸",
+      "rotation": -0.7854,
+      "points": [
+        8,
+        32.63708,
+        8,
+        48.63708,
+        24,
+        48.63708
+      ]
+    },
+    {
+      "type": "shape",
+      "borderWidth": 1,
+      "borderColor": "rgb(242,83,75)",
+      "state": "断开",
+      "rotation": 1.5708,
+      "points": [
+        -12.07158,
+        35.9284,
+        -7.78543,
+        35.92839,
+        1.51473,
+        35.92835,
+        14.21111,
+        35.92836,
+        19.71066,
+        28.07148,
+        27.63604,
+        35.92849,
+        39.52456,
+        35.92839,
+        48.01677,
+        35.9284,
+        51.92842,
+        35.9284
+      ],
+      "segments": [
+        1,
+        2,
+        1,
+        2,
+        1,
+        2,
+        2,
+        1,
+        2
+      ]
+    },
+    {
+      "type": "shape",
+      "borderWidth": 1,
+      "borderColor": "rgb(242,83,75)",
+      "state": "断开",
+      "rotation": 2.35619,
+      "points": [
+        8,
+        7.34112,
+        8,
+        23.34112,
+        24,
+        23.34112
+      ]
+    },
+    {
+      "type": "shape",
+      "borderWidth": 1,
+      "borderColor": "rgb(242,83,75)",
+      "state": "断开",
+      "rotation": 2.35619,
+      "points": [
+        8,
+        16.81857,
+        8,
+        32.81857,
+        24,
+        32.81857
+      ]
+    },
+    {
+      "type": "shape",
+      "borderWidth": 1,
+      "borderColor": "rgb(242,83,75)",
+      "state": "断开",
+      "rotation": -0.7854,
+      "points": [
+        8,
+        40.65883,
+        8,
+        56.65883,
+        24,
+        56.65883
+      ]
+    },
+    {
+      "type": "shape",
+      "borderWidth": 1,
+      "borderColor": "rgb(242,83,75)",
+      "state": "断开",
+      "rotation": -0.7854,
+      "points": [
+        8,
+        32.63705,
+        8,
+        48.63705,
+        24,
+        48.63705
+      ]
+    },
+    {
+      "type": "shape",
+      "borderWidth": 1,
+      "borderColor": "rgb(242,83,75)",
+      "state": "断开",
+      "rotation": -2.35619,
+      "points": [
+        16,
+        30.65483,
+        16,
+        22.65483
+      ]
+    },
+    {
+      "type": "shape",
+      "borderWidth": 1,
+      "borderColor": "rgb(242,83,75)",
+      "state": "断开",
+      "rotation": 2.35619,
+      "points": [
+        16,
+        30.65483,
+        16,
+        22.65483
+      ]
+    },
+    {
+      "type": "rect",
+      "background": "rgba(212,0,0,0.51)",
+      "borderWidth": 1,
+      "borderColor": "rgb(212,0,0)",
+      "state": "合闸",
+      "rect": [
+        11.14095,
+        23.06427,
+        9.71827,
+        19.21897
+      ]
+    },
+    {
+      "type": "shape",
+      "borderWidth": 1,
+      "borderColor": "rgb(212,0,0)",
+      "state": "线",
+      "rotation": 1.5708,
+      "points": [
+        -15.99991,
+        32.00009,
+        -11.71375,
+        32.00008,
+        -2.41359,
+        32.00004,
+        35.52642,
+        31.99991,
+        44.08845,
+        32.00009,
+        48.00009,
+        32.00009
+      ],
+      "segments": [
+        1,
+        2,
+        1,
+        2,
+        1,
+        2
+      ]
+    },
+    {
+      "type": "shape",
+      "borderWidth": 1,
+      "borderColor": "rgb(212,0,0)",
+      "state": "线",
+      "rotation": 2.35619,
+      "points": [
+        8,
+        7.34115,
+        8,
+        23.34115,
+        24,
+        23.34115
+      ]
+    },
+    {
+      "type": "shape",
+      "borderWidth": 1,
+      "borderColor": "rgb(212,0,0)",
+      "state": "线",
+      "rotation": 2.35619,
+      "points": [
+        8,
+        16.8186,
+        8,
+        32.8186,
+        24,
+        32.8186
+      ]
+    },
+    {
+      "type": "shape",
+      "borderWidth": 1,
+      "borderColor": "rgb(212,0,0)",
+      "state": "线",
+      "rotation": -0.7854,
+      "points": [
+        8,
+        40.65885,
+        8,
+        56.65885,
+        24,
+        56.65885
+      ]
+    },
+    {
+      "type": "shape",
+      "borderWidth": 1,
+      "borderColor": "rgb(212,0,0)",
+      "state": "线",
+      "rotation": -0.7854,
+      "points": [
+        8,
+        32.63708,
+        8,
+        48.63708,
+        24,
+        48.63708
+      ]
+    },
+    {
+      "type": "shape",
+      "borderWidth": 1,
+      "borderColor": "rgb(124,145,155)",
+      "state": "灰色",
+      "rotation": 1.5708,
+      "points": [
+        -15.99991,
+        32.00009,
+        -11.71375,
+        32.00008,
+        -2.41359,
+        32.00004,
+        35.52642,
+        31.99991,
+        44.08845,
+        32.00009,
+        48.00009,
+        32.00009
+      ],
+      "segments": [
+        1,
+        2,
+        1,
+        2,
+        1,
+        2
+      ]
+    },
+    {
+      "type": "shape",
+      "borderWidth": 1,
+      "borderColor": "rgb(124,145,155)",
+      "state": "灰色",
+      "rotation": 2.35619,
+      "points": [
+        8,
+        7.34115,
+        8,
+        23.34115,
+        24,
+        23.34115
+      ]
+    },
+    {
+      "type": "shape",
+      "borderWidth": 1,
+      "borderColor": "rgb(124,145,155)",
+      "state": "灰色",
+      "rotation": 2.35619,
+      "points": [
+        8,
+        16.8186,
+        8,
+        32.8186,
+        24,
+        32.8186
+      ]
+    },
+    {
+      "type": "shape",
+      "borderWidth": 1,
+      "borderColor": "rgb(124,145,155)",
+      "state": "灰色",
+      "rotation": -0.7854,
+      "points": [
+        8,
+        40.65885,
+        8,
+        56.65885,
+        24,
+        56.65885
+      ]
+    },
+    {
+      "type": "shape",
+      "borderWidth": 1,
+      "borderColor": "rgb(124,145,155)",
+      "state": "灰色",
+      "rotation": -0.7854,
+      "points": [
+        8,
+        32.63708,
+        8,
+        48.63708,
+        24,
+        48.63708
+      ]
+    },
+    {
+      "type": "rect",
+      "background": "rgba(124,146,156,0.6)",
+      "borderWidth": 1,
+      "borderColor": "rgb(124,145,155)",
+      "state": "灰色",
+      "rect": [
+        11.14095,
+        23.06427,
+        9.71827,
+        19.21897
+      ]
+    },
+    {
+      "type": "shape",
+      "background": "rgba(255,255,255,0.60)",
+      "borderWidth": 1,
+      "borderColor": "rgb(255,255,255)",
+      "state": "白色",
+      "rotation": 1.5708,
+      "points": [
+        -15.99991,
+        32.00009,
+        -11.71375,
+        32.00008,
+        -2.41359,
+        32.00004,
+        35.52642,
+        31.99991,
+        44.08845,
+        32.00009,
+        48.00009,
+        32.00009
+      ],
+      "segments": [
+        1,
+        2,
+        1,
+        2,
+        1,
+        2
+      ]
+    },
+    {
+      "type": "shape",
+      "borderWidth": 1,
+      "borderColor": "rgb(255,255,255)",
+      "state": "白色",
+      "rotation": 2.35619,
+      "points": [
+        8,
+        7.34115,
+        8,
+        23.34115,
+        24,
+        23.34115
+      ]
+    },
+    {
+      "type": "shape",
+      "borderWidth": 1,
+      "borderColor": "rgb(255,255,255)",
+      "state": "白色",
+      "rotation": 2.35619,
+      "points": [
+        8,
+        16.8186,
+        8,
+        32.8186,
+        24,
+        32.8186
+      ]
+    },
+    {
+      "type": "shape",
+      "borderWidth": 1,
+      "borderColor": "rgb(255,255,255)",
+      "state": "白色",
+      "rotation": -0.7854,
+      "points": [
+        8,
+        40.65885,
+        8,
+        56.65885,
+        24,
+        56.65885
+      ]
+    },
+    {
+      "type": "shape",
+      "borderWidth": 1,
+      "borderColor": "rgb(255,255,255)",
+      "state": "白色",
+      "rotation": -0.7854,
+      "points": [
+        8,
+        32.63708,
+        8,
+        48.63708,
+        24,
+        48.63708
+      ]
+    },
+    {
+      "type": "rect",
+      "background": "rgba(255,255,255,0.60)",
+      "borderWidth": 1,
+      "borderColor": "rgb(255,255,255)",
+      "state": "白色",
+      "rect": [
+        11.14095,
+        23.06427,
+        9.71827,
+        19.21897
+      ]
+    }
+  ]
+}

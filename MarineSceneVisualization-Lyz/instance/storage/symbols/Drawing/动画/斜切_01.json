@@ -1,0 +1,236 @@
+{
+  "modified": "Wed May 07 2025 14:50:34 GMT+0800 (中国标准时间)",
+  "background": "rgb(0,0,0)",
+  "dataBindings": [
+    {
+      "attr": "offsetX",
+      "valueType": "Number",
+      "fixed": true,
+      "defaultValue": 0
+    },
+    {
+      "attr": "offsetY",
+      "valueType": "Number",
+      "fixed": true,
+      "defaultValue": 0
+    },
+    {
+      "attr": "handleEventX",
+      "valueType": "Function",
+      "name": "drawing.handleevent",
+      "group": "drawing.title.function",
+      "extraInfo": {
+        "arguments": [
+          [
+            "DrawingButtonEvent",
+            "event",
+            "drawing.arg.event"
+          ],
+          [
+            "ht.Node",
+            "data",
+            "drawing.arg.data"
+          ],
+          [
+            "ht.graph.GraphView | ht.graph3d.Graph3dView",
+            "view",
+            "drawing.arg.view"
+          ]
+        ]
+      }
+    },
+    {
+      "attr": "handleEventY",
+      "valueType": "Function",
+      "name": "drawing.handleevent",
+      "group": "drawing.title.function",
+      "extraInfo": {
+        "arguments": [
+          [
+            "DrawingButtonEvent",
+            "event",
+            "drawing.arg.event"
+          ],
+          [
+            "ht.Node",
+            "data",
+            "drawing.arg.data"
+          ],
+          [
+            "ht.graph.GraphView | ht.graph3d.Graph3dView",
+            "view",
+            "drawing.arg.view"
+          ]
+        ]
+      }
+    }
+  ],
+  "width": 150,
+  "height": 150,
+  "boundExtend": 8,
+  "fitSize": true,
+  "comps": [
+    {
+      "type": "ht.drawing.skew",
+      "pixelPerfect": true,
+      "displayName": "skew",
+      "rect": [
+        0,
+        0,
+        150,
+        150
+      ],
+      "onClick": "__ht__function(event, data, view, point, width, height) {return ht.drawing.skewInteractor.onClick.apply(this, arguments);}",
+      "onDoubleClick": "__ht__function(event, data, view, point, width, height) {return ht.drawing.skewInteractor.onDoubleClick.apply(this, arguments);}",
+      "onContextMenu": "__ht__function(event, data, view, point, width, height) {return ht.drawing.skewInteractor.onContextMenu.apply(this, arguments);}",
+      "onDown": "__ht__function(event, data, view, point, width, height) {return ht.drawing.skewInteractor.onDown.apply(this, arguments);}",
+      "onUp": "__ht__function(event, data, view, point, width, height) {return ht.drawing.skewInteractor.onUp.apply(this, arguments);}",
+      "onMove": "__ht__function(event, data, view, point, width, height) {return ht.drawing.skewInteractor.onMove.apply(this, arguments);}",
+      "onEnter": "__ht__function(event, data, view, point, width, height) {return ht.drawing.skewInteractor.onEnter.apply(this, arguments);}",
+      "onHover": "__ht__function(event, data, view, point, width, height) {return ht.drawing.skewInteractor.onHover.apply(this, arguments);}",
+      "onLeave": "__ht__function(event, data, view, point, width, height) {return ht.drawing.skewInteractor.onLeave.apply(this, arguments);}",
+      "onBeginDrag": "__ht__function(event, data, view, point, width, height) {return ht.drawing.skewInteractor.onBeginDrag.apply(this, arguments);}",
+      "onDrag": "__ht__function(event, data, view, point, width, height) {return ht.drawing.skewInteractor.onDrag.apply(this, arguments);}",
+      "onEndDrag": "__ht__function(event, data, view, point, width, height) {return ht.drawing.skewInteractor.onEndDrag.apply(this, arguments);}",
+      "onScroll": "__ht__function(event, data, view, point, width, height) {return ht.drawing.skewInteractor.onScroll.apply(this, arguments);}",
+      "skewImage": "symbols/Drawing/动画/斜切.json",
+      "hSkewAngle": {
+        "func": "__ht__function(data, view) {\nreturn -data.a(\"offsetX\")/3\n}"
+      },
+      "vSkewAngle": {
+        "func": "__ht__function(data, view) {\nreturn data.a(\"offsetY\")/3\n}"
+      },
+      "editEnable": false
+    },
+    {
+      "type": "ht.drawing.button",
+      "layoutH": "scale",
+      "layoutV": "scale",
+      "displayName": "button",
+      "rect": {
+        "func": "__ht__function(data, view) {\nreturn [67+data.a(\"offsetX\"),-8,16,16]\n}",
+        "value": [
+          67,
+          -8,
+          16,
+          16
+        ]
+      },
+      "onClick": "__ht__function(event, data, view, point, width, height) {return ht.drawing.buttonInteractor.onClick.apply(this, arguments);}",
+      "onDoubleClick": "__ht__function(event, data, view, point, width, height) {return ht.drawing.buttonInteractor.onDoubleClick.apply(this, arguments);}",
+      "onContextMenu": "__ht__function(event, data, view, point, width, height) {return ht.drawing.buttonInteractor.onContextMenu.apply(this, arguments);}",
+      "onDown": "__ht__function(event, data, view, point, width, height) {return ht.drawing.buttonInteractor.onDown.apply(this, arguments);}",
+      "onUp": "__ht__function(event, data, view, point, width, height) {return ht.drawing.buttonInteractor.onUp.apply(this, arguments);}",
+      "onMove": "__ht__function(event, data, view, point, width, height) {return ht.drawing.buttonInteractor.onMove.apply(this, arguments);}",
+      "onEnter": "__ht__function(event, data, view, point, width, height) {return ht.drawing.buttonInteractor.onEnter.apply(this, arguments);}",
+      "onHover": "__ht__function(event, data, view, point, width, height) {return ht.drawing.buttonInteractor.onHover.apply(this, arguments);}",
+      "onLeave": "__ht__function(event, data, view, point, width, height) {return ht.drawing.buttonInteractor.onLeave.apply(this, arguments);}",
+      "onBeginDrag": "__ht__function(event, data, view, point, width, height) {return ht.drawing.buttonInteractor.onBeginDrag.apply(this, arguments);}",
+      "onDrag": "__ht__function(event, data, view, point, width, height) {var offsetX = data.a(\"offsetX\") || 0\ndata.a(\"offsetX\", Math.min(75, Math.max(-75, offsetX + event.movementX)))\n// return ht.drawing.buttonInteractor.onDrag.apply(this, arguments);}",
+      "onEndDrag": "__ht__function(event, data, view, point, width, height) {return ht.drawing.buttonInteractor.onEndDrag.apply(this, arguments);}",
+      "onScroll": "__ht__function(event, data, view, point, width, height) {return ht.drawing.buttonInteractor.onScroll.apply(this, arguments);}",
+      "background": "rgb(133,202,255)",
+      "labelStyle": {
+        "visible": false,
+        "color": "#0d2b55",
+        "font": "13px SourceHanSansCN-Regular",
+        "shadowBlur": 6,
+        "shadowOffsetX": 3,
+        "shadowOffsetY": 3
+      },
+      "iconStyle": {
+        "position": "left",
+        "width": 14,
+        "height": 14,
+        "gap": 4,
+        "color": "#0d2b55"
+      },
+      "borderStyle": {
+        "color": "rgba(61,171,255,0.6)",
+        "width": 4,
+        "dashOffset": 0,
+        "cap": "butt",
+        "join": "round",
+        "cornerRadius": [
+          0.5
+        ]
+      },
+      "hoverStyle": {
+        "background": "rgb(176,221,255)",
+        "scale": 1
+      },
+      "activeStyle": {
+        "background": "rgb(57,159,237)",
+        "scale": 1
+      },
+      "handleEvent": {
+        "func": "attr@handleEventX"
+      }
+    },
+    {
+      "type": "ht.drawing.button",
+      "layoutH": "scale",
+      "layoutV": "scale",
+      "displayName": "button",
+      "rect": {
+        "func": "__ht__function(data, view) {\nreturn [142,67+data.a(\"offsetY\"),16,16]\n}",
+        "value": [
+          142,
+          67,
+          16,
+          16
+        ]
+      },
+      "onClick": "__ht__function(event, data, view, point, width, height) {return ht.drawing.buttonInteractor.onClick.apply(this, arguments);}",
+      "onDoubleClick": "__ht__function(event, data, view, point, width, height) {return ht.drawing.buttonInteractor.onDoubleClick.apply(this, arguments);}",
+      "onContextMenu": "__ht__function(event, data, view, point, width, height) {return ht.drawing.buttonInteractor.onContextMenu.apply(this, arguments);}",
+      "onDown": "__ht__function(event, data, view, point, width, height) {return ht.drawing.buttonInteractor.onDown.apply(this, arguments);}",
+      "onUp": "__ht__function(event, data, view, point, width, height) {return ht.drawing.buttonInteractor.onUp.apply(this, arguments);}",
+      "onMove": "__ht__function(event, data, view, point, width, height) {return ht.drawing.buttonInteractor.onMove.apply(this, arguments);}",
+      "onEnter": "__ht__function(event, data, view, point, width, height) {return ht.drawing.buttonInteractor.onEnter.apply(this, arguments);}",
+      "onHover": "__ht__function(event, data, view, point, width, height) {return ht.drawing.buttonInteractor.onHover.apply(this, arguments);}",
+      "onLeave": "__ht__function(event, data, view, point, width, height) {return ht.drawing.buttonInteractor.onLeave.apply(this, arguments);}",
+      "onBeginDrag": "__ht__function(event, data, view, point, width, height) {return ht.drawing.buttonInteractor.onBeginDrag.apply(this, arguments);}",
+      "onDrag": "__ht__function(event, data, view, point, width, height) {var offsetY = data.a(\"offsetY\") || 0\ndata.a(\"offsetY\", Math.min(75, Math.max(-75, offsetY + event.movementY)))\n// return ht.drawing.buttonInteractor.onDrag.apply(this, arguments);}",
+      "onEndDrag": "__ht__function(event, data, view, point, width, height) {return ht.drawing.buttonInteractor.onEndDrag.apply(this, arguments);}",
+      "onScroll": "__ht__function(event, data, view, point, width, height) {return ht.drawing.buttonInteractor.onScroll.apply(this, arguments);}",
+      "background": "rgb(133,202,255)",
+      "labelStyle": {
+        "visible": false,
+        "color": "#0d2b55",
+        "font": "13px SourceHanSansCN-Regular",
+        "shadowBlur": 6,
+        "shadowOffsetX": 3,
+        "shadowOffsetY": 3
+      },
+      "iconStyle": {
+        "position": "left",
+        "width": 14,
+        "height": 14,
+        "gap": 4,
+        "color": "#0d2b55"
+      },
+      "borderStyle": {
+        "color": "rgba(61,171,255,0.6)",
+        "width": 4,
+        "dashOffset": 0,
+        "cap": "butt",
+        "join": "round",
+        "cornerRadius": [
+          0.5
+        ]
+      },
+      "hoverStyle": {
+        "background": "rgb(176,221,255)",
+        "scale": 1
+      },
+      "activeStyle": {
+        "background": "rgb(57,159,237)",
+        "scale": 1
+      },
+      "handleEvent": {
+        "func": "attr@handleEventY"
+      }
+    }
+  ]
+}

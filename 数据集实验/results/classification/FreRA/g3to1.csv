@@ -1,0 +1,2 @@
+model,accuracy,precision,recall,f1,duration
+FreRA,1.0,1.0,1.0,1.0,4.831897258758545

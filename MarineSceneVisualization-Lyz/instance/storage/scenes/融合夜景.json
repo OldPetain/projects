@@ -1,0 +1,4892 @@
+{
+  "v": "7.3.0",
+  "p": {
+    "background": "rgb(8,28,99)",
+    "layers": [
+      {
+        "name": "0",
+        "visible": true,
+        "selectable": true,
+        "movable": true,
+        "editable": true
+      }
+    ],
+    "envmap": "assets/模型库/通用/环境贴图/环境光/stars_02.jpg",
+    "autoAdjustIndex": true,
+    "hierarchicalRendering": true
+  },
+  "a": {
+    "sceneFar": 13000,
+    "sceneBloom": true,
+    "sceneBloomStrength": 0.4,
+    "sceneBloomThreshold": 0,
+    "sceneDof": true,
+    "sceneDofAperture": 0.005,
+    "sceneDofImage": "assets/模型库/通用/环境贴图/景深贴图/Depth_01.png",
+    "sceneFogEnable": true,
+    "sceneFogColor": "rgb(1,23,46)",
+    "sceneFogNear": 3000,
+    "sceneFogFar": 5700,
+    "sceneSortable": true,
+    "gridAngle": 1.5708,
+    "sceneGridEnabled": false,
+    "sceneShadowEnabled": true,
+    "sceneShadowDegreeX": 5,
+    "sceneShadowDegreeZ": -5,
+    "sceneShadowIntensity": 1,
+    "sceneShadowQuality": "ultra",
+    "sceneShadowType": "soft",
+    "sceneShadowRadius": 5.4,
+    "sceneShadowBias": -0.0015,
+    "sceneSkyboxLight": true,
+    "sceneSkyboxColor": "#ffffff",
+    "sceneSkyboxDiameter": 11535.46991,
+    "sceneSkyBoxType": "sphere",
+    "gridBlockCount": 50,
+    "sceneBloomOverrideAlpha": true,
+    "sceneDofMaxblur": 1,
+    "custom.initFunc": "__ht__function() {\n\n}"
+  },
+  "d": [
+    {
+      "c": "ht.Node",
+      "i": 34889,
+      "p": {
+        "displayName": "环境球白天",
+        "tag": "skyBox",
+        "width": 12000,
+        "height": 12000,
+        "tall": 12000
+      },
+      "s": {
+        "shape3d": "sphere",
+        "shape3d.color": "#DDDDDD",
+        "shape3d.reverse.flip": true,
+        "shape3d.image": "assets/模型库/通用/天空球/早期/晴风初破冻.jpg",
+        "2d.selectable": false,
+        "3d.selectable": false,
+        "2d.movable": false,
+        "3d.movable": false,
+        "shape3d.blend": "rgb(177,191,204)",
+        "shape3d.opacity": 1,
+        "right.visible": true,
+        "shadow.cast": false,
+        "shadow.receive": false,
+        "2d.visible": false,
+        "3d.visible": false,
+        "shape3d.light": false,
+        "texture.cache": true
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 34890,
+      "p": {
+        "displayName": "光晕-中午",
+        "parent": {
+          "__i": 34889
+        },
+        "renderLayer": "top",
+        "image": "assets/场景案例/融合夜景/平面资源/halo_01.png",
+        "host": {
+          "__i": 34889
+        },
+        "position": {
+          "x": -4660.90195,
+          "y": -5994.45059
+        },
+        "scale": {
+          "x": 5.54941,
+          "y": 5.54941
+        },
+        "scaleTall": 5.54941,
+        "width": -1,
+        "height": -1,
+        "tall": -1,
+        "elevation": 1242.97188
+      },
+      "s": {
+        "shape3d": "billboard",
+        "shape3d.image": "assets/场景案例/融合夜景/平面资源/halo_01.png",
+        "shape3d.autorotate": true,
+        "shape3d.alwaysOnTop": true,
+        "wf.visible": "selected",
+        "shape3d.transparent": true,
+        "envmap": 1,
+        "2d.selectable": false,
+        "3d.selectable": false,
+        "shadow.receive": false,
+        "shadow.cast": false,
+        "shape3d.opacity": 1,
+        "shape3d.fixSizeOnScreen": [
+          -1,
+          -1
+        ],
+        "2d.visible": false,
+        "3d.visible": false,
+        "texture.cache": true
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 34891,
+      "p": {
+        "displayName": "环境球黄昏",
+        "tag": "skyBox",
+        "width": 12000,
+        "height": 12000,
+        "tall": 12000
+      },
+      "s": {
+        "shape3d": "sphere",
+        "shape3d.color": "#DDDDDD",
+        "shape3d.reverse.flip": true,
+        "shape3d.image": "assets/模型库/通用/天空球/早期/黄昏月暗清溪色.jpg",
+        "2d.selectable": false,
+        "3d.selectable": false,
+        "2d.movable": false,
+        "3d.movable": false,
+        "shape3d.blend": null,
+        "shape3d.opacity": 1,
+        "right.visible": true,
+        "shadow.cast": false,
+        "shadow.receive": false,
+        "2d.visible": false,
+        "3d.visible": false,
+        "shape3d.light": false,
+        "texture.cache": true
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 34892,
+      "p": {
+        "displayName": "光晕-黄昏",
+        "parent": {
+          "__i": 34891
+        },
+        "renderLayer": "top",
+        "image": "assets/场景案例/融合夜景/平面资源/halo_01.png",
+        "host": {
+          "__i": 34891
+        },
+        "position": {
+          "x": -5488,
+          "y": -86.14423
+        },
+        "width": -1,
+        "height": -1,
+        "tall": -1,
+        "elevation": 547.06563
+      },
+      "s": {
+        "shape3d": "billboard",
+        "shape3d.image": "assets/场景案例/融合夜景/平面资源/halo_01.png",
+        "shape3d.autorotate": true,
+        "shape3d.alwaysOnTop": true,
+        "wf.visible": "selected",
+        "shape3d.transparent": true,
+        "envmap": 1,
+        "2d.selectable": false,
+        "3d.selectable": false,
+        "shadow.receive": false,
+        "shadow.cast": false,
+        "shape3d.opacity": 0.46,
+        "shape3d.fixSizeOnScreen": [
+          -1,
+          -1
+        ],
+        "2d.visible": false,
+        "3d.visible": false,
+        "texture.cache": true
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 34893,
+      "p": {
+        "displayName": "环境球夜",
+        "tag": "skyBox",
+        "width": 12000,
+        "height": 12000,
+        "tall": 12000
+      },
+      "s": {
+        "shape3d": "sphere",
+        "shape3d.color": "#DDDDDD",
+        "shape3d.reverse.flip": true,
+        "shape3d.image": "assets/模型库/通用/天空球/早期/银河宛转三千曲.jpg",
+        "2d.selectable": false,
+        "3d.selectable": false,
+        "2d.movable": false,
+        "3d.movable": false,
+        "shape3d.blend": "rgb(16,97,196)",
+        "shape3d.opacity": 1,
+        "right.visible": true,
+        "shadow.cast": false,
+        "shadow.receive": false,
+        "shape3d.light": false,
+        "texture.cache": true
+      }
+    },
+    {
+      "c": "ht.Block",
+      "i": 34894,
+      "p": {
+        "displayName": "星星",
+        "parent": {
+          "__i": 34893
+        },
+        "host": {
+          "__i": 34893
+        },
+        "position": {
+          "x": -7.49966,
+          "y": -2.06056
+        },
+        "width": 10004.95773,
+        "height": 6669.30982,
+        "tall": 1510.3933,
+        "elevation": -3.28708
+      },
+      "s": {
+        "2d.selectable": false,
+        "3d.selectable": false,
+        "2d.visible": false,
+        "3d.visible": false,
+        "texture.cache": true
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 34895,
+      "p": {
+        "parent": {
+          "__i": 34894
+        },
+        "position": {
+          "x": -1040.06533,
+          "y": 3329.98432
+        },
+        "anchorElevation": 0,
+        "width": 5.22005,
+        "height": 5.22005,
+        "tall": 5.22005,
+        "elevation": -758.48373
+      },
+      "s": {
+        "all.color": "#DDDDDD",
+        "shape3d": "billboard",
+        "shape3d.color": "rgb(255,255,255)",
+        "2d.selectable": false,
+        "3d.selectable": false,
+        "shape3d.reverse.flip": true,
+        "2d.editable": false,
+        "3d.editable": false,
+        "2d.movable": false,
+        "3d.movable": false,
+        "envmap": 0.84,
+        "shadow.cast": false,
+        "shadow.receive": false,
+        "texture.cache": true
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 34896,
+      "p": {
+        "parent": {
+          "__i": 34894
+        },
+        "rotation": -0.15549,
+        "position": {
+          "x": -2193.72059,
+          "y": 452.15577
+        },
+        "anchorElevation": 0,
+        "width": 5.22005,
+        "height": 5.22005,
+        "tall": 5.22005,
+        "elevation": -165.27085
+      },
+      "s": {
+        "all.color": "#DDDDDD",
+        "shape3d": "billboard",
+        "shape3d.color": "rgb(255,255,255)",
+        "2d.selectable": false,
+        "3d.selectable": false,
+        "shape3d.reverse.flip": true,
+        "2d.editable": false,
+        "3d.editable": false,
+        "2d.movable": false,
+        "3d.movable": false,
+        "envmap": 0.84,
+        "shadow.cast": false,
+        "shadow.receive": false,
+        "texture.cache": true
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 34897,
+      "p": {
+        "parent": {
+          "__i": 34894
+        },
+        "rotation": -0.15549,
+        "position": {
+          "x": -369.59689,
+          "y": -1848.4577
+        },
+        "anchorElevation": 0,
+        "width": 5.22005,
+        "height": 5.22005,
+        "tall": 5.22005,
+        "elevation": -366.16273
+      },
+      "s": {
+        "all.color": "#DDDDDD",
+        "shape3d": "billboard",
+        "shape3d.color": "rgb(255,255,255)",
+        "2d.selectable": false,
+        "3d.selectable": false,
+        "shape3d.reverse.flip": true,
+        "2d.editable": false,
+        "3d.editable": false,
+        "2d.movable": false,
+        "3d.movable": false,
+        "envmap": 0.84,
+        "shadow.cast": false,
+        "shadow.receive": false,
+        "texture.cache": true
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 34898,
+      "p": {
+        "parent": {
+          "__i": 34894
+        },
+        "rotation": -0.15549,
+        "position": {
+          "x": -250.23965,
+          "y": -1877.40325
+        },
+        "anchorElevation": 0,
+        "width": 5.22005,
+        "height": 5.22005,
+        "tall": 5.22005,
+        "elevation": -304.09517
+      },
+      "s": {
+        "all.color": "#DDDDDD",
+        "shape3d": "billboard",
+        "shape3d.color": "rgb(255,255,255)",
+        "2d.selectable": false,
+        "3d.selectable": false,
+        "shape3d.reverse.flip": true,
+        "2d.editable": false,
+        "3d.editable": false,
+        "2d.movable": false,
+        "3d.movable": false,
+        "envmap": 0.84,
+        "shadow.cast": false,
+        "shadow.receive": false,
+        "texture.cache": true
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 34899,
+      "p": {
+        "parent": {
+          "__i": 34894
+        },
+        "rotation": -0.15549,
+        "position": {
+          "x": -1715.38521,
+          "y": -2972.96035
+        },
+        "anchorElevation": 0,
+        "width": 5.22005,
+        "height": 5.22005,
+        "tall": 5.22005,
+        "elevation": -298.09517
+      },
+      "s": {
+        "all.color": "#DDDDDD",
+        "shape3d": "billboard",
+        "shape3d.color": "rgb(255,255,255)",
+        "2d.selectable": false,
+        "3d.selectable": false,
+        "shape3d.reverse.flip": true,
+        "2d.editable": false,
+        "3d.editable": false,
+        "2d.movable": false,
+        "3d.movable": false,
+        "envmap": 0.84,
+        "shadow.cast": false,
+        "shadow.receive": false,
+        "texture.cache": true
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 34900,
+      "p": {
+        "parent": {
+          "__i": 34894
+        },
+        "rotation": -0.15549,
+        "position": {
+          "x": -1773.17844,
+          "y": -1265.26217
+        },
+        "anchorElevation": 0,
+        "width": 5.22005,
+        "height": 5.22005,
+        "tall": 5.22005,
+        "elevation": -70.51409
+      },
+      "s": {
+        "all.color": "#DDDDDD",
+        "shape3d": "billboard",
+        "shape3d.color": "rgb(255,255,255)",
+        "2d.selectable": false,
+        "3d.selectable": false,
+        "shape3d.reverse.flip": true,
+        "2d.editable": false,
+        "3d.editable": false,
+        "2d.movable": false,
+        "3d.movable": false,
+        "envmap": 0.84,
+        "shadow.cast": false,
+        "shadow.receive": false,
+        "texture.cache": true
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 34901,
+      "p": {
+        "parent": {
+          "__i": 34894
+        },
+        "rotation": -0.35711,
+        "position": {
+          "x": -2745.47719,
+          "y": -797.10269
+        },
+        "anchorElevation": 0,
+        "width": 5.22005,
+        "height": 5.22005,
+        "tall": 5.22005,
+        "elevation": -1.55013
+      },
+      "s": {
+        "all.color": "#DDDDDD",
+        "shape3d": "billboard",
+        "shape3d.color": "rgb(255,255,255)",
+        "2d.selectable": false,
+        "3d.selectable": false,
+        "shape3d.reverse.flip": true,
+        "2d.editable": false,
+        "3d.editable": false,
+        "2d.movable": false,
+        "3d.movable": false,
+        "envmap": 0.84,
+        "shadow.cast": false,
+        "shadow.receive": false,
+        "texture.cache": true
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 34902,
+      "p": {
+        "parent": {
+          "__i": 34894
+        },
+        "rotation": -0.35711,
+        "position": {
+          "x": -3551.65889,
+          "y": -749.90645
+        },
+        "anchorElevation": 0,
+        "width": 5.22005,
+        "height": 5.22005,
+        "tall": 5.22005,
+        "elevation": 740.68952
+      },
+      "s": {
+        "all.color": "#DDDDDD",
+        "shape3d": "billboard",
+        "shape3d.color": "rgb(255,255,255)",
+        "2d.selectable": false,
+        "3d.selectable": false,
+        "shape3d.reverse.flip": true,
+        "2d.editable": false,
+        "3d.editable": false,
+        "2d.movable": false,
+        "3d.movable": false,
+        "envmap": 0.84,
+        "shadow.cast": false,
+        "shadow.receive": false,
+        "texture.cache": true
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 34903,
+      "p": {
+        "parent": {
+          "__i": 34894
+        },
+        "rotation": -0.35711,
+        "position": {
+          "x": -3889.2294,
+          "y": -1250.89857
+        },
+        "anchorElevation": 0,
+        "width": 5.22005,
+        "height": 5.22005,
+        "tall": 5.22005,
+        "elevation": 498.41925
+      },
+      "s": {
+        "all.color": "#DDDDDD",
+        "shape3d": "billboard",
+        "shape3d.color": "rgb(255,255,255)",
+        "2d.selectable": false,
+        "3d.selectable": false,
+        "shape3d.reverse.flip": true,
+        "2d.editable": false,
+        "3d.editable": false,
+        "2d.movable": false,
+        "3d.movable": false,
+        "envmap": 0.84,
+        "shadow.cast": false,
+        "shadow.receive": false,
+        "texture.cache": true
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 34904,
+      "p": {
+        "parent": {
+          "__i": 34894
+        },
+        "rotation": -0.35711,
+        "position": {
+          "x": -5006.62078,
+          "y": -623.96646
+        },
+        "anchorElevation": 0,
+        "width": 5.22005,
+        "height": 5.22005,
+        "tall": 5.22005,
+        "elevation": 504.41925
+      },
+      "s": {
+        "all.color": "#DDDDDD",
+        "shape3d": "billboard",
+        "shape3d.color": "rgb(255,255,255)",
+        "2d.selectable": false,
+        "3d.selectable": false,
+        "shape3d.reverse.flip": true,
+        "2d.editable": false,
+        "3d.editable": false,
+        "2d.movable": false,
+        "3d.movable": false,
+        "envmap": 0.84,
+        "shadow.cast": false,
+        "shadow.receive": false,
+        "texture.cache": true
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 34905,
+      "p": {
+        "parent": {
+          "__i": 34894
+        },
+        "rotation": -0.35711,
+        "position": {
+          "x": -3684.46395,
+          "y": -1675.70872
+        },
+        "anchorElevation": 0,
+        "width": 5.22005,
+        "height": 5.22005,
+        "tall": 5.22005,
+        "elevation": 3.67151
+      },
+      "s": {
+        "all.color": "#DDDDDD",
+        "shape3d": "billboard",
+        "shape3d.color": "rgb(255,255,255)",
+        "2d.selectable": false,
+        "3d.selectable": false,
+        "shape3d.reverse.flip": true,
+        "2d.editable": false,
+        "3d.editable": false,
+        "2d.movable": false,
+        "3d.movable": false,
+        "envmap": 0.84,
+        "shadow.cast": false,
+        "shadow.receive": false,
+        "texture.cache": true
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 34906,
+      "p": {
+        "parent": {
+          "__i": 34894
+        },
+        "rotation": -0.35711,
+        "position": {
+          "x": -2379.0758,
+          "y": -781.09143
+        },
+        "anchorElevation": 0,
+        "width": 5.22005,
+        "height": 5.22005,
+        "tall": 5.22005,
+        "elevation": 234.72014
+      },
+      "s": {
+        "all.color": "#DDDDDD",
+        "shape3d": "billboard",
+        "shape3d.color": "rgb(255,255,255)",
+        "2d.selectable": false,
+        "3d.selectable": false,
+        "shape3d.reverse.flip": true,
+        "2d.editable": false,
+        "3d.editable": false,
+        "2d.movable": false,
+        "3d.movable": false,
+        "envmap": 0.84,
+        "shadow.cast": false,
+        "shadow.receive": false,
+        "texture.cache": true
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 34907,
+      "p": {
+        "parent": {
+          "__i": 34894
+        },
+        "rotation": -0.35711,
+        "position": {
+          "x": -3602.01006,
+          "y": -2039.57288
+        },
+        "anchorElevation": 0,
+        "width": 5.22005,
+        "height": 5.22005,
+        "tall": 5.22005,
+        "elevation": 600.22914
+      },
+      "s": {
+        "all.color": "#DDDDDD",
+        "shape3d": "billboard",
+        "shape3d.color": "rgb(255,255,255)",
+        "2d.selectable": false,
+        "3d.selectable": false,
+        "shape3d.reverse.flip": true,
+        "2d.editable": false,
+        "3d.editable": false,
+        "2d.movable": false,
+        "3d.movable": false,
+        "envmap": 0.84,
+        "shadow.cast": false,
+        "shadow.receive": false,
+        "texture.cache": true
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 34908,
+      "p": {
+        "parent": {
+          "__i": 34894
+        },
+        "rotation": -0.15549,
+        "position": {
+          "x": -1903.52724,
+          "y": -3217.34785
+        },
+        "anchorElevation": 0,
+        "width": 5.22005,
+        "height": 5.22005,
+        "tall": 5.22005,
+        "elevation": 594.22914
+      },
+      "s": {
+        "all.color": "#DDDDDD",
+        "shape3d": "billboard",
+        "shape3d.color": "rgb(255,255,255)",
+        "2d.selectable": false,
+        "3d.selectable": false,
+        "shape3d.reverse.flip": true,
+        "2d.editable": false,
+        "3d.editable": false,
+        "2d.movable": false,
+        "3d.movable": false,
+        "envmap": 0.84,
+        "shadow.cast": false,
+        "shadow.receive": false,
+        "texture.cache": true
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 34909,
+      "p": {
+        "parent": {
+          "__i": 34894
+        },
+        "rotation": -0.15549,
+        "position": {
+          "x": -238.2912,
+          "y": -1880.30089
+        },
+        "anchorElevation": 0,
+        "width": 5.22005,
+        "height": 5.22005,
+        "tall": 5.22005,
+        "elevation": 145.96338
+      },
+      "s": {
+        "all.color": "#DDDDDD",
+        "shape3d": "billboard",
+        "shape3d.color": "rgb(255,255,255)",
+        "2d.selectable": false,
+        "3d.selectable": false,
+        "shape3d.reverse.flip": true,
+        "2d.editable": false,
+        "3d.editable": false,
+        "2d.movable": false,
+        "3d.movable": false,
+        "envmap": 0.84,
+        "shadow.cast": false,
+        "shadow.receive": false,
+        "texture.cache": true
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 34910,
+      "p": {
+        "parent": {
+          "__i": 34894
+        },
+        "rotation": -0.15549,
+        "position": {
+          "x": -603.57465,
+          "y": -1612.5298
+        },
+        "anchorElevation": 0,
+        "width": 5.22005,
+        "height": 5.22005,
+        "tall": 5.22005,
+        "elevation": -502.29787
+      },
+      "s": {
+        "all.color": "#DDDDDD",
+        "shape3d": "billboard",
+        "shape3d.color": "rgb(255,255,255)",
+        "2d.selectable": false,
+        "3d.selectable": false,
+        "shape3d.reverse.flip": true,
+        "2d.editable": false,
+        "3d.editable": false,
+        "2d.movable": false,
+        "3d.movable": false,
+        "envmap": 0.84,
+        "shadow.cast": false,
+        "shadow.receive": false,
+        "texture.cache": true
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 34911,
+      "p": {
+        "parent": {
+          "__i": 34894
+        },
+        "rotation": -0.15549,
+        "position": {
+          "x": -1860.53593,
+          "y": -3227.77374
+        },
+        "anchorElevation": 0,
+        "width": 5.22005,
+        "height": 5.22005,
+        "tall": 5.22005,
+        "elevation": -508.29787
+      },
+      "s": {
+        "all.color": "#DDDDDD",
+        "shape3d": "billboard",
+        "shape3d.color": "rgb(255,255,255)",
+        "2d.selectable": false,
+        "3d.selectable": false,
+        "shape3d.reverse.flip": true,
+        "2d.editable": false,
+        "3d.editable": false,
+        "2d.movable": false,
+        "3d.movable": false,
+        "envmap": 0.84,
+        "shadow.cast": false,
+        "shadow.receive": false,
+        "texture.cache": true
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 34912,
+      "p": {
+        "parent": {
+          "__i": 34894
+        },
+        "rotation": -0.15549,
+        "position": {
+          "x": -2162.48635,
+          "y": -3333.73274
+        },
+        "anchorElevation": 0,
+        "width": 5.22005,
+        "height": 5.22005,
+        "tall": 5.22005,
+        "elevation": -7.55013
+      },
+      "s": {
+        "all.color": "#DDDDDD",
+        "shape3d": "billboard",
+        "shape3d.color": "rgb(255,255,255)",
+        "2d.selectable": false,
+        "3d.selectable": false,
+        "shape3d.reverse.flip": true,
+        "2d.editable": false,
+        "3d.editable": false,
+        "2d.movable": false,
+        "3d.movable": false,
+        "envmap": 0.84,
+        "shadow.cast": false,
+        "shadow.receive": false,
+        "texture.cache": true
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 34913,
+      "p": {
+        "parent": {
+          "__i": 34894
+        },
+        "rotation": -0.35711,
+        "position": {
+          "x": -3397.00105,
+          "y": -2116.06332
+        },
+        "anchorElevation": 0,
+        "width": 5.22005,
+        "height": 5.22005,
+        "tall": 5.22005,
+        "elevation": 82.10302
+      },
+      "s": {
+        "all.color": "#DDDDDD",
+        "shape3d": "billboard",
+        "shape3d.color": "rgb(255,255,255)",
+        "2d.selectable": false,
+        "3d.selectable": false,
+        "shape3d.reverse.flip": true,
+        "2d.editable": false,
+        "3d.editable": false,
+        "2d.movable": false,
+        "3d.movable": false,
+        "envmap": 0.84,
+        "shadow.cast": false,
+        "shadow.receive": false,
+        "texture.cache": true
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 34914,
+      "p": {
+        "parent": {
+          "__i": 34894
+        },
+        "rotation": -0.35711,
+        "position": {
+          "x": -4738.93486,
+          "y": -723.84212
+        },
+        "anchorElevation": 0,
+        "width": 5.22005,
+        "height": 5.22005,
+        "tall": 5.22005,
+        "elevation": 746.68952
+      },
+      "s": {
+        "all.color": "#DDDDDD",
+        "shape3d": "billboard",
+        "shape3d.color": "rgb(255,255,255)",
+        "2d.selectable": false,
+        "3d.selectable": false,
+        "shape3d.reverse.flip": true,
+        "2d.editable": false,
+        "3d.editable": false,
+        "2d.movable": false,
+        "3d.movable": false,
+        "envmap": 0.84,
+        "shadow.cast": false,
+        "shadow.receive": false,
+        "texture.cache": true
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 34915,
+      "p": {
+        "parent": {
+          "__i": 34894
+        },
+        "rotation": -0.35711,
+        "position": {
+          "x": 369.75351,
+          "y": -2213.01542
+        },
+        "anchorElevation": 0,
+        "width": 5.22005,
+        "height": 5.22005,
+        "tall": 5.22005,
+        "elevation": 16.44986
+      },
+      "s": {
+        "all.color": "#DDDDDD",
+        "shape3d": "billboard",
+        "shape3d.color": "rgb(255,255,255)",
+        "2d.selectable": false,
+        "3d.selectable": false,
+        "shape3d.reverse.flip": true,
+        "2d.editable": false,
+        "3d.editable": false,
+        "2d.movable": false,
+        "3d.movable": false,
+        "envmap": 0.84,
+        "shadow.cast": false,
+        "shadow.receive": false,
+        "texture.cache": true
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 34916,
+      "p": {
+        "parent": {
+          "__i": 34894
+        },
+        "rotation": -0.35711,
+        "position": {
+          "x": -2013.24665,
+          "y": -1016.24525
+        },
+        "anchorElevation": 0,
+        "width": 5.22005,
+        "height": 5.22005,
+        "tall": 5.22005,
+        "elevation": 79.10303
+      },
+      "s": {
+        "all.color": "#DDDDDD",
+        "shape3d": "billboard",
+        "shape3d.color": "rgb(255,255,255)",
+        "2d.selectable": false,
+        "3d.selectable": false,
+        "shape3d.reverse.flip": true,
+        "2d.editable": false,
+        "3d.editable": false,
+        "2d.movable": false,
+        "3d.movable": false,
+        "envmap": 0.84,
+        "shadow.cast": false,
+        "shadow.receive": false,
+        "texture.cache": true
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 34917,
+      "p": {
+        "parent": {
+          "__i": 34894
+        },
+        "rotation": -0.35711,
+        "position": {
+          "x": -2544.55549,
+          "y": -1117.87226
+        },
+        "anchorElevation": 0,
+        "width": 5.22005,
+        "height": 5.22005,
+        "tall": 5.22005,
+        "elevation": 382.54446
+      },
+      "s": {
+        "all.color": "#DDDDDD",
+        "shape3d": "billboard",
+        "shape3d.color": "rgb(255,255,255)",
+        "2d.selectable": false,
+        "3d.selectable": false,
+        "shape3d.reverse.flip": true,
+        "2d.editable": false,
+        "3d.editable": false,
+        "2d.movable": false,
+        "3d.movable": false,
+        "envmap": 0.84,
+        "shadow.cast": false,
+        "shadow.receive": false,
+        "texture.cache": true
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 34918,
+      "p": {
+        "parent": {
+          "__i": 34894
+        },
+        "rotation": 0.74309,
+        "position": {
+          "x": 910.73281,
+          "y": -1330.67429
+        },
+        "anchorElevation": 0,
+        "width": 5.22005,
+        "height": 5.22005,
+        "tall": 5.22005,
+        "elevation": -2.32849
+      },
+      "s": {
+        "all.color": "#DDDDDD",
+        "shape3d": "billboard",
+        "shape3d.color": "rgb(255,255,255)",
+        "shape3d.reverse.flip": true,
+        "2d.selectable": false,
+        "3d.selectable": false,
+        "2d.editable": false,
+        "3d.editable": false,
+        "2d.movable": false,
+        "3d.movable": false,
+        "envmap": 0.84,
+        "shadow.cast": false,
+        "shadow.receive": false,
+        "texture.cache": true
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 34919,
+      "p": {
+        "parent": {
+          "__i": 34894
+        },
+        "rotation": 0.74309,
+        "position": {
+          "x": 535.47826,
+          "y": -2356.5855
+        },
+        "anchorElevation": 0,
+        "width": 5.22005,
+        "height": 5.22005,
+        "tall": 5.22005,
+        "elevation": 121.80665
+      },
+      "s": {
+        "all.color": "#DDDDDD",
+        "shape3d": "billboard",
+        "shape3d.color": "rgb(255,255,255)",
+        "shape3d.reverse.flip": true,
+        "2d.selectable": false,
+        "3d.selectable": false,
+        "2d.editable": false,
+        "3d.editable": false,
+        "2d.movable": false,
+        "3d.movable": false,
+        "envmap": 0.84,
+        "shadow.cast": false,
+        "shadow.receive": false,
+        "texture.cache": true
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 34920,
+      "p": {
+        "parent": {
+          "__i": 34894
+        },
+        "rotation": 0.74309,
+        "position": {
+          "x": 1807.40829,
+          "y": 408.92736
+        },
+        "anchorElevation": 0,
+        "width": 5.22005,
+        "height": 5.22005,
+        "tall": 5.22005,
+        "elevation": -310.09516
+      },
+      "s": {
+        "all.color": "#DDDDDD",
+        "shape3d": "billboard",
+        "shape3d.color": "rgb(255,255,255)",
+        "shape3d.reverse.flip": true,
+        "2d.selectable": false,
+        "3d.selectable": false,
+        "2d.editable": false,
+        "3d.editable": false,
+        "2d.movable": false,
+        "3d.movable": false,
+        "envmap": 0.84,
+        "shadow.cast": false,
+        "shadow.receive": false,
+        "texture.cache": true
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 34921,
+      "p": {
+        "parent": {
+          "__i": 34894
+        },
+        "rotation": 0.94471,
+        "position": {
+          "x": 4759.20253,
+          "y": -1166.81253
+        },
+        "anchorElevation": 0,
+        "width": 5.22005,
+        "height": 5.22005,
+        "tall": 5.22005,
+        "elevation": -165.27085
+      },
+      "s": {
+        "all.color": "#DDDDDD",
+        "shape3d": "billboard",
+        "shape3d.color": "rgb(255,255,255)",
+        "shape3d.reverse.flip": true,
+        "2d.selectable": false,
+        "3d.selectable": false,
+        "2d.editable": false,
+        "3d.editable": false,
+        "2d.movable": false,
+        "3d.movable": false,
+        "envmap": 0.84,
+        "shadow.cast": false,
+        "shadow.receive": false,
+        "texture.cache": true
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 34922,
+      "p": {
+        "parent": {
+          "__i": 34894
+        },
+        "rotation": 0.94471,
+        "position": {
+          "x": 4122.47199,
+          "y": 1765.08321
+        },
+        "anchorElevation": 0,
+        "width": 5.22005,
+        "height": 5.22005,
+        "tall": 5.22005,
+        "elevation": -366.16273
+      },
+      "s": {
+        "all.color": "#DDDDDD",
+        "shape3d": "billboard",
+        "shape3d.color": "rgb(255,255,255)",
+        "shape3d.reverse.flip": true,
+        "2d.selectable": false,
+        "3d.selectable": false,
+        "2d.editable": false,
+        "3d.editable": false,
+        "2d.movable": false,
+        "3d.movable": false,
+        "envmap": 0.84,
+        "shadow.cast": false,
+        "shadow.receive": false,
+        "texture.cache": true
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 34923,
+      "p": {
+        "parent": {
+          "__i": 34894
+        },
+        "rotation": 0.94471,
+        "position": {
+          "x": 4228.23259,
+          "y": 1887.71887
+        },
+        "anchorElevation": 0,
+        "width": 5.22005,
+        "height": 5.22005,
+        "tall": 5.22005,
+        "elevation": -304.09517
+      },
+      "s": {
+        "all.color": "#DDDDDD",
+        "shape3d": "billboard",
+        "shape3d.color": "rgb(255,255,255)",
+        "shape3d.reverse.flip": true,
+        "2d.selectable": false,
+        "3d.selectable": false,
+        "2d.editable": false,
+        "3d.editable": false,
+        "2d.movable": false,
+        "3d.movable": false,
+        "envmap": 0.84,
+        "shadow.cast": false,
+        "shadow.receive": false,
+        "texture.cache": true
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 34924,
+      "p": {
+        "parent": {
+          "__i": 34894
+        },
+        "rotation": 0.94471,
+        "position": {
+          "x": 4603.56474,
+          "y": -450.40731
+        },
+        "anchorElevation": 0,
+        "width": 5.22005,
+        "height": 5.22005,
+        "tall": 5.22005,
+        "elevation": -298.09517
+      },
+      "s": {
+        "all.color": "#DDDDDD",
+        "shape3d": "billboard",
+        "shape3d.color": "rgb(255,255,255)",
+        "shape3d.reverse.flip": true,
+        "2d.selectable": false,
+        "3d.selectable": false,
+        "2d.editable": false,
+        "3d.editable": false,
+        "2d.movable": false,
+        "3d.movable": false,
+        "envmap": 0.84,
+        "shadow.cast": false,
+        "shadow.receive": false,
+        "texture.cache": true
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 34925,
+      "p": {
+        "parent": {
+          "__i": 34894
+        },
+        "rotation": 0.94471,
+        "position": {
+          "x": 2598.69964,
+          "y": 462.31215
+        },
+        "anchorElevation": 0,
+        "width": 5.22005,
+        "height": 5.22005,
+        "tall": 5.22005,
+        "elevation": -70.51409
+      },
+      "s": {
+        "all.color": "#DDDDDD",
+        "shape3d": "billboard",
+        "shape3d.color": "rgb(255,255,255)",
+        "shape3d.reverse.flip": true,
+        "2d.selectable": false,
+        "3d.selectable": false,
+        "2d.editable": false,
+        "3d.editable": false,
+        "2d.movable": false,
+        "3d.movable": false,
+        "envmap": 0.84,
+        "shadow.cast": false,
+        "shadow.receive": false,
+        "texture.cache": true
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 34926,
+      "p": {
+        "parent": {
+          "__i": 34894
+        },
+        "rotation": 0.74309,
+        "position": {
+          "x": 1469.12838,
+          "y": -403.32503
+        },
+        "anchorElevation": 0,
+        "width": 5.22005,
+        "height": 5.22005,
+        "tall": 5.22005,
+        "elevation": -1.55013
+      },
+      "s": {
+        "all.color": "#DDDDDD",
+        "shape3d": "billboard",
+        "shape3d.color": "rgb(255,255,255)",
+        "shape3d.reverse.flip": true,
+        "2d.selectable": false,
+        "3d.selectable": false,
+        "2d.editable": false,
+        "3d.editable": false,
+        "2d.movable": false,
+        "3d.movable": false,
+        "envmap": 0.84,
+        "shadow.cast": false,
+        "shadow.receive": false,
+        "texture.cache": true
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 34927,
+      "p": {
+        "parent": {
+          "__i": 34894
+        },
+        "rotation": 0.74309,
+        "position": {
+          "x": 925.86104,
+          "y": -1316.77495
+        },
+        "anchorElevation": 0,
+        "width": 5.22005,
+        "height": 5.22005,
+        "tall": 5.22005,
+        "elevation": 740.68952
+      },
+      "s": {
+        "all.color": "#DDDDDD",
+        "shape3d": "billboard",
+        "shape3d.color": "rgb(255,255,255)",
+        "shape3d.reverse.flip": true,
+        "2d.selectable": false,
+        "3d.selectable": false,
+        "2d.editable": false,
+        "3d.editable": false,
+        "2d.movable": false,
+        "3d.movable": false,
+        "envmap": 0.84,
+        "shadow.cast": false,
+        "shadow.receive": false,
+        "texture.cache": true
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 34928,
+      "p": {
+        "parent": {
+          "__i": 34894
+        },
+        "rotation": 0.74309,
+        "position": {
+          "x": 1299.06801,
+          "y": -1998.15201
+        },
+        "anchorElevation": 0,
+        "width": 5.22005,
+        "height": 5.22005,
+        "tall": 5.22005,
+        "elevation": 498.41925
+      },
+      "s": {
+        "all.color": "#DDDDDD",
+        "shape3d": "billboard",
+        "shape3d.color": "rgb(255,255,255)",
+        "shape3d.reverse.flip": true,
+        "2d.selectable": false,
+        "3d.selectable": false,
+        "2d.editable": false,
+        "3d.editable": false,
+        "2d.movable": false,
+        "3d.movable": false,
+        "envmap": 0.84,
+        "shadow.cast": false,
+        "shadow.receive": false,
+        "texture.cache": true
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 34929,
+      "p": {
+        "parent": {
+          "__i": 34894
+        },
+        "rotation": 0.74309,
+        "position": {
+          "x": -101.62345,
+          "y": -2941.93414
+        },
+        "anchorElevation": 0,
+        "width": 5.22005,
+        "height": 5.22005,
+        "tall": 5.22005,
+        "elevation": 504.41925
+      },
+      "s": {
+        "all.color": "#DDDDDD",
+        "shape3d": "billboard",
+        "shape3d.color": "rgb(255,255,255)",
+        "shape3d.reverse.flip": true,
+        "2d.selectable": false,
+        "3d.selectable": false,
+        "2d.editable": false,
+        "3d.editable": false,
+        "2d.movable": false,
+        "3d.movable": false,
+        "envmap": 0.84,
+        "shadow.cast": false,
+        "shadow.receive": false,
+        "texture.cache": true
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 34930,
+      "p": {
+        "parent": {
+          "__i": 34894
+        },
+        "rotation": 0.74309,
+        "position": {
+          "x": 1913.24378,
+          "y": -2003.08325
+        },
+        "anchorElevation": 0,
+        "width": 5.22005,
+        "height": 5.22005,
+        "tall": 5.22005,
+        "elevation": 3.67151
+      },
+      "s": {
+        "all.color": "#DDDDDD",
+        "shape3d": "billboard",
+        "shape3d.color": "rgb(255,255,255)",
+        "shape3d.reverse.flip": true,
+        "2d.selectable": false,
+        "3d.selectable": false,
+        "2d.editable": false,
+        "3d.editable": false,
+        "2d.movable": false,
+        "3d.movable": false,
+        "envmap": 0.84,
+        "shadow.cast": false,
+        "shadow.receive": false,
+        "texture.cache": true
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 34931,
+      "p": {
+        "parent": {
+          "__i": 34894
+        },
+        "rotation": 0.74309,
+        "position": {
+          "x": 1672.82619,
+          "y": 33.32994
+        },
+        "anchorElevation": 0,
+        "width": 5.22005,
+        "height": 5.22005,
+        "tall": 5.22005,
+        "elevation": 234.72014
+      },
+      "s": {
+        "all.color": "#DDDDDD",
+        "shape3d": "billboard",
+        "shape3d.color": "rgb(255,255,255)",
+        "shape3d.reverse.flip": true,
+        "2d.selectable": false,
+        "3d.selectable": false,
+        "2d.editable": false,
+        "3d.editable": false,
+        "2d.movable": false,
+        "3d.movable": false,
+        "envmap": 0.84,
+        "shadow.cast": false,
+        "shadow.receive": false,
+        "texture.cache": true
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 34932,
+      "p": {
+        "parent": {
+          "__i": 34894
+        },
+        "rotation": 0.74309,
+        "position": {
+          "x": 2382.9552,
+          "y": -2115.72995
+        },
+        "anchorElevation": 0,
+        "width": 5.22005,
+        "height": 5.22005,
+        "tall": 5.22005,
+        "elevation": 600.22914
+      },
+      "s": {
+        "all.color": "#DDDDDD",
+        "shape3d": "billboard",
+        "shape3d.color": "rgb(255,255,255)",
+        "shape3d.reverse.flip": true,
+        "2d.selectable": false,
+        "3d.selectable": false,
+        "2d.editable": false,
+        "3d.editable": false,
+        "2d.movable": false,
+        "3d.movable": false,
+        "envmap": 0.84,
+        "shadow.cast": false,
+        "shadow.receive": false,
+        "texture.cache": true
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 34933,
+      "p": {
+        "parent": {
+          "__i": 34894
+        },
+        "rotation": 0.94471,
+        "position": {
+          "x": 4771.38509,
+          "y": -810.17255
+        },
+        "anchorElevation": 0,
+        "width": 5.22005,
+        "height": 5.22005,
+        "tall": 5.22005,
+        "elevation": 594.22914
+      },
+      "s": {
+        "all.color": "#DDDDDD",
+        "shape3d": "billboard",
+        "shape3d.color": "rgb(255,255,255)",
+        "shape3d.reverse.flip": true,
+        "2d.selectable": false,
+        "3d.selectable": false,
+        "2d.editable": false,
+        "3d.editable": false,
+        "2d.movable": false,
+        "3d.movable": false,
+        "envmap": 0.84,
+        "shadow.cast": false,
+        "shadow.receive": false,
+        "texture.cache": true
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 34934,
+      "p": {
+        "parent": {
+          "__i": 34894
+        },
+        "rotation": 0.94471,
+        "position": {
+          "x": 4238.81992,
+          "y": 1899.9955
+        },
+        "anchorElevation": 0,
+        "width": 5.22005,
+        "height": 5.22005,
+        "tall": 5.22005,
+        "elevation": 145.96338
+      },
+      "s": {
+        "all.color": "#DDDDDD",
+        "shape3d": "billboard",
+        "shape3d.color": "rgb(255,255,255)",
+        "shape3d.reverse.flip": true,
+        "2d.selectable": false,
+        "3d.selectable": false,
+        "2d.editable": false,
+        "3d.editable": false,
+        "2d.movable": false,
+        "3d.movable": false,
+        "envmap": 0.84,
+        "shadow.cast": false,
+        "shadow.receive": false,
+        "texture.cache": true
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 34935,
+      "p": {
+        "parent": {
+          "__i": 34894
+        },
+        "rotation": 0.94471,
+        "position": {
+          "x": 3708.45824,
+          "y": 1627.52351
+        },
+        "anchorElevation": 0,
+        "width": 5.22005,
+        "height": 5.22005,
+        "tall": 5.22005,
+        "elevation": -502.29787
+      },
+      "s": {
+        "all.color": "#DDDDDD",
+        "shape3d": "billboard",
+        "shape3d.color": "rgb(255,255,255)",
+        "shape3d.reverse.flip": true,
+        "2d.selectable": false,
+        "3d.selectable": false,
+        "2d.editable": false,
+        "3d.editable": false,
+        "2d.movable": false,
+        "3d.movable": false,
+        "envmap": 0.84,
+        "shadow.cast": false,
+        "shadow.receive": false,
+        "texture.cache": true
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 34936,
+      "p": {
+        "parent": {
+          "__i": 34894
+        },
+        "rotation": 0.94471,
+        "position": {
+          "x": 4809.47902,
+          "y": -766.0004
+        },
+        "anchorElevation": 0,
+        "width": 5.22005,
+        "height": 5.22005,
+        "tall": 5.22005,
+        "elevation": -508.29787
+      },
+      "s": {
+        "all.color": "#DDDDDD",
+        "shape3d": "billboard",
+        "shape3d.color": "rgb(255,255,255)",
+        "shape3d.reverse.flip": true,
+        "2d.selectable": false,
+        "3d.selectable": false,
+        "2d.editable": false,
+        "3d.editable": false,
+        "2d.movable": false,
+        "3d.movable": false,
+        "envmap": 0.84,
+        "shadow.cast": false,
+        "shadow.receive": false,
+        "texture.cache": true
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 34937,
+      "p": {
+        "parent": {
+          "__i": 34894
+        },
+        "rotation": 0.94471,
+        "position": {
+          "x": 4748.61522,
+          "y": -1179.08919
+        },
+        "anchorElevation": 0,
+        "width": 5.22005,
+        "height": 5.22005,
+        "tall": 5.22005,
+        "elevation": -7.55013
+      },
+      "s": {
+        "all.color": "#DDDDDD",
+        "shape3d": "billboard",
+        "shape3d.color": "rgb(255,255,255)",
+        "shape3d.reverse.flip": true,
+        "2d.selectable": false,
+        "3d.selectable": false,
+        "2d.editable": false,
+        "3d.editable": false,
+        "2d.movable": false,
+        "3d.movable": false,
+        "envmap": 0.84,
+        "shadow.cast": false,
+        "shadow.receive": false,
+        "texture.cache": true
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 34938,
+      "p": {
+        "parent": {
+          "__i": 34894
+        },
+        "rotation": 0.74309,
+        "position": {
+          "x": 2595.49338,
+          "y": -1920.45667
+        },
+        "anchorElevation": 0,
+        "width": 5.22005,
+        "height": 5.22005,
+        "tall": 5.22005,
+        "elevation": 82.10302
+      },
+      "s": {
+        "all.color": "#DDDDDD",
+        "shape3d": "billboard",
+        "shape3d.color": "rgb(255,255,255)",
+        "shape3d.reverse.flip": true,
+        "2d.selectable": false,
+        "3d.selectable": false,
+        "2d.editable": false,
+        "3d.editable": false,
+        "2d.movable": false,
+        "3d.movable": false,
+        "envmap": 0.84,
+        "shadow.cast": false,
+        "shadow.receive": false,
+        "texture.cache": true
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 34939,
+      "p": {
+        "parent": {
+          "__i": 34894
+        },
+        "rotation": 0.74309,
+        "position": {
+          "x": 175.89352,
+          "y": -2686.96044
+        },
+        "anchorElevation": 0,
+        "width": 5.22005,
+        "height": 5.22005,
+        "tall": 5.22005,
+        "elevation": 746.68952
+      },
+      "s": {
+        "all.color": "#DDDDDD",
+        "shape3d": "billboard",
+        "shape3d.color": "rgb(255,255,255)",
+        "shape3d.reverse.flip": true,
+        "2d.selectable": false,
+        "3d.selectable": false,
+        "2d.editable": false,
+        "3d.editable": false,
+        "2d.movable": false,
+        "3d.movable": false,
+        "envmap": 0.84,
+        "shadow.cast": false,
+        "shadow.receive": false,
+        "texture.cache": true
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 34940,
+      "p": {
+        "parent": {
+          "__i": 34894
+        },
+        "rotation": 0.74309,
+        "position": {
+          "x": 4991.29137,
+          "y": 2418.41221
+        },
+        "anchorElevation": 0,
+        "width": 5.22005,
+        "height": 5.22005,
+        "tall": 5.22005,
+        "elevation": 16.44986
+      },
+      "s": {
+        "all.color": "#DDDDDD",
+        "shape3d": "billboard",
+        "shape3d.color": "rgb(255,255,255)",
+        "shape3d.reverse.flip": true,
+        "2d.selectable": false,
+        "3d.selectable": false,
+        "2d.editable": false,
+        "3d.editable": false,
+        "2d.movable": false,
+        "3d.movable": false,
+        "envmap": 0.84,
+        "shadow.cast": false,
+        "shadow.receive": false,
+        "texture.cache": true
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 34941,
+      "p": {
+        "parent": {
+          "__i": 34894
+        },
+        "rotation": 0.74309,
+        "position": {
+          "x": 2165.89485,
+          "y": 325.15946
+        },
+        "anchorElevation": 0,
+        "width": 5.22005,
+        "height": 5.22005,
+        "tall": 5.22005,
+        "elevation": 79.10303
+      },
+      "s": {
+        "all.color": "#DDDDDD",
+        "shape3d": "billboard",
+        "shape3d.color": "rgb(255,255,255)",
+        "shape3d.reverse.flip": true,
+        "2d.selectable": false,
+        "3d.selectable": false,
+        "2d.editable": false,
+        "3d.editable": false,
+        "2d.movable": false,
+        "3d.movable": false,
+        "envmap": 0.84,
+        "shadow.cast": false,
+        "shadow.receive": false,
+        "texture.cache": true
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 34942,
+      "p": {
+        "parent": {
+          "__i": 34894
+        },
+        "rotation": 0.74309,
+        "position": {
+          "x": 1960.9631,
+          "y": -353.02588
+        },
+        "anchorElevation": 0,
+        "width": 5.22005,
+        "height": 5.22005,
+        "tall": 5.22005,
+        "elevation": 382.54446
+      },
+      "s": {
+        "all.color": "#DDDDDD",
+        "shape3d": "billboard",
+        "shape3d.color": "rgb(255,255,255)",
+        "shape3d.reverse.flip": true,
+        "2d.selectable": false,
+        "3d.selectable": false,
+        "2d.editable": false,
+        "3d.editable": false,
+        "2d.movable": false,
+        "3d.movable": false,
+        "envmap": 0.84,
+        "shadow.cast": false,
+        "shadow.receive": false,
+        "texture.cache": true
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 34943,
+      "p": {
+        "parent": {
+          "__i": 34894
+        },
+        "position": {
+          "x": -3847.74202,
+          "y": 2154.05135
+        },
+        "anchorElevation": 0,
+        "width": 5.22005,
+        "height": 5.22005,
+        "tall": 5.22005,
+        "elevation": -326.58192
+      },
+      "s": {
+        "all.color": "#DDDDDD",
+        "shape3d": "billboard",
+        "shape3d.color": "rgb(255,255,255)",
+        "2d.selectable": false,
+        "3d.selectable": false,
+        "shape3d.reverse.flip": true,
+        "2d.editable": false,
+        "3d.editable": false,
+        "2d.movable": false,
+        "3d.movable": false,
+        "envmap": 0.84,
+        "shadow.cast": false,
+        "shadow.receive": false,
+        "texture.cache": true
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 34944,
+      "p": {
+        "parent": {
+          "__i": 34894
+        },
+        "position": {
+          "x": -2877.31538,
+          "y": 2655.6307
+        },
+        "anchorElevation": 0,
+        "width": 5.22005,
+        "height": 5.22005,
+        "tall": 5.22005,
+        "elevation": -450.71705
+      },
+      "s": {
+        "all.color": "#DDDDDD",
+        "shape3d": "billboard",
+        "shape3d.color": "rgb(255,255,255)",
+        "2d.selectable": false,
+        "3d.selectable": false,
+        "shape3d.reverse.flip": true,
+        "2d.editable": false,
+        "3d.editable": false,
+        "2d.movable": false,
+        "3d.movable": false,
+        "envmap": 0.84,
+        "shadow.cast": false,
+        "shadow.receive": false,
+        "texture.cache": true
+      }
+    },
+    {
+      "c": "ht.Block",
+      "i": 34945,
+      "p": {
+        "displayName": "建筑场景",
+        "position": {
+          "x": 2265.87439,
+          "y": -1543.36415
+        },
+        "scale": {
+          "x": 3.73918,
+          "y": 3.73918
+        },
+        "scaleTall": 3.73918,
+        "width": 2918.20105,
+        "height": 1996.47227,
+        "tall": 370.22999,
+        "elevation": 501.9712
+      },
+      "s": {
+        "texture.cache": true
+      }
+    },
+    {
+      "c": "ht.Block",
+      "i": 34946,
+      "p": {
+        "displayName": "配楼",
+        "parent": {
+          "__i": 34945
+        },
+        "position": {
+          "x": 1670.91937,
+          "y": -1250.23738
+        },
+        "width": 6981.04679,
+        "height": 5035.46793,
+        "tall": 263.0038,
+        "elevation": -2.6175
+      },
+      "s": {
+        "texture.cache": true
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 34947,
+      "p": {
+        "parent": {
+          "__i": 34946
+        },
+        "position": {
+          "x": -960.52789,
+          "y": -1840.52271
+        },
+        "anchorElevation": 0,
+        "width": 1718.15228,
+        "height": 2214.31262,
+        "tall": 203.58337,
+        "elevation": -119.16268
+      },
+      "s": {
+        "shape3d": "models/场景案例/融合夜景/厦门双子塔/配楼_01.json",
+        "wf.visible": "selected",
+        "2d.movable": false,
+        "3d.movable": false,
+        "shape3d.blend": "rgb(134,171,209)",
+        "envmap": 0.5,
+        "shape3d.opacity": 0.4,
+        "2d.selectable": false,
+        "3d.selectable": false,
+        "2d.editable": false,
+        "3d.editable": false,
+        "shape3d.transparent": true,
+        "shape3d.reverse.cull": true,
+        "shadow.receive": false,
+        "texture.cache": true
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 34948,
+      "p": {
+        "parent": {
+          "__i": 34946
+        },
+        "position": {
+          "x": 3413.24804,
+          "y": -826.96692
+        },
+        "anchorElevation": 0,
+        "width": 3496.38944,
+        "height": 4188.92701,
+        "tall": 244.3079,
+        "elevation": -115.4235
+      },
+      "s": {
+        "shape3d": "models/场景案例/融合夜景/厦门双子塔/配楼_05.json",
+        "wf.visible": "selected",
+        "2d.movable": false,
+        "3d.movable": false,
+        "envmap": 0.5,
+        "shape3d.blend": "rgb(134,171,209)",
+        "shape3d.opacity": 0.4,
+        "wf.color": "rgb(247,247,247)",
+        "2d.selectable": false,
+        "3d.selectable": false,
+        "2d.editable": false,
+        "3d.editable": false,
+        "shape3d.transparent": true,
+        "shape3d.reverse.cull": true,
+        "shadow.receive": false,
+        "texture.cache": true
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 34949,
+      "p": {
+        "parent": {
+          "__i": 34946
+        },
+        "position": {
+          "x": 837.81944,
+          "y": -8.04572
+        },
+        "anchorElevation": 0,
+        "width": 2088.81566,
+        "height": 1899.24262,
+        "tall": 203.583,
+        "elevation": -115.4235
+      },
+      "s": {
+        "shape3d": "models/场景案例/融合夜景/厦门双子塔/配楼_04.json",
+        "wf.visible": "selected",
+        "2d.movable": false,
+        "3d.movable": false,
+        "envmap": 0.5,
+        "shape3d.opacity": 0.4,
+        "2d.selectable": false,
+        "3d.selectable": false,
+        "2d.editable": false,
+        "3d.editable": false,
+        "shape3d.transparent": true,
+        "shape3d.reverse.cull": true,
+        "shape3d.blend": "rgb(134,171,209)",
+        "shadow.receive": false,
+        "texture.cache": true
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 34950,
+      "p": {
+        "parent": {
+          "__i": 34946
+        },
+        "position": {
+          "x": 741.50337,
+          "y": -1669.75086
+        },
+        "anchorElevation": 0,
+        "width": 1562.09014,
+        "height": 1444.76852,
+        "tall": 166.53932,
+        "elevation": -134.1194
+      },
+      "s": {
+        "shape3d": "models/场景案例/融合夜景/厦门双子塔/配楼_03.json",
+        "wf.visible": "selected",
+        "shape3d.blend": "rgb(134,171,209)",
+        "2d.movable": false,
+        "3d.movable": false,
+        "envmap": 0.5,
+        "shape3d.opacity": 0.4,
+        "2d.selectable": false,
+        "3d.selectable": false,
+        "2d.editable": false,
+        "3d.editable": false,
+        "shape3d.transparent": true,
+        "shape3d.reverse.cull": true,
+        "shadow.receive": false,
+        "texture.cache": true
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 34951,
+      "p": {
+        "parent": {
+          "__i": 34946
+        },
+        "position": {
+          "x": 871.84661,
+          "y": -3095.29611
+        },
+        "anchorElevation": 0,
+        "width": 3213.87423,
+        "height": 1345.35047,
+        "tall": 166.44135,
+        "elevation": -134.1194
+      },
+      "s": {
+        "shape3d": "models/场景案例/融合夜景/厦门双子塔/配楼_02.json",
+        "wf.visible": "selected",
+        "2d.movable": false,
+        "3d.movable": false,
+        "shape3d.blend": "rgb(134,171,209)",
+        "envmap": 0.5,
+        "shape3d.opacity": 0.4,
+        "2d.selectable": false,
+        "3d.selectable": false,
+        "2d.editable": false,
+        "3d.editable": false,
+        "shape3d.transparent": true,
+        "shape3d.reverse.cull": true,
+        "shadow.receive": false,
+        "texture.cache": true
+      }
+    },
+    {
+      "c": "ht.Block",
+      "i": 34952,
+      "p": {
+        "displayName": "晚上显示",
+        "parent": {
+          "__i": 34945
+        },
+        "position": {
+          "x": -170.36721,
+          "y": -234.43412
+        },
+        "width": 739.78254,
+        "height": 770.48199,
+        "tall": 1181.7212,
+        "elevation": 475.4371
+      },
+      "s": {
+        "texture.cache": true
+      }
+    },
+    {
+      "c": "ht.Block",
+      "i": 34953,
+      "p": {
+        "displayName": "灯光",
+        "parent": {
+          "__i": 34952
+        },
+        "position": {
+          "x": -440.13623,
+          "y": -224.52179
+        },
+        "scale": {
+          "x": 0.7,
+          "y": 0.7
+        },
+        "scaleTall": 0.7,
+        "width": 129.46038,
+        "height": 101.55793,
+        "tall": 198.2924,
+        "elevation": -22.0917
+      },
+      "s": {
+        "texture.cache": true
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 34954,
+      "p": {
+        "parent": {
+          "__i": 34953
+        },
+        "renderLayer": "top",
+        "image": "assets/模型库/通用/光/墙面灯光.png",
+        "rotation": 0.81001,
+        "position": {
+          "x": -438.42974,
+          "y": -222.88699
+        },
+        "anchorElevation": 1,
+        "width": 74.9,
+        "height": 1.4,
+        "tall": 97.3,
+        "elevation": 5.80596
+      },
+      "s": {
+        "shape3d": "billboard",
+        "shape3d.image": "assets/模型库/通用/光/墙面灯光.png",
+        "wf.visible": "selected",
+        "shape3d.transparent": true,
+        "shape3d.color": null,
+        "shape3d.reverse.color": null,
+        "shape3d.autorotate": "y",
+        "2d.selectable": false,
+        "3d.selectable": false,
+        "alwaysOnTop": true,
+        "shape3d.light": false,
+        "texture.cache": true,
+        "shadow.cast": false,
+        "shadow.receive": false
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 34955,
+      "p": {
+        "parent": {
+          "__i": 34953
+        },
+        "image": "assets/模型库/通用/光/星光.png",
+        "position": {
+          "x": -440.13623,
+          "y": -224.52179
+        },
+        "width": 89.6,
+        "height": 1.4,
+        "tall": 89.6,
+        "elevation": 4.28848
+      },
+      "s": {
+        "shape3d": "billboard",
+        "shape3d.image": "assets/模型库/通用/光/星光.png",
+        "shape3d.autorotate": true,
+        "wf.visible": "selected",
+        "shape3d.transparent": true,
+        "2d.selectable": false,
+        "3d.selectable": false,
+        "shape3d.light": false,
+        "texture.cache": true,
+        "shadow.cast": false,
+        "shadow.receive": false
+      }
+    },
+    {
+      "c": "ht.Block",
+      "i": 34956,
+      "p": {
+        "displayName": "灯光",
+        "parent": {
+          "__i": 34952
+        },
+        "position": {
+          "x": -155.85067,
+          "y": 40.86447
+        },
+        "scale": {
+          "x": 0.7,
+          "y": 0.7
+        },
+        "scaleTall": 0.7,
+        "width": 129.46038,
+        "height": 101.55793,
+        "tall": 198.2924,
+        "elevation": -22.0917
+      },
+      "s": {
+        "texture.cache": true
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 34957,
+      "p": {
+        "parent": {
+          "__i": 34956
+        },
+        "renderLayer": "top",
+        "image": "assets/模型库/通用/光/墙面灯光.png",
+        "rotation": 0.81001,
+        "position": {
+          "x": -154.14418,
+          "y": 42.49928
+        },
+        "anchorElevation": 1,
+        "width": 74.9,
+        "height": 1.4,
+        "tall": 97.3,
+        "elevation": 5.80596
+      },
+      "s": {
+        "shape3d": "billboard",
+        "shape3d.image": "assets/模型库/通用/光/墙面灯光.png",
+        "wf.visible": "selected",
+        "shape3d.transparent": true,
+        "shape3d.color": null,
+        "shape3d.reverse.color": null,
+        "shape3d.autorotate": "y",
+        "2d.selectable": false,
+        "3d.selectable": false,
+        "alwaysOnTop": true,
+        "shape3d.light": false,
+        "texture.cache": true,
+        "shadow.cast": false,
+        "shadow.receive": false
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 34958,
+      "p": {
+        "parent": {
+          "__i": 34956
+        },
+        "image": "assets/模型库/通用/光/星光.png",
+        "position": {
+          "x": -155.85067,
+          "y": 40.86447
+        },
+        "width": 89.6,
+        "height": 1.4,
+        "tall": 89.6,
+        "elevation": 4.28848
+      },
+      "s": {
+        "shape3d": "billboard",
+        "shape3d.image": "assets/模型库/通用/光/星光.png",
+        "shape3d.autorotate": true,
+        "wf.visible": "selected",
+        "shape3d.transparent": true,
+        "2d.selectable": false,
+        "3d.selectable": false,
+        "shape3d.light": false,
+        "texture.cache": true,
+        "shadow.cast": false,
+        "shadow.receive": false
+      }
+    },
+    {
+      "c": "ht.Block",
+      "i": 34959,
+      "p": {
+        "displayName": "灯光",
+        "parent": {
+          "__i": 34952
+        },
+        "position": {
+          "x": -211.95846,
+          "y": -387.48967
+        },
+        "scale": {
+          "x": 0.7,
+          "y": 0.7
+        },
+        "scaleTall": 0.7,
+        "width": 129.46038,
+        "height": 101.55793,
+        "tall": 198.2924,
+        "elevation": -22.0917
+      },
+      "s": {
+        "texture.cache": true
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 34960,
+      "p": {
+        "parent": {
+          "__i": 34959
+        },
+        "renderLayer": "top",
+        "image": "assets/模型库/通用/光/墙面灯光.png",
+        "rotation": 0.81001,
+        "position": {
+          "x": -210.25197,
+          "y": -385.85486
+        },
+        "anchorElevation": 1,
+        "width": 74.9,
+        "height": 1.4,
+        "tall": 97.3,
+        "elevation": 5.80596
+      },
+      "s": {
+        "shape3d": "billboard",
+        "shape3d.image": "assets/模型库/通用/光/墙面灯光.png",
+        "wf.visible": "selected",
+        "shape3d.transparent": true,
+        "shape3d.color": null,
+        "shape3d.reverse.color": null,
+        "shape3d.autorotate": "y",
+        "2d.selectable": false,
+        "3d.selectable": false,
+        "alwaysOnTop": true,
+        "shape3d.light": false,
+        "texture.cache": true,
+        "shadow.cast": false,
+        "shadow.receive": false
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 34961,
+      "p": {
+        "parent": {
+          "__i": 34959
+        },
+        "image": "assets/模型库/通用/光/星光.png",
+        "position": {
+          "x": -211.95846,
+          "y": -387.48967
+        },
+        "width": 89.6,
+        "height": 1.4,
+        "tall": 89.6,
+        "elevation": 4.28848
+      },
+      "s": {
+        "shape3d": "billboard",
+        "shape3d.image": "assets/模型库/通用/光/星光.png",
+        "shape3d.autorotate": true,
+        "wf.visible": "selected",
+        "shape3d.transparent": true,
+        "2d.selectable": false,
+        "3d.selectable": false,
+        "shape3d.light": false,
+        "texture.cache": true,
+        "shadow.cast": false,
+        "shadow.receive": false
+      }
+    },
+    {
+      "c": "ht.Block",
+      "i": 34962,
+      "p": {
+        "displayName": "灯光",
+        "parent": {
+          "__i": 34952
+        },
+        "position": {
+          "x": -10.2077,
+          "y": -150.21032
+        },
+        "scale": {
+          "x": 0.7,
+          "y": 0.7
+        },
+        "scaleTall": 0.7,
+        "width": 129.46038,
+        "height": 101.55793,
+        "tall": 198.2924,
+        "elevation": -22.0917
+      },
+      "s": {
+        "texture.cache": true
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 34963,
+      "p": {
+        "parent": {
+          "__i": 34962
+        },
+        "renderLayer": "top",
+        "image": "assets/模型库/通用/光/墙面灯光.png",
+        "rotation": 0.81001,
+        "position": {
+          "x": -8.50121,
+          "y": -148.57551
+        },
+        "anchorElevation": 1,
+        "width": 74.9,
+        "height": 1.4,
+        "tall": 97.3,
+        "elevation": 5.80596
+      },
+      "s": {
+        "shape3d": "billboard",
+        "shape3d.image": "assets/模型库/通用/光/墙面灯光.png",
+        "wf.visible": "selected",
+        "shape3d.transparent": true,
+        "shape3d.color": null,
+        "shape3d.reverse.color": null,
+        "shape3d.autorotate": "y",
+        "2d.selectable": false,
+        "3d.selectable": false,
+        "alwaysOnTop": true,
+        "shape3d.light": false,
+        "texture.cache": true,
+        "shadow.cast": false,
+        "shadow.receive": false
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 34964,
+      "p": {
+        "parent": {
+          "__i": 34962
+        },
+        "image": "assets/模型库/通用/光/星光.png",
+        "position": {
+          "x": -10.2077,
+          "y": -150.21032
+        },
+        "width": 89.6,
+        "height": 1.4,
+        "tall": 89.6,
+        "elevation": 4.28848
+      },
+      "s": {
+        "shape3d": "billboard",
+        "shape3d.image": "assets/模型库/通用/光/星光.png",
+        "shape3d.autorotate": true,
+        "wf.visible": "selected",
+        "shape3d.transparent": true,
+        "2d.selectable": false,
+        "3d.selectable": false,
+        "shape3d.light": false,
+        "texture.cache": true,
+        "shadow.cast": false,
+        "shadow.receive": false
+      }
+    },
+    {
+      "c": "ht.Block",
+      "i": 34965,
+      "p": {
+        "displayName": "灯光",
+        "parent": {
+          "__i": 34952
+        },
+        "position": {
+          "x": -30.94985,
+          "y": -51.79675
+        },
+        "width": 184.63173,
+        "height": 117.28448,
+        "tall": 230.89474,
+        "elevation": 950.85033
+      },
+      "s": {
+        "texture.cache": true
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 34966,
+      "p": {
+        "parent": {
+          "__i": 34965
+        },
+        "renderLayer": "top",
+        "image": "assets/模型库/通用/光/墙面灯光.png",
+        "rotation": 0.81001,
+        "position": {
+          "x": -28.51201,
+          "y": -49.46131
+        },
+        "anchorElevation": 1,
+        "width": 107,
+        "height": 2,
+        "tall": 139,
+        "elevation": 974.40296
+      },
+      "s": {
+        "shape3d": "billboard",
+        "shape3d.image": "assets/模型库/通用/光/墙面灯光.png",
+        "wf.visible": "selected",
+        "shape3d.transparent": true,
+        "shape3d.color": null,
+        "shape3d.reverse.color": null,
+        "shape3d.autorotate": "y",
+        "2d.selectable": false,
+        "3d.selectable": false,
+        "alwaysOnTop": true,
+        "shape3d.light": false,
+        "texture.cache": true,
+        "shadow.cast": false,
+        "shadow.receive": false
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 34967,
+      "p": {
+        "parent": {
+          "__i": 34965
+        },
+        "image": "assets/模型库/通用/光/星光.png",
+        "position": {
+          "x": -30.94985,
+          "y": -51.79675
+        },
+        "scale": {
+          "x": 1.48585,
+          "y": 1.48585
+        },
+        "scaleTall": 1.48585,
+        "width": 128,
+        "height": 2,
+        "tall": 128,
+        "elevation": 972.23513
+      },
+      "s": {
+        "shape3d": "billboard",
+        "shape3d.image": "assets/模型库/通用/光/星光.png",
+        "shape3d.autorotate": true,
+        "wf.visible": "selected",
+        "shape3d.transparent": true,
+        "2d.selectable": false,
+        "3d.selectable": false,
+        "shape3d.light": false,
+        "texture.cache": true,
+        "shadow.cast": false,
+        "shadow.receive": false
+      }
+    },
+    {
+      "c": "ht.Block",
+      "i": 34968,
+      "p": {
+        "displayName": "灯光",
+        "parent": {
+          "__i": 34952
+        },
+        "position": {
+          "x": -378.98444,
+          "y": -455.73757
+        },
+        "width": 184.63173,
+        "height": 117.28448,
+        "tall": 230.89474,
+        "elevation": 950.85033
+      },
+      "s": {
+        "texture.cache": true
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 34969,
+      "p": {
+        "parent": {
+          "__i": 34968
+        },
+        "renderLayer": "top",
+        "image": "assets/模型库/通用/光/墙面灯光.png",
+        "rotation": 0.81001,
+        "position": {
+          "x": -376.5466,
+          "y": -453.40213
+        },
+        "anchorElevation": 1,
+        "width": 107,
+        "height": 2,
+        "tall": 139,
+        "elevation": 974.40296
+      },
+      "s": {
+        "shape3d": "billboard",
+        "shape3d.image": "assets/模型库/通用/光/墙面灯光.png",
+        "wf.visible": "selected",
+        "shape3d.transparent": true,
+        "shape3d.color": null,
+        "shape3d.reverse.color": null,
+        "shape3d.autorotate": "y",
+        "2d.selectable": false,
+        "3d.selectable": false,
+        "alwaysOnTop": true,
+        "shape3d.light": false,
+        "texture.cache": true,
+        "shadow.cast": false,
+        "shadow.receive": false
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 34970,
+      "p": {
+        "parent": {
+          "__i": 34968
+        },
+        "image": "assets/模型库/通用/光/星光.png",
+        "position": {
+          "x": -378.98444,
+          "y": -455.73757
+        },
+        "scale": {
+          "x": 1.48585,
+          "y": 1.48585
+        },
+        "scaleTall": 1.48585,
+        "width": 128,
+        "height": 2,
+        "tall": 128,
+        "elevation": 972.23513
+      },
+      "s": {
+        "shape3d": "billboard",
+        "shape3d.image": "assets/模型库/通用/光/星光.png",
+        "shape3d.autorotate": true,
+        "wf.visible": "selected",
+        "shape3d.transparent": true,
+        "2d.selectable": false,
+        "3d.selectable": false,
+        "shape3d.light": false,
+        "texture.cache": true,
+        "shadow.cast": false,
+        "shadow.receive": false
+      }
+    },
+    {
+      "c": "ht.Light",
+      "i": 34971,
+      "p": {
+        "parent": {
+          "__i": 34952
+        },
+        "position": {
+          "x": -104.20612,
+          "y": 140.80688
+        },
+        "elevation": -72.81111
+      },
+      "s": {
+        "light.color": "#FEB64D",
+        "shape3d.color": "#FEB64D",
+        "light.range": 290,
+        "transparent.mask": true,
+        "texture.cache": true
+      }
+    },
+    {
+      "c": "ht.Light",
+      "i": 34972,
+      "p": {
+        "parent": {
+          "__i": 34952
+        },
+        "position": {
+          "x": -530.25848,
+          "y": -387.09206
+        },
+        "elevation": -72.81111
+      },
+      "s": {
+        "light.color": "#FEB64D",
+        "shape3d.color": "#FEB64D",
+        "light.range": 290,
+        "transparent.mask": true,
+        "texture.cache": true
+      }
+    },
+    {
+      "c": "ht.Light",
+      "i": 34973,
+      "p": {
+        "parent": {
+          "__i": 34952
+        },
+        "position": {
+          "x": 189.52406,
+          "y": -50.87375
+        },
+        "elevation": -72.81111
+      },
+      "s": {
+        "light.color": "#FEB64D",
+        "shape3d.color": "#FEB64D",
+        "light.range": 580,
+        "transparent.mask": true,
+        "light.intensity": 0.82,
+        "texture.cache": true
+      }
+    },
+    {
+      "c": "ht.Light",
+      "i": 34974,
+      "p": {
+        "parent": {
+          "__i": 34952
+        },
+        "position": {
+          "x": -261.04203,
+          "y": -609.67511
+        },
+        "elevation": -72.81111
+      },
+      "s": {
+        "light.color": "#FEB64D",
+        "shape3d.color": "#FEB64D",
+        "light.range": 580,
+        "transparent.mask": true,
+        "light.intensity": 0.82,
+        "texture.cache": true
+      }
+    },
+    {
+      "c": "ht.Light",
+      "i": 34975,
+      "p": {
+        "parent": {
+          "__i": 34952
+        },
+        "position": {
+          "x": -236.81554,
+          "y": -146.34663
+        },
+        "elevation": 953.01849
+      },
+      "s": {
+        "light.color": "#FEB64D",
+        "shape3d.color": "#FEB64D",
+        "light.range": 530,
+        "light.intensity": 0.53,
+        "transparent.mask": true,
+        "texture.cache": true
+      }
+    },
+    {
+      "c": "ht.Light",
+      "i": 34976,
+      "p": {
+        "parent": {
+          "__i": 34952
+        },
+        "position": {
+          "x": -361.46683,
+          "y": -65.22445
+        },
+        "elevation": -72.81111
+      },
+      "s": {
+        "light.color": "#FEB64D",
+        "shape3d.color": "#FEB64D",
+        "light.range": 580,
+        "transparent.mask": true,
+        "light.intensity": 0.27,
+        "texture.cache": true
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 34977,
+      "p": {
+        "displayName": "裙楼",
+        "parent": {
+          "__i": 34952
+        },
+        "position": {
+          "x": -195.11804,
+          "y": -197.68891
+        },
+        "anchorElevation": 0,
+        "width": 605.03216,
+        "height": 610.14437,
+        "tall": 1073.38834,
+        "elevation": -115.32479
+      },
+      "s": {
+        "shape3d": "models/场景案例/融合夜景/厦门双子塔/大楼_05.json",
+        "wf.visible": "selected",
+        "2d.movable": false,
+        "3d.movable": false,
+        "2d.editable": false,
+        "3d.editable": false,
+        "2d.selectable": false,
+        "3d.selectable": false,
+        "shape3d.blend": "rgb(35,56,79)",
+        "envmap": 0.18,
+        "shadow.receive": false,
+        "texture.cache": true
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 34978,
+      "p": {
+        "displayName": "右楼",
+        "parent": {
+          "__i": 34952
+        },
+        "position": {
+          "x": -3.99422,
+          "y": -3.63368
+        },
+        "anchorElevation": 0,
+        "width": 210.70053,
+        "height": 199.33866,
+        "tall": 1066.68811,
+        "elevation": -80.2576
+      },
+      "s": {
+        "shape3d": "models/场景案例/融合夜景/厦门双子塔/大楼_01.json",
+        "wf.visible": "selected",
+        "2d.selectable": false,
+        "3d.selectable": false,
+        "2d.editable": false,
+        "3d.editable": false,
+        "2d.movable": false,
+        "3d.movable": false,
+        "envmap": 0.26,
+        "shadow.receive": false,
+        "texture.cache": true
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 34979,
+      "p": {
+        "displayName": "左楼",
+        "parent": {
+          "__i": 34952
+        },
+        "position": {
+          "x": -383.07228,
+          "y": -389.92544
+        },
+        "anchorElevation": 0,
+        "width": 208.82533,
+        "height": 197.52328,
+        "tall": 1101.41574,
+        "elevation": -115.4235
+      },
+      "s": {
+        "shape3d": "models/场景案例/融合夜景/厦门双子塔/大楼_03.json",
+        "wf.visible": "selected",
+        "2d.movable": false,
+        "3d.movable": false,
+        "2d.editable": false,
+        "3d.editable": false,
+        "2d.selectable": false,
+        "3d.selectable": false,
+        "envmap": 0.26,
+        "shadow.receive": false,
+        "texture.cache": true
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 34980,
+      "p": {
+        "displayName": "字幕",
+        "parent": {
+          "__i": 34952
+        },
+        "position": {
+          "x": -4.03023,
+          "y": 34.15589
+        },
+        "anchorElevation": 0,
+        "width": 193.66296,
+        "height": 128.28602,
+        "tall": 970,
+        "elevation": -78.63286
+      },
+      "s": {
+        "shape3d": "models/场景案例/融合夜景/厦门双子塔/文字_01.json",
+        "wf.visible": "selected",
+        "2d.movable": false,
+        "3d.movable": false,
+        "2d.editable": false,
+        "3d.editable": false,
+        "2d.selectable": false,
+        "3d.selectable": false,
+        "envmap": 1,
+        "shape3d.transparent": true,
+        "shadow.receive": false,
+        "texture.cache": true
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 34981,
+      "p": {
+        "displayName": "字幕",
+        "parent": {
+          "__i": 34952
+        },
+        "position": {
+          "x": -369.41917,
+          "y": -338.28536
+        },
+        "anchorElevation": 0,
+        "width": 193.66296,
+        "height": 128.28602,
+        "tall": 970,
+        "elevation": -78.63286
+      },
+      "s": {
+        "shape3d": "models/场景案例/融合夜景/厦门双子塔/文字_01.json",
+        "wf.visible": "selected",
+        "2d.selectable": false,
+        "3d.selectable": false,
+        "envmap": 1,
+        "shape3d.transparent": true,
+        "shadow.receive": false,
+        "texture.cache": true
+      }
+    },
+    {
+      "c": "ht.Block",
+      "i": 34982,
+      "p": {
+        "displayName": "黄昏灯光",
+        "parent": {
+          "__i": 34945
+        },
+        "position": {
+          "x": -237.53915,
+          "y": -155.61103
+        },
+        "width": 953.42213,
+        "height": 612.83581,
+        "tall": 400.20595,
+        "elevation": 117.29187
+      },
+      "s": {
+        "2d.visible": false,
+        "3d.visible": false,
+        "texture.cache": true
+      }
+    },
+    {
+      "c": "ht.Light",
+      "i": 34983,
+      "p": {
+        "displayName": "黄昏显示灯光",
+        "parent": {
+          "__i": 34982
+        },
+        "position": {
+          "x": -704.25021,
+          "y": -27.52291
+        },
+        "elevation": 307.39484
+      },
+      "s": {
+        "light.color": "#FEB64D",
+        "shape3d.color": "#FEB64D",
+        "light.intensity": 0.18,
+        "light.range": 1390,
+        "transparent.mask": true,
+        "2d.visible": false,
+        "3d.visible": false,
+        "texture.cache": true
+      }
+    },
+    {
+      "c": "ht.Light",
+      "i": 34984,
+      "p": {
+        "displayName": "黄昏显示灯光",
+        "parent": {
+          "__i": 34982
+        },
+        "position": {
+          "x": -104.20612,
+          "y": 140.80688
+        },
+        "elevation": -72.81111
+      },
+      "s": {
+        "light.color": "#FEB64D",
+        "shape3d.color": "#FEB64D",
+        "light.range": 290,
+        "transparent.mask": true,
+        "light.intensity": 0.46,
+        "2d.visible": false,
+        "3d.visible": false,
+        "texture.cache": true
+      }
+    },
+    {
+      "c": "ht.Light",
+      "i": 34985,
+      "p": {
+        "displayName": "黄昏显示灯光",
+        "parent": {
+          "__i": 34982
+        },
+        "position": {
+          "x": -530.25848,
+          "y": -387.09206
+        },
+        "elevation": -72.81111
+      },
+      "s": {
+        "light.color": "#FEB64D",
+        "shape3d.color": "#FEB64D",
+        "light.range": 290,
+        "transparent.mask": true,
+        "light.intensity": 0.46,
+        "2d.visible": false,
+        "3d.visible": false,
+        "texture.cache": true
+      }
+    },
+    {
+      "c": "ht.Light",
+      "i": 34986,
+      "p": {
+        "displayName": "黄昏显示灯光",
+        "parent": {
+          "__i": 34982
+        },
+        "position": {
+          "x": 229.17192,
+          "y": -73.20814
+        },
+        "elevation": -72.81111
+      },
+      "s": {
+        "light.color": "#FEB64D",
+        "shape3d.color": "#FEB64D",
+        "light.range": 800,
+        "transparent.mask": true,
+        "light.intensity": 0.46,
+        "2d.visible": false,
+        "3d.visible": false,
+        "texture.cache": true
+      }
+    },
+    {
+      "c": "ht.Light",
+      "i": 34987,
+      "p": {
+        "displayName": "黄昏显示灯光",
+        "parent": {
+          "__i": 34982
+        },
+        "position": {
+          "x": -51.54006,
+          "y": -452.02893
+        },
+        "elevation": 15.01604
+      },
+      "s": {
+        "light.color": "#FEB64D",
+        "shape3d.color": "#FEB64D",
+        "light.range": 530,
+        "transparent.mask": true,
+        "light.intensity": 0.12,
+        "2d.visible": false,
+        "3d.visible": false,
+        "texture.cache": true
+      }
+    },
+    {
+      "c": "ht.Block",
+      "i": 34988,
+      "p": {
+        "displayName": "白天与黄昏显示",
+        "parent": {
+          "__i": 34945
+        },
+        "position": {
+          "x": -249.05426,
+          "y": -288.354
+        },
+        "width": 712.9046,
+        "height": 791.47456,
+        "tall": 1309.57299,
+        "elevation": 539.363
+      },
+      "s": {
+        "2d.visible": false,
+        "3d.visible": false,
+        "texture.cache": true
+      }
+    },
+    {
+      "c": "ht.Light",
+      "i": 34989,
+      "p": {
+        "displayName": "白天显示",
+        "parent": {
+          "__i": 34988
+        },
+        "position": {
+          "x": -595.50656,
+          "y": -674.09128
+        },
+        "elevation": 1184.14949
+      },
+      "s": {
+        "light.color": "rgb(247,247,247)",
+        "shape3d.color": "rgb(247,247,247)",
+        "light.intensity": 0.34,
+        "light.range": 1330,
+        "transparent.mask": true,
+        "2d.visible": false,
+        "3d.visible": false,
+        "texture.cache": true
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 34990,
+      "p": {
+        "displayName": "裙楼",
+        "parent": {
+          "__i": 34988
+        },
+        "position": {
+          "x": -195.11804,
+          "y": -197.68891
+        },
+        "anchorElevation": 0,
+        "width": 605.03216,
+        "height": 610.14437,
+        "tall": 1073.38834,
+        "elevation": -115.32479
+      },
+      "s": {
+        "shape3d": "models/场景案例/融合夜景/厦门双子塔/大楼_05.json",
+        "wf.visible": "selected",
+        "2d.movable": false,
+        "3d.movable": false,
+        "2d.editable": false,
+        "3d.editable": false,
+        "2d.selectable": false,
+        "3d.selectable": false,
+        "shape3d.blend": "rgb(197,207,232)",
+        "envmap": 0.33,
+        "2d.visible": false,
+        "3d.visible": false,
+        "texture.cache": true
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 34991,
+      "p": {
+        "displayName": "右楼",
+        "parent": {
+          "__i": 34988
+        },
+        "position": {
+          "x": -3.99422,
+          "y": -3.63368
+        },
+        "anchorElevation": 0,
+        "width": 210.70053,
+        "height": 199.33866,
+        "tall": 1066.68811,
+        "elevation": -80.2576
+      },
+      "s": {
+        "shape3d": "models/场景案例/融合夜景/厦门双子塔/大楼_02.json",
+        "wf.visible": "selected",
+        "2d.selectable": false,
+        "3d.selectable": false,
+        "2d.editable": false,
+        "3d.editable": false,
+        "2d.movable": false,
+        "3d.movable": false,
+        "envmap": 0.33,
+        "shadow.receive": false,
+        "2d.visible": false,
+        "3d.visible": false,
+        "texture.cache": true
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 34992,
+      "p": {
+        "displayName": "左楼",
+        "parent": {
+          "__i": 34988
+        },
+        "position": {
+          "x": -383.07228,
+          "y": -389.92544
+        },
+        "anchorElevation": 0,
+        "width": 208.82533,
+        "height": 197.52328,
+        "tall": 1101.41574,
+        "elevation": -115.4235
+      },
+      "s": {
+        "shape3d": "models/场景案例/融合夜景/厦门双子塔/大楼_04.json",
+        "wf.visible": "selected",
+        "2d.movable": false,
+        "3d.movable": false,
+        "2d.editable": false,
+        "3d.editable": false,
+        "2d.selectable": false,
+        "3d.selectable": false,
+        "envmap": 0.33,
+        "shadow.receive": false,
+        "2d.visible": false,
+        "3d.visible": false,
+        "texture.cache": true
+      }
+    },
+    {
+      "c": "ht.Shape",
+      "i": 34993,
+      "p": {
+        "parent": {
+          "__i": 34945
+        },
+        "position": {
+          "x": 1263.29029,
+          "y": -1887.99832
+        },
+        "anchorElevation": 0,
+        "width": 8766.41187,
+        "height": 6775.90085,
+        "tall": 3.73918,
+        "elevation": -134.1194,
+        "segments": {
+          "__a": [
+            1,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2
+          ]
+        },
+        "points": {
+          "__a": [
+            {
+              "x": 650.53246,
+              "y": 620.448,
+              "e": 0
+            },
+            {
+              "x": 597.62385,
+              "y": 675.35176,
+              "e": 0
+            },
+            {
+              "x": 608.63241,
+              "y": 774.47648,
+              "e": 0
+            },
+            {
+              "x": 627.65328,
+              "y": 864.50855,
+              "e": 0
+            },
+            {
+              "x": 688.63907,
+              "y": 958.2361,
+              "e": 0
+            },
+            {
+              "x": 849.7506,
+              "y": 1042.92295,
+              "e": 0
+            },
+            {
+              "x": 1019.12422,
+              "y": 1098.69229,
+              "e": 0
+            },
+            {
+              "x": 1149.25276,
+              "y": 1152.39614,
+              "e": 0
+            },
+            {
+              "x": 1384.72344,
+              "y": 1214.36209,
+              "e": 0
+            },
+            {
+              "x": 1630.41708,
+              "y": 1252.76182,
+              "e": 0
+            },
+            {
+              "x": 2176.67708,
+              "y": 1319.89991,
+              "e": 0
+            },
+            {
+              "x": 3189.85207,
+              "y": 1438.91747,
+              "e": 0
+            },
+            {
+              "x": 3896.01947,
+              "y": 1499.9521,
+              "e": 0
+            },
+            {
+              "x": 4063.86473,
+              "y": 1417.55535,
+              "e": 0
+            },
+            {
+              "x": 4164.57187,
+              "y": 1310.74472,
+              "e": 0
+            },
+            {
+              "x": 4370.80277,
+              "y": 1094.07175,
+              "e": 0
+            },
+            {
+              "x": 4602.97808,
+              "y": 990.31288,
+              "e": 0
+            },
+            {
+              "x": 4927.50484,
+              "y": 990.31288,
+              "e": 0
+            },
+            {
+              "x": 4927.50484,
+              "y": 707.2694,
+              "e": 0
+            },
+            {
+              "x": 5600.72024,
+              "y": 590.53602,
+              "e": 0
+            },
+            {
+              "x": 5646.49621,
+              "y": 532.55309,
+              "e": 0
+            },
+            {
+              "x": 5504.09699,
+              "y": -29.45492,
+              "e": 0
+            },
+            {
+              "x": 5132.90538,
+              "y": -521.34078,
+              "e": 0
+            },
+            {
+              "x": 5315.67742,
+              "y": -1038.77982,
+              "e": 0
+            },
+            {
+              "x": 5327.28506,
+              "y": -1139.79596,
+              "e": 0
+            },
+            {
+              "x": 5314.46779,
+              "y": -1248.74279,
+              "e": 0
+            },
+            {
+              "x": 4929.94956,
+              "y": -2165.17784,
+              "e": 0
+            },
+            {
+              "x": 4831.4488,
+              "y": -2227.55842,
+              "e": 0
+            },
+            {
+              "x": 4768.6821,
+              "y": -2240.11178,
+              "e": 0
+            },
+            {
+              "x": 4602.97808,
+              "y": -2222.53708,
+              "e": 0
+            },
+            {
+              "x": 4113.39795,
+              "y": -2134.66374,
+              "e": 0
+            },
+            {
+              "x": 4020.34259,
+              "y": -2365.20525,
+              "e": 0
+            },
+            {
+              "x": 3855.09998,
+              "y": -2462.28527,
+              "e": 0
+            },
+            {
+              "x": 3842.70681,
+              "y": -2613.06915,
+              "e": 0
+            },
+            {
+              "x": 3093.13269,
+              "y": -2993.97305,
+              "e": 0
+            },
+            {
+              "x": 2432.09782,
+              "y": -3136.71579,
+              "e": 0
+            },
+            {
+              "x": 1808.44791,
+              "y": -3046.65192,
+              "e": 0
+            },
+            {
+              "x": 1708.35807,
+              "y": -3229.49859,
+              "e": 0
+            },
+            {
+              "x": 1293.96349,
+              "y": -3761.21532,
+              "e": 0
+            },
+            {
+              "x": 1331.61636,
+              "y": -4310.44483,
+              "e": 0
+            },
+            {
+              "x": 1223.0154,
+              "y": -4308.47768,
+              "e": 0
+            },
+            {
+              "x": 1181.70476,
+              "y": -3816.68429,
+              "e": 0
+            },
+            {
+              "x": 1084.23773,
+              "y": -3879.63383,
+              "e": 0
+            },
+            {
+              "x": 856.04558,
+              "y": -3903.2399,
+              "e": 0
+            },
+            {
+              "x": 732.11362,
+              "y": -3883.56819,
+              "e": 0
+            },
+            {
+              "x": 662.22831,
+              "y": -3848.15906,
+              "e": 0
+            },
+            {
+              "x": 650.53246,
+              "y": -4554.68389,
+              "e": 0
+            },
+            {
+              "x": 527.62925,
+              "y": -4563.83908,
+              "e": 0
+            },
+            {
+              "x": 537.60407,
+              "y": -3807.60672,
+              "e": 0
+            },
+            {
+              "x": 368.36047,
+              "y": -3686.27539,
+              "e": 0
+            },
+            {
+              "x": 21.97139,
+              "y": -3932.50096,
+              "e": 0
+            },
+            {
+              "x": 381.2201,
+              "y": -4432.6994,
+              "e": 0
+            },
+            {
+              "x": 187.51523,
+              "y": -4758.08505,
+              "e": 0
+            },
+            {
+              "x": -623.77845,
+              "y": -3807.60672,
+              "e": 0
+            },
+            {
+              "x": -928.16671,
+              "y": -3932.50096,
+              "e": 0
+            },
+            {
+              "x": -1803.82951,
+              "y": -5275.94875,
+              "e": 0
+            },
+            {
+              "x": -2781.60927,
+              "y": -4460.21987,
+              "e": 0
+            },
+            {
+              "x": -3034.36693,
+              "y": -4716.86609,
+              "e": 0
+            },
+            {
+              "x": -3119.91566,
+              "y": -4670.58436,
+              "e": 0
+            },
+            {
+              "x": -2881.35047,
+              "y": -4053.47326,
+              "e": 0
+            },
+            {
+              "x": -2536.00926,
+              "y": -3136.71579,
+              "e": 0
+            },
+            {
+              "x": -1513.48094,
+              "y": -1038.77982,
+              "e": 0
+            },
+            {
+              "x": -280.84053,
+              "y": 204.48162,
+              "e": 0
+            },
+            {
+              "x": 100.62751,
+              "y": 564.81428,
+              "e": 0
+            },
+            {
+              "x": 257.57374,
+              "y": 660.72585,
+              "e": 0
+            },
+            {
+              "x": 416.56089,
+              "y": 669.96427,
+              "e": 0
+            },
+            {
+              "x": 501.71225,
+              "y": 646.19379,
+              "e": 0
+            },
+            {
+              "x": 597.62385,
+              "y": 568.99371,
+              "e": 0
+            }
+          ]
+        },
+        "thickness": -1
+      },
+      "s": {
+        "shape3d.color": "#EEEEEE",
+        "shape3d.top.color": "#EEEEEE",
+        "shape3d.bottom.color": "#EEEEEE",
+        "shape.background": "#EEEEEE",
+        "shape3d.top.image": "symbols/场景案例/装饰/honeycomb_b.json",
+        "shape3d.top.uv.scale": [
+          80,
+          80
+        ],
+        "shape3d.blend": null,
+        "shape3d.opacity": 0.05,
+        "envmap": 1,
+        "2d.selectable": false,
+        "3d.selectable": false,
+        "2d.editable": false,
+        "3d.editable": false,
+        "2d.movable": false,
+        "3d.movable": false,
+        "shape3d.transparent": true,
+        "shadow.cast": false,
+        "texture.cache": true
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 34994,
+      "p": {
+        "displayName": "马路",
+        "parent": {
+          "__i": 34945
+        },
+        "position": {
+          "x": 2358.59494,
+          "y": -1441.99765
+        },
+        "anchorElevation": 0,
+        "width": 10726.23791,
+        "height": 7262.43617,
+        "tall": 40.20553,
+        "elevation": -152.8153
+      },
+      "s": {
+        "shape3d": "models/场景案例/融合夜景/厦门双子塔/路_01.json",
+        "wf.visible": "selected",
+        "shape3d.blend": "rgb(71,71,71)",
+        "2d.selectable": false,
+        "3d.selectable": false,
+        "2d.editable": false,
+        "3d.editable": false,
+        "2d.movable": false,
+        "3d.movable": false,
+        "envmap": 0.1,
+        "texture.cache": true
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 34995,
+      "p": {
+        "displayName": "小道",
+        "parent": {
+          "__i": 34945
+        },
+        "position": {
+          "x": -335.00375,
+          "y": -351.27657
+        },
+        "anchorElevation": 0,
+        "width": 2345.49426,
+        "height": 2003.22472,
+        "tall": 6.91823,
+        "elevation": -119.16268
+      },
+      "s": {
+        "shape3d": "models/场景案例/融合夜景/厦门双子塔/路_02.json",
+        "wf.visible": "selected",
+        "2d.movable": false,
+        "3d.movable": false,
+        "2d.editable": false,
+        "3d.editable": false,
+        "2d.selectable": false,
+        "3d.selectable": false,
+        "envmap": 0.1,
+        "texture.cache": true
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 34996,
+      "p": {
+        "displayName": "高架桥",
+        "parent": {
+          "__i": 34945
+        },
+        "position": {
+          "x": 1004.05933,
+          "y": -1602.04239
+        },
+        "anchorElevation": 0,
+        "width": 8388.04889,
+        "height": 6242.05519,
+        "tall": 134.36069,
+        "elevation": -190.2071
+      },
+      "s": {
+        "shape3d": "models/场景案例/融合夜景/厦门双子塔/路_03.json",
+        "wf.visible": "selected",
+        "2d.movable": false,
+        "3d.movable": false,
+        "2d.editable": false,
+        "3d.editable": false,
+        "2d.selectable": false,
+        "3d.selectable": false,
+        "shape3d.blend": "rgb(71,71,71)",
+        "envmap": 0.1,
+        "texture.cache": true
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 34997,
+      "p": {
+        "displayName": "主楼玻璃",
+        "parent": {
+          "__i": 34945
+        },
+        "position": {
+          "x": -195.20334,
+          "y": -197.72675
+        },
+        "anchorElevation": 0,
+        "width": 603.36038,
+        "height": 608.56681,
+        "tall": 119.85155,
+        "elevation": -115.4235
+      },
+      "s": {
+        "shape3d": "models/场景案例/融合夜景/厦门双子塔/玻璃_01.json",
+        "wf.visible": "selected",
+        "envmap": 0.35,
+        "2d.movable": false,
+        "3d.movable": false,
+        "2d.editable": false,
+        "3d.editable": false,
+        "2d.selectable": false,
+        "3d.selectable": false,
+        "shape3d.blend": "#32D3EB",
+        "shadow.cast": false,
+        "shadow.receive": false,
+        "texture.cache": true
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 34998,
+      "p": {
+        "displayName": "裙楼玻璃",
+        "parent": {
+          "__i": 34945
+        },
+        "position": {
+          "x": -194.6035,
+          "y": -195.5959
+        },
+        "anchorElevation": 0,
+        "width": 556.78291,
+        "height": 562.16397,
+        "tall": 122.96367,
+        "elevation": -115.30277
+      },
+      "s": {
+        "shape3d": "models/场景案例/融合夜景/厦门双子塔/大楼_06.json",
+        "wf.visible": "selected",
+        "2d.movable": false,
+        "3d.movable": false,
+        "2d.editable": false,
+        "3d.editable": false,
+        "2d.selectable": false,
+        "3d.selectable": false,
+        "envmap": 0.29,
+        "shadow.cast": false,
+        "shadow.receive": false,
+        "shape3d.opacity": 1,
+        "texture.cache": true
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 34999,
+      "p": {
+        "displayName": "绿地",
+        "parent": {
+          "__i": 34945
+        },
+        "position": {
+          "x": 1883.48203,
+          "y": -1169.57969
+        },
+        "anchorElevation": 0,
+        "width": 7214.37911,
+        "height": 4419.50239,
+        "tall": 3.73918,
+        "elevation": -119.16268
+      },
+      "s": {
+        "shape3d": "models/场景案例/融合夜景/厦门双子塔/草地_01.json",
+        "wf.visible": "selected",
+        "2d.movable": false,
+        "3d.movable": false,
+        "2d.editable": false,
+        "3d.editable": false,
+        "2d.selectable": false,
+        "3d.selectable": false,
+        "shape3d.blend": "rgb(13,97,15)",
+        "shadow.cast": false,
+        "envmap": 0.23,
+        "texture.cache": true
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 35000,
+      "p": {
+        "displayName": "飞鸟",
+        "position": {
+          "x": 1292.59178,
+          "y": 735.84627
+        },
+        "width": 3087.37207,
+        "height": 5363.31934,
+        "tall": 159.90891,
+        "elevation": 408.46242
+      },
+      "s": {
+        "shape3d": "box",
+        "shape3d.transparent": true,
+        "shape3d.color": "rgba(0, 0, 0, 0)",
+        "shape3d.reverse.cull": true,
+        "__group__": true,
+        "2d.visible": false,
+        "3d.visible": false,
+        "shadow.receive": false,
+        "shadow.cast": false,
+        "texture.cache": true
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 35001,
+      "p": {
+        "displayName": "鸟",
+        "parent": {
+          "__i": 35000
+        },
+        "host": {
+          "__i": 35000
+        },
+        "position": {
+          "x": -86.67429,
+          "y": 670.09909
+        },
+        "width": 72.93445,
+        "height": 39.5266,
+        "tall": 13.76301,
+        "elevation": 481.53536
+      },
+      "s": {
+        "shape3d": "box",
+        "shape3d.transparent": true,
+        "shape3d.color": "rgba(0, 0, 0, 0)",
+        "shape3d.reverse.cull": true,
+        "__group__": true,
+        "2d.selectable": false,
+        "3d.selectable": false,
+        "shadow.receive": false,
+        "shadow.cast": false,
+        "texture.cache": true
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 35002,
+      "p": {
+        "parent": {
+          "__i": 35001
+        },
+        "host": {
+          "__i": 35001
+        },
+        "position": {
+          "x": -86.12068,
+          "y": 670.09909
+        },
+        "anchorElevation": 0,
+        "width": 6.0638,
+        "height": 19.7633,
+        "tall": 5.3199,
+        "elevation": 476.5283
+      },
+      "s": {
+        "shape3d": "models/模型库/生物/动物/小鸟_01.json",
+        "2d.selectable": false,
+        "3d.selectable": false,
+        "shadow.cast": false,
+        "shadow.receive": false,
+        "texture.cache": true
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 35003,
+      "p": {
+        "parent": {
+          "__i": 35001
+        },
+        "host": {
+          "__i": 35001
+        },
+        "position": {
+          "x": -86.67429,
+          "y": 670.06121
+        },
+        "anchor": {
+          "x": 0,
+          "y": 0.5
+        },
+        "anchorElevation": 0,
+        "width": 18.23361,
+        "height": 8.15423,
+        "tall": 4.66214,
+        "elevation": 474.65385
+      },
+      "s": {
+        "shape3d": "models/模型库/生物/动物/小鸟-翅膀.json",
+        "2d.selectable": false,
+        "3d.selectable": false,
+        "shadow.cast": false,
+        "shadow.receive": false,
+        "texture.cache": true
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 35004,
+      "p": {
+        "parent": {
+          "__i": 35001
+        },
+        "host": {
+          "__i": 35001
+        },
+        "position": {
+          "x": -86.67429,
+          "y": 670.09909
+        },
+        "anchor": {
+          "x": 0,
+          "y": 0.5
+        },
+        "anchorElevation": 0,
+        "scale": {
+          "x": -1,
+          "y": 1
+        },
+        "width": 18.23361,
+        "height": 8.15423,
+        "tall": 4.66214,
+        "elevation": 474.65387
+      },
+      "s": {
+        "shape3d": "models/模型库/生物/动物/小鸟-翅膀.json",
+        "2d.selectable": false,
+        "3d.selectable": false,
+        "shadow.cast": false,
+        "shadow.receive": false,
+        "texture.cache": true
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 35005,
+      "p": {
+        "displayName": "鸟",
+        "parent": {
+          "__i": 35000
+        },
+        "host": {
+          "__i": 35000
+        },
+        "position": {
+          "x": -134.05722,
+          "y": 735.84627
+        },
+        "width": 72.93445,
+        "height": 39.5266,
+        "tall": 13.76301,
+        "elevation": 462.37994
+      },
+      "s": {
+        "shape3d": "box",
+        "shape3d.transparent": true,
+        "shape3d.color": "rgba(0, 0, 0, 0)",
+        "shape3d.reverse.cull": true,
+        "__group__": true,
+        "2d.selectable": false,
+        "3d.selectable": false,
+        "shadow.receive": false,
+        "shadow.cast": false,
+        "texture.cache": true
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 35006,
+      "p": {
+        "parent": {
+          "__i": 35005
+        },
+        "host": {
+          "__i": 35005
+        },
+        "position": {
+          "x": -133.50361,
+          "y": 735.84627
+        },
+        "anchorElevation": 0,
+        "width": 6.0638,
+        "height": 19.7633,
+        "tall": 5.3199,
+        "elevation": 457.37288
+      },
+      "s": {
+        "shape3d": "models/模型库/生物/动物/小鸟_01.json",
+        "2d.selectable": false,
+        "3d.selectable": false,
+        "shadow.cast": false,
+        "shadow.receive": false,
+        "texture.cache": true
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 35007,
+      "p": {
+        "parent": {
+          "__i": 35005
+        },
+        "host": {
+          "__i": 35005
+        },
+        "position": {
+          "x": -134.05722,
+          "y": 735.80839
+        },
+        "anchor": {
+          "x": 0,
+          "y": 0.5
+        },
+        "anchorElevation": 0,
+        "width": 18.23361,
+        "height": 8.15423,
+        "tall": 4.66214,
+        "elevation": 455.49843
+      },
+      "s": {
+        "shape3d": "models/模型库/生物/动物/小鸟-翅膀.json",
+        "2d.selectable": false,
+        "3d.selectable": false,
+        "shadow.cast": false,
+        "shadow.receive": false,
+        "texture.cache": true
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 35008,
+      "p": {
+        "parent": {
+          "__i": 35005
+        },
+        "host": {
+          "__i": 35005
+        },
+        "position": {
+          "x": -134.05722,
+          "y": 735.84627
+        },
+        "anchor": {
+          "x": 0,
+          "y": 0.5
+        },
+        "anchorElevation": 0,
+        "scale": {
+          "x": -1,
+          "y": 1
+        },
+        "width": 18.23361,
+        "height": 8.15423,
+        "tall": 4.66214,
+        "elevation": 455.49845
+      },
+      "s": {
+        "shape3d": "models/模型库/生物/动物/小鸟-翅膀.json",
+        "2d.selectable": false,
+        "3d.selectable": false,
+        "shadow.cast": false,
+        "shadow.receive": false,
+        "texture.cache": true
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 35009,
+      "p": {
+        "displayName": "鸟",
+        "parent": {
+          "__i": 35000
+        },
+        "host": {
+          "__i": 35000
+        },
+        "position": {
+          "x": -167.72118,
+          "y": 786.96948
+        },
+        "width": 72.93445,
+        "height": 39.5266,
+        "tall": 13.76301,
+        "elevation": 462.37994
+      },
+      "s": {
+        "shape3d": "box",
+        "shape3d.transparent": true,
+        "shape3d.color": "rgba(0, 0, 0, 0)",
+        "shape3d.reverse.cull": true,
+        "__group__": true,
+        "2d.selectable": false,
+        "3d.selectable": false,
+        "shadow.receive": false,
+        "shadow.cast": false,
+        "texture.cache": true
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 35010,
+      "p": {
+        "parent": {
+          "__i": 35009
+        },
+        "host": {
+          "__i": 35009
+        },
+        "position": {
+          "x": -167.16757,
+          "y": 786.96948
+        },
+        "anchorElevation": 0,
+        "width": 6.0638,
+        "height": 19.7633,
+        "tall": 5.3199,
+        "elevation": 457.37288
+      },
+      "s": {
+        "shape3d": "models/模型库/生物/动物/小鸟_01.json",
+        "2d.selectable": false,
+        "3d.selectable": false,
+        "shadow.cast": false,
+        "shadow.receive": false,
+        "texture.cache": true
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 35011,
+      "p": {
+        "parent": {
+          "__i": 35009
+        },
+        "host": {
+          "__i": 35009
+        },
+        "position": {
+          "x": -167.72118,
+          "y": 786.9316
+        },
+        "anchor": {
+          "x": 0,
+          "y": 0.5
+        },
+        "anchorElevation": 0,
+        "width": 18.23361,
+        "height": 8.15423,
+        "tall": 4.66214,
+        "elevation": 455.49843
+      },
+      "s": {
+        "shape3d": "models/模型库/生物/动物/小鸟-翅膀.json",
+        "2d.selectable": false,
+        "3d.selectable": false,
+        "shadow.cast": false,
+        "shadow.receive": false,
+        "texture.cache": true
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 35012,
+      "p": {
+        "parent": {
+          "__i": 35009
+        },
+        "host": {
+          "__i": 35009
+        },
+        "position": {
+          "x": -167.72118,
+          "y": 786.96948
+        },
+        "anchor": {
+          "x": 0,
+          "y": 0.5
+        },
+        "anchorElevation": 0,
+        "scale": {
+          "x": -1,
+          "y": 1
+        },
+        "width": 18.23361,
+        "height": 8.15423,
+        "tall": 4.66214,
+        "elevation": 455.49845
+      },
+      "s": {
+        "shape3d": "models/模型库/生物/动物/小鸟-翅膀.json",
+        "2d.selectable": false,
+        "3d.selectable": false,
+        "shadow.cast": false,
+        "shadow.receive": false,
+        "texture.cache": true
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 35013,
+      "p": {
+        "displayName": "鸟",
+        "parent": {
+          "__i": 35000
+        },
+        "host": {
+          "__i": 35000
+        },
+        "position": {
+          "x": -204.61084,
+          "y": 853.21831
+        },
+        "width": 72.93445,
+        "height": 39.5266,
+        "tall": 13.76301,
+        "elevation": 457.59277
+      },
+      "s": {
+        "shape3d": "box",
+        "shape3d.transparent": true,
+        "shape3d.color": "rgba(0, 0, 0, 0)",
+        "shape3d.reverse.cull": true,
+        "__group__": true,
+        "2d.selectable": false,
+        "3d.selectable": false,
+        "shadow.receive": false,
+        "shadow.cast": false,
+        "texture.cache": true
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 35014,
+      "p": {
+        "parent": {
+          "__i": 35013
+        },
+        "host": {
+          "__i": 35013
+        },
+        "position": {
+          "x": -204.05723,
+          "y": 853.21831
+        },
+        "anchorElevation": 0,
+        "width": 6.0638,
+        "height": 19.7633,
+        "tall": 5.3199,
+        "elevation": 452.58571
+      },
+      "s": {
+        "shape3d": "models/模型库/生物/动物/小鸟_01.json",
+        "2d.selectable": false,
+        "3d.selectable": false,
+        "shadow.cast": false,
+        "shadow.receive": false,
+        "texture.cache": true
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 35015,
+      "p": {
+        "parent": {
+          "__i": 35013
+        },
+        "host": {
+          "__i": 35013
+        },
+        "position": {
+          "x": -204.61084,
+          "y": 853.18043
+        },
+        "anchor": {
+          "x": 0,
+          "y": 0.5
+        },
+        "anchorElevation": 0,
+        "width": 18.23361,
+        "height": 8.15423,
+        "tall": 4.66214,
+        "elevation": 450.71126
+      },
+      "s": {
+        "shape3d": "models/模型库/生物/动物/小鸟-翅膀.json",
+        "2d.selectable": false,
+        "3d.selectable": false,
+        "shadow.cast": false,
+        "shadow.receive": false,
+        "texture.cache": true
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 35016,
+      "p": {
+        "parent": {
+          "__i": 35013
+        },
+        "host": {
+          "__i": 35013
+        },
+        "position": {
+          "x": -204.61084,
+          "y": 853.21831
+        },
+        "anchor": {
+          "x": 0,
+          "y": 0.5
+        },
+        "anchorElevation": 0,
+        "scale": {
+          "x": -1,
+          "y": 1
+        },
+        "width": 18.23361,
+        "height": 8.15423,
+        "tall": 4.66214,
+        "elevation": 450.71128
+      },
+      "s": {
+        "shape3d": "models/模型库/生物/动物/小鸟-翅膀.json",
+        "2d.selectable": false,
+        "3d.selectable": false,
+        "shadow.cast": false,
+        "shadow.receive": false,
+        "texture.cache": true
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 35017,
+      "p": {
+        "displayName": "鸟",
+        "parent": {
+          "__i": 35000
+        },
+        "host": {
+          "__i": 35000
+        },
+        "position": {
+          "x": -279.08258,
+          "y": 797.92793
+        },
+        "width": 72.93445,
+        "height": 39.5266,
+        "tall": 13.76301,
+        "elevation": 471.65348
+      },
+      "s": {
+        "shape3d": "box",
+        "shape3d.transparent": true,
+        "shape3d.color": "rgba(0, 0, 0, 0)",
+        "shape3d.reverse.cull": true,
+        "__group__": true,
+        "2d.selectable": false,
+        "3d.selectable": false,
+        "shadow.receive": false,
+        "shadow.cast": false,
+        "texture.cache": true
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 35018,
+      "p": {
+        "parent": {
+          "__i": 35017
+        },
+        "host": {
+          "__i": 35017
+        },
+        "position": {
+          "x": -278.52897,
+          "y": 797.92793
+        },
+        "anchorElevation": 0,
+        "width": 6.0638,
+        "height": 19.7633,
+        "tall": 5.3199,
+        "elevation": 466.64642
+      },
+      "s": {
+        "shape3d": "models/模型库/生物/动物/小鸟_01.json",
+        "2d.selectable": false,
+        "3d.selectable": false,
+        "shadow.cast": false,
+        "shadow.receive": false,
+        "texture.cache": true
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 35019,
+      "p": {
+        "parent": {
+          "__i": 35017
+        },
+        "host": {
+          "__i": 35017
+        },
+        "position": {
+          "x": -279.08258,
+          "y": 797.89005
+        },
+        "anchor": {
+          "x": 0,
+          "y": 0.5
+        },
+        "anchorElevation": 0,
+        "width": 18.23361,
+        "height": 8.15423,
+        "tall": 4.66214,
+        "elevation": 464.77197
+      },
+      "s": {
+        "shape3d": "models/模型库/生物/动物/小鸟-翅膀.json",
+        "2d.selectable": false,
+        "3d.selectable": false,
+        "shadow.cast": false,
+        "shadow.receive": false,
+        "texture.cache": true
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 35020,
+      "p": {
+        "parent": {
+          "__i": 35017
+        },
+        "host": {
+          "__i": 35017
+        },
+        "position": {
+          "x": -279.08258,
+          "y": 797.92793
+        },
+        "anchor": {
+          "x": 0,
+          "y": 0.5
+        },
+        "anchorElevation": 0,
+        "scale": {
+          "x": -1,
+          "y": 1
+        },
+        "width": 18.23361,
+        "height": 8.15423,
+        "tall": 4.66214,
+        "elevation": 464.77199
+      },
+      "s": {
+        "shape3d": "models/模型库/生物/动物/小鸟-翅膀.json",
+        "2d.selectable": false,
+        "3d.selectable": false,
+        "shadow.cast": false,
+        "shadow.receive": false,
+        "texture.cache": true
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 35021,
+      "p": {
+        "displayName": "鸟",
+        "parent": {
+          "__i": 35000
+        },
+        "host": {
+          "__i": 35000
+        },
+        "position": {
+          "x": -326.50249,
+          "y": 724.2372
+        },
+        "width": 72.93445,
+        "height": 39.5266,
+        "tall": 13.76301,
+        "elevation": 462.37994
+      },
+      "s": {
+        "shape3d": "box",
+        "shape3d.transparent": true,
+        "shape3d.color": "rgba(0, 0, 0, 0)",
+        "shape3d.reverse.cull": true,
+        "__group__": true,
+        "2d.selectable": false,
+        "3d.selectable": false,
+        "shadow.receive": false,
+        "shadow.cast": false,
+        "texture.cache": true
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 35022,
+      "p": {
+        "parent": {
+          "__i": 35021
+        },
+        "host": {
+          "__i": 35021
+        },
+        "position": {
+          "x": -325.94889,
+          "y": 724.2372
+        },
+        "anchorElevation": 0,
+        "width": 6.0638,
+        "height": 19.7633,
+        "tall": 5.3199,
+        "elevation": 457.37288
+      },
+      "s": {
+        "shape3d": "models/模型库/生物/动物/小鸟_01.json",
+        "2d.selectable": false,
+        "3d.selectable": false,
+        "shadow.cast": false,
+        "shadow.receive": false,
+        "texture.cache": true
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 35023,
+      "p": {
+        "parent": {
+          "__i": 35021
+        },
+        "host": {
+          "__i": 35021
+        },
+        "position": {
+          "x": -326.50249,
+          "y": 724.19932
+        },
+        "anchor": {
+          "x": 0,
+          "y": 0.5
+        },
+        "anchorElevation": 0,
+        "width": 18.23361,
+        "height": 8.15423,
+        "tall": 4.66214,
+        "elevation": 455.49843
+      },
+      "s": {
+        "shape3d": "models/模型库/生物/动物/小鸟-翅膀.json",
+        "2d.selectable": false,
+        "3d.selectable": false,
+        "shadow.cast": false,
+        "shadow.receive": false,
+        "texture.cache": true
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 35024,
+      "p": {
+        "parent": {
+          "__i": 35021
+        },
+        "host": {
+          "__i": 35021
+        },
+        "position": {
+          "x": -326.50249,
+          "y": 724.2372
+        },
+        "anchor": {
+          "x": 0,
+          "y": 0.5
+        },
+        "anchorElevation": 0,
+        "scale": {
+          "x": -1,
+          "y": 1
+        },
+        "width": 18.23361,
+        "height": 8.15423,
+        "tall": 4.66214,
+        "elevation": 455.49845
+      },
+      "s": {
+        "shape3d": "models/模型库/生物/动物/小鸟-翅膀.json",
+        "2d.selectable": false,
+        "3d.selectable": false,
+        "shadow.cast": false,
+        "shadow.receive": false,
+        "texture.cache": true
+      }
+    }
+  ],
+  "modified": "Sun Apr 24 2022 18:05:50 GMT+0800 (GMT+08:00)",
+  "contentRect": {
+    "x": -6000,
+    "y": -6000,
+    "width": 13721.7139,
+    "height": 12000
+  },
+  "scene": {
+    "eye": [
+      -682.56072,
+      1317.75267,
+      2223.45272
+    ],
+    "center": [
+      -349.41324,
+      542.54862,
+      242.94722
+    ]
+  }
+}

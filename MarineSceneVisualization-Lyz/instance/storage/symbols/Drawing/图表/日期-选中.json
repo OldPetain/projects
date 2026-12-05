@@ -1,0 +1,27 @@
+{
+  "modified": "Thu May 15 2025 09:21:27 GMT+0800 (中国标准时间)",
+  "background": "rgb(0,0,0)",
+  "cacheRule": true,
+  "width": 56,
+  "height": 28,
+  "fitSize": true,
+  "comps": [
+    {
+      "type": "roundRect",
+      "background": "rgb(61,171,255)",
+      "borderColor": "rgb(133,202,255)",
+      "cornerRadius": 14,
+      "shadow": true,
+      "shadowColor": "rgb(181,223,255)",
+      "shadowOffsetX": 0,
+      "shadowOffsetY": 0,
+      "shadowInset": true,
+      "rect": [
+        0,
+        0,
+        56,
+        28
+      ]
+    }
+  ]
+}

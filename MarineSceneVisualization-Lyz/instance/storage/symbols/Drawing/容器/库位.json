@@ -1,0 +1,231 @@
+{
+  "modified": "Mon May 12 2025 11:18:25 GMT+0800 (中国标准时间)",
+  "background": "rgb(0,0,0)",
+  "gridEnabled": true,
+  "gridBlockSize": 4,
+  "stateEnum": [
+    {
+      "value": "available"
+    },
+    {
+      "value": "inUse"
+    },
+    {
+      "value": "fault"
+    }
+  ],
+  "state": "available",
+  "width": 66,
+  "height": 32,
+  "boundExtend": 4,
+  "comps": [
+    {
+      "type": "shape",
+      "borderWidth": 0.5,
+      "borderColor": "rgb(255,117,117)",
+      "borderJoin": "miter",
+      "borderGradientPack": [
+        "linear",
+        0.5,
+        0,
+        0.5,
+        1,
+        0,
+        "rgba(255,144,144,1.00)",
+        1,
+        "rgb(240,86,86)"
+      ],
+      "pixelPerfect": true,
+      "layoutH": "leftright",
+      "layoutV": "topbottom",
+      "state": "fault",
+      "anchorX": 1,
+      "closePath": true,
+      "points": [
+        12,
+        31.75,
+        65.75,
+        31.75,
+        65.75,
+        0.25,
+        0.25,
+        0.25,
+        0.25,
+        28,
+        8,
+        28,
+        12,
+        31.75
+      ]
+    },
+    {
+      "type": "rect",
+      "background": "rgb(255,117,117)",
+      "borderColor": "#979797",
+      "gradientPack": [
+        "linear",
+        0.5,
+        0,
+        0.5,
+        1,
+        0,
+        "rgba(255,144,144,1.00)",
+        1,
+        "rgb(240,86,86)"
+      ],
+      "opacity": 0.8,
+      "state": "fault",
+      "rect": [
+        0,
+        4,
+        66,
+        24
+      ]
+    },
+    {
+      "type": "shape",
+      "borderWidth": 0.5,
+      "borderColor": "rgb(182,188,194)",
+      "borderJoin": "miter",
+      "borderGradientPack": [
+        "linear",
+        0.5,
+        0,
+        0.5,
+        1,
+        0,
+        "rgb(204,217,235)",
+        1,
+        "rgb(163,181,207)"
+      ],
+      "pixelPerfect": true,
+      "layoutH": "leftright",
+      "layoutV": "topbottom",
+      "state": "inUse",
+      "anchorX": 1,
+      "closePath": true,
+      "points": [
+        12,
+        31.75,
+        65.75,
+        31.75,
+        65.75,
+        0.25,
+        0.25,
+        0.25,
+        0.25,
+        28,
+        8,
+        28,
+        12,
+        31.75
+      ]
+    },
+    {
+      "type": "rect",
+      "background": "rgb(182,188,194)",
+      "borderColor": "#979797",
+      "gradientPack": [
+        "linear",
+        0.5,
+        0,
+        0.5,
+        1,
+        0,
+        "rgb(204,217,235)",
+        1,
+        "rgb(163,181,207)"
+      ],
+      "opacity": 0.8,
+      "state": "inUse",
+      "rect": [
+        0,
+        4,
+        66,
+        24
+      ]
+    },
+    {
+      "type": "shape",
+      "borderWidth": 0.5,
+      "borderColor": "rgb(61,177,255)",
+      "borderJoin": "miter",
+      "borderGradientPack": [
+        "linear",
+        0.5,
+        0,
+        0.5,
+        1,
+        0,
+        "rgb(87,176,255)",
+        1,
+        "rgb(33,126,255)"
+      ],
+      "pixelPerfect": true,
+      "layoutH": "leftright",
+      "layoutV": "topbottom",
+      "state": "available",
+      "anchorX": 1,
+      "closePath": true,
+      "points": [
+        12,
+        31.75,
+        65.75,
+        31.75,
+        65.75,
+        0.25,
+        0.25,
+        0.25,
+        0.25,
+        28,
+        8,
+        28,
+        12,
+        31.75
+      ]
+    },
+    {
+      "type": "rect",
+      "background": "rgb(61,177,255)",
+      "borderColor": "#979797",
+      "gradientPack": [
+        "linear",
+        0.5,
+        0,
+        0.5,
+        1,
+        0,
+        "rgb(87,176,255)",
+        1,
+        "rgb(33,126,255)"
+      ],
+      "opacity": 0.8,
+      "state": "available",
+      "rect": [
+        0,
+        4,
+        66,
+        24
+      ]
+    },
+    {
+      "type": "text",
+      "text": {
+        "func": "attr@name",
+        "value": "A1-01"
+      },
+      "align": "center",
+      "color": "rgb(255,255,255)",
+      "font": "14px D-DIN-PRO-Medium",
+      "pixelPerfect": true,
+      "layoutH": "left",
+      "layoutV": "center",
+      "rect": [
+        0,
+        4,
+        66,
+        24
+      ]
+    }
+  ]
+}

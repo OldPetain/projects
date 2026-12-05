@@ -1,0 +1,481 @@
+{
+  "modified": "Wed May 14 2025 18:24:36 GMT+0800 (中国标准时间)",
+  "background": "rgba(0, 0, 0, 1)",
+  "dataBindings": [
+    {
+      "attr": "name",
+      "valueType": "Multiline"
+    },
+    {
+      "attr": "columns",
+      "valueType": "ObjectArray",
+      "defaultValue": [
+        {}
+      ],
+      "name": "drawing.column",
+      "extraInfo": {
+        "objectProperties": "__ht__function () {\n      return ht.drawing.extraInfo.dynamicPanel.column;\n  }"
+      }
+    },
+    {
+      "attr": "columnGap",
+      "valueType": "PositiveNumber",
+      "defaultValue": 0,
+      "name": "drawing.columngap"
+    },
+    {
+      "attr": "rowGap",
+      "valueType": "PositiveNumber",
+      "defaultValue": 4,
+      "name": "drawing.rowgap"
+    },
+    {
+      "attr": "columnWidth",
+      "valueType": "PositiveNumber",
+      "defaultValue": 260,
+      "name": "drawing.columnwidth"
+    },
+    {
+      "attr": "rowHeight",
+      "valueType": "PositiveNumber",
+      "defaultValue": 40,
+      "name": "drawing.rowheight"
+    },
+    {
+      "attr": "icon",
+      "valueType": "Image",
+      "defaultValue": "symbols/Drawing/容器/数据.json",
+      "name": "drawing.tooltipimage"
+    },
+    {
+      "attr": "dataSource",
+      "valueType": "Object",
+      "defaultValue": [
+        {
+          "content": [
+            {
+              "title": "Title1",
+              "items": [
+                [
+                  "red",
+                  "Key",
+                  "-",
+                  "Unit"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "content": [
+            {
+              "title": "Title2",
+              "items": [
+                [
+                  "green",
+                  "Key",
+                  "-",
+                  "Unit"
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "name": "drawing.datasource"
+    }
+  ],
+  "gridEnabled": true,
+  "gridBlockSize": 8,
+  "xAlignmentGuides": [
+    360
+  ],
+  "width": {
+    "func": "__ht__function(data, view) {\nvar size = ht.drawing.getDynamicPanelSize(data, view);\nreturn size && size.width;\n}",
+    "value": 688
+  },
+  "height": {
+    "func": "__ht__function(data, view) {\nvar size = ht.drawing.getDynamicPanelSize(data, view);\nreturn size && size.height;\n}",
+    "value": 208
+  },
+  "boundExtend": 40,
+  "animation": {
+    "174679235720751": {
+      "未命名_0": {
+        "s_move": [
+          0,
+          {
+            "x": 96,
+            "y": 144,
+            "w": 192,
+            "h": 176,
+            "ax": 0.5,
+            "ay": 0.5
+          },
+          "Sine.easeInOut",
+          0,
+          100,
+          {
+            "x": 96,
+            "y": 136,
+            "w": 192,
+            "h": 176,
+            "ax": 0.5,
+            "ay": 0.5
+          },
+          "Sine.easeInOut",
+          0,
+          200,
+          {
+            "x": 96,
+            "y": 144,
+            "w": 192,
+            "h": 176,
+            "ax": 0.5,
+            "ay": 0.5
+          },
+          0,
+          0
+        ],
+        "r": true,
+        "e": 200
+      }
+    }
+  },
+  "comps": [
+    {
+      "type": "image",
+      "name": "symbols/Drawing/容器/背景.json",
+      "displayName": "背景",
+      "rect": [
+        0,
+        0,
+        688,
+        208
+      ]
+    },
+    {
+      "type": "text",
+      "text": {
+        "func": "attr@name",
+        "value": "Device Info"
+      },
+      "align": "center",
+      "color": "rgb(255,255,255)",
+      "font": "20px D-DIN-PRO-Bold",
+      "layoutH": "center",
+      "layoutV": "top",
+      "rect": [
+        304,
+        4,
+        80,
+        40
+      ]
+    },
+    {
+      "type": "rect",
+      "background": "rgba(8,20,42,0.4)",
+      "borderWidth": 1,
+      "borderColor": "rgba(71,133,255,0.3)",
+      "layoutH": "leftright",
+      "layoutV": "top",
+      "anchorX": 1,
+      "rect": [
+        16,
+        56,
+        208,
+        40
+      ]
+    },
+    {
+      "type": "rect",
+      "background": "rgba(8,20,42,0.4)",
+      "borderWidth": 1,
+      "borderColor": "rgba(71,133,255,0.3)",
+      "layoutH": "leftright",
+      "layoutV": "top",
+      "rect": [
+        240,
+        56,
+        208,
+        40
+      ]
+    },
+    {
+      "type": "rect",
+      "background": "rgba(8,20,42,0.4)",
+      "borderWidth": 1,
+      "borderColor": "rgba(71,133,255,0.3)",
+      "layoutH": "leftright",
+      "layoutV": "top",
+      "anchorX": 0,
+      "rect": [
+        464,
+        55.5,
+        208,
+        40
+      ]
+    },
+    {
+      "type": "rect",
+      "background": "rgba(8,20,42,0.4)",
+      "borderWidth": 1,
+      "borderColor": "rgba(71,133,255,0.3)",
+      "layoutH": "leftright",
+      "layoutV": "top",
+      "anchorX": 1,
+      "rect": [
+        16,
+        104,
+        208,
+        40
+      ]
+    },
+    {
+      "type": "rect",
+      "background": "rgba(8,20,42,0.4)",
+      "borderWidth": 1,
+      "borderColor": "rgba(71,133,255,0.3)",
+      "layoutH": "leftright",
+      "layoutV": "top",
+      "rect": [
+        240,
+        104,
+        208,
+        40
+      ]
+    },
+    {
+      "type": "text",
+      "text": "Device Name",
+      "color": "rgb(133,202,255)",
+      "font": "16px D-DIN-PRO-Medium",
+      "layoutH": "left",
+      "layoutV": "top",
+      "rect": [
+        24,
+        56,
+        80,
+        40
+      ]
+    },
+    {
+      "type": "text",
+      "text": "CNC",
+      "align": "right",
+      "color": "rgb(255,255,255)",
+      "font": "16px D-DIN-PRO-Medium",
+      "layoutH": "right",
+      "layoutV": "top",
+      "rect": [
+        136,
+        56,
+        80,
+        40
+      ]
+    },
+    {
+      "type": "text",
+      "text": "Manufacturer",
+      "color": "rgb(133,202,255)",
+      "font": "16px D-DIN-PRO-Medium",
+      "layoutH": "left",
+      "layoutV": "top",
+      "rect": [
+        248,
+        56,
+        80,
+        40
+      ]
+    },
+    {
+      "type": "text",
+      "text": "Hightopo",
+      "align": "right",
+      "color": "rgb(255,255,255)",
+      "font": "16px D-DIN-PRO-Medium",
+      "layoutH": "right",
+      "layoutV": "top",
+      "rect": [
+        360,
+        56,
+        80,
+        40
+      ]
+    },
+    {
+      "type": "text",
+      "text": "Model",
+      "color": "rgb(133,202,255)",
+      "font": "16px D-DIN-PRO-Medium",
+      "layoutH": "left",
+      "layoutV": "top",
+      "rect": [
+        472,
+        55.5,
+        80,
+        40
+      ]
+    },
+    {
+      "type": "text",
+      "text": "CNC-0005",
+      "align": "right",
+      "color": "rgb(255,255,255)",
+      "font": "16px D-DIN-PRO-Medium",
+      "layoutH": "right",
+      "layoutV": "top",
+      "rect": [
+        584,
+        55.5,
+        80,
+        40
+      ]
+    },
+    {
+      "type": "text",
+      "text": "IP",
+      "color": "rgb(133,202,255)",
+      "font": "16px D-DIN-PRO-Medium",
+      "layoutH": "left",
+      "layoutV": "top",
+      "rect": [
+        24,
+        104,
+        80,
+        40
+      ]
+    },
+    {
+      "type": "text",
+      "text": "192.168.15.3",
+      "align": "right",
+      "color": "rgb(255,255,255)",
+      "font": "16px D-DIN-PRO-Medium",
+      "layoutH": "right",
+      "layoutV": "top",
+      "rect": [
+        136,
+        104,
+        80,
+        40
+      ]
+    },
+    {
+      "type": "text",
+      "text": "State",
+      "color": "rgb(133,202,255)",
+      "font": "16px D-DIN-PRO-Medium",
+      "layoutH": "left",
+      "layoutV": "top",
+      "rect": [
+        248,
+        104,
+        80,
+        40
+      ]
+    },
+    {
+      "type": "text",
+      "text": "Normal",
+      "align": "right",
+      "color": "rgb(255,255,255)",
+      "font": "16px D-DIN-PRO-Medium",
+      "layoutH": "right",
+      "layoutV": "top",
+      "rect": [
+        360,
+        104,
+        80,
+        40
+      ]
+    },
+    {
+      "type": "rect",
+      "background": "rgba(8,20,42,0.4)",
+      "borderWidth": 1,
+      "borderColor": "rgba(71,133,255,0.3)",
+      "layoutH": "leftright",
+      "layoutV": "top",
+      "anchorX": 0,
+      "rect": [
+        464,
+        104,
+        208,
+        40
+      ]
+    },
+    {
+      "type": "text",
+      "text": "Manager",
+      "color": "rgb(133,202,255)",
+      "font": "16px D-DIN-PRO-Medium",
+      "layoutH": "left",
+      "layoutV": "top",
+      "rect": [
+        472,
+        104,
+        80,
+        40
+      ]
+    },
+    {
+      "type": "text",
+      "text": "Evan",
+      "align": "right",
+      "color": "rgb(255,255,255)",
+      "font": "16px D-DIN-PRO-Medium",
+      "layoutH": "right",
+      "layoutV": "top",
+      "rect": [
+        584,
+        104,
+        80,
+        40
+      ]
+    },
+    {
+      "type": "rect",
+      "background": "rgba(8,20,42,0.4)",
+      "borderWidth": 1,
+      "borderColor": "rgba(71,133,255,0.3)",
+      "layoutH": "leftright",
+      "layoutV": "top",
+      "rect": [
+        16,
+        152,
+        656,
+        40
+      ]
+    },
+    {
+      "type": "text",
+      "text": "Address",
+      "color": "rgb(133,202,255)",
+      "font": "16px D-DIN-PRO-Medium",
+      "layoutH": "left",
+      "layoutV": "top",
+      "rect": [
+        24,
+        152,
+        80,
+        40
+      ]
+    },
+    {
+      "type": "text",
+      "text": "45 Baker Street, London, W1U 6DB, United Kingdom",
+      "align": "right",
+      "color": "rgb(255,255,255)",
+      "font": "16px D-DIN-PRO-Medium",
+      "layoutH": "right",
+      "layoutV": "top",
+      "rect": [
+        584,
+        152,
+        80,
+        40
+      ]
+    }
+  ]
+}

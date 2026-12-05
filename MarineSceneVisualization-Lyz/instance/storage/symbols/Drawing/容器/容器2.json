@@ -1,0 +1,211 @@
+{
+  "modified": "Mon May 12 2025 09:31:42 GMT+0800 (中国标准时间)",
+  "background": "rgba(0, 0, 0, 1)",
+  "dataBindings": [
+    {
+      "attr": "name",
+      "valueType": "Multiline"
+    },
+    {
+      "attr": "columns",
+      "valueType": "ObjectArray",
+      "defaultValue": [
+        {}
+      ],
+      "name": "drawing.column",
+      "extraInfo": {
+        "objectProperties": "__ht__function () {\n      return ht.drawing.extraInfo.dynamicPanel.column;\n  }"
+      }
+    },
+    {
+      "attr": "columnGap",
+      "valueType": "PositiveNumber",
+      "defaultValue": 0,
+      "name": "drawing.columngap"
+    },
+    {
+      "attr": "rowGap",
+      "valueType": "PositiveNumber",
+      "defaultValue": 4,
+      "name": "drawing.rowgap"
+    },
+    {
+      "attr": "columnWidth",
+      "valueType": "PositiveNumber",
+      "defaultValue": 260,
+      "name": "drawing.columnwidth"
+    },
+    {
+      "attr": "rowHeight",
+      "valueType": "PositiveNumber",
+      "defaultValue": 40,
+      "name": "drawing.rowheight"
+    },
+    {
+      "attr": "icon",
+      "valueType": "Image",
+      "defaultValue": "symbols/Drawing/容器/数据.json",
+      "name": "drawing.tooltipimage"
+    },
+    {
+      "attr": "dataSource",
+      "valueType": "Object",
+      "defaultValue": [
+        {
+          "content": [
+            {
+              "title": "Title1",
+              "items": [
+                [
+                  "red",
+                  "Key",
+                  "-",
+                  "Unit"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "content": [
+            {
+              "title": "Title2",
+              "items": [
+                [
+                  "green",
+                  "Key",
+                  "-",
+                  "Unit"
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "name": "drawing.datasource"
+    }
+  ],
+  "gridEnabled": true,
+  "gridBlockSize": 4,
+  "width": {
+    "func": "__ht__function(data, view) {\nvar size = ht.drawing.getDynamicPanelSize(data, view);\nreturn size && size.width;\n}",
+    "value": 300
+  },
+  "height": {
+    "func": "__ht__function(data, view) {\nvar size = ht.drawing.getDynamicPanelSize(data, view);\nreturn size && size.height;\n}",
+    "value": 264
+  },
+  "boundExtend": 40,
+  "fitSize": true,
+  "animation": {
+    "174679235720751": {
+      "未命名_0": {
+        "s_move": [
+          0,
+          {
+            "x": 96,
+            "y": 144,
+            "w": 192,
+            "h": 176,
+            "ax": 0.5,
+            "ay": 0.5
+          },
+          "Sine.easeInOut",
+          0,
+          100,
+          {
+            "x": 96,
+            "y": 136,
+            "w": 192,
+            "h": 176,
+            "ax": 0.5,
+            "ay": 0.5
+          },
+          "Sine.easeInOut",
+          0,
+          200,
+          {
+            "x": 96,
+            "y": 144,
+            "w": 192,
+            "h": 176,
+            "ax": 0.5,
+            "ay": 0.5
+          },
+          0,
+          0
+        ],
+        "r": true,
+        "e": 200
+      }
+    }
+  },
+  "comps": [
+    {
+      "type": "image",
+      "name": "symbols/Drawing/容器/背景.json",
+      "displayName": "背景",
+      "rect": [
+        0,
+        0,
+        300,
+        264
+      ]
+    },
+    {
+      "type": "text",
+      "text": {
+        "func": "attr@name",
+        "value": "Device Info"
+      },
+      "align": "center",
+      "color": "rgb(255,255,255)",
+      "font": "20px D-DIN-PRO-Bold",
+      "layoutH": "center",
+      "layoutV": "top",
+      "rect": [
+        110,
+        4,
+        80,
+        40
+      ]
+    },
+    {
+      "type": "ht.drawing.dynamicPanel",
+      "layoutH": "leftright",
+      "layoutV": "topbottom",
+      "displayName": "dynamicPanel",
+      "rect": [
+        12,
+        52,
+        276,
+        200
+      ],
+      "columns": {
+        "func": "attr@columns"
+      },
+      "dataSource": {
+        "func": "attr@dataSource"
+      },
+      "icon": {
+        "func": "attr@icon",
+        "value": "symbols/Drawing/容器/数据.json"
+      },
+      "rowHeight": {
+        "func": "attr@rowHeight",
+        "value": 40
+      },
+      "columnWidth": {
+        "func": "attr@columnWidth",
+        "value": 260
+      },
+      "rowGap": {
+        "func": "attr@rowGap"
+      },
+      "columnGap": {
+        "func": "attr@columnGap"
+      }
+    }
+  ],
+  "dynamicSize": true
+}

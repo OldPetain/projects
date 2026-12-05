@@ -1,0 +1,34 @@
+{
+  "modified": "Tue Feb 18 2020 18:21:09 GMT+0800 (中国标准时间)",
+  "width": 64,
+  "height": 64,
+  "comps": [
+    {
+      "type": "rect",
+      "background": "rgba(159,48,255,0.12)",
+      "borderColor": "#979797",
+      "gradient": "spread.horizontal",
+      "gradientColor": "rgba(112,51,255,0.30)",
+      "rect": [
+        0,
+        0,
+        64,
+        64
+      ]
+    },
+    {
+      "type": "rect",
+      "background": "rgba(155,48,255,0.00)",
+      "borderColor": "#979797",
+      "gradient": "linear.west",
+      "gradientColor": "rgb(112,51,255)",
+      "rotation": 3.14159,
+      "rect": [
+        9.11781,
+        0,
+        32,
+        64
+      ]
+    }
+  ]
+}

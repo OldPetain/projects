@@ -1,0 +1,4 @@
+model,class_id,class_name,accuracy,precision,recall,f1,support
+FreRA,0,00mm,1.0,1.0,1.0,1.0,50
+FreRA,1,02mm,1.0,1.0,1.0,1.0,50
+FreRA,2,20mm,1.0,1.0,1.0,1.0,50

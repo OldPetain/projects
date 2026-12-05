@@ -1,0 +1,27 @@
+{
+  "modelType": "obj",
+  "obj": "assets/场景案例/光伏/外景/road_3006_02.obj",
+  "mtl": "assets/场景案例/光伏/外景/road_3006_02.mtl",
+  "reverseFlipMtls": "*",
+  "center": false,
+  "ignoreImage": false,
+  "ignoreNormal": false,
+  "ignoreColor": false,
+  "t3": [
+    0,
+    0,
+    0
+  ],
+  "s3": [
+    1,
+    1,
+    1
+  ],
+  "r3": [
+    0,
+    0,
+    0
+  ],
+  "image2d.url": "",
+  "image2d.borderWidth": 0
+}

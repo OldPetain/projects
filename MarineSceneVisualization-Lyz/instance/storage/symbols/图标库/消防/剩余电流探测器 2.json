@@ -1,0 +1,146 @@
+{
+  "comps": [
+    {
+      "type": "shape",
+      "points": [
+        25.20208,
+        3.65055,
+        25.20208,
+        50.31305
+      ],
+      "rotation": -1.5708,
+      "borderJoin": "bevel",
+      "borderColor": "rgb(20,50,70)",
+      "borderWidth": 2,
+      "shadowColor": "#1ABC9C"
+    },
+    {
+      "type": "shape",
+      "points": [
+        25.20208,
+        0.01491,
+        25.20208,
+        46.6774
+      ],
+      "rotation": -1.5708,
+      "borderJoin": "bevel",
+      "borderColor": "rgb(20,50,70)",
+      "borderWidth": 2,
+      "shadowColor": "#1ABC9C"
+    },
+    {
+      "type": "shape",
+      "points": [
+        25.20208,
+        -3.62074,
+        25.20208,
+        43.04176
+      ],
+      "rotation": -1.5708,
+      "borderJoin": "bevel",
+      "borderColor": "rgb(20,50,70)",
+      "borderWidth": 2,
+      "shadowColor": "#1ABC9C"
+    },
+    {
+      "type": "shape",
+      "points": [
+        25.20208,
+        7.28619,
+        25.20208,
+        53.9487
+      ],
+      "rotation": -1.5708,
+      "borderJoin": "bevel",
+      "borderColor": "rgb(20,50,70)",
+      "borderWidth": 2,
+      "shadowColor": "#1ABC9C"
+    },
+    {
+      "rect": [
+        1.84873,
+        5.55072,
+        46.92392,
+        39.22651
+      ],
+      "type": "hexagon",
+      "rotation": 1.5708,
+      "background": "rgb(0,0,0)",
+      "borderJoin": "miter",
+      "borderColor": "#FF7C7C",
+      "borderWidth": 2
+    },
+    {
+      "rect": [
+        10.7739,
+        12.72739,
+        29.36172,
+        24.54522
+      ],
+      "type": "hexagon",
+      "rotation": 1.5708,
+      "background": "rgb(0,0,0)",
+      "borderJoin": "miter",
+      "borderColor": "#FF7C7C",
+      "borderWidth": 2
+    },
+    {
+      "rect": [
+        15.87451,
+        21.51389,
+        19.1605,
+        7.30017
+      ],
+      "text": "E",
+      "type": "text",
+      "align": "center",
+      "color": "rgb(242,83,75)"
+    },
+    {
+      "type": "shape",
+      "points": [
+        5.82554,
+        37.12738,
+        45.08399,
+        13.42647,
+        45.08399,
+        36.58406,
+        25.42577,
+        48.626
+      ],
+      "background": "rgba(255,255,255,0.14)",
+      "borderColor": "#979797"
+    },
+    {
+      "type": "shape",
+      "points": [
+        5.69735,
+        32.73448,
+        5.69735,
+        37.14287,
+        9.9866,
+        39.82365
+      ],
+      "borderJoin": "miter",
+      "borderColor": "rgb(242,83,75)",
+      "borderWidth": 3
+    },
+    {
+      "type": "shape",
+      "points": [
+        40.79475,
+        10.75153,
+        40.79475,
+        15.15993,
+        45.08399,
+        17.84071
+      ],
+      "rotation": 3.14159,
+      "borderJoin": "miter",
+      "borderColor": "rgb(242,83,75)",
+      "borderWidth": 3
+    }
+  ],
+  "width": 50,
+  "height": 50
+}

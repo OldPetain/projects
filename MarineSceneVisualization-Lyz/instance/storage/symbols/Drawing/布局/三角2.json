@@ -1,0 +1,30 @@
+{
+  "modified": "Fri May 09 2025 17:42:17 GMT+0800 (中国标准时间)",
+  "background": "rgb(0,0,0)",
+  "dataBindings": [],
+  "cacheRule": true,
+  "width": 12,
+  "height": 12,
+  "comps": [
+    {
+      "type": "shape",
+      "borderWidth": 0.5,
+      "borderColor": "rgb(133,202,255)",
+      "shadowColor": "rgb(0,115,255)",
+      "shadowBlur": 4,
+      "shadowOffsetX": 0,
+      "shadowOffsetY": 0,
+      "closePath": true,
+      "points": [
+        10,
+        2,
+        2,
+        10,
+        2,
+        2,
+        10,
+        2
+      ]
+    }
+  ]
+}

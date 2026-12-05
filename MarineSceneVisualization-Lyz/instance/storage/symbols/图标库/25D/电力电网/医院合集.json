@@ -1,0 +1,28 @@
+{
+  "modified": "Tue Apr 08 2025 15:13:52 GMT+0800 (GMT+08:00)",
+  "cacheRule": true,
+  "width": 483,
+  "height": 383,
+  "comps": [
+    {
+      "type": "image",
+      "name": "symbols/图标库/25D/电力电网/医院.json",
+      "rect": [
+        0,
+        0,
+        483,
+        383
+      ]
+    },
+    {
+      "type": "image",
+      "name": "symbols/图标库/25D/电力电网/救护车.json",
+      "rect": [
+        211,
+        308.5,
+        34,
+        31
+      ]
+    }
+  ]
+}

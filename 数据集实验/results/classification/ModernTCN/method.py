@@ -1,0 +1,228 @@
+"""ModernTCN classifier for MachineFault dataset.
+Core: Modern pure convolution with large-kernel depthwise separable convs + reparameterization.
+Paper: ModernTCN: A Modern Pure Convolution Structure for Time Series Analysis
+Usage: python run_with_our_data.py"""
+import os; os.environ["KMP_DUPLICATE_LIB_OK"] = "TRUE"
+
+import os, sys, time, math, numpy as np, torch, torch.nn as nn
+import torch.nn.functional as F
+from torch.utils.data import TensorDataset, DataLoader
+from sklearn.metrics import accuracy_score, precision_score, recall_score, f1_score
+from tqdm import tqdm
+import warnings
+warnings.filterwarnings('ignore')
+
+device = torch.device('cuda' if torch.cuda.is_available() else 'cpu')
+print(f'Device: {device}')
+
+SCRIPT_DIR = os.path.dirname(os.path.abspath(__file__))
+DATA_PATH = os.environ.get(
+    'DATA_PATH',
+    os.path.join(SCRIPT_DIR, '..', 'dataset', 'processed', 'e1.npz'),
+)
+DATA_PATH = os.path.abspath(DATA_PATH)
+print(f'Using DATA_PATH: {DATA_PATH}')
+data = np.load(DATA_PATH)
+X_train, y_train = data['X_train'], data['y_train']
+X_val, y_val = data['X_val'], data['y_val']
+X_test, y_test = data['X_test'], data['y_test']
+label_names = data['label_names'] if 'label_names' in data.files else np.array([str(i) for i in np.unique(y_train)])
+
+nb_classes = len(np.unique(y_train))
+n_features = X_train.shape[2]
+seq_len = X_train.shape[1]
+EPOCHS = 100
+print(f'Train: {X_train.shape}, Val: {X_val.shape}, Test: {X_test.shape}, Classes: {nb_classes}')
+
+
+class ConvBlock(nn.Module):
+    """Depthwise separable conv with large kernel + residual"""
+    def __init__(self, channels, kernel_size=7, expansion=2):
+        super().__init__()
+        hidden = channels * expansion
+        self.dwconv = nn.Conv1d(channels, channels, kernel_size, padding=kernel_size // 2, groups=channels)
+        self.norm1 = nn.BatchNorm1d(channels)
+        self.pw1 = nn.Conv1d(channels, hidden, 1)
+        self.act = nn.GELU()
+        self.pw2 = nn.Conv1d(hidden, channels, 1)
+        self.norm2 = nn.BatchNorm1d(channels)
+
+    def forward(self, x):
+        residual = x
+        x = self.dwconv(x)
+        x = self.norm1(x)
+        x = self.pw1(x)
+        x = self.act(x)
+        x = self.pw2(x)
+        x = self.norm2(x)
+        return x + residual
+
+
+class ModernTCNClassifier(nn.Module):
+    def __init__(self, n_features, n_classes, channels=64, kernel_size=7,
+                 n_blocks=3, dropout=0.1):
+        super().__init__()
+        self.stem = nn.Conv1d(n_features, channels, 1)
+        self.blocks = nn.Sequential(*[ConvBlock(channels, kernel_size) for _ in range(n_blocks)])
+        self.gap = nn.AdaptiveAvgPool1d(1)
+        self.dropout = nn.Dropout(dropout)
+        self.fc = nn.Linear(channels, n_classes)
+
+    def forward(self, x):
+        x = x.transpose(1, 2)  # (B, T, C) -> (B, C, T)
+        x = self.stem(x)
+        x = self.blocks(x)
+        x = self.gap(x).squeeze(-1)
+        x = self.dropout(x)
+        return self.fc(x)
+
+
+def make_loader(X, y, batch_size=32, shuffle=True):
+    return DataLoader(TensorDataset(torch.tensor(X, dtype=torch.float32),
+                                    torch.tensor(y, dtype=torch.long)),
+                      batch_size=batch_size, shuffle=shuffle)
+
+
+def train_epoch(model, loader, optimizer, criterion):
+    model.train()
+    total_loss, correct, total = 0, 0, 0
+    for X_b, y_b in loader:
+        X_b, y_b = X_b.to(device), y_b.to(device)
+        optimizer.zero_grad()
+        logits = model(X_b)
+        loss = criterion(logits, y_b)
+        loss.backward()
+        optimizer.step()
+        total_loss += loss.item() * X_b.size(0)
+        correct += (logits.argmax(1) == y_b).sum().item()
+        total += X_b.size(0)
+    return total_loss / total, correct / total
+
+
+@torch.no_grad()
+def evaluate(model, loader, criterion):
+    model.eval()
+    total_loss, correct, total = 0, 0, 0
+    all_preds, all_labels = [], []
+    for X_b, y_b in loader:
+        X_b, y_b = X_b.to(device), y_b.to(device)
+        logits = model(X_b)
+        total_loss += criterion(logits, y_b).item() * X_b.size(0)
+        correct += (logits.argmax(1) == y_b).sum().item()
+        total += X_b.size(0)
+        all_preds.extend(logits.argmax(1).cpu().numpy())
+        all_labels.extend(y_b.cpu().numpy())
+    return total_loss / total, correct / total, all_preds, all_labels
+
+
+METHODS_DIR = os.path.abspath(os.path.join(SCRIPT_DIR, '..'))
+OUTPUT_DIR = os.environ.get('OUTPUT_DIR', os.path.join(METHODS_DIR, 'results', 'ModernTCN'))
+EXPERIMENT_NAME = os.environ.get('EXPERIMENT_NAME', 'e1')
+RESULT_FILE = os.path.join(OUTPUT_DIR, f'{EXPERIMENT_NAME}.csv')
+PER_CLASS_RESULT_FILE = os.path.join(OUTPUT_DIR, f'{EXPERIMENT_NAME}_per_class.csv')
+FORCE_RUN = os.environ.get('FORCE_RUN', '0') == '1'
+if os.path.exists(RESULT_FILE) and os.path.exists(PER_CLASS_RESULT_FILE) and not FORCE_RUN:
+    import pandas as pd
+    df = pd.read_csv(RESULT_FILE)
+    print(f'ModernTCN already completed. acc={df["accuracy"][0]:.4f}')
+    sys.exit(0)
+
+os.makedirs(OUTPUT_DIR, exist_ok=True)
+CKPT_PATH = os.path.join(OUTPUT_DIR, f'{EXPERIMENT_NAME}_checkpoint.pt')
+
+model = ModernTCNClassifier(n_features, nb_classes).to(device)
+print(f'ModernTCN params: {sum(p.numel() for p in model.parameters()):,}')
+
+train_loader = make_loader(X_train, y_train, 32, True)
+val_loader = make_loader(X_val, y_val, 32, False)
+test_loader = make_loader(X_test, y_test, 32, False)
+
+criterion = nn.CrossEntropyLoss()
+optimizer = torch.optim.Adam(model.parameters(), lr=0.001)
+scheduler = torch.optim.lr_scheduler.ReduceLROnPlateau(optimizer, patience=5, factor=0.5)
+
+start_epoch = 0
+best_val_acc = 0
+best_state = None
+patience = 0
+start_time = time.time()
+
+if os.path.exists(CKPT_PATH):
+    ckpt = torch.load(CKPT_PATH, map_location=device)
+    model.load_state_dict(ckpt['model_state'])
+    optimizer.load_state_dict(ckpt['optimizer_state'])
+    scheduler.load_state_dict(ckpt['scheduler_state'])
+    start_epoch = ckpt['epoch'] + 1
+    best_val_acc = ckpt['best_val_acc']
+    patience = ckpt['patience']
+    best_state = ckpt.get('best_state')
+    print(f'Resumed from epoch {start_epoch}, best_val_acc={best_val_acc:.4f}')
+
+for epoch in tqdm(range(start_epoch, EPOCHS), desc='ModernTCN', unit='ep', initial=start_epoch, total=EPOCHS):
+    train_loss, train_acc = train_epoch(model, train_loader, optimizer, criterion)
+    val_loss, val_acc, _, _ = evaluate(model, val_loader, criterion)
+    scheduler.step(val_loss)
+    if val_acc > best_val_acc:
+        best_val_acc = val_acc
+        best_state = {k: v.cpu().clone() for k, v in model.state_dict().items()}
+        patience = 0
+    else:
+        patience += 1
+    tqdm.write(f'  Epoch {epoch:3d}: train_acc={train_acc:.4f}, val_acc={val_acc:.4f}')
+    if epoch % 5 == 0:
+        torch.save({'epoch': epoch, 'model_state': model.state_dict(),
+                    'optimizer_state': optimizer.state_dict(),
+                    'scheduler_state': scheduler.state_dict(),
+                    'best_val_acc': best_val_acc, 'patience': patience,
+            'best_state': best_state}, CKPT_PATH)
+    if patience >= 10:
+        tqdm.write(f'  Early stopping at epoch {epoch}')
+        break
+
+model.load_state_dict(best_state)
+_, test_acc, y_pred, y_true = evaluate(model, test_loader, criterion)
+duration = time.time() - start_time
+prec = precision_score(y_true, y_pred, average='macro', zero_division=0)
+rec = recall_score(y_true, y_pred, average='macro', zero_division=0)
+f1 = f1_score(y_true, y_pred, average='macro', zero_division=0)
+class_labels = np.arange(nb_classes)
+per_class_precision = precision_score(y_true, y_pred, labels=class_labels, average=None, zero_division=0)
+per_class_recall = recall_score(y_true, y_pred, labels=class_labels, average=None, zero_division=0)
+per_class_f1 = f1_score(y_true, y_pred, labels=class_labels, average=None, zero_division=0)
+class_support = np.bincount(np.asarray(y_true), minlength=nb_classes)
+per_class_accuracy = []
+for class_id in class_labels:
+    class_mask = np.asarray(y_true) == class_id
+    per_class_accuracy.append(float((np.asarray(y_pred)[class_mask] == class_id).mean()) if class_mask.any() else 0.0)
+
+print(f'\nModernTCN Results:')
+print(f'  Accuracy: {test_acc:.4f}  Precision: {prec:.4f}  Recall: {rec:.4f}  F1: {f1:.4f}  Time: {duration:.1f}s')
+print('\nPer-class Results:')
+for class_id in class_labels:
+    name = str(label_names[class_id]) if class_id < len(label_names) else str(class_id)
+    print(
+        f'  class {class_id} ({name}): '
+        f'acc={per_class_accuracy[class_id]:.4f}, '
+        f'precision={per_class_precision[class_id]:.4f}, '
+        f'recall={per_class_recall[class_id]:.4f}, '
+        f'f1={per_class_f1[class_id]:.4f}, '
+        f'support={class_support[class_id]}'
+    )
+
+import pandas as pd
+pd.DataFrame([{'model': 'ModernTCN', 'accuracy': test_acc, 'precision': prec,
+               'recall': rec, 'f1': f1, 'duration': duration}]).to_csv(RESULT_FILE, index=False)
+pd.DataFrame([{
+    'model': 'ModernTCN',
+    'class_id': int(class_id),
+    'class_name': str(label_names[class_id]) if class_id < len(label_names) else str(class_id),
+    'accuracy': per_class_accuracy[class_id],
+    'precision': per_class_precision[class_id],
+    'recall': per_class_recall[class_id],
+    'f1': per_class_f1[class_id],
+    'support': int(class_support[class_id]),
+} for class_id in class_labels]).to_csv(PER_CLASS_RESULT_FILE, index=False)
+if os.path.exists(CKPT_PATH):
+    os.remove(CKPT_PATH)
+print(f'Results saved to {RESULT_FILE}')
+print(f'Per-class results saved to {PER_CLASS_RESULT_FILE}')

@@ -1,0 +1,107 @@
+{
+  "modified": "Wed Mar 06 2024 18:08:03 GMT+0800 (中国标准时间)",
+  "background": "rgb(0,0,0)",
+  "dataBindings": [],
+  "animation": {},
+  "width": 200,
+  "height": 80,
+  "comps": [
+    {
+      "type": "rect",
+      "borderColor": "#979797",
+      "gradientColor": null,
+      "gradientPack": [
+        "radial",
+        0.5,
+        1,
+        0.5,
+        0,
+        "rgba(156,225,255,0.7)",
+        1,
+        "rgba(52,129,207,0.00)"
+      ],
+      "pixelPerfect": true,
+      "opacity": 0.4,
+      "layoutH": "leftright",
+      "layoutV": "bottom",
+      "anchorY": 1,
+      "scaleY": 0.4,
+      "rect": [
+        0,
+        -120,
+        200,
+        200
+      ]
+    },
+    {
+      "type": "rect",
+      "background": "#D8D8D8",
+      "borderColor": "#979797",
+      "gradientPack": [
+        "linear",
+        0,
+        0.5,
+        1,
+        0.5,
+        0,
+        "rgba(255,255,255,0)",
+        0.5,
+        "rgb(255,255,255)",
+        1,
+        "rgba(255,255,255,0)"
+      ],
+      "opacity": 0.2,
+      "layoutH": "leftright",
+      "layoutV": "bottom",
+      "composite": "lighter",
+      "rect": [
+        50,
+        79,
+        100,
+        1
+      ]
+    },
+    {
+      "type": "oval",
+      "background": "#D8D8D8",
+      "borderColor": "rgb(255,132,0)",
+      "gradientPack": [
+        "radial",
+        0.5,
+        0.5,
+        0.5,
+        0,
+        "rgb(255,255,255)",
+        0.36239,
+        "rgba(255,255,255,0.15)",
+        0.63761,
+        "rgba(255,255,255,0.05)",
+        1,
+        "rgba(255,255,255,0.00)"
+      ],
+      "borderGradientPack": [
+        "linear",
+        0.5,
+        0,
+        0.5,
+        1,
+        0,
+        "rgb(255,235,153)",
+        1,
+        "rgb(247,136,17)"
+      ],
+      "opacity": 0.12,
+      "layoutH": "center",
+      "layoutV": "bottom",
+      "composite": "lighter",
+      "scaleX": 2,
+      "scaleY": 0.2,
+      "rect": [
+        52,
+        31.5,
+        96,
+        96
+      ]
+    }
+  ]
+}

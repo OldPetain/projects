@@ -1,0 +1,124 @@
+{
+  "modified": "Sun Feb 18 2024 10:22:41 GMT+0800 (GMT+08:00)",
+  "dataBindings": [
+    {
+      "attr": "series0.data",
+      "valueType": "Object",
+      "defaultValue": [
+        [
+          10,
+          8.04
+        ],
+        [
+          8.07,
+          6.95
+        ],
+        [
+          13,
+          7.58
+        ],
+        [
+          9.05,
+          8.81
+        ],
+        [
+          11,
+          8.33
+        ],
+        [
+          14,
+          7.66
+        ],
+        [
+          13.4,
+          6.81
+        ],
+        [
+          10,
+          6.33
+        ],
+        [
+          14,
+          8.96
+        ],
+        [
+          12.5,
+          6.82
+        ],
+        [
+          9.15,
+          7.2
+        ],
+        [
+          11.5,
+          7.2
+        ],
+        [
+          3.03,
+          4.23
+        ],
+        [
+          12.2,
+          7.83
+        ],
+        [
+          2.02,
+          4.47
+        ],
+        [
+          1.05,
+          3.33
+        ],
+        [
+          4.05,
+          4.96
+        ],
+        [
+          6.03,
+          7.24
+        ],
+        [
+          12,
+          6.26
+        ],
+        [
+          12,
+          8.84
+        ],
+        [
+          7.08,
+          5.82
+        ],
+        [
+          5.02,
+          5.68
+        ]
+      ],
+      "group": "chart"
+    },
+    {
+      "attr": "chart.text",
+      "valueType": "String",
+      "defaultValue": "散点图",
+      "name": "主标题"
+    },
+    {
+      "attr": "chart.subtext",
+      "valueType": "String",
+      "defaultValue": "一个简单的散点图",
+      "name": "副标题"
+    },
+    {
+      "attr": "chart.backgroundColor",
+      "valueType": "Color",
+      "name": "背景色",
+      "defaultValue": "#fff"
+    }
+  ],
+  "snapshotURL": "assets/2D/snapshot/ScatterCharts/Scatter1.png",
+  "renderHTML": "__ht__function(data, gv, cache) {var option = {\r\n    title: {\r\n    },\r\n    backgroundColor: 'transparent',\r\n    tooltip: {\r\n        trigger: 'item'\r\n    },\r\n    xAxis: {},\r\n    yAxis: {},\r\n    series: [\r\n        {\r\n            symbolSize: 20,\r\n            data: [],\r\n            type: 'scatter'\r\n        }\r\n    ]\r\n};\r\n\r\nif (!cache.htmlView) {\r\n    cache.htmlView = document.createElement('div');\r\n    cache.htmlView.style.position = 'absolute';\r\n    cache.htmlChart = echarts.init(cache.htmlView);\r\n\r\n    // layoutHTML will be called when the data needs to be drawing\r\n    cache.htmlView.layoutHTML = function () {\r\n        gv.layoutHTML(data, cache.htmlView, false);\r\n        cache.htmlChart.resize();\r\n    };\r\n}\r\n\r\n// update data\r\noption.series[0].data = data.a('series0.data');\r\n\r\ndata.a('chart.text') && (option.title.text = data.a('chart.text'));\r\ndata.a('chart.subtext') && (option.title.subtext = data.a('chart.subtext'));\r\ndata.a('chart.backgroundColor') && (option.backgroundColor = data.a('chart.backgroundColor'));\r\n\r\ncache.htmlChart.setOption(option);\r\n\r\n// html for showing\r\nreturn cache.htmlView;}",
+  "width": 500,
+  "height": 376,
+  "pixelPerfect": false,
+  "comps": []
+}

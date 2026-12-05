@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>海-空声呐探测仿真系统 (Refactored)</title>
+    <link rel="stylesheet" href="css/index_marine.css">
+    <script src="libs/core/ht.js"></script>
+    <script src="libs/plugin/ht-modeling.js"></script>
+    <script src="libs/plugin/ht-obj.js"></script>
+    <script src="libs/plugin/ht-fbx.js"></script>
+</head>
+<body>
+    <div id="graph3d"></div>
+
+    <div id="loadingMask">
+        <div class="spinner"></div>
+        <div class="loading-text">正在初始化海-空声呐探测仿真系统...</div>
+    </div>
+
+    <div id="configPanel">
+        <div style="font-size: 24px; color: #00e5ff; margin-bottom: 25px; letter-spacing: 3px; border-bottom: 2px solid rgba(0,229,255,0.3); padding-bottom:10px;">
+            ⚙️ 仿真场景参数配置
+        </div>
+
+        <div class="config-container" id="fleetConfigContainer">
+             <!-- Dynamic Content -->
+        </div>
+
+        <div class="action-bar">
+            <input type="file" id="storyFileInput" accept=".json" style="display: none;" onchange="handleStoryFile(this)">
+    
+            <button class="add-fleet-btn" onclick="addFleetConfig()">+ 添加舰队组</button>
+            <button class="start-btn" onclick="onStartSimulation('random')">随机仿真</button>
+            <button class="start-btn start-btn-formation" onclick="onStartSimulation('formation')">舰队编组仿真</button>
+            <button class="start-btn" style="background: linear-gradient(90deg, #d81b60, #f48fb1);" onclick="triggerStoryUpload()">📂 故事线模式</button>
+        </div>
+    </div>
+
+    <div id="scenarioModal" class="modal-overlay">
+        <div class="scenario-modal">
+            <div class="modal-header">
+                <span>📚 剧本库</span>
+                <button class="close-modal-btn" onclick="closeScenarioModal()">×</button>
+            </div>
+            <div class="modal-body">
+                <div class="scenario-list-section">
+                    <div class="section-title">服务端云剧本</div>
+                    <div id="serverScenarioList">
+                        <div class="loading-list">正在加载剧本列表...</div>
+                    </div>
+                </div>
+    
+                <div class="upload-section">
+                    <div class="section-title">本地加载</div>
+                    <div class="upload-box" onclick="document.getElementById('storyFileInput').click()">
+                        <div class="upload-icon">📂</div>
+                        <div>点击上传 .json 剧本</div>
+                        <div style="font-size: 12px; margin-top: 5px; color: #444;">支持拖拽上传</div>
+                    </div>
+                    <div style="font-size: 12px; color: #666; text-align: center;">
+                        * 上传的文件将经过严格的格式校验，不符合规范的剧本将被拒绝加载。
+                    </div>
+                </div>
+            </div>
+            <div id="validationError" class="error-msg" style="margin: 20px;"></div>
+        </div>
+    </div>
+
+    <div class="dashboard" id="mainDashboard">
+        <div class="toggle-btn" onclick="togglePanel(this, 'mainDashboard')" title="收起/展开">◀</div>
+        <h3>🚢 仿真系统控制台</h3>
+    
+        <div class="status-item">
+            <div style="color:#aaa;">当前观察舰队:</div>
+            <select id="observerFleetSelect" class="fleet-selector" onchange="changeObserverFleet(this.value)" style="width: 120px; margin-left: 5px;">
+            </select>
+        </div>
+    
+        <div class="status-item">环境模式：<span id="envMode" class="highlight">水面航行</span></div>
+        <div class="status-item">相机坐标：<span id="camPos" class="highlight">(0, 0, 0)</span></div>
+    
+        <div class="status-item">
+            模型倍数：
+            <select class="model-scale-select" onchange="changeModelScale(this.value)">
+                <option value="1" selected>1x</option>
+                <option value="2">2x</option>
+                <option value="3">3x</option>
+                <option value="4">4x</option>
+                <option value="5">5x</option>
+            </select>
+        </div>
+        <div class="status-item">
+            仿真倍率：
+            <div class="speed-control">
+                <button class="speed-btn" onclick="changeSimulationSpeed(-1)">-</button>
+                <span id="timeScaleDisplay" class="highlight" style="width: 30px; text-align: center;">1x</span>
+                <button class="speed-btn" onclick="changeSimulationSpeed(1)">+</button>
+            </div>
+        </div>
+        <div class="status-item">
+            海面网格: <input type="checkbox" class="sonar-switch" onchange="toggleWorldGrid(this)">
+        </div>
+        <div class="status-item">
+            声呐范围: <input type="checkbox" class="sonar-switch" id="sonarVisToggle" onchange="toggleSonarVisual(this)">
+        </div>
+        <div class="status-item">
+            通信链路: <input type="checkbox" class="sonar-switch" id="commVisToggle" onchange="toggleCommVisual(this)">
+        </div>
+        <div class="status-item">
+            识别标记: <input type="checkbox" class="sonar-switch" id="targetMarkToggle" onchange="toggleTargetMark(this)">
+        </div>
+        <div class="status-item">
+            轨迹模式：
+            <select id="trajectoryModeSelect" onchange="changeTrajectoryMode(this.value)" style="background:#222; color:#00e5ff; border:1px solid #555; padding:2px; border-radius:4px; width: 80px;">
+                <option value="none">不显示</option>
+                <option value="selected" selected>仅选中</option>
+                <option value="all">显示全部</option>
+            </select>
+        </div>
+        <div class="status-item">状态：<span id="fleetStatus" class="highlight">正常巡航</span></div>
+    </div>
+
+    <div class="vehicle-detail-panel" id="vehicleDetailPanel">
+        <div class="v-detail-header">
+            <div class="v-main-info">
+                <span id="vd-name">--</span>
+                <span id="vd-id" style="font-size:12px; font-weight:normal; opacity:0.7">ID: --</span>
+            </div>
+            <div class="v-sub-info">
+                <div><span class="v-info-label">当前坐标:</span> <span id="vd-pos">(0, 0, 0)</span></div>
+                <div><span class="v-info-label">下一目标:</span> <span id="vd-dest">(0, 0, 0)</span></div>
+                <div><span class="v-info-label">距目标距离:</span> <span id="vd-dist" style="color: #ff9800; font-weight: bold;">--</span> m</div>
+            </div>
+        </div>
+    
+        <div class="v-section-title">
+            <span>🛰️ 声呐探测数据</span>
+            <span>R: <span id="vd-sonar-range">--</span> m</span>
+        </div>
+        <div class="v-list-container" id="vd-sonar-list">
+        </div>
+    
+        <div class="v-section-title">
+            <span>📶 水声通信网络</span>
+            <span>R: <span id="vd-comm-range">--</span> m</span>
+        </div>
+        <div class="v-list-container" id="vd-comm-list">
+        </div>
+    </div>
+
+    <div class="vehicle-panel" id="vehicleListPanel">
+        <div class="toggle-btn" onclick="togglePanel(this, 'vehicleListPanel')" title="收起/展开">◀</div>
+        <h3>🚢 舰队实时监控数据</h3>
+        <div id="vehicleList"></div>
+    </div>
+
+    <div class="log-panel" id="logPanel">
+        <div class="toggle-btn" onclick="toggleLogPanel(this)" title="收起/展开">▶</div>
+        <h3>📋 舰队声呐探测日志</h3>
+        <div class="log-content" id="logContent">
+            <div class="log-entry" data-time="0"><span class="log-time">System</span> 系统准备就绪，等待舰队配置...</div>
+        </div>
+    </div>
+
+    <div id="timelineContainer">
+        <button id="mainPlayBtn" class="play-control-btn" onclick="toggleGlobalPlay()">⏸</button>
+        <div class="live-badge" id="liveBadge">LIVE</div>
+    
+        <div class="timeline-track-container" id="timelineTrackBox" onmousemove="handleTimelineHover(event)" onmouseleave="hideTimelineTooltip()" onclick="handleTimelineClick(event)">
+            <div class="timeline-track">
+                <div class="timeline-progress" id="timelineProgress"></div>
+            </div>
+            <div class="timeline-thumb" id="timelineThumb"></div>
+            <div class="timeline-hover-tooltip" id="timelineTooltip">00:00:00</div>
+        </div>
+    
+        <div class="time-display" id="simTimeDisplay">00:00:00</div>
+    </div>
+
+    <!-- Include the main logic script -->
+    <script src="js/index_marine.js"></script>
+</body>
+</html>

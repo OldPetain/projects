@@ -1,0 +1,316 @@
+{
+  "modified": "Thu Apr 24 2025 20:08:54 GMT+0800 (中国标准时间)",
+  "background": "rgba(20, 20, 20, 1)",
+  "dataBindings": [
+    {
+      "attr": "value",
+      "valueType": "Number",
+      "name": "drawing.value",
+      "extraInfo": {
+        "span": 3
+      }
+    }
+  ],
+  "width": 200,
+  "height": 200,
+  "comps": [
+    {
+      "type": "oval",
+      "background": "rgba(216, 216, 216, 1)",
+      "borderWidth": 1,
+      "borderColor": "rgba(151, 151, 151, 1)",
+      "gradientPack": [
+        "linear",
+        0,
+        0,
+        1,
+        1,
+        0,
+        "rgba(9, 27, 72, 1)",
+        1,
+        "rgba(50, 107, 182, 1)"
+      ],
+      "borderGradientPack": [
+        "linear",
+        0,
+        0,
+        1,
+        1,
+        0,
+        "rgba(222, 247, 255, 1)",
+        0.5,
+        "rgba(30, 92, 173, 0.00)",
+        1,
+        "rgba(191, 237, 255, 0.50)"
+      ],
+      "rect": [
+        0,
+        0,
+        200,
+        200
+      ]
+    },
+    {
+      "type": "oval",
+      "background": "rgba(216, 216, 216, 1)",
+      "borderWidth": 1,
+      "borderColor": "rgba(151, 151, 151, 1)",
+      "gradientPack": [
+        "linear",
+        0,
+        0,
+        1,
+        1,
+        0,
+        "rgba(50, 107, 182, 1)",
+        1,
+        "rgba(9, 27, 72, 1)"
+      ],
+      "borderGradientPack": [
+        "linear",
+        0,
+        0,
+        1,
+        1,
+        0,
+        "rgba(222, 247, 255, 1)",
+        0.5,
+        "rgba(30, 92, 173, 0.00)",
+        1,
+        "rgba(191, 237, 255, 0.50)"
+      ],
+      "shadow": true,
+      "shadowColor": "rgba(117, 174, 255, 1)",
+      "shadowBlur": 16,
+      "shadowOffsetX": 0,
+      "shadowOffsetY": 0,
+      "shadowInset": true,
+      "rect": [
+        4,
+        4,
+        192,
+        192
+      ]
+    },
+    {
+      "type": "oval",
+      "background": "rgba(0, 8, 41, 0.4)",
+      "borderWidth": 1,
+      "borderColor": "rgba(255, 255, 255, 0.1)",
+      "rect": [
+        52,
+        52,
+        96,
+        96
+      ]
+    },
+    {
+      "type": "oval",
+      "background": "rgba(216, 216, 216, 1)",
+      "borderWidth": 1,
+      "borderColor": "rgba(151, 151, 151, 1)",
+      "gradientPack": [
+        "linear",
+        0,
+        0,
+        1,
+        1,
+        0,
+        "rgba(9, 27, 72, 1)",
+        1,
+        "rgba(50, 107, 182, 1)"
+      ],
+      "borderGradientPack": [
+        "linear",
+        0,
+        0,
+        1,
+        1,
+        0,
+        "rgba(222, 247, 255, 1)",
+        0.5,
+        "rgba(30, 92, 173, 0.00)",
+        1,
+        "rgba(191, 237, 255, 0.50)"
+      ],
+      "rect": [
+        80,
+        80,
+        40,
+        40
+      ]
+    },
+    {
+      "type": "oval",
+      "background": "rgba(216, 216, 216, 1)",
+      "borderWidth": 1,
+      "borderColor": "rgba(151, 151, 151, 1)",
+      "gradientPack": [
+        "linear",
+        0,
+        0,
+        1,
+        1,
+        0,
+        "rgba(214, 214, 214, 1)",
+        1,
+        "rgba(133, 133, 133, 1)"
+      ],
+      "borderGradientPack": [
+        "linear",
+        0,
+        0,
+        1,
+        1,
+        0,
+        "rgba(255, 255, 255, 1)",
+        1,
+        "rgba(66, 66, 66, 1)"
+      ],
+      "rect": [
+        91,
+        91,
+        18,
+        18
+      ]
+    },
+    {
+      "type": "ht.drawing.gauge",
+      "pixelPerfect": true,
+      "displayName": "gauge",
+      "rect": [
+        10,
+        10,
+        180,
+        180
+      ],
+      "value": {
+        "func": "attr@value"
+      },
+      "startAngle": -4.18879,
+      "endAngle": 1.0472,
+      "ticks": [
+        {
+          "position": "inside",
+          "radius": 0.98,
+          "length": 1,
+          "width": 1,
+          "interval": 1,
+          "color": "rgba(166, 225, 255, 0.6)"
+        },
+        {
+          "position": "inside",
+          "radius": 0.98,
+          "length": 2,
+          "width": 2,
+          "interval": 10,
+          "color": "rgba(255, 255, 255, 1)"
+        }
+      ],
+      "labels": [
+        {
+          "radius": 0.8,
+          "font": "12px D-DIN-PRO-Medium",
+          "color": [
+            "linear",
+            0,
+            0,
+            1,
+            1,
+            0.15,
+            "rgba(255, 255, 255, 1)",
+            0.85,
+            "rgba(255, 255, 255, 0.4)"
+          ],
+          "interval": 10
+        }
+      ],
+      "lines": [],
+      "pointerIcon": {
+        "width": 100,
+        "height": 20,
+        "comps": [
+          {
+            "type": "roundRect",
+            "borderWidth": 1,
+            "gradientPack": [
+              "linear",
+              0.5,
+              0,
+              0.5,
+              1,
+              0,
+              "rgba(250, 250, 250, 1)",
+              1,
+              "rgba(36, 36, 36, 1)"
+            ],
+            "borderGradientPack": [
+              "linear",
+              0.5,
+              0,
+              0.5,
+              1,
+              0,
+              "rgba(36, 36, 36, 1)",
+              1,
+              "rgba(255, 255, 255, 1)"
+            ],
+            "cornerRadius": 3,
+            "shadow": true,
+            "shadowColor": "rgba(0, 0, 0, 0.6)",
+            "shadowBlur": 4,
+            "shadowOffsetX": 0,
+            "shadowOffsetY": 6,
+            "rect": [
+              1,
+              7,
+              98,
+              6
+            ]
+          }
+        ]
+      },
+      "pointerHeight": 16,
+      "pointerOffsetX": -4,
+      "pointerColor": null,
+      "valueLineWidth": 0,
+      "valueLineColor": "rgba(0, 0, 0, 0)"
+    },
+    {
+      "type": "oval",
+      "background": "rgba(216, 216, 216, 1)",
+      "borderColor": "rgba(151, 151, 151, 1)",
+      "gradientPack": [
+        "radial",
+        0.5,
+        0.24893,
+        0.67828,
+        0.20183,
+        "rgba(255, 255, 255, 1)",
+        0.8945,
+        "rgba(133, 133, 133, 1)",
+        0.98165,
+        "rgba(207, 207, 207, 1.00)"
+      ],
+      "borderGradientPack": [
+        "linear",
+        0,
+        0,
+        1,
+        1,
+        0,
+        "rgba(255, 255, 255, 1)",
+        0.5,
+        "rgba(255, 255, 255, 0)",
+        1,
+        "rgba(255, 255, 255, 0.5)"
+      ],
+      "rect": [
+        94,
+        94,
+        12,
+        12
+      ]
+    }
+  ]
+}

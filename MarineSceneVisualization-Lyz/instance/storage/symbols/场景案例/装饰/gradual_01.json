@@ -1,0 +1,22 @@
+{
+  "modified": "Tue Jul 27 2021 17:01:01 GMT+0800 (中国标准时间)",
+  "width": 32,
+  "height": 64,
+  "attachStyle": "close",
+  "comps": [
+    {
+      "type": "rect",
+      "background": "rgba(49,210,235,0.00)",
+      "borderColor": "#979797",
+      "gradient": "linear.northwest",
+      "gradientColor": "rgba(49,210,235,0.67)",
+      "rotation": 3.14159,
+      "rect": [
+        0.00008,
+        -0.00004,
+        32,
+        64
+      ]
+    }
+  ]
+}

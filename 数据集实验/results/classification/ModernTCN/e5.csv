@@ -1,0 +1,2 @@
+model,accuracy,precision,recall,f1,duration
+ModernTCN,1.0,1.0,1.0,1.0,1.9153501987457275

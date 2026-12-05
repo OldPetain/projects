@@ -1,0 +1,18 @@
+{
+  "diffuse": [
+    0.43137,
+    0.26667,
+    0.02745
+  ],
+  "emissive": "rgb(0,0,0)",
+  "alphaTest": 0.4,
+  "normalMap": "assets/材质库/设备/上漆金属/iron_grainy_n.png",
+  "normalScale": [
+    5,
+    5
+  ],
+  "envMap": "assets/模型库/通用/材质贴图/环境-HDR/Default.hdr",
+  "roughness": 0.6,
+  "roughnessMap": "assets/材质库/设备/上漆金属/rust_fine_m.jpg",
+  "type": "pbr"
+}

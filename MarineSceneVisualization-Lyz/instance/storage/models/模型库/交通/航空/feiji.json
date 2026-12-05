@@ -1,0 +1,21 @@
+{
+  "modelType": "obj",
+  "obj": "assets/模型库/交通/航空/zg_feiji_2009.obj",
+  "mtl": "",
+  "image": "",
+  "prefix": "",
+  "center": true,
+  "reverseFlipMtls": "*",
+  "ignoreImage": false,
+  "ignoreColor": false,
+  "s3": [
+    1,
+    1,
+    1
+  ],
+  "r3": [
+    0,
+    0,
+    0
+  ]
+}

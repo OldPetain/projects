@@ -1,0 +1,128 @@
+{
+  "comps": [
+    {
+      "type": "shape",
+      "points": [
+        25.20208,
+        3.65055,
+        25.20208,
+        50.31305
+      ],
+      "rotation": -1.5708,
+      "borderJoin": "bevel",
+      "borderColor": "rgb(20,50,70)",
+      "borderWidth": 2,
+      "shadowColor": "#1ABC9C"
+    },
+    {
+      "type": "shape",
+      "points": [
+        25.20208,
+        0.01491,
+        25.20208,
+        46.6774
+      ],
+      "rotation": -1.5708,
+      "borderJoin": "bevel",
+      "borderColor": "rgb(20,50,70)",
+      "borderWidth": 2,
+      "shadowColor": "#1ABC9C"
+    },
+    {
+      "type": "shape",
+      "points": [
+        25.20208,
+        -3.62074,
+        25.20208,
+        43.04176
+      ],
+      "rotation": -1.5708,
+      "borderJoin": "bevel",
+      "borderColor": "rgb(20,50,70)",
+      "borderWidth": 2,
+      "shadowColor": "#1ABC9C"
+    },
+    {
+      "type": "shape",
+      "points": [
+        25.20208,
+        7.28619,
+        25.20208,
+        53.9487
+      ],
+      "rotation": -1.5708,
+      "borderJoin": "bevel",
+      "borderColor": "rgb(20,50,70)",
+      "borderWidth": 2,
+      "shadowColor": "#1ABC9C"
+    },
+    {
+      "rect": [
+        8.22937,
+        4.86838,
+        34.16265,
+        39.22651
+      ],
+      "type": "circle",
+      "rotation": 1.5708,
+      "background": "rgb(0,0,0)",
+      "borderJoin": "miter",
+      "borderColor": "#FF7C7C",
+      "borderWidth": 2
+    },
+    {
+      "type": "shape",
+      "points": [
+        6.48857,
+        24.83731,
+        44.13282,
+        24.82809
+      ],
+      "rotation": 1.5708,
+      "borderJoin": "miter",
+      "borderColor": "rgb(242,83,75)",
+      "borderWidth": 3
+    },
+    {
+      "type": "shape",
+      "points": [
+        24.99242,
+        6.43558,
+        25.15985,
+        43.39712
+      ],
+      "rotation": 1.5708,
+      "borderJoin": "miter",
+      "borderColor": "rgb(242,83,75)",
+      "borderWidth": 3
+    },
+    {
+      "rect": [
+        13.08337,
+        10.01437,
+        24.86483,
+        29.63666
+      ],
+      "type": "circle",
+      "rotation": 1.5708,
+      "background": "rgb(0,0,0)",
+      "borderJoin": "miter",
+      "borderColor": "#FF7C7C",
+      "borderWidth": 2
+    },
+    {
+      "rect": [
+        15.41975,
+        21.34991,
+        19.1605,
+        7.30017
+      ],
+      "text": "S",
+      "type": "text",
+      "align": "center",
+      "color": "rgb(242,83,75)"
+    }
+  ],
+  "width": 50,
+  "height": 50
+}

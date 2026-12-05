@@ -1,0 +1,4 @@
+model,class_id,class_name,accuracy,precision,recall,f1,support
+Transformer,0,00mm,0.0,0.0,0.0,0.0,50
+Transformer,1,02mm,1.0,0.3333333333333333,1.0,0.5,50
+Transformer,2,20mm,0.0,0.0,0.0,0.0,50

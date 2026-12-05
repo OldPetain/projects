@@ -1,0 +1,92 @@
+{
+  "modified": "Wed Apr 16 2025 09:54:34 GMT+0800 (中国标准时间)",
+  "background": "rgb(0,0,0)",
+  "xAlignmentGuides": [
+    -11.3
+  ],
+  "width": 12,
+  "height": 12,
+  "interactive": true,
+  "pixelPerfect": false,
+  "comps": [
+    {
+      "type": "roundRect",
+      "background": "rgb(61,171,255)",
+      "borderColor": "#979797",
+      "gradientPack": [
+        "linear",
+        0.5,
+        0,
+        0.5,
+        1,
+        0,
+        "rgb(108,183,240)",
+        1,
+        "rgb(47,120,194)"
+      ],
+      "borderGradientPack": [
+        "linear",
+        0.5,
+        0,
+        0.5,
+        1,
+        0,
+        "rgb(145,255,211)",
+        1,
+        "rgba(82,255,243,0.20)"
+      ],
+      "cornerRadius": 0.5,
+      "layoutH": "center",
+      "layoutV": "center",
+      "rect": [
+        2,
+        2,
+        8,
+        8
+      ]
+    },
+    {
+      "type": "shape",
+      "borderWidth": 1.5,
+      "borderColor": "rgb(255,255,255)",
+      "pixelPerfect": true,
+      "layoutH": "center",
+      "layoutV": "center",
+      "shadowColor": "rgb(57,184,158)",
+      "shadowBlur": 2,
+      "shadowOffsetX": 0,
+      "shadowOffsetY": 2,
+      "points": [
+        3,
+        6,
+        9,
+        6
+      ]
+    },
+    {
+      "type": "roundRect",
+      "borderWidth": 1,
+      "borderColor": "rgb(61,171,255)",
+      "borderGradientPack": [
+        "linear",
+        0.5,
+        0,
+        0.5,
+        1,
+        0,
+        "rgb(108,183,240)",
+        1,
+        "rgb(47,120,194)"
+      ],
+      "cornerRadius": 1.5,
+      "layoutH": "center",
+      "layoutV": "center",
+      "rect": [
+        0.5,
+        0.5,
+        11,
+        11
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1088 @@
+{
+  "v": "8.0.5-dev7",
+  "p": {
+    "background": "#141414",
+    "layers": [
+      {
+        "name": "0",
+        "visible": true,
+        "selectable": true,
+        "movable": true,
+        "editable": true
+      }
+    ],
+    "autoAdjustIndex": true,
+    "hierarchicalRendering": true
+  },
+  "a": {
+    "width": 1920,
+    "height": 1080,
+    "zoomable": false,
+    "pannable": false
+  },
+  "d": [
+    {
+      "c": "ht.Node",
+      "i": 28,
+      "p": {
+        "displayName": "sl_0210121_40570_43",
+        "image": "assets/2D/背景.png",
+        "position": {
+          "x": 960,
+          "y": 540
+        },
+        "width": 1920,
+        "height": 1080,
+        "tall": 20
+      },
+      "s": {
+        "2d.editable": false,
+        "2d.movable": false,
+        "select.width": 0
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 12,
+      "p": {
+        "displayName": "背景1",
+        "image": "symbols/Drawing/背景1.json",
+        "position": {
+          "x": 652,
+          "y": 540
+        },
+        "width": 984,
+        "height": 760,
+        "tall": 20
+      },
+      "s": {
+        "opacity": 1,
+        "select.width": 0,
+        "2d.editable": false,
+        "2d.movable": false
+      },
+      "a": {
+        "title": "表格",
+        "radius": 8,
+        "showTitle": 1
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 11,
+      "p": {
+        "displayName": "Text Ellipsis & Complex headers",
+        "tag": "table",
+        "dataBindings": {
+          "a": {}
+        },
+        "image": "ht.drawing.table",
+        "host": {
+          "__i": 12
+        },
+        "position": {
+          "x": 652.00002,
+          "y": 556
+        },
+        "width": 935.99999,
+        "height": 664,
+        "tall": 20
+      },
+      "s": {
+        "label.color": "rgb(247,247,247)",
+        "label.font": "16px sans-serif, Arial",
+        "label.position": 3,
+        "layout.h": "scale",
+        "layout.v": "scale",
+        "opacity": 1,
+        "select.width": 0,
+        "2d.editable": false,
+        "2d.movable": false
+      },
+      "a": {
+        "dataModel": {
+          "__dm": "{\"v\":\"8.0.5-dev7\",\"p\":{\"autoAdjustIndex\":true,\"hierarchicalRendering\":false},\"d\":[{\"c\":\"ht.Data\",\"i\":4656698,\"p\":{\"name\":\"0\"},\"a\":{\"name\":\"Tiger Nixon\",\"position\":\"System Architect\",\"office\":\"Edinburgh\",\"extn\":\"5421\",\"startDate\":\"2011/04/25\",\"salary\":\"320,800\",\"firstName\":\"Tiger\",\"lastName\":\"Nixon\",\"level\":6,\"hobby\":[\"Basketball\"]}},{\"c\":\"ht.Data\",\"i\":4656699,\"p\":{\"name\":\"1\"},\"a\":{\"name\":\"Garrett Winters\",\"position\":\"Accountant\",\"office\":\"Tokyo\",\"extn\":\"8422\",\"startDate\":\"2011/07/25\",\"salary\":\"170,750\",\"firstName\":\"Garrett\",\"lastName\":\"Winters\",\"level\":6,\"hobby\":[\"Music\",\"Badminton\",\"Basketball\"]}},{\"c\":\"ht.Data\",\"i\":4656700,\"p\":{\"name\":\"2\"},\"a\":{\"name\":\"Ashton Cox\",\"position\":\"Junior Technical Author\",\"office\":\"San Francisco\",\"extn\":\"1562\",\"startDate\":\"2009/01/12\",\"salary\":\"86,000\",\"firstName\":\"Ashton\",\"lastName\":\"Cox\",\"level\":9,\"hobby\":null}},{\"c\":\"ht.Data\",\"i\":4656701,\"p\":{\"name\":\"3\"},\"a\":{\"name\":\"Cedric Kelly\",\"position\":\"Senior Javascript Developer\",\"office\":\"Edinburgh\",\"extn\":\"6224\",\"startDate\":\"2012/03/29\",\"salary\":\"433,060\",\"firstName\":\"Cedric\",\"lastName\":\"Kelly\",\"level\":3,\"hobby\":[\"Travel\",\"Basketball\"]}},{\"c\":\"ht.Data\",\"i\":4656702,\"p\":{\"name\":\"4\"},\"a\":{\"name\":\"Airi Satou\",\"position\":\"Accountant\",\"office\":\"Tokyo\",\"extn\":\"5407\",\"startDate\":\"2008/11/28\",\"salary\":\"162,700\",\"firstName\":\"Airi\",\"lastName\":\"Satou\",\"level\":5,\"hobby\":[\"Run\"]}},{\"c\":\"ht.Data\",\"i\":4656703,\"p\":{\"name\":\"5\"},\"a\":{\"name\":\"Brielle Williamson\",\"position\":\"Integration Specialist\",\"office\":\"New York\",\"extn\":\"4804\",\"startDate\":\"2012/12/02\",\"salary\":\"372,000\",\"firstName\":\"Brielle\",\"lastName\":\"Williamson\",\"level\":5,\"hobby\":[\"Badminton\"]}},{\"c\":\"ht.Data\",\"i\":4656704,\"p\":{\"name\":\"6\"},\"a\":{\"name\":\"Herrod Chandler\",\"position\":\"Sales Assistant\",\"office\":\"San Francisco\",\"extn\":\"9608\",\"startDate\":\"2012/08/06\",\"salary\":\"137,500\",\"firstName\":\"Herrod\",\"lastName\":\"Chandler\",\"level\":5,\"hobby\":null}},{\"c\":\"ht.Data\",\"i\":4656705,\"p\":{\"name\":\"7\"},\"a\":{\"name\":\"Rhona Davidson\",\"position\":\"Integration Specialist\",\"office\":\"Tokyo\",\"extn\":\"6200\",\"startDate\":\"2010/10/14\",\"salary\":\"327,900\",\"firstName\":\"Rhona\",\"lastName\":\"Davidson\",\"level\":8,\"hobby\":[\"Badminton\"]}},{\"c\":\"ht.Data\",\"i\":4656706,\"p\":{\"name\":\"8\"},\"a\":{\"name\":\"Colleen Hurst\",\"position\":\"Javascript Developer\",\"office\":\"San Francisco\",\"extn\":\"2360\",\"startDate\":\"2009/09/15\",\"salary\":\"205,500\",\"firstName\":\"Colleen\",\"lastName\":\"Hurst\",\"level\":4,\"hobby\":[\"Basketball\",\"Run\",\"Travel\"]}},{\"c\":\"ht.Data\",\"i\":4656707,\"p\":{\"name\":\"9\"},\"a\":{\"name\":\"Sonya Frost\",\"position\":\"Software Engineer\",\"office\":\"Edinburgh\",\"extn\":\"1667\",\"startDate\":\"2008/12/13\",\"salary\":\"103,600\",\"firstName\":\"Sonya\",\"lastName\":\"Frost\",\"level\":4,\"hobby\":[\"Run\",\"Basketball\"]}},{\"c\":\"ht.Data\",\"i\":4656708,\"p\":{\"name\":\"10\"},\"a\":{\"name\":\"Jena Gaines\",\"position\":\"Office Manager\",\"office\":\"London\",\"extn\":\"3814\",\"startDate\":\"2008/12/19\",\"salary\":\"90,560\",\"firstName\":\"Jena\",\"lastName\":\"Gaines\",\"level\":1,\"hobby\":[\"Music\"]}},{\"c\":\"ht.Data\",\"i\":4656709,\"p\":{\"name\":\"11\"},\"a\":{\"name\":\"Quinn Flynn\",\"position\":\"Support Lead\",\"office\":\"Edinburgh\",\"extn\":\"9497\",\"startDate\":\"2013/03/03\",\"salary\":\"342,000\",\"firstName\":\"Quinn\",\"lastName\":\"Flynn\",\"level\":2,\"hobby\":[\"Music\",\"Travel\",\"Run\"]}},{\"c\":\"ht.Data\",\"i\":4656710,\"p\":{\"name\":\"12\"},\"a\":{\"name\":\"Charde Marshall\",\"position\":\"Regional Director\",\"office\":\"San Francisco\",\"extn\":\"6741\",\"startDate\":\"2008/10/16\",\"salary\":\"470,600\",\"firstName\":\"Charde\",\"lastName\":\"Marshall\",\"level\":5,\"hobby\":[\"Music\"]}},{\"c\":\"ht.Data\",\"i\":4656711,\"p\":{\"name\":\"13\"},\"a\":{\"name\":\"Haley Kennedy\",\"position\":\"Senior Marketing Designer\",\"office\":\"London\",\"extn\":\"3597\",\"startDate\":\"2012/12/18\",\"salary\":\"313,500\",\"firstName\":\"Haley\",\"lastName\":\"Kennedy\",\"level\":3,\"hobby\":[\"Badminton\",\"Run\",\"Music\"]}},{\"c\":\"ht.Data\",\"i\":4656712,\"p\":{\"name\":\"14\"},\"a\":{\"name\":\"Tatyana Fitzpatrick\",\"position\":\"Regional Director\",\"office\":\"London\",\"extn\":\"1965\",\"startDate\":\"2010/03/17\",\"salary\":\"385,750\",\"firstName\":\"Tatyana\",\"lastName\":\"Fitzpatrick\",\"level\":5,\"hobby\":[\"Badminton\"]}},{\"c\":\"ht.Data\",\"i\":4656713,\"p\":{\"name\":\"15\"},\"a\":{\"name\":\"Michael Silva\",\"position\":\"Marketing Designer\",\"office\":\"London\",\"extn\":\"1581\",\"startDate\":\"2012/11/27\",\"salary\":\"198,500\",\"firstName\":\"Michael\",\"lastName\":\"Silva\",\"level\":6,\"hobby\":[\"Football\",\"Run\",\"Badminton\"]}},{\"c\":\"ht.Data\",\"i\":4656714,\"p\":{\"name\":\"16\"},\"a\":{\"name\":\"Paul Byrd\",\"position\":\"Chief Financial Officer (CFO)\",\"office\":\"New York\",\"extn\":\"3059\",\"startDate\":\"2010/06/09\",\"salary\":\"725,000\",\"firstName\":\"Paul\",\"lastName\":\"Byrd\",\"level\":3,\"hobby\":null}},{\"c\":\"ht.Data\",\"i\":4656715,\"p\":{\"name\":\"17\"},\"a\":{\"name\":\"Gloria Little\",\"position\":\"Systems Administrator\",\"office\":\"New York\",\"extn\":\"1721\",\"startDate\":\"2009/04/10\",\"salary\":\"237,500\",\"firstName\":\"Gloria\",\"lastName\":\"Little\",\"level\":5,\"hobby\":[\"Football\",\"Music\",\"Run\"]}},{\"c\":\"ht.Data\",\"i\":4656716,\"p\":{\"name\":\"18\"},\"a\":{\"name\":\"Bradley Greer\",\"position\":\"Software Engineer\",\"office\":\"London\",\"extn\":\"2558\",\"startDate\":\"2012/10/13\",\"salary\":\"132,000\",\"firstName\":\"Bradley\",\"lastName\":\"Greer\",\"level\":2,\"hobby\":null}},{\"c\":\"ht.Data\",\"i\":4656717,\"p\":{\"name\":\"19\"},\"a\":{\"name\":\"Dai Rios\",\"position\":\"Personnel Lead\",\"office\":\"Edinburgh\",\"extn\":\"2290\",\"startDate\":\"2012/09/26\",\"salary\":\"217,500\",\"firstName\":\"Dai\",\"lastName\":\"Rios\",\"level\":4,\"hobby\":[\"Badminton\"]}},{\"c\":\"ht.Data\",\"i\":4656718,\"p\":{\"name\":\"20\"},\"a\":{\"name\":\"Jenette Caldwell\",\"position\":\"Development Lead\",\"office\":\"New York\",\"extn\":\"1937\",\"startDate\":\"2011/09/03\",\"salary\":\"345,000\",\"firstName\":\"Jenette\",\"lastName\":\"Caldwell\",\"level\":9,\"hobby\":null}},{\"c\":\"ht.Data\",\"i\":4656719,\"p\":{\"name\":\"21\"},\"a\":{\"name\":\"Yuri Berry\",\"position\":\"Chief Marketing Officer (CMO)\",\"office\":\"New York\",\"extn\":\"6154\",\"startDate\":\"2009/06/25\",\"salary\":\"675,000\",\"firstName\":\"Yuri\",\"lastName\":\"Berry\",\"level\":3,\"hobby\":[\"Travel\"]}},{\"c\":\"ht.Data\",\"i\":4656720,\"p\":{\"name\":\"22\"},\"a\":{\"name\":\"Caesar Vance\",\"position\":\"Pre-Sales Support\",\"office\":\"New York\",\"extn\":\"8330\",\"startDate\":\"2011/12/12\",\"salary\":\"106,450\",\"firstName\":\"Caesar\",\"lastName\":\"Vance\",\"level\":2,\"hobby\":[\"Badminton\"]}},{\"c\":\"ht.Data\",\"i\":4656721,\"p\":{\"name\":\"23\"},\"a\":{\"name\":\"Doris Wilder\",\"position\":\"Sales Assistant\",\"office\":\"Sydney\",\"extn\":\"3023\",\"startDate\":\"2010/09/20\",\"salary\":\"85,600\",\"firstName\":\"Doris\",\"lastName\":\"Wilder\",\"level\":6,\"hobby\":null}},{\"c\":\"ht.Data\",\"i\":4656722,\"p\":{\"name\":\"24\"},\"a\":{\"name\":\"Angelica Ramos\",\"position\":\"Chief Executive Officer (CEO)\",\"office\":\"London\",\"extn\":\"5797\",\"startDate\":\"2009/10/09\",\"salary\":\"1,200,000\",\"firstName\":\"Angelica\",\"lastName\":\"Ramos\",\"level\":6,\"hobby\":[\"Badminton\",\"Music\",\"Football\"]}},{\"c\":\"ht.Data\",\"i\":4656723,\"p\":{\"name\":\"25\"},\"a\":{\"name\":\"Gavin Joyce\",\"position\":\"Developer\",\"office\":\"Edinburgh\",\"extn\":\"8822\",\"startDate\":\"2010/12/22\",\"salary\":\"92,575\",\"firstName\":\"Gavin\",\"lastName\":\"Joyce\",\"level\":7,\"hobby\":[\"Basketball\",\"Badminton\",\"Run\"]}},{\"c\":\"ht.Data\",\"i\":4656724,\"p\":{\"name\":\"26\"},\"a\":{\"name\":\"Jennifer Chang\",\"position\":\"Regional Director\",\"office\":\"Singapore\",\"extn\":\"9239\",\"startDate\":\"2010/11/14\",\"salary\":\"357,650\",\"firstName\":\"Jennifer\",\"lastName\":\"Chang\",\"level\":8,\"hobby\":null}},{\"c\":\"ht.Data\",\"i\":4656725,\"p\":{\"name\":\"27\"},\"a\":{\"name\":\"Brenden Wagner\",\"position\":\"Software Engineer\",\"office\":\"San Francisco\",\"extn\":\"1314\",\"startDate\":\"2011/06/07\",\"salary\":\"206,850\",\"firstName\":\"Brenden\",\"lastName\":\"Wagner\",\"level\":4,\"hobby\":[\"Music\",\"Run\"]}},{\"c\":\"ht.Data\",\"i\":4656726,\"p\":{\"name\":\"28\"},\"a\":{\"name\":\"Fiona Green\",\"position\":\"Chief Operating Officer (COO)\",\"office\":\"San Francisco\",\"extn\":\"2947\",\"startDate\":\"2010/03/11\",\"salary\":\"850,000\",\"firstName\":\"Fiona\",\"lastName\":\"Green\",\"level\":6,\"hobby\":[\"Run\",\"Football\"]}},{\"c\":\"ht.Data\",\"i\":4656727,\"p\":{\"name\":\"29\"},\"a\":{\"name\":\"Shou Itou\",\"position\":\"Regional Marketing\",\"office\":\"Tokyo\",\"extn\":\"8899\",\"startDate\":\"2011/08/14\",\"salary\":\"163,000\",\"firstName\":\"Shou\",\"lastName\":\"Itou\",\"level\":1,\"hobby\":null}},{\"c\":\"ht.Data\",\"i\":4656728,\"p\":{\"name\":\"30\"},\"a\":{\"name\":\"Michelle House\",\"position\":\"Integration Specialist\",\"office\":\"Sydney\",\"extn\":\"2769\",\"startDate\":\"2011/06/02\",\"salary\":\"95,400\",\"firstName\":\"Michelle\",\"lastName\":\"House\",\"level\":9,\"hobby\":[\"Badminton\",\"Basketball\",\"Football\"]}},{\"c\":\"ht.Data\",\"i\":4656729,\"p\":{\"name\":\"31\"},\"a\":{\"name\":\"Suki Burks\",\"position\":\"Developer\",\"office\":\"London\",\"extn\":\"6832\",\"startDate\":\"2009/10/22\",\"salary\":\"114,500\",\"firstName\":\"Suki\",\"lastName\":\"Burks\",\"level\":1,\"hobby\":[\"Travel\",\"Badminton\"]}},{\"c\":\"ht.Data\",\"i\":4656730,\"p\":{\"name\":\"32\"},\"a\":{\"name\":\"Prescott Bartlett\",\"position\":\"Technical Author\",\"office\":\"London\",\"extn\":\"3606\",\"startDate\":\"2011/05/07\",\"salary\":\"145,000\",\"firstName\":\"Prescott\",\"lastName\":\"Bartlett\",\"level\":5,\"hobby\":[\"Music\"]}},{\"c\":\"ht.Data\",\"i\":4656731,\"p\":{\"name\":\"33\"},\"a\":{\"name\":\"Gavin Cortez\",\"position\":\"Team Leader\",\"office\":\"San Francisco\",\"extn\":\"2860\",\"startDate\":\"2008/10/26\",\"salary\":\"235,500\",\"firstName\":\"Gavin\",\"lastName\":\"Cortez\",\"level\":5,\"hobby\":[\"Run\",\"Basketball\"]}},{\"c\":\"ht.Data\",\"i\":4656732,\"p\":{\"name\":\"34\"},\"a\":{\"name\":\"Martena Mccray\",\"position\":\"Post-Sales support\",\"office\":\"Edinburgh\",\"extn\":\"8240\",\"startDate\":\"2011/03/09\",\"salary\":\"324,050\",\"firstName\":\"Martena\",\"lastName\":\"Mccray\",\"level\":2,\"hobby\":[\"Badminton\"]}},{\"c\":\"ht.Data\",\"i\":4656733,\"p\":{\"name\":\"35\"},\"a\":{\"name\":\"Unity Butler\",\"position\":\"Marketing Designer\",\"office\":\"San Francisco\",\"extn\":\"5384\",\"startDate\":\"2009/12/09\",\"salary\":\"85,675\",\"firstName\":\"Unity\",\"lastName\":\"Butler\",\"level\":1,\"hobby\":[\"Travel\"]}}]}"
+        },
+        "columnModel": {
+          "__dm": "{\"v\":\"8.0.5-dev7\",\"p\":{\"autoAdjustIndex\":true,\"hierarchicalRendering\":false},\"d\":[{\"c\":\"ht.Data\",\"i\":4656734,\"p\":{\"displayName\":\"data_9\"},\"s\":{\"renderType\":\"check\",\"width\":\"32\",\"headCellBackgroundImage\":\"symbols/Drawing/表格/表头.json\"}},{\"c\":\"ht.Data\",\"i\":4656735,\"p\":{\"name\":\"name\",\"displayName\":\"Name\"},\"s\":{\"align\":\"center\",\"width\":\"0.1\",\"headCellBackgroundImage\":\"symbols/Drawing/表格/表头.json\"}},{\"c\":\"ht.Data\",\"i\":4656736,\"p\":{\"name\":\"firstName\",\"displayName\":\"First\",\"parent\":{\"__i\":4656735}},\"s\":{\"editorClass\":\"ht.drawing.editor.StringEditor\",\"width\":\"64\",\"headCellBackgroundImage\":\"symbols/Drawing/表格/表头.json\"}},{\"c\":\"ht.Data\",\"i\":4656737,\"p\":{\"name\":\"lastName\",\"displayName\":\"Last\",\"parent\":{\"__i\":4656735}},\"s\":{\"width\":\"72\",\"editorClass\":\"ht.drawing.editor.StringEditor\",\"headCellBackgroundImage\":\"symbols/Drawing/表格/表头.json\"}},{\"c\":\"ht.Data\",\"i\":4656738,\"p\":{\"name\":\"position\",\"displayName\":\"Position\",\"icon\":\"symbols/Drawing/icon/位置.json\"},\"s\":{\"textOverflow\":\"ellipsis\",\"align\":\"center\",\"sortable\":true,\"editorClass\":\"ht.drawing.editor.ListEditor\",\"editorOption\":{\"box.maxHeight\":180,\"invalidValueVisible\":true,\"enum\":[{\"value\":\"System Architect\"},{\"value\":\"Accountant\"},{\"value\":\"Junior Technical Author\"},{\"value\":\"Senior Javascript Developer\"},{\"value\":\"Integration Specialist\"},{\"value\":\"Sales Assistant\"},{\"value\":\"Javascript Developer\"},{\"value\":\"Software Engineer\"},{\"value\":\"Office Manager\"},{\"value\":\"Support Lead\"},{\"value\":\"Regional Director\"},{\"value\":\"Senior Marketing Designer\"},{\"value\":\"Marketing Designer\"},{\"value\":\"Chief Financial Officer (CFO)\"},{\"value\":\"Systems Administrator\"},{\"value\":\"Personnel Lead\"},{\"value\":\"Development Lead\"},{\"value\":\"Chief Marketing Officer (CMO)\"},{\"value\":\"Pre-Sales Support\"},{\"value\":\"Chief Executive Officer (CEO)\"},{\"value\":\"Developer\"},{\"value\":\"Chief Operating Officer (COO)\"},{\"value\":\"Regional Marketing\"},{\"value\":\"Technical Author\"},{\"value\":\"Team Leader\"},{\"value\":\"Post-Sales support\"}]},\"headCellBackgroundImage\":\"symbols/Drawing/表格/表头.json\",\"iconBlend\":\"#9dcdfa\",\"width\":\"128\"}},{\"c\":\"ht.Data\",\"i\":4656739,\"p\":{\"name\":\"office\",\"displayName\":\"Office\"},\"s\":{\"align\":\"center\",\"sortable\":false,\"filter\":\"category\",\"editorClass\":\"ht.drawing.editor.MultilineEditor\",\"textOverflow\":\"break\",\"width\":\"80\",\"iconBlend\":\"#9dcdfa\",\"filterDropdownProperties\":{\"box.width\":160,\"box.maxHeight\":480,\"box.align\":\"right\",\"box.borderWidth\":0.5,\"box.borderColor\":\"rgba(92,176,255,0.20)\",\"box.cornerRadius\":[4],\"box.background\":[\"linear\",0.5,0,0.5,1,0,\"rgb(21,38,61)\",1,\"rgb(13,22,46)\"],\"box.shadow\":true,\"box.shadowColor\":\"rgba(0,0,0,0.80)\",\"box.shadowBlur\":6,\"box.shadowOffsetX\":0,\"box.shadowOffsetY\":2,\"rowHeight\":36,\"rowBackgroundPattern\":[],\"checkMode\":true,\"checkIconStyle\":{\"checkIcon\":\"symbols/Drawing/单选多选/选中_01.json\",\"uncheckIcon\":\"symbols/Drawing/单选多选/未选中_01.json\",\"width\":12,\"height\":12,\"offsetX\":0,\"offsetY\":0,\"rightGap\":6},\"labelStyle\":{\"color\":\"rgb(255,255,255)\",\"font\":\"12px D-DIN-PRO-Medium\",\"align\":\"left\",\"overflow\":\"clip\",\"shadowBlur\":6,\"shadowOffsetX\":3,\"shadowOffsetY\":3},\"hoverStyle\":{\"background\":[\"linear\",0.5,0,0.5,1,0,\"rgba(64,159,255,0.4)\",1,\"rgba(10,77,194,0.2)\"]},\"selectStyle\":{\"background\":[\"linear\",0.5,0,0.5,1,0,\"rgba(64,159,255,0.8)\",1,\"rgba(10,77,194,0.4)\"]},\"disabledStyle\":{\"labelColor\":\"rgb(161,161,161)\",\"background\":\"rgba(201,201,201,0.20)\",\"cursor\":\"not-allowed\"},\"iconStyle\":{\"width\":12,\"height\":12,\"rightGap\":6,\"offsetX\":0,\"offsetY\":0},\"badgeStyle\":{\"width\":16,\"height\":16,\"gap\":6,\"rightGap\":10},\"rowDragStyle\":{\"cursor\":\"move\",\"draggingRowOpacity\":\"0.5\",\"dropLineColor\":\"rgb(63,131,255)\"},\"emptyStyle\":{\"image\":\"drawing.emptyList\",\"width\":130,\"height\":135},\"scrollbarStyle\":{\"scrollbarColor\":\"rgba(61,171,255,0.2)\",\"scrollbarGap\":0,\"scrollbarWidth\":4,\"scrollbarWidthAbsolute\":false,\"scrollSpeed\":1,\"scrollable\":true,\"pannable\":true,\"autoHideScrollbar\":false,\"momentumScroll\":true,\"stopPropagation\":false,\"resetWhenClear\":true}},\"headCellBackgroundImage\":\"symbols/Drawing/表格/表头.json\"}},{\"c\":\"ht.Data\",\"i\":4656740,\"p\":{\"name\":\"extn\",\"displayName\":\"Extn.\",\"tag\":\"extn\"},\"s\":{\"width\":\"48\",\"getLabelColor\":\"__ht__function(info, data, view) {if (!info.rowData) return 'rgb(157,205,250)';\\r\\nreturn info.cell > 8000 ? 'rgb(93,217,174)' : 'rgb(255,97,97)'}\",\"editorClass\":\"ht.drawing.editor.NumberEditor\",\"editorOption\":{\"max\":10000,\"min\":100},\"getFormatter\":\"__ht__function(info, data, view) {if (info.value != null && parseFloat(info.value) > 8000) {\\r\\n    return '{star|}{success|{a}}'\\r\\n}\\r\\n\\r\\nreturn '{a}'}\",\"headCellBackgroundImage\":\"symbols/Drawing/表格/表头.json\",\"align\":\"right\",\"padding\":[0,4,0,4],\"headAlign\":\"center\"}},{\"c\":\"ht.Data\",\"i\":4656741,\"p\":{\"name\":\"startDate\",\"displayName\":\"Start Date\"},\"s\":{\"width\":\"72\",\"editorClass\":\"ht.drawing.editor.DatePickerEditor\",\"editorOption\":{\"readonly\":true,\"format\":\"YYYY/MM/DD\"},\"headCellBackgroundImage\":\"symbols/Drawing/表格/表头.json\",\"padding\":[0,4,0,4],\"headAlign\":\"center\"}},{\"c\":\"ht.Data\",\"i\":4656742,\"p\":{\"name\":\"salary\",\"displayName\":\"Salary\"},\"s\":{\"width\":\"64\",\"headCellBackgroundImage\":\"symbols/Drawing/表格/表头.json\",\"align\":\"right\",\"padding\":[0,4,0,4],\"headAlign\":\"center\",\"labelShadowOffsetY\":3,\"formatter\":\"{unit|$ }{a}\"}},{\"c\":\"ht.Data\",\"i\":4656743,\"p\":{\"name\":\"level\",\"displayName\":\"Level\"},\"s\":{\"editorClass\":\"ht.drawing.editor.SliderEditor\",\"editorOption\":{\"min\":1,\"max\":10,\"valueTipStyle\":{\"enabled\":false,\"gap\":12}},\"formatter\":\"P{a}\",\"visible\":false,\"headCellBackgroundImage\":\"symbols/Drawing/表格/表头.json\"}},{\"c\":\"ht.Data\",\"i\":4656744,\"p\":{\"name\":\"hobby\",\"displayName\":\"Hobby\",\"tag\":\"hobby\"},\"s\":{\"editorClass\":\"window.HobbyPicker\",\"editorOption\":{\"readonly\":true},\"renderType\":\"tag\",\"headCellBackgroundImage\":\"symbols/Drawing/表格/表头.json\"},\"a\":{\"Asia\":\"2040000\"}},{\"c\":\"ht.Data\",\"i\":4656745,\"p\":{\"displayName\":\"Option\"},\"s\":{\"renderType\":\"button\",\"labelColor\":null,\"headLabelColor\":null,\"buttonStyle\":{\"width\":48,\"height\":24,\"gap\":4,\"buttons\":[{\"label\":\"Remove\",\"background\":\"rgba(255,97,97,0.2)\",\"labelStyle\":{\"visible\":true,\"color\":\"rgb(255,145,145)\",\"font\":\"12px D-DIN-PRO-Medium\",\"shadowBlur\":6,\"shadowOffsetX\":3,\"shadowOffsetY\":3},\"borderStyle\":{\"color\":\"rgb(255,145,145)\",\"width\":1,\"dashOffset\":0,\"cap\":\"butt\",\"join\":\"round\",\"cornerRadius\":[4]},\"hoverStyle\":{\"background\":\"rgba(255,97,97,0.3)\",\"scale\":1},\"activeStyle\":{\"background\":\"rgba(255,97,97,0.4)\",\"scale\":1},\"handleEvent\":\"__ht__function(event, data, view) {if (event.kind == \\\"click\\\"){\\n    delete data\\n}}\"}]},\"width\":\"96\",\"headCellBackgroundImage\":\"symbols/Drawing/表格/表头.json\"}},{\"c\":\"ht.Data\",\"i\":4656746,\"s\":{\"renderType\":\"dragger\",\"width\":\"32\",\"headCellBackgroundImage\":\"symbols/Drawing/表格/表头.json\"}}]}"
+        },
+        "table.scrollWidth": 935.99999,
+        "table.scrollHeight": 1224,
+        "table.padding": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "table.scrollable": true,
+        "table.pannable": true,
+        "table.scrollbarColor": "rgba(61,171,255,0.2)",
+        "table.scrollbarGap": 0,
+        "table.scrollbarWidth": 4,
+        "table.scrollbarWidthAbsolute": false,
+        "table.autoHideScrollbar": false,
+        "table.scrollSpeed": 1,
+        "table.momentumScroll": true,
+        "table.resetWhenClear": false,
+        "checkMode": true,
+        "cellPadding": [
+          0,
+          2
+        ],
+        "fixedShadowBlur": 6,
+        "sortIconStyle": {
+          "icon": "symbols/Drawing/表格/排序.json",
+          "ascIcon": "symbols/Drawing/表格/降序.json",
+          "descIcon": "symbols/Drawing/表格/升序.json",
+          "width": 12,
+          "height": 12,
+          "offsetX": 0,
+          "offsetY": 0,
+          "triggerByIcon": false
+        },
+        "labelStyle": {
+          "color": "rgb(255,255,255)",
+          "headLabelColor": "rgb(157,205,250)",
+          "font": "12px D-DIN-PRO-Medium",
+          "headLabelFont": "12px D-DIN-PRO-Medium",
+          "rich": [
+            {
+              "styleName": "star",
+              "type": "image",
+              "align": "left",
+              "image": "symbols/Drawing/icon/星星动画.json",
+              "imageWidth": 12,
+              "imageHeight": 12,
+              "offsetX": 0,
+              "offsetY": 0
+            },
+            {
+              "styleName": "success",
+              "type": "text",
+              "color": "rgb(93,217,174)"
+            },
+            {
+              "styleName": "unit",
+              "type": "text",
+              "font": "10px D-DIN-PRO-Medium",
+              "color": "rgba(255,255,255,0.6)",
+              "vAlign": "middle",
+              "lineHeight": 15,
+              "shadowBlur": 6,
+              "shadowOffsetX": 3,
+              "shadowOffsetY": 3
+            }
+          ]
+        },
+        "rowDragStyle": {
+          "draggingRowOpacity": "0.5",
+          "dropLineColor": "rgba(0,136,255,0.70)",
+          "cursor": "move",
+          "rowDraggable": false,
+          "droppable": true,
+          "cellIconStyle": {
+            "icon": "symbols/Drawing/表格/拖拽.json",
+            "width": 16,
+            "height": 16
+          }
+        },
+        "handleEvent": "__ht__function(event, data, view) {if (event.kind === 'clickButton') {\n    if (event.buttonConfig.label === 'Edit') {\n        console.info('Edit Row', event.rowData);\n        var hobbyColumn = data.a('columnModel').getDataByTag('hobby');\n        ht.drawing.getDrawingInstances(view, data)[0].beginCellEditing(null, event.rowData, hobbyColumn);\n    }\n    else if (event.buttonConfig.label === 'Remove') {\n        event.rowData.dm().remove(event.rowData);\n    }\n}\nelse if (event.kind === 'clickColumnFilter') {\n    if (event.columnData.getTag() === 'extn') {\n        var pane = view.dm().getDataByTag('extnFilterPane');\n        pane.s('2d.visible', !pane.s('2d.visible'));\n    }\n}}",
+        "table.translateX": 0,
+        "headBackground": null,
+        "headRowHeight": 24,
+        "bodyBackground": null,
+        "rowClipRadius": [
+          4
+        ],
+        "borderStyle": {
+          "width": 0,
+          "dashOffset": 0,
+          "cap": "butt",
+          "join": "round"
+        },
+        "rowLineStyle": {
+          "width": 2,
+          "color": "rgba(0,0,0,0)",
+          "cap": "butt",
+          "headBottomLineColor": "rgba(255,240,240,0.00)"
+        },
+        "tagGroupStyle": {
+          "colors": [
+            [
+              "linear",
+              0.5,
+              0,
+              0.5,
+              1,
+              0,
+              "rgba(0,106,255,0.3)",
+              1,
+              "rgba(66,145,255,0.60)"
+            ],
+            [
+              "linear",
+              0.5,
+              0,
+              0.5,
+              1,
+              0,
+              "rgba(143,64,255,0.3)",
+              1,
+              "rgba(170,105,255,0.60)"
+            ],
+            [
+              "linear",
+              0.5,
+              0,
+              0.5,
+              1,
+              0,
+              "rgba(64,255,198,0.3)",
+              1,
+              "rgba(64,255,198,0.6)"
+            ],
+            [
+              "linear",
+              0.5,
+              0,
+              0.5,
+              1,
+              0,
+              "rgba(255,172,64,0.30)",
+              1,
+              "rgba(255,172,64,0.6)"
+            ],
+            [
+              "linear",
+              0.5,
+              0,
+              0.5,
+              1,
+              0,
+              "rgba(255,64,118,0.30)",
+              1,
+              "rgba(255,128,164,0.60)"
+            ],
+            [
+              "linear",
+              0.5,
+              0,
+              0.5,
+              1,
+              0,
+              "rgba(176,176,176,0.3)",
+              1,
+              "rgba(217,217,217,0.60)"
+            ]
+          ],
+          "padding": [
+            2
+          ],
+          "cornerRadius": [
+            4
+          ],
+          "hGap": 2,
+          "vGap": 2
+        },
+        "checkIconStyle": {
+          "checkIcon": "symbols/Drawing/单选多选/选中_01.json",
+          "uncheckIcon": "symbols/Drawing/单选多选/未选中_01.json",
+          "halfCheckIcon": "symbols/Drawing/单选多选/半选.json",
+          "width": 12,
+          "height": 12,
+          "offsetX": 0,
+          "offsetY": 0,
+          "rightGap": 0
+        },
+        "rowHeight": 32,
+        "scrollbarStyle": {
+          "scrollbarColor": "rgba(61,171,255,0.2)",
+          "scrollbarGap": 0,
+          "scrollbarWidth": 4,
+          "scrollbarWidthAbsolute": false,
+          "scrollSpeed": 1,
+          "scrollable": true,
+          "pannable": true,
+          "autoHideScrollbar": false,
+          "momentumScroll": true,
+          "stopPropagation": false,
+          "resetWhenClear": false
+        },
+        "table.stopPropagation": false,
+        "cellBackgroundImage": "symbols/Drawing/表格/小背景.json",
+        "columnLineStyle": {
+          "width": 2,
+          "color": "rgba(0,0,0,0)",
+          "cap": "butt"
+        },
+        "filterIconStyle": {
+          "icon": "symbols/Drawing/表格/筛选.json",
+          "activeIcon": "drawing.filterActive",
+          "width": 12,
+          "height": 12,
+          "offsetX": 0,
+          "offsetY": 0,
+          "triggerByIcon": true
+        },
+        "columnIconStyle": {
+          "rightGap": 4,
+          "width": 12,
+          "height": 12,
+          "offsetX": 0,
+          "offsetY": 0
+        },
+        "hoverStyle": {
+          "background": [
+            "linear",
+            0.5,
+            0,
+            0.5,
+            1,
+            0,
+            "rgba(64,159,255,0.4)",
+            1,
+            "rgba(10,77,194,0.2)"
+          ]
+        },
+        "selectStyle": {
+          "background": [
+            "linear",
+            0.5,
+            0,
+            0.5,
+            1,
+            0,
+            "rgba(64,159,255,0.8)",
+            1,
+            "rgba(10,77,194,0.4)"
+          ]
+        },
+        "transition": {
+          "enabled": true,
+          "duration": 500,
+          "easing": "easeBoth"
+        }
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 2,
+      "p": {
+        "displayName": "背景1",
+        "image": "symbols/Drawing/背景1.json",
+        "position": {
+          "x": 1468,
+          "y": 342
+        },
+        "width": 584,
+        "height": 364
+      },
+      "s": {
+        "opacity": 1,
+        "select.width": 0,
+        "2d.editable": false,
+        "2d.movable": false
+      },
+      "a": {
+        "columnModel": {
+          "__dm": "{\"v\":\"8.0.5-dev7\",\"p\":{\"autoAdjustIndex\":true,\"hierarchicalRendering\":false},\"d\":[{\"c\":\"ht.Data\",\"i\":4656747,\"p\":{\"displayName\":\"data_9\"},\"s\":{\"renderType\":\"check\",\"width\":\"32\",\"headCellBackgroundImage\":\"symbols/Drawing/表格/表头.json\"}},{\"c\":\"ht.Data\",\"i\":4656748,\"p\":{\"name\":\"name\",\"displayName\":\"Name\"},\"s\":{\"align\":\"center\",\"width\":\"0.1\",\"headCellBackgroundImage\":\"symbols/Drawing/表格/表头.json\"}},{\"c\":\"ht.Data\",\"i\":4656749,\"p\":{\"name\":\"firstName\",\"displayName\":\"First\",\"parent\":{\"__i\":4656748}},\"s\":{\"editorClass\":\"ht.drawing.editor.StringEditor\",\"width\":\"64\",\"headCellBackgroundImage\":\"symbols/Drawing/表格/表头.json\"}},{\"c\":\"ht.Data\",\"i\":4656750,\"p\":{\"name\":\"lastName\",\"displayName\":\"Last\",\"parent\":{\"__i\":4656748}},\"s\":{\"width\":\"72\",\"editorClass\":\"ht.drawing.editor.StringEditor\",\"headCellBackgroundImage\":\"symbols/Drawing/表格/表头.json\"}},{\"c\":\"ht.Data\",\"i\":4656751,\"p\":{\"name\":\"position\",\"displayName\":\"Position\"},\"s\":{\"textOverflow\":\"ellipsis\",\"align\":\"left\",\"icon\":\"drawing.star\",\"sortable\":true,\"editorClass\":\"ht.drawing.editor.ListEditor\",\"editorOption\":{\"box.maxHeight\":180,\"invalidValueVisible\":true,\"enum\":[{\"value\":\"System Architect\"},{\"value\":\"Accountant\"},{\"value\":\"Junior Technical Author\"},{\"value\":\"Senior Javascript Developer\"},{\"value\":\"Integration Specialist\"},{\"value\":\"Sales Assistant\"},{\"value\":\"Javascript Developer\"},{\"value\":\"Software Engineer\"},{\"value\":\"Office Manager\"},{\"value\":\"Support Lead\"},{\"value\":\"Regional Director\"},{\"value\":\"Senior Marketing Designer\"},{\"value\":\"Marketing Designer\"},{\"value\":\"Chief Financial Officer (CFO)\"},{\"value\":\"Systems Administrator\"},{\"value\":\"Personnel Lead\"},{\"value\":\"Development Lead\"},{\"value\":\"Chief Marketing Officer (CMO)\"},{\"value\":\"Pre-Sales Support\"},{\"value\":\"Chief Executive Officer (CEO)\"},{\"value\":\"Developer\"},{\"value\":\"Chief Operating Officer (COO)\"},{\"value\":\"Regional Marketing\"},{\"value\":\"Technical Author\"},{\"value\":\"Team Leader\"},{\"value\":\"Post-Sales support\"}]},\"headCellBackgroundImage\":\"symbols/Drawing/表格/表头.json\"}},{\"c\":\"ht.Data\",\"i\":4656752,\"p\":{\"name\":\"office\",\"displayName\":\"Office\"},\"s\":{\"align\":\"left\",\"icon\":\"drawing.star\",\"sortable\":true,\"filter\":\"category\",\"editorClass\":\"ht.drawing.editor.MultilineEditor\",\"textOverflow\":\"break\",\"headCellBackgroundImage\":\"symbols/Drawing/表格/表头.json\",\"width\":\"80\"}},{\"c\":\"ht.Data\",\"i\":4656753,\"p\":{\"name\":\"extn\",\"displayName\":\"Extn.\",\"tag\":\"extn\"},\"s\":{\"width\":\"65\",\"getLabelColor\":\"__ht__function(info, data, view) {if (!info.rowData) return 'rgb(164,190,222)';\\r\\nreturn info.cell > 8000 ? 'rgb(93,217,174)' : 'rgb(255,97,97)'}\",\"editorClass\":\"ht.drawing.editor.NumberEditor\",\"editorOption\":{\"max\":10000,\"min\":100},\"getFormatter\":\"__ht__function(info, data, view) {if (info.value != null && parseFloat(info.value) > 8000) {\\r\\n    return '{star|} {success|{a}}'\\r\\n}\\r\\n\\r\\nreturn '{a}'}\",\"filter\":\"custom\",\"headCellBackgroundImage\":\"symbols/Drawing/表格/表头.json\"}},{\"c\":\"ht.Data\",\"i\":4656754,\"p\":{\"name\":\"startDate\",\"displayName\":\"Start Date\"},\"s\":{\"width\":\"96\",\"editorClass\":\"ht.drawing.editor.DatePickerEditor\",\"editorOption\":{\"readonly\":true,\"format\":\"YYYY/MM/DD\"},\"headCellBackgroundImage\":\"symbols/Drawing/表格/表头.json\"}},{\"c\":\"ht.Data\",\"i\":4656755,\"p\":{\"name\":\"salary\",\"displayName\":\"Salary\"},\"s\":{\"width\":\"96\",\"headCellBackgroundImage\":\"symbols/Drawing/表格/表头.json\"}},{\"c\":\"ht.Data\",\"i\":4656756,\"p\":{\"name\":\"level\",\"displayName\":\"Level\"},\"s\":{\"editorClass\":\"ht.drawing.editor.SliderEditor\",\"editorOption\":{\"min\":1,\"max\":10,\"valueTipStyle\":{\"enabled\":false,\"gap\":12}},\"formatter\":\"P{a}\",\"visible\":false,\"headCellBackgroundImage\":\"symbols/Drawing/表格/表头.json\"}},{\"c\":\"ht.Data\",\"i\":4656757,\"p\":{\"name\":\"hobby\",\"displayName\":\"Hobby\",\"tag\":\"hobby\"},\"s\":{\"editorClass\":\"window.HobbyPicker\",\"editorOption\":{\"readonly\":true},\"renderType\":\"tag\",\"headCellBackgroundImage\":\"symbols/Drawing/表格/表头.json\"},\"a\":{\"Asia\":\"2040000\"}},{\"c\":\"ht.Data\",\"i\":4656758,\"p\":{\"displayName\":\"Option\"},\"s\":{\"renderType\":\"button\",\"labelColor\":null,\"headLabelColor\":null,\"buttonStyle\":{\"width\":48,\"height\":24,\"gap\":8,\"buttons\":[{\"label\":\"Edit\",\"background\":\"rgb(61,171,255)\",\"labelStyle\":{\"visible\":true,\"color\":\"rgb(13,43,85)\",\"font\":\"12px D-DIN-PRO-Medium\",\"shadowBlur\":6,\"shadowOffsetX\":3,\"shadowOffsetY\":3},\"borderStyle\":{\"color\":\"rgb(133,202,255)\",\"width\":1,\"dashOffset\":0,\"cap\":\"butt\",\"join\":\"round\",\"cornerRadius\":[4]},\"hoverStyle\":{\"labelColor\":\"#0d2b55\",\"iconColor\":\"#0d2b55\",\"borderColor\":\"rgb(133,202,255)\",\"background\":\"rgb(133,202,255)\",\"scale\":1},\"activeStyle\":{\"labelColor\":\"#0d2b55\",\"iconColor\":\"#0d2b55\",\"borderColor\":\"rgb(133,202,255)\",\"background\":\"rgb(25,131,212)\",\"scale\":1},\"toolTip\":\"Begin hobby editor\"},{\"label\":\"Remove\",\"background\":\"rgb(255,97,97)\",\"labelStyle\":{\"visible\":true,\"color\":\"rgb(13,43,85)\",\"font\":\"12px D-DIN-PRO-Medium\",\"shadowBlur\":6,\"shadowOffsetX\":3,\"shadowOffsetY\":3},\"borderStyle\":{\"color\":\"rgb(255,145,145)\",\"width\":1,\"dashOffset\":0,\"cap\":\"butt\",\"join\":\"round\",\"cornerRadius\":[4]},\"hoverStyle\":{\"labelColor\":\"#0d2b55\",\"iconColor\":\"#0d2b55\",\"background\":\"rgb(255,161,161)\",\"scale\":1},\"activeStyle\":{\"labelColor\":\"#0d2b55\",\"iconColor\":\"#0d2b55\",\"background\":\"rgb(230,50,50)\",\"scale\":1},\"toolTip\":\"Begin hobby editor\"}]},\"width\":\"120\",\"headCellBackgroundImage\":\"symbols/Drawing/表格/表头.json\"}},{\"c\":\"ht.Data\",\"i\":4656759,\"s\":{\"renderType\":\"dragger\",\"width\":\"32\",\"headCellBackgroundImage\":\"symbols/Drawing/表格/表头.json\"}}]}"
+        },
+        "title": "行渲染",
+        "radius": 8,
+        "showTitle": 1
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 26,
+      "p": {
+        "displayName": "Text Ellipsis & Complex headers",
+        "dataBindings": {
+          "a": {}
+        },
+        "image": "ht.drawing.table",
+        "host": {
+          "__i": 2
+        },
+        "position": {
+          "x": 1468,
+          "y": 360
+        },
+        "width": 535.99999,
+        "height": 272,
+        "tall": 20
+      },
+      "s": {
+        "label.color": "rgb(247,247,247)",
+        "label.font": "16px sans-serif, Arial",
+        "label.position": 3,
+        "opacity": 1,
+        "layout.h": "scale",
+        "layout.v": "scale",
+        "select.width": 0,
+        "2d.editable": false,
+        "2d.movable": false
+      },
+      "a": {
+        "dataModel": {
+          "__dm": "{\"v\":\"8.0.5-dev7\",\"p\":{\"autoAdjustIndex\":true,\"hierarchicalRendering\":false},\"d\":[{\"c\":\"ht.Data\",\"i\":4656760,\"p\":{\"name\":\"0\"},\"a\":{\"name\":\"Tiger Nixon\",\"position\":\"System Architect\",\"office\":\"Edinburgh\",\"extn\":\"5421\",\"startDate\":\"2011/04/25\",\"salary\":\"320,800\",\"firstName\":\"Tiger\",\"lastName\":\"Nixon\",\"level\":6,\"hobby\":[\"Basketball\"]}},{\"c\":\"ht.Data\",\"i\":4656761,\"p\":{\"name\":\"1\"},\"a\":{\"name\":\"Garrett Winters\",\"position\":\"Accountant\",\"office\":\"Tokyo\",\"extn\":\"8422\",\"startDate\":\"2011/07/25\",\"salary\":\"170,750\",\"firstName\":\"Garrett\",\"lastName\":\"Winters\",\"level\":6,\"hobby\":[\"Music\",\"Badminton\",\"Basketball\"]}},{\"c\":\"ht.Data\",\"i\":4656762,\"p\":{\"name\":\"2\"},\"a\":{\"name\":\"Ashton Cox\",\"position\":\"Junior Technical Author\",\"office\":\"San Francisco\",\"extn\":\"1562\",\"startDate\":\"2009/01/12\",\"salary\":\"86,000\",\"firstName\":\"Ashton\",\"lastName\":\"Cox\",\"level\":9,\"hobby\":null}},{\"c\":\"ht.Data\",\"i\":4656763,\"p\":{\"name\":\"3\"},\"a\":{\"name\":\"Cedric Kelly\",\"position\":\"Senior Javascript Developer\",\"office\":\"Edinburgh\",\"extn\":\"6224\",\"startDate\":\"2012/03/29\",\"salary\":\"433,060\",\"firstName\":\"Cedric\",\"lastName\":\"Kelly\",\"level\":3,\"hobby\":[\"Travel\",\"Basketball\"]}}]}"
+        },
+        "columnModel": {
+          "__dm": "{\"v\":\"8.0.5-dev7\",\"p\":{\"autoAdjustIndex\":true,\"hierarchicalRendering\":false},\"d\":[{\"c\":\"ht.Data\",\"i\":4656764,\"p\":{\"name\":\"name\",\"displayName\":\"Name\"},\"s\":{\"align\":\"center\",\"width\":\"0.1\",\"headCellBackgroundImage\":\"symbols/Drawing/表格/表头.json\",\"renderType\":\"image\",\"renderImage\":\"symbols/Drawing/表格/行渲染.json\"}}]}"
+        },
+        "table.scrollWidth": 535.99999,
+        "table.scrollHeight": 352,
+        "table.padding": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "table.scrollable": true,
+        "table.pannable": true,
+        "table.scrollbarColor": "rgba(61,171,255,0.2)",
+        "table.scrollbarGap": 0,
+        "table.scrollbarWidth": 4,
+        "table.scrollbarWidthAbsolute": false,
+        "table.autoHideScrollbar": false,
+        "table.scrollSpeed": 1,
+        "table.momentumScroll": true,
+        "table.resetWhenClear": false,
+        "checkMode": true,
+        "cellPadding": [
+          0,
+          2
+        ],
+        "fixedShadowBlur": 6,
+        "sortIconStyle": {
+          "icon": "symbols/Drawing/表格/排序.json",
+          "ascIcon": "symbols/Drawing/表格/降序.json",
+          "descIcon": "symbols/Drawing/表格/升序.json",
+          "width": 12,
+          "height": 12,
+          "offsetX": 0,
+          "offsetY": 0,
+          "triggerByIcon": false
+        },
+        "labelStyle": {
+          "color": "rgb(255,255,255)",
+          "headLabelColor": "rgb(157,205,250)",
+          "font": "12px D-DIN-PRO-Medium",
+          "headLabelFont": "12px D-DIN-PRO-Medium",
+          "rich": [
+            {
+              "styleName": "star",
+              "type": "image",
+              "align": "left",
+              "image": "symbols/Drawing/icon/星星动画.json",
+              "imageWidth": 12,
+              "imageHeight": 12,
+              "offsetX": 0,
+              "offsetY": 0
+            },
+            {
+              "styleName": "success",
+              "type": "text",
+              "color": "rgb(93,217,174)"
+            },
+            {
+              "styleName": "unit",
+              "type": "text",
+              "font": "10px D-DIN-PRO-Medium",
+              "color": "rgba(255,255,255,0.6)",
+              "vAlign": "middle",
+              "lineHeight": 15,
+              "shadowBlur": 6,
+              "shadowOffsetX": 3,
+              "shadowOffsetY": 3
+            }
+          ]
+        },
+        "rowDragStyle": {
+          "draggingRowOpacity": "0.5",
+          "dropLineColor": "rgba(0,106,255,0.70)",
+          "cursor": "move",
+          "rowDraggable": true,
+          "droppable": true,
+          "cellIconStyle": {
+            "icon": "symbols/Drawing/表格/拖拽.json",
+            "width": 16,
+            "height": 16
+          }
+        },
+        "handleEvent": "__ht__function(event, data, view) {if (event.kind === 'clickButton') {\n    if (event.buttonConfig.label === 'Edit') {\n        console.info('Edit Row', event.rowData);\n        var hobbyColumn = data.a('columnModel').getDataByTag('hobby');\n        ht.drawing.getDrawingInstances(view, data)[0].beginCellEditing(null, event.rowData, hobbyColumn);\n    }\n    else if (event.buttonConfig.label === 'Remove') {\n        event.rowData.dm().remove(event.rowData);\n    }\n}\nelse if (event.kind === 'clickColumnFilter') {\n    if (event.columnData.getTag() === 'extn') {\n        var pane = view.dm().getDataByTag('extnFilterPane');\n        pane.s('2d.visible', !pane.s('2d.visible'));\n    }\n}}",
+        "table.translateX": 0,
+        "headBackground": null,
+        "headRowHeight": 24,
+        "bodyBackground": null,
+        "rowClipRadius": [
+          4
+        ],
+        "borderStyle": {
+          "width": 0,
+          "dashOffset": 0,
+          "cap": "butt",
+          "join": "round"
+        },
+        "rowLineStyle": {
+          "width": 8,
+          "color": "rgba(0,0,0,0)",
+          "cap": "butt",
+          "headBottomLineColor": "rgba(255,240,240,0.00)"
+        },
+        "tagGroupStyle": {
+          "colors": [
+            [
+              "linear",
+              0.5,
+              0,
+              0.5,
+              1,
+              0,
+              "rgba(0,106,255,0.3)",
+              1,
+              "rgba(66,145,255,0.60)"
+            ],
+            [
+              "linear",
+              0.5,
+              0,
+              0.5,
+              1,
+              0,
+              "rgba(143,64,255,0.3)",
+              1,
+              "rgba(170,105,255,0.60)"
+            ],
+            [
+              "linear",
+              0.5,
+              0,
+              0.5,
+              1,
+              0,
+              "rgba(64,255,198,0.3)",
+              1,
+              "rgba(64,255,198,0.6)"
+            ],
+            [
+              "linear",
+              0.5,
+              0,
+              0.5,
+              1,
+              0,
+              "rgba(255,172,64,0.30)",
+              1,
+              "rgba(255,172,64,0.6)"
+            ],
+            [
+              "linear",
+              0.5,
+              0,
+              0.5,
+              1,
+              0,
+              "rgba(255,64,118,0.30)",
+              1,
+              "rgba(255,128,164,0.60)"
+            ],
+            [
+              "linear",
+              0.5,
+              0,
+              0.5,
+              1,
+              0,
+              "rgba(176,176,176,0.3)",
+              1,
+              "rgba(217,217,217,0.60)"
+            ]
+          ],
+          "padding": [
+            2
+          ],
+          "cornerRadius": [
+            4
+          ],
+          "hGap": 2,
+          "vGap": 2
+        },
+        "checkIconStyle": {
+          "checkIcon": "symbols/Drawing/单选多选/选中_01.json",
+          "uncheckIcon": "symbols/Drawing/单选多选/未选中_01.json",
+          "halfCheckIcon": "symbols/Drawing/单选多选/半选.json",
+          "width": 12,
+          "height": 12,
+          "offsetX": 0,
+          "offsetY": 0,
+          "rightGap": 0
+        },
+        "rowHeight": 80,
+        "scrollbarStyle": {
+          "scrollbarColor": "rgba(61,171,255,0.2)",
+          "scrollbarGap": 0,
+          "scrollbarWidth": 4,
+          "scrollbarWidthAbsolute": false,
+          "scrollSpeed": 1,
+          "scrollable": true,
+          "pannable": true,
+          "autoHideScrollbar": false,
+          "momentumScroll": true,
+          "stopPropagation": false,
+          "resetWhenClear": false
+        },
+        "table.stopPropagation": false,
+        "cellBackgroundImage": "symbols/Drawing/表格/小背景.json",
+        "columnLineStyle": {
+          "width": 2,
+          "color": "rgba(0,0,0,0)",
+          "cap": "butt"
+        },
+        "filterIconStyle": {
+          "icon": "symbols/Drawing/表格/筛选.json",
+          "activeIcon": "drawing.filterActive",
+          "width": 12,
+          "height": 12,
+          "offsetX": 0,
+          "offsetY": 0,
+          "triggerByIcon": true
+        },
+        "columnIconStyle": {
+          "rightGap": 4,
+          "width": 12,
+          "height": 12,
+          "offsetX": 0,
+          "offsetY": 0
+        },
+        "headVisible": false,
+        "table.translateY": 0,
+        "hoverStyle": {
+          "background": [
+            "linear",
+            0.5,
+            0,
+            0.5,
+            1,
+            0,
+            "rgba(64,159,255,0.4)",
+            1,
+            "rgba(10,77,194,0.2)"
+          ]
+        },
+        "selectStyle": {
+          "background": [
+            "linear",
+            0.5,
+            0,
+            0.5,
+            1,
+            0,
+            "rgba(64,159,255,0.8)",
+            1,
+            "rgba(10,77,194,0.4)"
+          ]
+        }
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 25,
+      "p": {
+        "displayName": "背景1",
+        "image": "symbols/Drawing/背景1.json",
+        "position": {
+          "x": 1468,
+          "y": 738
+        },
+        "width": 584,
+        "height": 364,
+        "tall": 20
+      },
+      "s": {
+        "opacity": 1,
+        "select.width": 0,
+        "2d.editable": false,
+        "2d.movable": false
+      },
+      "a": {
+        "columnModel": {
+          "__dm": "{\"v\":\"8.0.5-dev7\",\"p\":{\"autoAdjustIndex\":true,\"hierarchicalRendering\":false},\"d\":[{\"c\":\"ht.Data\",\"i\":4656765,\"p\":{\"displayName\":\"data_9\"},\"s\":{\"renderType\":\"check\",\"width\":\"32\",\"headCellBackgroundImage\":\"symbols/Drawing/表格/表头.json\"}},{\"c\":\"ht.Data\",\"i\":4656766,\"p\":{\"name\":\"name\",\"displayName\":\"Name\"},\"s\":{\"align\":\"center\",\"width\":\"0.1\",\"headCellBackgroundImage\":\"symbols/Drawing/表格/表头.json\"}},{\"c\":\"ht.Data\",\"i\":4656767,\"p\":{\"name\":\"firstName\",\"displayName\":\"First\",\"parent\":{\"__i\":4656766}},\"s\":{\"editorClass\":\"ht.drawing.editor.StringEditor\",\"width\":\"64\",\"headCellBackgroundImage\":\"symbols/Drawing/表格/表头.json\"}},{\"c\":\"ht.Data\",\"i\":4656768,\"p\":{\"name\":\"lastName\",\"displayName\":\"Last\",\"parent\":{\"__i\":4656766}},\"s\":{\"width\":\"72\",\"editorClass\":\"ht.drawing.editor.StringEditor\",\"headCellBackgroundImage\":\"symbols/Drawing/表格/表头.json\"}},{\"c\":\"ht.Data\",\"i\":4656769,\"p\":{\"name\":\"position\",\"displayName\":\"Position\"},\"s\":{\"textOverflow\":\"ellipsis\",\"align\":\"left\",\"icon\":\"drawing.star\",\"sortable\":true,\"editorClass\":\"ht.drawing.editor.ListEditor\",\"editorOption\":{\"box.maxHeight\":180,\"invalidValueVisible\":true,\"enum\":[{\"value\":\"System Architect\"},{\"value\":\"Accountant\"},{\"value\":\"Junior Technical Author\"},{\"value\":\"Senior Javascript Developer\"},{\"value\":\"Integration Specialist\"},{\"value\":\"Sales Assistant\"},{\"value\":\"Javascript Developer\"},{\"value\":\"Software Engineer\"},{\"value\":\"Office Manager\"},{\"value\":\"Support Lead\"},{\"value\":\"Regional Director\"},{\"value\":\"Senior Marketing Designer\"},{\"value\":\"Marketing Designer\"},{\"value\":\"Chief Financial Officer (CFO)\"},{\"value\":\"Systems Administrator\"},{\"value\":\"Personnel Lead\"},{\"value\":\"Development Lead\"},{\"value\":\"Chief Marketing Officer (CMO)\"},{\"value\":\"Pre-Sales Support\"},{\"value\":\"Chief Executive Officer (CEO)\"},{\"value\":\"Developer\"},{\"value\":\"Chief Operating Officer (COO)\"},{\"value\":\"Regional Marketing\"},{\"value\":\"Technical Author\"},{\"value\":\"Team Leader\"},{\"value\":\"Post-Sales support\"}]},\"headCellBackgroundImage\":\"symbols/Drawing/表格/表头.json\"}},{\"c\":\"ht.Data\",\"i\":4656770,\"p\":{\"name\":\"office\",\"displayName\":\"Office\"},\"s\":{\"align\":\"left\",\"icon\":\"drawing.star\",\"sortable\":true,\"filter\":\"category\",\"editorClass\":\"ht.drawing.editor.MultilineEditor\",\"textOverflow\":\"break\",\"headCellBackgroundImage\":\"symbols/Drawing/表格/表头.json\",\"width\":\"80\"}},{\"c\":\"ht.Data\",\"i\":4656771,\"p\":{\"name\":\"extn\",\"displayName\":\"Extn.\",\"tag\":\"extn\"},\"s\":{\"width\":\"65\",\"getLabelColor\":\"__ht__function(info, data, view) {if (!info.rowData) return 'rgb(164,190,222)';\\r\\nreturn info.cell > 8000 ? 'rgb(93,217,174)' : 'rgb(255,97,97)'}\",\"editorClass\":\"ht.drawing.editor.NumberEditor\",\"editorOption\":{\"max\":10000,\"min\":100},\"getFormatter\":\"__ht__function(info, data, view) {if (info.value != null && parseFloat(info.value) > 8000) {\\r\\n    return '{star|} {success|{a}}'\\r\\n}\\r\\n\\r\\nreturn '{a}'}\",\"filter\":\"custom\",\"headCellBackgroundImage\":\"symbols/Drawing/表格/表头.json\"}},{\"c\":\"ht.Data\",\"i\":4656772,\"p\":{\"name\":\"startDate\",\"displayName\":\"Start Date\"},\"s\":{\"width\":\"96\",\"editorClass\":\"ht.drawing.editor.DatePickerEditor\",\"editorOption\":{\"readonly\":true,\"format\":\"YYYY/MM/DD\"},\"headCellBackgroundImage\":\"symbols/Drawing/表格/表头.json\"}},{\"c\":\"ht.Data\",\"i\":4656773,\"p\":{\"name\":\"salary\",\"displayName\":\"Salary\"},\"s\":{\"width\":\"96\",\"headCellBackgroundImage\":\"symbols/Drawing/表格/表头.json\"}},{\"c\":\"ht.Data\",\"i\":4656774,\"p\":{\"name\":\"level\",\"displayName\":\"Level\"},\"s\":{\"editorClass\":\"ht.drawing.editor.SliderEditor\",\"editorOption\":{\"min\":1,\"max\":10,\"valueTipStyle\":{\"enabled\":false,\"gap\":12}},\"formatter\":\"P{a}\",\"visible\":false,\"headCellBackgroundImage\":\"symbols/Drawing/表格/表头.json\"}},{\"c\":\"ht.Data\",\"i\":4656775,\"p\":{\"name\":\"hobby\",\"displayName\":\"Hobby\",\"tag\":\"hobby\"},\"s\":{\"editorClass\":\"window.HobbyPicker\",\"editorOption\":{\"readonly\":true},\"renderType\":\"tag\",\"headCellBackgroundImage\":\"symbols/Drawing/表格/表头.json\"},\"a\":{\"Asia\":\"2040000\"}},{\"c\":\"ht.Data\",\"i\":4656776,\"p\":{\"displayName\":\"Option\"},\"s\":{\"renderType\":\"button\",\"labelColor\":null,\"headLabelColor\":null,\"buttonStyle\":{\"width\":48,\"height\":24,\"gap\":8,\"buttons\":[{\"label\":\"Edit\",\"background\":\"rgb(61,171,255)\",\"labelStyle\":{\"visible\":true,\"color\":\"rgb(13,43,85)\",\"font\":\"12px D-DIN-PRO-Medium\",\"shadowBlur\":6,\"shadowOffsetX\":3,\"shadowOffsetY\":3},\"borderStyle\":{\"color\":\"rgb(133,202,255)\",\"width\":1,\"dashOffset\":0,\"cap\":\"butt\",\"join\":\"round\",\"cornerRadius\":[4]},\"hoverStyle\":{\"labelColor\":\"#0d2b55\",\"iconColor\":\"#0d2b55\",\"borderColor\":\"rgb(133,202,255)\",\"background\":\"rgb(133,202,255)\",\"scale\":1},\"activeStyle\":{\"labelColor\":\"#0d2b55\",\"iconColor\":\"#0d2b55\",\"borderColor\":\"rgb(133,202,255)\",\"background\":\"rgb(25,131,212)\",\"scale\":1},\"toolTip\":\"Begin hobby editor\"},{\"label\":\"Remove\",\"background\":\"rgb(255,97,97)\",\"labelStyle\":{\"visible\":true,\"color\":\"rgb(13,43,85)\",\"font\":\"12px D-DIN-PRO-Medium\",\"shadowBlur\":6,\"shadowOffsetX\":3,\"shadowOffsetY\":3},\"borderStyle\":{\"color\":\"rgb(255,145,145)\",\"width\":1,\"dashOffset\":0,\"cap\":\"butt\",\"join\":\"round\",\"cornerRadius\":[4]},\"hoverStyle\":{\"labelColor\":\"#0d2b55\",\"iconColor\":\"#0d2b55\",\"background\":\"rgb(255,161,161)\",\"scale\":1},\"activeStyle\":{\"labelColor\":\"#0d2b55\",\"iconColor\":\"#0d2b55\",\"background\":\"rgb(230,50,50)\",\"scale\":1},\"toolTip\":\"Begin hobby editor\"}]},\"width\":\"120\",\"headCellBackgroundImage\":\"symbols/Drawing/表格/表头.json\"}},{\"c\":\"ht.Data\",\"i\":4656777,\"s\":{\"renderType\":\"dragger\",\"width\":\"32\",\"headCellBackgroundImage\":\"symbols/Drawing/表格/表头.json\"}}]}"
+        },
+        "title": "自动滚动",
+        "radius": 8,
+        "showTitle": 1
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 27,
+      "p": {
+        "displayName": "Text Ellipsis & Complex headers",
+        "dataBindings": {
+          "a": {}
+        },
+        "image": "ht.drawing.table",
+        "host": {
+          "__i": 25
+        },
+        "position": {
+          "x": 1468,
+          "y": 756
+        },
+        "width": 535.99999,
+        "height": 272,
+        "tall": 20
+      },
+      "s": {
+        "label.color": "rgb(247,247,247)",
+        "label.font": "16px sans-serif, Arial",
+        "label.position": 3,
+        "opacity": 1,
+        "layout.h": "scale",
+        "layout.v": "scale",
+        "select.width": 0,
+        "2d.editable": false,
+        "2d.movable": false
+      },
+      "a": {
+        "dataModel": {
+          "__dm": "{\"v\":\"8.0.5-dev7\",\"p\":{\"autoAdjustIndex\":true,\"hierarchicalRendering\":false},\"d\":[{\"c\":\"ht.Data\",\"i\":4656778,\"p\":{\"name\":\"0\"},\"a\":{\"name\":\"Tiger Nixon\",\"position\":\"System Architect\",\"office\":\"Edinburgh\",\"extn\":\"5421\",\"startDate\":\"2011/04/25\",\"salary\":\"320,800\",\"firstName\":\"Tiger\",\"lastName\":\"Nixon\",\"level\":6,\"hobby\":[\"Basketball\"]}},{\"c\":\"ht.Data\",\"i\":4656779,\"p\":{\"name\":\"1\"},\"a\":{\"name\":\"Garrett Winters\",\"position\":\"Accountant\",\"office\":\"Tokyo\",\"extn\":\"8422\",\"startDate\":\"2011/07/25\",\"salary\":\"170,750\",\"firstName\":\"Garrett\",\"lastName\":\"Winters\",\"level\":6,\"hobby\":[\"Music\",\"Badminton\",\"Basketball\"]}},{\"c\":\"ht.Data\",\"i\":4656780,\"p\":{\"name\":\"2\"},\"a\":{\"name\":\"Ashton Cox\",\"position\":\"Junior Technical Author\",\"office\":\"San Francisco\",\"extn\":\"1562\",\"startDate\":\"2009/01/12\",\"salary\":\"86,000\",\"firstName\":\"Ashton\",\"lastName\":\"Cox\",\"level\":9,\"hobby\":null}},{\"c\":\"ht.Data\",\"i\":4656781,\"p\":{\"name\":\"3\"},\"a\":{\"name\":\"Cedric Kelly\",\"position\":\"Senior Javascript Developer\",\"office\":\"Edinburgh\",\"extn\":\"6224\",\"startDate\":\"2012/03/29\",\"salary\":\"433,060\",\"firstName\":\"Cedric\",\"lastName\":\"Kelly\",\"level\":3,\"hobby\":[\"Travel\",\"Basketball\"]}},{\"c\":\"ht.Data\",\"i\":4656782,\"p\":{\"name\":\"4\"},\"a\":{\"name\":\"Airi Satou\",\"position\":\"Accountant\",\"office\":\"Tokyo\",\"extn\":\"5407\",\"startDate\":\"2008/11/28\",\"salary\":\"162,700\",\"firstName\":\"Airi\",\"lastName\":\"Satou\",\"level\":5,\"hobby\":[\"Run\"]}},{\"c\":\"ht.Data\",\"i\":4656783,\"p\":{\"name\":\"5\"},\"a\":{\"name\":\"Brielle Williamson\",\"position\":\"Integration Specialist\",\"office\":\"New York\",\"extn\":\"4804\",\"startDate\":\"2012/12/02\",\"salary\":\"372,000\",\"firstName\":\"Brielle\",\"lastName\":\"Williamson\",\"level\":5,\"hobby\":[\"Badminton\"]}},{\"c\":\"ht.Data\",\"i\":4656784,\"p\":{\"name\":\"6\"},\"a\":{\"name\":\"Herrod Chandler\",\"position\":\"Sales Assistant\",\"office\":\"San Francisco\",\"extn\":\"9608\",\"startDate\":\"2012/08/06\",\"salary\":\"137,500\",\"firstName\":\"Herrod\",\"lastName\":\"Chandler\",\"level\":5,\"hobby\":null}},{\"c\":\"ht.Data\",\"i\":4656785,\"p\":{\"name\":\"7\"},\"a\":{\"name\":\"Rhona Davidson\",\"position\":\"Integration Specialist\",\"office\":\"Tokyo\",\"extn\":\"6200\",\"startDate\":\"2010/10/14\",\"salary\":\"327,900\",\"firstName\":\"Rhona\",\"lastName\":\"Davidson\",\"level\":8,\"hobby\":[\"Badminton\"]}},{\"c\":\"ht.Data\",\"i\":4656786,\"p\":{\"name\":\"8\"},\"a\":{\"name\":\"Colleen Hurst\",\"position\":\"Javascript Developer\",\"office\":\"San Francisco\",\"extn\":\"2360\",\"startDate\":\"2009/09/15\",\"salary\":\"205,500\",\"firstName\":\"Colleen\",\"lastName\":\"Hurst\",\"level\":4,\"hobby\":[\"Basketball\",\"Run\",\"Travel\"]}},{\"c\":\"ht.Data\",\"i\":4656787,\"p\":{\"name\":\"9\"},\"a\":{\"name\":\"Sonya Frost\",\"position\":\"Software Engineer\",\"office\":\"Edinburgh\",\"extn\":\"1667\",\"startDate\":\"2008/12/13\",\"salary\":\"103,600\",\"firstName\":\"Sonya\",\"lastName\":\"Frost\",\"level\":4,\"hobby\":[\"Run\",\"Basketball\"]}},{\"c\":\"ht.Data\",\"i\":4656788,\"p\":{\"name\":\"10\"},\"a\":{\"name\":\"Jena Gaines\",\"position\":\"Office Manager\",\"office\":\"London\",\"extn\":\"3814\",\"startDate\":\"2008/12/19\",\"salary\":\"90,560\",\"firstName\":\"Jena\",\"lastName\":\"Gaines\",\"level\":1,\"hobby\":[\"Music\"]}},{\"c\":\"ht.Data\",\"i\":4656789,\"p\":{\"name\":\"11\"},\"a\":{\"name\":\"Quinn Flynn\",\"position\":\"Support Lead\",\"office\":\"Edinburgh\",\"extn\":\"9497\",\"startDate\":\"2013/03/03\",\"salary\":\"342,000\",\"firstName\":\"Quinn\",\"lastName\":\"Flynn\",\"level\":2,\"hobby\":[\"Music\",\"Travel\",\"Run\"]}},{\"c\":\"ht.Data\",\"i\":4656790,\"p\":{\"name\":\"12\"},\"a\":{\"name\":\"Charde Marshall\",\"position\":\"Regional Director\",\"office\":\"San Francisco\",\"extn\":\"6741\",\"startDate\":\"2008/10/16\",\"salary\":\"470,600\",\"firstName\":\"Charde\",\"lastName\":\"Marshall\",\"level\":5,\"hobby\":[\"Music\"]}},{\"c\":\"ht.Data\",\"i\":4656791,\"p\":{\"name\":\"13\"},\"a\":{\"name\":\"Haley Kennedy\",\"position\":\"Senior Marketing Designer\",\"office\":\"London\",\"extn\":\"3597\",\"startDate\":\"2012/12/18\",\"salary\":\"313,500\",\"firstName\":\"Haley\",\"lastName\":\"Kennedy\",\"level\":3,\"hobby\":[\"Badminton\",\"Run\",\"Music\"]}},{\"c\":\"ht.Data\",\"i\":4656792,\"p\":{\"name\":\"14\"},\"a\":{\"name\":\"Tatyana Fitzpatrick\",\"position\":\"Regional Director\",\"office\":\"London\",\"extn\":\"1965\",\"startDate\":\"2010/03/17\",\"salary\":\"385,750\",\"firstName\":\"Tatyana\",\"lastName\":\"Fitzpatrick\",\"level\":5,\"hobby\":[\"Badminton\"]}},{\"c\":\"ht.Data\",\"i\":4656793,\"p\":{\"name\":\"15\"},\"a\":{\"name\":\"Michael Silva\",\"position\":\"Marketing Designer\",\"office\":\"London\",\"extn\":\"1581\",\"startDate\":\"2012/11/27\",\"salary\":\"198,500\",\"firstName\":\"Michael\",\"lastName\":\"Silva\",\"level\":6,\"hobby\":[\"Football\",\"Run\",\"Badminton\"]}},{\"c\":\"ht.Data\",\"i\":4656794,\"p\":{\"name\":\"16\"},\"a\":{\"name\":\"Paul Byrd\",\"position\":\"Chief Financial Officer (CFO)\",\"office\":\"New York\",\"extn\":\"3059\",\"startDate\":\"2010/06/09\",\"salary\":\"725,000\",\"firstName\":\"Paul\",\"lastName\":\"Byrd\",\"level\":3,\"hobby\":null}},{\"c\":\"ht.Data\",\"i\":4656795,\"p\":{\"name\":\"17\"},\"a\":{\"name\":\"Gloria Little\",\"position\":\"Systems Administrator\",\"office\":\"New York\",\"extn\":\"1721\",\"startDate\":\"2009/04/10\",\"salary\":\"237,500\",\"firstName\":\"Gloria\",\"lastName\":\"Little\",\"level\":5,\"hobby\":[\"Football\",\"Music\",\"Run\"]}},{\"c\":\"ht.Data\",\"i\":4656796,\"p\":{\"name\":\"18\"},\"a\":{\"name\":\"Bradley Greer\",\"position\":\"Software Engineer\",\"office\":\"London\",\"extn\":\"2558\",\"startDate\":\"2012/10/13\",\"salary\":\"132,000\",\"firstName\":\"Bradley\",\"lastName\":\"Greer\",\"level\":2,\"hobby\":null}},{\"c\":\"ht.Data\",\"i\":4656797,\"p\":{\"name\":\"19\"},\"a\":{\"name\":\"Dai Rios\",\"position\":\"Personnel Lead\",\"office\":\"Edinburgh\",\"extn\":\"2290\",\"startDate\":\"2012/09/26\",\"salary\":\"217,500\",\"firstName\":\"Dai\",\"lastName\":\"Rios\",\"level\":4,\"hobby\":[\"Badminton\"]}},{\"c\":\"ht.Data\",\"i\":4656798,\"p\":{\"name\":\"20\"},\"a\":{\"name\":\"Jenette Caldwell\",\"position\":\"Development Lead\",\"office\":\"New York\",\"extn\":\"1937\",\"startDate\":\"2011/09/03\",\"salary\":\"345,000\",\"firstName\":\"Jenette\",\"lastName\":\"Caldwell\",\"level\":9,\"hobby\":null}},{\"c\":\"ht.Data\",\"i\":4656799,\"p\":{\"name\":\"21\"},\"a\":{\"name\":\"Yuri Berry\",\"position\":\"Chief Marketing Officer (CMO)\",\"office\":\"New York\",\"extn\":\"6154\",\"startDate\":\"2009/06/25\",\"salary\":\"675,000\",\"firstName\":\"Yuri\",\"lastName\":\"Berry\",\"level\":3,\"hobby\":[\"Travel\"]}},{\"c\":\"ht.Data\",\"i\":4656800,\"p\":{\"name\":\"22\"},\"a\":{\"name\":\"Caesar Vance\",\"position\":\"Pre-Sales Support\",\"office\":\"New York\",\"extn\":\"8330\",\"startDate\":\"2011/12/12\",\"salary\":\"106,450\",\"firstName\":\"Caesar\",\"lastName\":\"Vance\",\"level\":2,\"hobby\":[\"Badminton\"]}},{\"c\":\"ht.Data\",\"i\":4656801,\"p\":{\"name\":\"23\"},\"a\":{\"name\":\"Doris Wilder\",\"position\":\"Sales Assistant\",\"office\":\"Sydney\",\"extn\":\"3023\",\"startDate\":\"2010/09/20\",\"salary\":\"85,600\",\"firstName\":\"Doris\",\"lastName\":\"Wilder\",\"level\":6,\"hobby\":null}},{\"c\":\"ht.Data\",\"i\":4656802,\"p\":{\"name\":\"24\"},\"a\":{\"name\":\"Angelica Ramos\",\"position\":\"Chief Executive Officer (CEO)\",\"office\":\"London\",\"extn\":\"5797\",\"startDate\":\"2009/10/09\",\"salary\":\"1,200,000\",\"firstName\":\"Angelica\",\"lastName\":\"Ramos\",\"level\":6,\"hobby\":[\"Badminton\",\"Music\",\"Football\"]}},{\"c\":\"ht.Data\",\"i\":4656803,\"p\":{\"name\":\"25\"},\"a\":{\"name\":\"Gavin Joyce\",\"position\":\"Developer\",\"office\":\"Edinburgh\",\"extn\":\"8822\",\"startDate\":\"2010/12/22\",\"salary\":\"92,575\",\"firstName\":\"Gavin\",\"lastName\":\"Joyce\",\"level\":7,\"hobby\":[\"Basketball\",\"Badminton\",\"Run\"]}},{\"c\":\"ht.Data\",\"i\":4656804,\"p\":{\"name\":\"26\"},\"a\":{\"name\":\"Jennifer Chang\",\"position\":\"Regional Director\",\"office\":\"Singapore\",\"extn\":\"9239\",\"startDate\":\"2010/11/14\",\"salary\":\"357,650\",\"firstName\":\"Jennifer\",\"lastName\":\"Chang\",\"level\":8,\"hobby\":null}},{\"c\":\"ht.Data\",\"i\":4656805,\"p\":{\"name\":\"27\"},\"a\":{\"name\":\"Brenden Wagner\",\"position\":\"Software Engineer\",\"office\":\"San Francisco\",\"extn\":\"1314\",\"startDate\":\"2011/06/07\",\"salary\":\"206,850\",\"firstName\":\"Brenden\",\"lastName\":\"Wagner\",\"level\":4,\"hobby\":[\"Music\",\"Run\"]}},{\"c\":\"ht.Data\",\"i\":4656806,\"p\":{\"name\":\"28\"},\"a\":{\"name\":\"Fiona Green\",\"position\":\"Chief Operating Officer (COO)\",\"office\":\"San Francisco\",\"extn\":\"2947\",\"startDate\":\"2010/03/11\",\"salary\":\"850,000\",\"firstName\":\"Fiona\",\"lastName\":\"Green\",\"level\":6,\"hobby\":[\"Run\",\"Football\"]}},{\"c\":\"ht.Data\",\"i\":4656807,\"p\":{\"name\":\"29\"},\"a\":{\"name\":\"Shou Itou\",\"position\":\"Regional Marketing\",\"office\":\"Tokyo\",\"extn\":\"8899\",\"startDate\":\"2011/08/14\",\"salary\":\"163,000\",\"firstName\":\"Shou\",\"lastName\":\"Itou\",\"level\":1,\"hobby\":null}},{\"c\":\"ht.Data\",\"i\":4656808,\"p\":{\"name\":\"30\"},\"a\":{\"name\":\"Michelle House\",\"position\":\"Integration Specialist\",\"office\":\"Sydney\",\"extn\":\"2769\",\"startDate\":\"2011/06/02\",\"salary\":\"95,400\",\"firstName\":\"Michelle\",\"lastName\":\"House\",\"level\":9,\"hobby\":[\"Badminton\",\"Basketball\",\"Football\"]}},{\"c\":\"ht.Data\",\"i\":4656809,\"p\":{\"name\":\"31\"},\"a\":{\"name\":\"Suki Burks\",\"position\":\"Developer\",\"office\":\"London\",\"extn\":\"6832\",\"startDate\":\"2009/10/22\",\"salary\":\"114,500\",\"firstName\":\"Suki\",\"lastName\":\"Burks\",\"level\":1,\"hobby\":[\"Travel\",\"Badminton\"]}},{\"c\":\"ht.Data\",\"i\":4656810,\"p\":{\"name\":\"32\"},\"a\":{\"name\":\"Prescott Bartlett\",\"position\":\"Technical Author\",\"office\":\"London\",\"extn\":\"3606\",\"startDate\":\"2011/05/07\",\"salary\":\"145,000\",\"firstName\":\"Prescott\",\"lastName\":\"Bartlett\",\"level\":5,\"hobby\":[\"Music\"]}},{\"c\":\"ht.Data\",\"i\":4656811,\"p\":{\"name\":\"33\"},\"a\":{\"name\":\"Gavin Cortez\",\"position\":\"Team Leader\",\"office\":\"San Francisco\",\"extn\":\"2860\",\"startDate\":\"2008/10/26\",\"salary\":\"235,500\",\"firstName\":\"Gavin\",\"lastName\":\"Cortez\",\"level\":5,\"hobby\":[\"Run\",\"Basketball\"]}},{\"c\":\"ht.Data\",\"i\":4656812,\"p\":{\"name\":\"34\"},\"a\":{\"name\":\"Martena Mccray\",\"position\":\"Post-Sales support\",\"office\":\"Edinburgh\",\"extn\":\"8240\",\"startDate\":\"2011/03/09\",\"salary\":\"324,050\",\"firstName\":\"Martena\",\"lastName\":\"Mccray\",\"level\":2,\"hobby\":[\"Badminton\"]}},{\"c\":\"ht.Data\",\"i\":4656813,\"p\":{\"name\":\"35\"},\"a\":{\"name\":\"Unity Butler\",\"position\":\"Marketing Designer\",\"office\":\"San Francisco\",\"extn\":\"5384\",\"startDate\":\"2009/12/09\",\"salary\":\"85,675\",\"firstName\":\"Unity\",\"lastName\":\"Butler\",\"level\":1,\"hobby\":[\"Travel\"]}}]}"
+        },
+        "columnModel": {
+          "__dm": "{\"v\":\"8.0.5-dev7\",\"p\":{\"autoAdjustIndex\":true,\"hierarchicalRendering\":false},\"d\":[{\"c\":\"ht.Data\",\"i\":4656814,\"p\":{\"displayName\":\"data_9\"},\"s\":{\"renderType\":\"check\",\"width\":\"32\",\"headCellBackgroundImage\":\"symbols/Drawing/表格/表头.json\"}},{\"c\":\"ht.Data\",\"i\":4656815,\"p\":{\"name\":\"name\",\"displayName\":\"Name\"},\"s\":{\"align\":\"center\",\"width\":\"0.1\",\"headCellBackgroundImage\":\"symbols/Drawing/表格/表头.json\"}},{\"c\":\"ht.Data\",\"i\":4656816,\"p\":{\"name\":\"position\",\"displayName\":\"Position\",\"icon\":\"symbols/Drawing/icon/位置.json\"},\"s\":{\"textOverflow\":\"ellipsis\",\"align\":\"center\",\"sortable\":true,\"editorClass\":\"ht.drawing.editor.ListEditor\",\"editorOption\":{\"box.maxHeight\":180,\"invalidValueVisible\":true,\"enum\":[{\"value\":\"System Architect\"},{\"value\":\"Accountant\"},{\"value\":\"Junior Technical Author\"},{\"value\":\"Senior Javascript Developer\"},{\"value\":\"Integration Specialist\"},{\"value\":\"Sales Assistant\"},{\"value\":\"Javascript Developer\"},{\"value\":\"Software Engineer\"},{\"value\":\"Office Manager\"},{\"value\":\"Support Lead\"},{\"value\":\"Regional Director\"},{\"value\":\"Senior Marketing Designer\"},{\"value\":\"Marketing Designer\"},{\"value\":\"Chief Financial Officer (CFO)\"},{\"value\":\"Systems Administrator\"},{\"value\":\"Personnel Lead\"},{\"value\":\"Development Lead\"},{\"value\":\"Chief Marketing Officer (CMO)\"},{\"value\":\"Pre-Sales Support\"},{\"value\":\"Chief Executive Officer (CEO)\"},{\"value\":\"Developer\"},{\"value\":\"Chief Operating Officer (COO)\"},{\"value\":\"Regional Marketing\"},{\"value\":\"Technical Author\"},{\"value\":\"Team Leader\"},{\"value\":\"Post-Sales support\"}]},\"headCellBackgroundImage\":\"symbols/Drawing/表格/表头.json\",\"iconBlend\":\"#9dcdfa\",\"width\":\"0.1\"}},{\"c\":\"ht.Data\",\"i\":4656817,\"p\":{\"name\":\"office\",\"displayName\":\"Office\"},\"s\":{\"align\":\"center\",\"sortable\":false,\"filter\":\"category\",\"editorClass\":\"ht.drawing.editor.MultilineEditor\",\"textOverflow\":\"break\",\"width\":\"0.1\",\"iconBlend\":\"#9dcdfa\",\"filterDropdownProperties\":{\"box.width\":160,\"box.maxHeight\":480,\"box.align\":\"right\",\"box.borderWidth\":0.5,\"box.borderColor\":\"rgba(92,176,255,0.20)\",\"box.cornerRadius\":[4],\"box.background\":[\"linear\",0.5,0,0.5,1,0,\"#26415e\",1,\"rgb(21,43,66)\"],\"box.shadow\":true,\"box.shadowColor\":\"rgba(0,0,0,0.80)\",\"box.shadowBlur\":6,\"box.shadowOffsetX\":0,\"box.shadowOffsetY\":2,\"rowHeight\":36,\"rowBackgroundPattern\":[],\"checkMode\":true,\"checkIconStyle\":{\"checkIcon\":\"symbols/Drawing/单选多选/选中_01.json\",\"uncheckIcon\":\"symbols/Drawing/单选多选/未选中_01.json\",\"width\":12,\"height\":12,\"offsetX\":0,\"offsetY\":0,\"rightGap\":6},\"labelStyle\":{\"color\":\"rgb(255,255,255)\",\"font\":\"12px D-DIN-PRO-Medium\",\"align\":\"left\",\"overflow\":\"clip\",\"shadowBlur\":6,\"shadowOffsetX\":3,\"shadowOffsetY\":3},\"hoverStyle\":{\"background\":[\"linear\",0.5,0,0.5,1,0,\"rgba(64,159,255,0.4)\",1,\"rgba(10,77,194,0.2)\"]},\"selectStyle\":{\"background\":[\"linear\",0.5,0,0.5,1,0,\"rgba(64,159,255,0.8)\",1,\"rgba(10,77,194,0.4)\"]},\"disabledStyle\":{\"labelColor\":\"rgb(161,161,161)\",\"background\":\"rgba(201,201,201,0.20)\",\"cursor\":\"not-allowed\"},\"iconStyle\":{\"width\":12,\"height\":12,\"rightGap\":6,\"offsetX\":0,\"offsetY\":0},\"badgeStyle\":{\"width\":16,\"height\":16,\"gap\":6,\"rightGap\":10},\"rowDragStyle\":{\"cursor\":\"move\",\"draggingRowOpacity\":\"0.5\",\"dropLineColor\":\"rgb(63,131,255)\"},\"emptyStyle\":{\"image\":\"drawing.emptyList\",\"width\":130,\"height\":135},\"scrollbarStyle\":{\"scrollbarColor\":\"rgba(61,171,255,0.2)\",\"scrollbarGap\":0,\"scrollbarWidth\":4,\"scrollbarWidthAbsolute\":false,\"scrollSpeed\":1,\"scrollable\":true,\"pannable\":true,\"autoHideScrollbar\":false,\"momentumScroll\":true,\"stopPropagation\":false,\"resetWhenClear\":true}},\"headCellBackgroundImage\":\"symbols/Drawing/表格/表头.json\"}},{\"c\":\"ht.Data\",\"i\":4656818,\"p\":{\"name\":\"extn\",\"displayName\":\"Extn.\",\"tag\":\"extn\"},\"s\":{\"width\":\"0.03\",\"getLabelColor\":\"__ht__function(info, data, view) {if (!info.rowData) return 'rgb(157,205,250)';\\r\\nreturn info.cell > 8000 ? 'rgb(93,217,174)' : 'rgb(255,97,97)'}\",\"editorClass\":\"ht.drawing.editor.NumberEditor\",\"editorOption\":{\"max\":10000,\"min\":100},\"getFormatter\":\"__ht__function(info, data, view) {if (info.value != null && parseFloat(info.value) > 8000) {\\r\\n    return '{star|}{success|{a}}'\\r\\n}\\r\\n\\r\\nreturn '{a}'}\",\"headCellBackgroundImage\":\"symbols/Drawing/表格/表头.json\",\"align\":\"right\",\"padding\":[0,4,0,4],\"headAlign\":\"center\"}}]}"
+        },
+        "table.scrollWidth": 535.99999,
+        "table.scrollHeight": 1224,
+        "table.padding": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "table.scrollable": true,
+        "table.pannable": true,
+        "table.scrollbarColor": "rgba(61,171,255,0.2)",
+        "table.scrollbarGap": 0,
+        "table.scrollbarWidth": 4,
+        "table.scrollbarWidthAbsolute": false,
+        "table.autoHideScrollbar": false,
+        "table.scrollSpeed": 1,
+        "table.momentumScroll": true,
+        "table.resetWhenClear": false,
+        "checkMode": true,
+        "cellPadding": [
+          0,
+          2
+        ],
+        "fixedShadowBlur": 6,
+        "sortIconStyle": {
+          "icon": "symbols/Drawing/表格/排序.json",
+          "ascIcon": "symbols/Drawing/表格/降序.json",
+          "descIcon": "symbols/Drawing/表格/升序.json",
+          "width": 12,
+          "height": 12,
+          "offsetX": 0,
+          "offsetY": 0,
+          "triggerByIcon": false
+        },
+        "labelStyle": {
+          "color": "rgb(255,255,255)",
+          "headLabelColor": "rgb(157,205,250)",
+          "font": "12px D-DIN-PRO-Medium",
+          "headLabelFont": "12px D-DIN-PRO-Medium",
+          "rich": [
+            {
+              "styleName": "star",
+              "type": "image",
+              "align": "left",
+              "image": "symbols/Drawing/icon/星星动画.json",
+              "imageWidth": 12,
+              "imageHeight": 12,
+              "offsetX": 0,
+              "offsetY": 0
+            },
+            {
+              "styleName": "success",
+              "type": "text",
+              "color": "rgb(93,217,174)"
+            },
+            {
+              "styleName": "unit",
+              "type": "text",
+              "font": "10px D-DIN-PRO-Medium",
+              "color": "rgba(255,255,255,0.6)",
+              "vAlign": "middle",
+              "lineHeight": 15,
+              "shadowBlur": 6,
+              "shadowOffsetX": 3,
+              "shadowOffsetY": 3
+            }
+          ]
+        },
+        "rowDragStyle": {
+          "draggingRowOpacity": "0.5",
+          "dropLineColor": "rgba(0,106,255,0.70)",
+          "cursor": "move",
+          "rowDraggable": true,
+          "droppable": true,
+          "cellIconStyle": {
+            "icon": "symbols/Drawing/表格/拖拽.json",
+            "width": 16,
+            "height": 16
+          }
+        },
+        "handleEvent": "__ht__function(event, data, view) {if (event.kind === 'clickButton') {\n    if (event.buttonConfig.label === 'Edit') {\n        console.info('Edit Row', event.rowData);\n        var hobbyColumn = data.a('columnModel').getDataByTag('hobby');\n        ht.drawing.getDrawingInstances(view, data)[0].beginCellEditing(null, event.rowData, hobbyColumn);\n    }\n    else if (event.buttonConfig.label === 'Remove') {\n        event.rowData.dm().remove(event.rowData);\n    }\n}\nelse if (event.kind === 'clickColumnFilter') {\n    if (event.columnData.getTag() === 'extn') {\n        var pane = view.dm().getDataByTag('extnFilterPane');\n        pane.s('2d.visible', !pane.s('2d.visible'));\n    }\n}}",
+        "table.translateX": 0,
+        "headBackground": null,
+        "headRowHeight": 32,
+        "bodyBackground": null,
+        "rowClipRadius": [
+          4
+        ],
+        "borderStyle": {
+          "width": 0,
+          "dashOffset": 0,
+          "cap": "butt",
+          "join": "round"
+        },
+        "rowLineStyle": {
+          "width": 2,
+          "color": "rgba(0,0,0,0)",
+          "cap": "butt",
+          "headBottomLineColor": "rgba(255,240,240,0.00)"
+        },
+        "tagGroupStyle": {
+          "colors": [
+            [
+              "linear",
+              0.5,
+              0,
+              0.5,
+              1,
+              0,
+              "rgba(0,106,255,0.3)",
+              1,
+              "rgba(66,145,255,0.60)"
+            ],
+            [
+              "linear",
+              0.5,
+              0,
+              0.5,
+              1,
+              0,
+              "rgba(143,64,255,0.3)",
+              1,
+              "rgba(170,105,255,0.60)"
+            ],
+            [
+              "linear",
+              0.5,
+              0,
+              0.5,
+              1,
+              0,
+              "rgba(64,255,198,0.3)",
+              1,
+              "rgba(64,255,198,0.6)"
+            ],
+            [
+              "linear",
+              0.5,
+              0,
+              0.5,
+              1,
+              0,
+              "rgba(255,172,64,0.30)",
+              1,
+              "rgba(255,172,64,0.6)"
+            ],
+            [
+              "linear",
+              0.5,
+              0,
+              0.5,
+              1,
+              0,
+              "rgba(255,64,118,0.30)",
+              1,
+              "rgba(255,128,164,0.60)"
+            ],
+            [
+              "linear",
+              0.5,
+              0,
+              0.5,
+              1,
+              0,
+              "rgba(176,176,176,0.3)",
+              1,
+              "rgba(217,217,217,0.60)"
+            ]
+          ],
+          "padding": [
+            2
+          ],
+          "cornerRadius": [
+            4
+          ],
+          "hGap": 2,
+          "vGap": 2
+        },
+        "checkIconStyle": {
+          "checkIcon": "symbols/Drawing/单选多选/选中_01.json",
+          "uncheckIcon": "symbols/Drawing/单选多选/未选中_01.json",
+          "halfCheckIcon": "symbols/Drawing/单选多选/半选.json",
+          "width": 12,
+          "height": 12,
+          "offsetX": 0,
+          "offsetY": 0,
+          "rightGap": 0
+        },
+        "rowHeight": 32,
+        "scrollbarStyle": {
+          "scrollbarColor": "rgba(61,171,255,0.2)",
+          "scrollbarGap": 0,
+          "scrollbarWidth": 4,
+          "scrollbarWidthAbsolute": false,
+          "scrollSpeed": 1,
+          "scrollable": true,
+          "pannable": true,
+          "autoHideScrollbar": false,
+          "momentumScroll": true,
+          "stopPropagation": false,
+          "resetWhenClear": false,
+          "autoScrollStyle": {
+            "direction": "v",
+            "step": 1,
+            "pauseWhenHover": true,
+            "animationType": "loop"
+          }
+        },
+        "table.stopPropagation": false,
+        "cellBackgroundImage": "symbols/Drawing/表格/小背景.json",
+        "columnLineStyle": {
+          "width": 2,
+          "color": "rgba(0,0,0,0)",
+          "cap": "butt"
+        },
+        "filterIconStyle": {
+          "icon": "symbols/Drawing/表格/筛选.json",
+          "activeIcon": "drawing.filterActive",
+          "width": 12,
+          "height": 12,
+          "offsetX": 0,
+          "offsetY": 0,
+          "triggerByIcon": true
+        },
+        "columnIconStyle": {
+          "rightGap": 4,
+          "width": 12,
+          "height": 12,
+          "offsetX": 0,
+          "offsetY": 0
+        },
+        "hoverStyle": {
+          "background": [
+            "linear",
+            0.5,
+            0,
+            0.5,
+            1,
+            0,
+            "rgba(64,159,255,0.4)",
+            1,
+            "rgba(10,77,194,0.2)"
+          ]
+        },
+        "selectStyle": {
+          "background": [
+            "linear",
+            0.5,
+            0,
+            0.5,
+            1,
+            0,
+            "rgba(64,159,255,0.8)",
+            1,
+            "rgba(10,77,194,0.4)"
+          ]
+        },
+        "table.autoScrollStyle": {
+          "direction": "v",
+          "step": 1,
+          "pauseWhenHover": true,
+          "animationType": "loop"
+        },
+        "table.translateY": -210
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 32,
+      "p": {
+        "displayName": "title",
+        "image": "symbols/Drawing/title.json",
+        "position": {
+          "x": 240,
+          "y": 112
+        },
+        "width": 160,
+        "height": 64,
+        "tall": 20
+      },
+      "s": {
+        "layout.h": "center",
+        "layout.v": "center",
+        "select.width": 0
+      },
+      "a": {
+        "name1Opacity": 1,
+        "name2Opacity": 1,
+        "name2": "格",
+        "nameEngOpacity": 1,
+        "nameEng": "Table",
+        "name1": "表"
+      }
+    },
+    {
+      "c": "ht.Text",
+      "i": 33,
+      "p": {
+        "position": {
+          "x": 1704,
+          "y": 130
+        },
+        "anchor": {
+          "x": 0,
+          "y": 0.5
+        },
+        "width": 56,
+        "height": 28,
+        "tall": 20
+      },
+      "s": {
+        "text": "点击右上角的 “预览” 按钮试试吧",
+        "type": "text",
+        "text.align": "right",
+        "text.color": "rgb(156,219,255)",
+        "text.font": "16px arial",
+        "pixelPerfect": false,
+        "opacity": 1,
+        "layout.h": "center",
+        "layout.v": "center"
+      },
+      "a": {
+        "text": "attr@name"
+      }
+    }
+  ],
+  "modified": "Fri May 16 2025 16:21:06 GMT+0800 (中国标准时间)",
+  "contentRect": {
+    "x": 0,
+    "y": 0,
+    "width": 1920,
+    "height": 1080
+  }
+}

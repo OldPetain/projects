@@ -1,0 +1,39 @@
+{
+  "modified": "Wed May 14 2025 18:50:27 GMT+0800 (中国标准时间)",
+  "background": "rgb(0,0,0)",
+  "dataBindings": [],
+  "cacheRule": true,
+  "width": 1080,
+  "height": 1080,
+  "blendMode": "override_rgb",
+  "comps": [
+    {
+      "type": "circle",
+      "repeatImageStretch": "uniform",
+      "borderWidth": 12,
+      "borderColor": "rgba(34,73,156,0.00)",
+      "border3dColor": "rgb(90,168,184)",
+      "borderPattern": [
+        2,
+        7.4
+      ],
+      "borderGradientPack": [
+        "radial",
+        0.5,
+        0.5,
+        0.51702,
+        0.94954,
+        "rgba(88,237,189,0)",
+        1,
+        "#58EDBD"
+      ],
+      "composite": "lighter",
+      "rect": [
+        6,
+        6,
+        1068,
+        1068
+      ]
+    }
+  ]
+}

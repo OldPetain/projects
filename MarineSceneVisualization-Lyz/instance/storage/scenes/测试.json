@@ -1,0 +1,50 @@
+{
+  "v": "8.1.2",
+  "p": {
+    "autoAdjustIndex": true,
+    "hierarchicalRendering": true
+  },
+  "a": {
+    "sceneSkyboxLight": true,
+    "sceneSkyboxLightMask": 4294967295,
+    "sceneSkyboxBlurSize": 0,
+    "sceneHighlightGroups": [
+      {
+        "name": "默认"
+      }
+    ],
+    "sceneHueSaturationColorIndex": 0
+  },
+  "d": [
+    {
+      "c": "ht.Node",
+      "i": 14445,
+      "p": {
+        "position": {
+          "x": 74.9807,
+          "y": 151.75263
+        },
+        "anchorElevation": 0
+      },
+      "s": {
+        "shape3d": "models/模型库/机房/服务器/华为/华为服务器_26.json",
+        "wf.visible": "selected"
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 14531,
+      "p": {
+        "position": {
+          "x": -225.49561,
+          "y": 179.57615
+        },
+        "anchorElevation": 0
+      },
+      "s": {
+        "shape3d": "models/模型库/机房/服务器/思科/思科_03.json",
+        "wf.visible": "selected"
+      }
+    }
+  ]
+}

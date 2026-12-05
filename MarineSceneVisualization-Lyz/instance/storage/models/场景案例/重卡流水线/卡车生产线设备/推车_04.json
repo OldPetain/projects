@@ -1,0 +1,27 @@
+{
+  "modelType": "obj",
+  "obj": "assets/场景案例/重卡流水线/卡车生产线设备/agvcar_pipeline_1002_02_2.obj",
+  "mtl": "assets/场景案例/重卡流水线/卡车生产线设备/agvcar_pipeline_1002_02_2.mtl",
+  "reverseFlipMtls": "*",
+  "center": true,
+  "ignoreImage": false,
+  "ignoreNormal": false,
+  "ignoreColor": false,
+  "t3": [
+    0,
+    0,
+    0
+  ],
+  "s3": [
+    1,
+    1,
+    1
+  ],
+  "r3": [
+    0,
+    0,
+    0
+  ],
+  "image2d.url": "",
+  "image2d.borderWidth": 0
+}

@@ -1,0 +1,88 @@
+{
+  "modified": "Mon Sep 18 2023 17:02:21 GMT+0800 (北美中部标准时间)",
+  "background": "rgb(0,0,0)",
+  "dataBindings": [
+    {
+      "attr": "name",
+      "valueType": "Multiline"
+    }
+  ],
+  "animation": {},
+  "width": 160,
+  "height": 36,
+  "fitSize": true,
+  "comps": [
+    {
+      "type": "oval",
+      "background": "#D8D8D8",
+      "borderWidth": 1,
+      "borderColor": "#979797",
+      "gradientPack": [
+        "linear",
+        0.5,
+        0,
+        0.5,
+        1,
+        0,
+        "rgba(255,255,255,0.1)",
+        1,
+        "rgba(255,255,255,0.3)"
+      ],
+      "borderGradientPack": [
+        "linear",
+        0.5,
+        0,
+        0.5,
+        1,
+        0,
+        "rgba(255,255,255,0.6)",
+        1,
+        "rgba(255,255,255,0.2)"
+      ],
+      "layoutH": "left",
+      "layoutV": "center",
+      "rect": [
+        6,
+        15,
+        6,
+        6
+      ]
+    },
+    {
+      "type": "oval",
+      "background": "#D8D8D8",
+      "borderWidth": 1,
+      "borderColor": "#979797",
+      "gradientPack": [
+        "linear",
+        0.5,
+        0,
+        0.5,
+        1,
+        0,
+        "rgba(255,255,255,0.1)",
+        1,
+        "rgba(255,255,255,0.3)"
+      ],
+      "borderGradientPack": [
+        "linear",
+        0.5,
+        0,
+        0.5,
+        1,
+        0,
+        "rgba(255,255,255,0.6)",
+        1,
+        "rgba(255,255,255,0.2)"
+      ],
+      "layoutH": "right",
+      "layoutV": "center",
+      "rect": [
+        148,
+        15,
+        6,
+        6
+      ]
+    }
+  ]
+}

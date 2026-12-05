@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Enigma — 简易密码机</title>
+  <link rel="manifest" href="./manifest.json">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <div class="app">
+    <header>
+      <h1>Enigma</h1>
+      <p class="subtitle">离线运行 · 友好的手机界面</p>
+    </header>
+
+    <section class="panel">
+      <div class="row">
+        <div>
+          <label>明文 / 密文</label>
+          <textarea id="text" placeholder="在此输入明文或密文"></textarea>
+        </div>
+        <div>
+          <label>结果</label>
+          <textarea id="result" readonly placeholder="结果将显示在这里"></textarea>
+        </div>
+      </div>
+
+      <div class="controls">
+        <div class="inline">
+          <label>转子（逗号分隔）</label>
+          <input id="rotors" value="I,II,III">
+        </div>
+        <div class="inline">
+          <label>环设置</label>
+          <input id="rings" value="AAA">
+        </div>
+        <div class="inline">
+          <label>位置</label>
+          <input id="positions" value="AAA">
+        </div>
+        <div class="inline">
+          <label>反射器</label>
+          <input id="reflector" value="B">
+        </div>
+        <div class="inline">
+          <label>插线板（空格分隔）</label>
+          <input id="plug" value="AB CD">
+        </div>
+      </div>
+
+      <div class="actions">
+        <button id="btn_encrypt">加密</button>
+        <button id="btn_decrypt">解密</button>
+        <button id="btn_gen">随机密钥</button>
+        <button id="btn_copy">复制结果</button>
+      </div>
+
+      <div class="keybox">
+        <label>当前密钥（JSON）</label>
+          <textarea id="keyjson" rows="3" placeholder='{"rotors":["II","I","VIII"],"rings":"JHT","positions":"PIF","reflector":"C","plugboard":["QI","CS","XL","FH"]}'></textarea>
+      </div>
+    </section>
+
+    <footer>
+      <small>离线运行 · 仅供学习演示</small>
+    </footer>
+  </div>
+
+  <script src="./app.js"></script>
+</body>
+</html>

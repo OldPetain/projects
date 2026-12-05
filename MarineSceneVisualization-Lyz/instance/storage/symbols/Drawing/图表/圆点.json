@@ -1,0 +1,61 @@
+{
+  "modified": "Thu May 08 2025 15:26:56 GMT+0800 (中国标准时间)",
+  "background": "rgb(0,0,0)",
+  "width": 32,
+  "height": 32,
+  "fitSize": true,
+  "comps": [
+    {
+      "type": "oval",
+      "background": "rgb(255,255,255)",
+      "borderColor": "#979797",
+      "layoutH": "center",
+      "layoutV": "center",
+      "shadow": true,
+      "shadowColor": "rgb(255,255,255)",
+      "shadowOffsetX": 0,
+      "shadowOffsetY": 0,
+      "rect": [
+        14,
+        14,
+        4,
+        4
+      ]
+    },
+    {
+      "type": "oval",
+      "background": "rgb(255,255,255)",
+      "borderColor": "#979797",
+      "layoutH": "center",
+      "layoutV": "center",
+      "shadow": true,
+      "shadowColor": "rgb(255,255,255)",
+      "shadowBlur": 3,
+      "shadowOffsetX": 0,
+      "shadowOffsetY": 0,
+      "rect": [
+        14,
+        14,
+        4,
+        4
+      ]
+    },
+    {
+      "type": "ht.drawing.commonAnimation",
+      "composite": "lighter",
+      "displayName": "commonAnimation",
+      "rect": [
+        0,
+        0,
+        32,
+        32
+      ],
+      "image": "symbols/Drawing/图表/圆点_01.json",
+      "padding": [
+        0
+      ],
+      "rotateStep": 0.03491,
+      "opacityEnabled": true
+    }
+  ]
+}

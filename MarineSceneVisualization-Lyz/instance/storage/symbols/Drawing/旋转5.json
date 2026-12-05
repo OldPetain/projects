@@ -1,0 +1,126 @@
+{
+  "modified": "Thu Nov 21 2024 18:08:46 GMT+0800 (中国标准时间)",
+  "background": "rgb(79,79,79)",
+  "dataBindings": [],
+  "animation": {},
+  "width": 160,
+  "height": 160,
+  "comps": [
+    {
+      "type": "shape",
+      "background": "rgb(255,255,255)",
+      "borderColor": "#979797",
+      "id": 1,
+      "pixelPerfect": true,
+      "opacity": 0.6,
+      "shadowBlur": 0.6,
+      "scaleX": -1,
+      "rotation": 0.7854,
+      "rect": [
+        -2,
+        78,
+        4,
+        4
+      ],
+      "points": [
+        -2,
+        78,
+        2,
+        78,
+        -2,
+        82,
+        -2,
+        78,
+        -2,
+        78
+      ]
+    },
+    {
+      "type": "shape",
+      "background": "rgb(255,255,255)",
+      "borderColor": "#979797",
+      "id": 2,
+      "pixelPerfect": true,
+      "opacity": 0.6,
+      "shadowBlur": 0.6,
+      "scaleX": -1,
+      "rotation": 3.92699,
+      "rect": [
+        158,
+        78,
+        4,
+        4
+      ],
+      "points": [
+        158,
+        78,
+        162,
+        78,
+        158,
+        82,
+        158,
+        78,
+        158,
+        78
+      ]
+    },
+    {
+      "type": "shape",
+      "background": "rgb(255,255,255)",
+      "borderColor": "#979797",
+      "id": 3,
+      "pixelPerfect": true,
+      "opacity": 0.6,
+      "shadowBlur": 0.6,
+      "scaleX": -1,
+      "rotation": 2.3562,
+      "rect": [
+        78,
+        -2,
+        4,
+        4
+      ],
+      "points": [
+        78,
+        -2,
+        82,
+        -2,
+        78,
+        2,
+        78,
+        -2,
+        78,
+        -2
+      ]
+    },
+    {
+      "type": "shape",
+      "background": "rgb(255,255,255)",
+      "borderColor": "#979797",
+      "id": 4,
+      "pixelPerfect": true,
+      "opacity": 0.6,
+      "shadowBlur": 0.6,
+      "scaleX": -1,
+      "rotation": -0.7854,
+      "rect": [
+        78,
+        158,
+        4,
+        4
+      ],
+      "points": [
+        78,
+        158,
+        82,
+        158,
+        78,
+        162,
+        78,
+        158,
+        78,
+        158
+      ]
+    }
+  ]
+}

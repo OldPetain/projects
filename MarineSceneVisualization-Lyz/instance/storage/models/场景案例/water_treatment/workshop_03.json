@@ -1,0 +1,19 @@
+{
+  "modelType": "obj",
+  "obj": "assets/场景案例/water_treatment/workshop_03.obj",
+  "mtl": "assets/场景案例/water_treatment/workshop_03.mtl",
+  "image": "",
+  "prefix": "",
+  "center": true,
+  "reverseFlipMtls": "*",
+  "s3": [
+    1,
+    1,
+    1
+  ],
+  "r3": [
+    0,
+    0,
+    0
+  ]
+}

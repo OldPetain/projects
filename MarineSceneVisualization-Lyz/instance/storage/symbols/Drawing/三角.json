@@ -1,0 +1,81 @@
+{
+  "modified": "Mon Aug 22 2022 09:35:44 GMT+0800 (中国标准时间)",
+  "width": 48,
+  "height": 96,
+  "comps": [
+    {
+      "type": "triangle",
+      "background": "#D8D8D8",
+      "borderColor": "#979797",
+      "gradientPack": [
+        "linear",
+        0.49883,
+        -0.00241,
+        0.49884,
+        1,
+        0,
+        "rgb(105,202,255)",
+        1,
+        "rgba(60,71,189,0)"
+      ],
+      "opacity": 0.25,
+      "rotation": -1.5708,
+      "rect": [
+        -23.9997,
+        24.00015,
+        96,
+        48
+      ]
+    },
+    {
+      "type": "triangle",
+      "background": "#D8D8D8",
+      "borderColor": "#979797",
+      "gradientPack": [
+        "linear",
+        0.49883,
+        -0.00241,
+        0.49884,
+        1,
+        0,
+        "rgb(105,202,255)",
+        1,
+        "rgba(60,71,189,0)"
+      ],
+      "opacity": 0.25,
+      "clipPercentage": 0.5,
+      "clipDirection": "left",
+      "rotation": -1.5708,
+      "rect": [
+        -23.9997,
+        24.00015,
+        96,
+        48
+      ]
+    },
+    {
+      "type": "triangle",
+      "background": "#D8D8D8",
+      "borderColor": "#979797",
+      "gradientPack": [
+        "linear",
+        0.49883,
+        -0.00241,
+        0.49884,
+        1,
+        0,
+        "rgb(105,202,255)",
+        1,
+        "rgba(60,71,189,0)"
+      ],
+      "opacity": 0.15,
+      "rotation": -1.5708,
+      "rect": [
+        0.0003,
+        36.00015,
+        48,
+        24
+      ]
+    }
+  ]
+}

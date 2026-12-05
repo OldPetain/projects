@@ -1,0 +1,154 @@
+{
+  "modified": "Thu May 08 2025 16:23:13 GMT+0800 (中国标准时间)",
+  "background": "rgba(0, 0, 0, 1)",
+  "width": 24,
+  "height": 64,
+  "fitSize": true,
+  "comps": [
+    {
+      "type": "roundRect",
+      "background": "rgba(216, 216, 216, 1)",
+      "borderColor": "rgba(151, 151, 151, 1)",
+      "gradientPack": [
+        "linear",
+        0,
+        0.5,
+        1,
+        0.5,
+        0,
+        "rgba(69,229,194,0.9)",
+        0.22936,
+        "rgba(64, 221, 192, 1.00)",
+        0.68349,
+        "rgba(35,141,155,0.7)",
+        1,
+        "rgba(43,227,223,0.7)"
+      ],
+      "cornerRadius": 12,
+      "opacity": 0.8,
+      "layoutH": "leftright",
+      "layoutV": "topbottom",
+      "shadow": true,
+      "shadowColor": "rgb(145,255,229)",
+      "shadowOffsetX": 0,
+      "shadowOffsetY": 0,
+      "shadowInset": true,
+      "scaleY": 0.4,
+      "rect": [
+        0,
+        -60,
+        24,
+        184
+      ]
+    },
+    {
+      "type": "oval",
+      "background": "rgba(190, 190, 190, 1)",
+      "borderColor": "rgba(133, 133, 133, 1)",
+      "gradientPack": [
+        "linear",
+        0.22579,
+        1,
+        0.5,
+        0,
+        0,
+        "rgba(69, 229, 173, 1)",
+        0.38532,
+        "rgba(58, 209, 204, 1.00)",
+        1,
+        "rgba(54, 150, 162, 1)"
+      ],
+      "layoutH": "leftright",
+      "layoutV": "top",
+      "scaleY": 0.4,
+      "rect": [
+        0,
+        -12,
+        24,
+        24
+      ]
+    },
+    {
+      "type": "oval",
+      "borderWidth": 1,
+      "borderColor": "rgba(133, 133, 133, 1)",
+      "borderGradientPack": [
+        "linear",
+        0.22579,
+        1,
+        0.5,
+        0,
+        0,
+        "rgba(155, 242, 211, 1)",
+        1,
+        "rgba(101, 233, 229, 0.4)"
+      ],
+      "opacity": 0.2,
+      "layoutH": "leftright",
+      "layoutV": "bottom",
+      "shadowColor": "rgba(224, 224, 224, 0.4)",
+      "shadowBlur": 4,
+      "shadowOffsetX": 0,
+      "shadowOffsetY": 0,
+      "composite": "lighter",
+      "scaleY": 0.4,
+      "rect": [
+        0,
+        52,
+        24,
+        24
+      ]
+    },
+    {
+      "type": "roundRect",
+      "background": "rgba(216, 216, 216, 1)",
+      "borderColor": "rgba(151, 151, 151, 1)",
+      "gradientPack": [
+        "linear",
+        0.5,
+        1,
+        0.5,
+        0.5,
+        0,
+        "rgb(199,255,238)",
+        1,
+        "rgba(0,222,218,0.00)"
+      ],
+      "cornerRadius": 12,
+      "opacity": 0.8,
+      "layoutH": "leftright",
+      "layoutV": "topbottom",
+      "shadow": true,
+      "shadowColor": "rgb(150,255,224)",
+      "shadowOffsetX": 0,
+      "shadowOffsetY": 0,
+      "shadowInset": true,
+      "scaleY": 0.4,
+      "rect": [
+        0,
+        -60,
+        24,
+        184
+      ]
+    },
+    {
+      "type": "ht.drawing.commonAnimation",
+      "layoutH": "center",
+      "layoutV": "top",
+      "composite": "lighter",
+      "displayName": "commonAnimation",
+      "scaleY": 0.4,
+      "rect": [
+        0,
+        -12,
+        24,
+        24
+      ],
+      "image": "symbols/Drawing/图表/旋转.json",
+      "padding": [
+        0
+      ],
+      "rotateStep": 0.08727
+    }
+  ]
+}

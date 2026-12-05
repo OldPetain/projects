@@ -1,0 +1,117 @@
+{
+  "modified": "Thu May 08 2025 15:48:56 GMT+0800 (中国标准时间)",
+  "background": "rgb(51,51,51)",
+  "dataBindings": [],
+  "width": 46,
+  "height": 10,
+  "fitSize": true,
+  "blendMode": "override_rgb",
+  "comps": [
+    {
+      "type": "shape",
+      "fillRule": "evenodd",
+      "gradientPack": [
+        "linear",
+        1,
+        0.5,
+        0,
+        0.5,
+        0,
+        "#77adff",
+        0.99,
+        "rgba(119,173,255,0.1)"
+      ],
+      "pixelPerfect": true,
+      "layoutH": "leftright",
+      "layoutV": "topbottom",
+      "points": [
+        38,
+        10,
+        38,
+        0,
+        0,
+        0,
+        0,
+        10,
+        38,
+        10
+      ]
+    },
+    {
+      "type": "shape",
+      "background": "rgb(255,255,255)",
+      "fillRule": "evenodd",
+      "pixelPerfect": true,
+      "layoutH": "left",
+      "layoutV": "topbottom",
+      "gray": true,
+      "points": [
+        1,
+        10,
+        1,
+        0,
+        0,
+        0,
+        0,
+        10,
+        1,
+        10
+      ]
+    },
+    {
+      "type": "ht.drawing.pathAnimation",
+      "opacity": 0.2,
+      "layoutH": "leftright",
+      "layoutV": "topbottom",
+      "composite": "lighter",
+      "displayName": "pathAnimation",
+      "rect": [
+        0,
+        0,
+        38,
+        10
+      ],
+      "image": "symbols/Drawing/图表/柱图动画.json",
+      "imageWidth": 46,
+      "imageHeight": 10,
+      "step": 2
+    },
+    {
+      "type": "shape",
+      "background": "#77adff",
+      "fillRule": "evenodd",
+      "pixelPerfect": true,
+      "layoutH": "right",
+      "layoutV": "topbottom",
+      "points": [
+        46,
+        0,
+        38,
+        0,
+        38,
+        10,
+        46,
+        0
+      ]
+    },
+    {
+      "type": "shape",
+      "background": "#77adff",
+      "fillRule": "evenodd",
+      "pixelPerfect": true,
+      "layoutH": "right",
+      "layoutV": "topbottom",
+      "rotation": 3.14159,
+      "points": [
+        38,
+        0,
+        30,
+        0,
+        30,
+        10,
+        38,
+        0
+      ]
+    }
+  ]
+}

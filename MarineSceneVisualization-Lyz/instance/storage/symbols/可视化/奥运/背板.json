@@ -1,0 +1,58 @@
+{
+  "modified": "Thu Aug 22 2024 11:02:50 GMT+0800 (GMT+08:00)",
+  "background": "rgb(112,119,145)",
+  "dataBindings": [],
+  "width": 1920,
+  "height": 1080,
+  "comps": [
+    {
+      "type": "components/应用组件/奥运/毛玻璃圆角.json",
+      "displayName": "毛玻璃圆角",
+      "rect": [
+        0,
+        0,
+        1920,
+        1080
+      ]
+    },
+    {
+      "type": "roundRect",
+      "borderWidth": 2,
+      "borderColor": "#979797",
+      "borderGradientPack": [
+        "linear",
+        0.5,
+        0,
+        0.5,
+        1,
+        0,
+        "rgb(255,255,255)",
+        1,
+        "rgba(255,255,255,0.00)"
+      ],
+      "cornerRadius": 32,
+      "pixelPerfect": true,
+      "rect": [
+        0,
+        0,
+        1920,
+        1080
+      ]
+    },
+    {
+      "type": "roundRect",
+      "background": "rgb(255,255,255)",
+      "borderColor": "#979797",
+      "cornerRadius": 20,
+      "visible": false,
+      "pixelPerfect": true,
+      "opacity": 0.5,
+      "rect": [
+        87.41062,
+        176.03823,
+        1740,
+        700
+      ]
+    }
+  ]
+}

@@ -1,0 +1,225 @@
+{
+  "modified": "Tue Apr 29 2025 18:17:34 GMT+0800 (中国标准时间)",
+  "background": "#141414",
+  "dataBindings": [],
+  "width": 176,
+  "height": 176,
+  "comps": [
+    {
+      "type": "circle",
+      "borderWidth": 24,
+      "borderColor": "rgba(140, 140, 140, 1)",
+      "borderGradientPack": [
+        "linear",
+        0.5,
+        0,
+        0.5,
+        1,
+        0,
+        "rgba(19,64,112,0.6)",
+        1,
+        "rgba(3,33,87,0.10)"
+      ],
+      "layoutH": "leftright",
+      "shadowColor": "rgba(89,172,255,0.7)",
+      "shadowBlur": 16,
+      "shadowOffsetX": 0,
+      "shadowOffsetY": 0,
+      "rect": [
+        22,
+        22,
+        132,
+        132
+      ]
+    },
+    {
+      "type": "ht.drawing.progress",
+      "layoutH": "leftright",
+      "layoutV": "bottom",
+      "displayName": "progress",
+      "rect": [
+        0,
+        0,
+        176,
+        176
+      ],
+      "progressType": "dashboard",
+      "percent": {
+        "func": "attr@value",
+        "value": 48
+      },
+      "roundLinecap": false,
+      "lineTypeStyle": {
+        "image": "symbols/Drawing/进度条样式_01.json",
+        "cornerRadius": [
+          1
+        ],
+        "endShape": "",
+        "endShapeWidth": 2,
+        "gapToBackLine": 4,
+        "pointerImageWidth": 4,
+        "pointerImageHeight": 4,
+        "pointerImageOffsetX": 0,
+        "pointerImageOffsetY": 0,
+        "stripeWidth": 1,
+        "stripeAngle": 30,
+        "stripeGap": 2
+      },
+      "ringTypeStyle": {
+        "radius": 64,
+        "startAngle": -90,
+        "pointerImageWidth": 4,
+        "pointerImageHeight": 4,
+        "pointerImageOffset": 0,
+        "stripeWidth": 1
+      },
+      "dashboardTypeStyle": {
+        "radius": 64,
+        "openAngle": 75,
+        "openDirection": "bottom",
+        "pointerImageWidth": 4,
+        "pointerImageHeight": 4,
+        "pointerImageOffset": 0,
+        "stripeWidth": 1
+      },
+      "labelStyle": {
+        "visible": true,
+        "color": "rgb(255,255,255)",
+        "font": "18px D-DIN-PRO-Medium",
+        "position": "inside",
+        "width": 43,
+        "leftGap": 12,
+        "rightGap": 6,
+        "offsetX": 0,
+        "offsetY": 0,
+        "overflow": "clip",
+        "ellipsis": "...",
+        "formatter": "{a}%",
+        "valueModeFormatter": "{a}",
+        "getFormatter": "__ht__function(info, data, view) {var text = info.text\nreturn Math.round(text) +\"%\"}",
+        "shadowBlur": 6,
+        "shadowOffsetX": 3,
+        "shadowOffsetY": 3
+      },
+      "backLineStyle": {
+        "width": 4,
+        "color": [
+          "linear",
+          0,
+          0.5,
+          1,
+          0.5,
+          0,
+          "rgba(101, 175, 255, 0.4)",
+          1,
+          "rgba(103,156,255,0.1)"
+        ],
+        "cornerRadius": [
+          1
+        ]
+      },
+      "progressLineStyle": {
+        "width": 20,
+        "gradientAlongShape": false,
+        "color": [
+          "linear",
+          0.5,
+          0,
+          0.5,
+          1,
+          0,
+          "rgb(255,189,163)",
+          1,
+          "rgba(255,128,99,0.6)"
+        ],
+        "successColor": "rgb(82,196,26)",
+        "shadowBlur": 6,
+        "shadowOffsetX": 3,
+        "shadowOffsetY": 3
+      }
+    },
+    {
+      "type": "circle",
+      "background": "rgba(201, 201, 201, 1)",
+      "borderWidth": 1,
+      "borderColor": "rgba(140, 140, 140, 1)",
+      "gradientPack": [
+        "linear",
+        0,
+        0,
+        1,
+        1,
+        0,
+        "rgba(101, 175, 255, 0.4)",
+        0.41284,
+        "rgba(103, 172, 255, 0.06)",
+        0.74312,
+        "rgba(103, 156, 255, 0.06)",
+        1,
+        "rgba(101, 185, 255, 0.6)"
+      ],
+      "borderGradientPack": [
+        "linear",
+        0,
+        0,
+        1,
+        1,
+        0,
+        "rgba(163, 206, 255, 1)",
+        0,
+        "rgba(163, 206, 255, 1)",
+        1,
+        "rgba(101, 174, 255, 0.2)"
+      ],
+      "layoutH": "leftright",
+      "shadow": true,
+      "shadowColor": "rgba(89,172,255,0.7)",
+      "shadowBlur": 16,
+      "shadowOffsetX": 0,
+      "shadowOffsetY": 0,
+      "shadowInset": true,
+      "rect": [
+        40,
+        40,
+        96,
+        96
+      ]
+    },
+    {
+      "type": "oval",
+      "background": "rgba(0, 0, 0, 0.2)",
+      "borderColor": "rgba(255, 255, 255, 0.1)",
+      "gradientPack": [
+        "radial",
+        0,
+        0,
+        1,
+        0,
+        "rgba(255, 255, 255, 1)",
+        1,
+        "rgba(255, 255, 255, 0)"
+      ],
+      "borderGradientPack": [
+        "linear",
+        0,
+        0,
+        1,
+        1,
+        0,
+        "rgba(255, 255, 255, 1)",
+        0.5,
+        "rgba(255, 255, 255, 0)",
+        1,
+        "rgba(255, 255, 255, 0.3)"
+      ],
+      "opacity": 0.4,
+      "anchorY": 0,
+      "rect": [
+        48,
+        40,
+        80,
+        80
+      ]
+    }
+  ]
+}

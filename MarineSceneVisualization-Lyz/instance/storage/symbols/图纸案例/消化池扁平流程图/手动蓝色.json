@@ -1,0 +1,85 @@
+{
+  "modified": "Mon Feb 07 2022 13:51:33 GMT+0800 (GMT+08:00)",
+  "width": 53,
+  "height": 17,
+  "comps": [
+    {
+      "type": "shape",
+      "background": "#3e3a31",
+      "pixelPerfect": true,
+      "points": [
+        11,
+        0,
+        53,
+        0,
+        53,
+        0,
+        53,
+        0,
+        53,
+        17,
+        53,
+        17,
+        53,
+        17,
+        11,
+        17,
+        11,
+        17,
+        11,
+        17,
+        11,
+        0,
+        11,
+        0,
+        11,
+        0
+      ],
+      "segments": [
+        1,
+        2,
+        3,
+        2,
+        3,
+        2,
+        3,
+        2,
+        3,
+        5
+      ]
+    },
+    {
+      "type": "text",
+      "text": "手动",
+      "align": "center",
+      "color": "#ecebea",
+      "font": "12px SimHei",
+      "pixelPerfect": true,
+      "rect": [
+        31.9995,
+        8.4995,
+        0.001,
+        0.001
+      ]
+    },
+    {
+      "type": "shape",
+      "background": "#6cc0ee",
+      "pixelPerfect": true,
+      "points": [
+        7,
+        8.5,
+        0,
+        12,
+        0,
+        5
+      ],
+      "segments": [
+        1,
+        2,
+        2,
+        5
+      ]
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "modified": "Fri Mar 12 2021 09:29:51 GMT+0800 (中国标准时间)",
+  "background": "rgb(138,138,138)",
+  "width": 11,
+  "height": 16,
+  "boundExtend": 12,
+  "comps": [
+    {
+      "type": "shape",
+      "background": "rgb(255,255,255)",
+      "shadowColor": "rgb(255,255,255)",
+      "shadowBlur": 12,
+      "shadowOffsetX": 0,
+      "shadowOffsetY": 0,
+      "points": [
+        4.584,
+        6.712,
+        5.086,
+        0.8,
+        7.158,
+        3.069,
+        6.897,
+        6.145,
+        5.348,
+        7.585,
+        4.584,
+        6.712,
+        4.584,
+        6.712
+      ]
+    },
+    {
+      "type": "shape",
+      "background": "rgb(255,255,255)",
+      "shadowColor": "rgb(255,255,255)",
+      "shadowBlur": 12,
+      "shadowOffsetX": 0,
+      "shadowOffsetY": 0,
+      "points": [
+        6.569,
+        9.854,
+        6.308,
+        12.931,
+        3.842,
+        15.2,
+        4.344,
+        9.287,
+        5.282,
+        8.436,
+        6.569,
+        9.854,
+        6.569,
+        9.854
+      ]
+    }
+  ]
+}

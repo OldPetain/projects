@@ -1,0 +1,168 @@
+{
+  "modified": "Fri Feb 23 2024 17:10:43 GMT+0800 (中国标准时间)",
+  "background": "rgb(0,0,0)",
+  "dataBindings": [],
+  "animation": {},
+  "width": 200,
+  "height": 200,
+  "boundExtend": 10,
+  "fitSize": true,
+  "clip": true,
+  "comps": [
+    {
+      "type": "roundRect",
+      "background": "rgb(0,13,48)",
+      "borderColor": "#979797",
+      "gradientPack": [
+        "linear",
+        0.5,
+        0.5,
+        0.5,
+        1,
+        0.5,
+        "rgba(13,25,43,0.5)",
+        0.8,
+        "rgba(17,40,71,0.6)",
+        0.9,
+        "rgba(27,68,117,0.65)",
+        1,
+        "rgba(39,97,156,0.80)"
+      ],
+      "cornerRadius": 4,
+      "pixelPerfect": true,
+      "layoutH": "leftright",
+      "layoutV": "topbottom",
+      "rect": [
+        0,
+        0,
+        200,
+        200
+      ]
+    },
+    {
+      "type": "roundRect",
+      "borderColor": "#979797",
+      "gradientColor": null,
+      "gradientPack": [
+        "linear",
+        0,
+        0.5,
+        1,
+        0.5,
+        0,
+        "rgba(0,178,255,0.50)",
+        1,
+        "rgba(66,133,227,0.00)"
+      ],
+      "cornerRadius": [
+        4,
+        4,
+        0,
+        0
+      ],
+      "pixelPerfect": true,
+      "opacity": 0.1,
+      "layoutH": "left",
+      "layoutV": "topbottom",
+      "anchorY": 1,
+      "rect": [
+        0,
+        0,
+        8,
+        200
+      ]
+    },
+    {
+      "type": "roundRect",
+      "borderColor": "#979797",
+      "gradientColor": null,
+      "gradientPack": [
+        "linear",
+        0,
+        0.5,
+        1,
+        0.5,
+        0,
+        "rgba(66,133,227,0.00)",
+        1,
+        "rgba(0,178,255,0.50)"
+      ],
+      "cornerRadius": [
+        0,
+        0,
+        4,
+        4
+      ],
+      "pixelPerfect": true,
+      "opacity": 0.1,
+      "layoutH": "right",
+      "layoutV": "topbottom",
+      "anchorY": 1,
+      "rect": [
+        192,
+        0,
+        8,
+        200
+      ]
+    },
+    {
+      "type": "roundRect",
+      "borderColor": "#979797",
+      "gradientColor": null,
+      "gradientPack": [
+        "linear",
+        0.5,
+        0,
+        0.5,
+        1,
+        0,
+        "rgba(115,225,255,0.50)",
+        1,
+        "rgba(66,133,227,0.00)"
+      ],
+      "cornerRadius": [
+        4,
+        0,
+        0,
+        4
+      ],
+      "pixelPerfect": true,
+      "opacity": 0.4,
+      "layoutH": "leftright",
+      "layoutV": "top",
+      "anchorY": 0,
+      "rect": [
+        0,
+        0,
+        200,
+        12
+      ]
+    },
+    {
+      "type": "image",
+      "name": "symbols/Drawing/tooltip上.json",
+      "layoutH": "leftright",
+      "layoutV": "top",
+      "displayName": "tooltip上",
+      "rect": [
+        0,
+        0,
+        200,
+        59.1
+      ]
+    },
+    {
+      "type": "image",
+      "name": "symbols/Drawing/tooltip下.json",
+      "layoutH": "leftright",
+      "layoutV": "bottom",
+      "displayName": "tooltip下",
+      "rect": [
+        0,
+        120,
+        200,
+        80
+      ]
+    }
+  ]
+}

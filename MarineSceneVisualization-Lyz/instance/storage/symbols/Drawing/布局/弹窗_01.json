@@ -1,0 +1,750 @@
+{
+  "modified": "Fri May 16 2025 17:24:44 GMT+0800 (中国标准时间)",
+  "background": "rgba(0, 0, 0, 1)",
+  "dataBindings": [
+    {
+      "attr": "columns",
+      "valueType": "ObjectArray",
+      "defaultValue": [
+        {}
+      ],
+      "name": "drawing.column",
+      "extraInfo": {
+        "objectProperties": "__ht__function () {\n      return ht.drawing.extraInfo.dynamicPanel.column;\n  }"
+      }
+    },
+    {
+      "attr": "dataSource",
+      "valueType": "Object",
+      "defaultValue": [
+        {
+          "content": [
+            {
+              "title": "Title1",
+              "items": [
+                [
+                  "red",
+                  "Key",
+                  "-",
+                  "Unit"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "content": [
+            {
+              "title": "Title2",
+              "items": [
+                [
+                  "green",
+                  "Key",
+                  "-",
+                  "Unit"
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "name": "drawing.datasource"
+    },
+    {
+      "attr": "icon",
+      "valueType": "Image",
+      "defaultValue": "symbols/Drawing/容器/数据.json",
+      "name": "drawing.tooltipimage"
+    },
+    {
+      "attr": "rowHeight",
+      "valueType": "PositiveNumber",
+      "defaultValue": 32,
+      "name": "drawing.rowheight"
+    },
+    {
+      "attr": "columnWidth",
+      "valueType": "PositiveNumber",
+      "defaultValue": 280,
+      "name": "drawing.columnwidth"
+    },
+    {
+      "attr": "rowGap",
+      "valueType": "PositiveNumber",
+      "defaultValue": 4,
+      "name": "drawing.rowgap"
+    },
+    {
+      "attr": "columnGap",
+      "valueType": "PositiveNumber",
+      "defaultValue": 0,
+      "name": "drawing.columngap"
+    }
+  ],
+  "width": {
+    "func": "__ht__function(data, view) {\nvar size = ht.drawing.getDynamicPanelSize(data, view);\nreturn size && size.width;\n}",
+    "value": 320
+  },
+  "height": {
+    "func": "__ht__function(data, view) {\nvar size = ht.drawing.getDynamicPanelSize(data, view);\nreturn size && size.height;\n}",
+    "value": 360
+  },
+  "boundExtend": 40,
+  "fitSize": true,
+  "comps": [
+    {
+      "type": "rect",
+      "background": "rgba(216, 216, 216, 1)",
+      "borderColor": "rgba(151, 151, 151, 1)",
+      "dashColor": "rgba(44, 47, 80, 1)",
+      "gradientPack": [
+        "radial",
+        0.5,
+        2.24793,
+        2.34769,
+        0,
+        "rgba(51,131,212,0.80)",
+        0.18349,
+        "rgba(48,117,210,0.46)",
+        0.44954,
+        "rgba(46,113,212,0.30)",
+        0.76606,
+        "rgba(44,108,211,0.20)",
+        1,
+        "rgba(42,103,209,0.15)"
+      ],
+      "pixelPerfect": true,
+      "layoutH": "leftright",
+      "layoutV": "topbottom",
+      "rect": [
+        4,
+        4,
+        312,
+        352
+      ]
+    },
+    {
+      "type": "rect",
+      "background": "rgba(87, 140, 255, 1)",
+      "borderColor": "rgba(151, 151, 151, 1)",
+      "dashColor": "rgba(44, 47, 80, 1)",
+      "gradientPack": [
+        "linear",
+        0.5,
+        0,
+        0.5,
+        1,
+        0,
+        "rgb(13,146,255)",
+        1,
+        "rgba(0,81,255,0.4)"
+      ],
+      "pixelPerfect": true,
+      "opacity": 0.3,
+      "layoutH": "leftright",
+      "layoutV": "top",
+      "anchorY": 0,
+      "rect": [
+        4,
+        4,
+        312,
+        40
+      ]
+    },
+    {
+      "type": "image",
+      "name": "symbols/Drawing/布局/纹理.json",
+      "opacity": 0.2,
+      "layoutH": "leftright",
+      "layoutV": "top",
+      "displayName": "纹理",
+      "rect": [
+        4,
+        4,
+        312,
+        40
+      ]
+    },
+    {
+      "type": "rect",
+      "background": "rgb(133,202,255)",
+      "borderColor": "rgba(151, 151, 151, 1)",
+      "dashColor": "rgba(44, 47, 80, 1)",
+      "pixelPerfect": true,
+      "opacity": 0.6,
+      "layoutH": "leftright",
+      "layoutV": "top",
+      "anchorY": 0,
+      "rect": [
+        12,
+        3.7,
+        296,
+        0.6
+      ]
+    },
+    {
+      "type": "rect",
+      "background": "rgba(87, 140, 255, 1)",
+      "borderColor": "rgba(151, 151, 151, 1)",
+      "dashColor": "rgba(44, 47, 80, 1)",
+      "gradientPack": [
+        "linear",
+        0.5,
+        0,
+        0.5,
+        1,
+        0,
+        "rgb(13,146,255)",
+        1,
+        "rgba(0, 81, 255, 0.00)"
+      ],
+      "pixelPerfect": true,
+      "opacity": 0.3,
+      "layoutH": "leftright",
+      "layoutV": "bottom",
+      "anchorY": 0,
+      "scaleY": -1,
+      "rect": [
+        4,
+        356,
+        312,
+        40
+      ]
+    },
+    {
+      "type": "image",
+      "name": "symbols/Drawing/布局/纹理.json",
+      "opacity": 0.2,
+      "layoutH": "leftright",
+      "layoutV": "bottom",
+      "displayName": "纹理",
+      "scaleY": -1,
+      "rect": [
+        4,
+        316,
+        312,
+        40
+      ]
+    },
+    {
+      "type": "text",
+      "text": "Device Info",
+      "align": "center",
+      "color": "rgb(255,255,255)",
+      "font": "20px D-DIN-PRO-Bold",
+      "layoutH": "center",
+      "layoutV": "top",
+      "rect": [
+        120,
+        4,
+        80,
+        40
+      ]
+    },
+    {
+      "type": "shape",
+      "borderWidth": 2,
+      "borderColor": "rgb(133,202,255)",
+      "borderPattern": [
+        2,
+        1,
+        4,
+        2,
+        8,
+        1
+      ],
+      "borderGradientPack": [
+        "linear",
+        0,
+        0.5,
+        1,
+        0.5,
+        0,
+        "rgba(133,202,255,0)",
+        1,
+        "rgb(133,202,255)"
+      ],
+      "opacity": 0.4,
+      "layoutH": "left",
+      "layoutV": "top",
+      "shadow": true,
+      "shadowColor": "rgb(0,115,255)",
+      "shadowBlur": 4,
+      "shadowOffsetX": 0,
+      "shadowOffsetY": 0,
+      "points": [
+        4,
+        8,
+        20,
+        24,
+        4,
+        40
+      ]
+    },
+    {
+      "type": "shape",
+      "borderWidth": 0.5,
+      "borderColor": "rgb(133,202,255)",
+      "borderPattern": [
+        4,
+        2,
+        1,
+        2
+      ],
+      "borderGradientPack": [
+        "linear",
+        0,
+        0.5,
+        1,
+        0.5,
+        0,
+        "rgba(133,202,255,0)",
+        1,
+        "rgb(133,202,255)"
+      ],
+      "layoutH": "left",
+      "layoutV": "top",
+      "shadow": true,
+      "shadowColor": "rgb(0,115,255)",
+      "shadowBlur": 4,
+      "shadowOffsetX": 0,
+      "shadowOffsetY": 0,
+      "points": [
+        4,
+        12,
+        16,
+        24,
+        4,
+        36
+      ]
+    },
+    {
+      "type": "shape",
+      "borderWidth": 2,
+      "borderColor": "rgb(133,202,255)",
+      "borderPattern": [
+        2,
+        1,
+        4,
+        2,
+        8,
+        1
+      ],
+      "borderGradientPack": [
+        "linear",
+        0,
+        0.5,
+        1,
+        0.5,
+        0,
+        "rgba(133,202,255,0)",
+        1,
+        "rgb(133,202,255)"
+      ],
+      "opacity": 0.4,
+      "layoutH": "right",
+      "layoutV": "top",
+      "shadow": true,
+      "shadowColor": "rgb(0,115,255)",
+      "shadowBlur": 4,
+      "shadowOffsetX": 0,
+      "shadowOffsetY": 0,
+      "scaleX": -1,
+      "points": [
+        300,
+        8,
+        316,
+        24,
+        300,
+        40
+      ]
+    },
+    {
+      "type": "shape",
+      "borderWidth": 0.5,
+      "borderColor": "rgb(133,202,255)",
+      "borderPattern": [
+        4,
+        2,
+        1,
+        2
+      ],
+      "borderGradientPack": [
+        "linear",
+        0,
+        0.5,
+        1,
+        0.5,
+        0,
+        "rgba(133,202,255,0)",
+        1,
+        "rgb(133,202,255)"
+      ],
+      "layoutH": "right",
+      "layoutV": "top",
+      "shadow": true,
+      "shadowColor": "rgb(0,115,255)",
+      "shadowBlur": 4,
+      "shadowOffsetX": 0,
+      "shadowOffsetY": 0,
+      "scaleX": -1,
+      "points": [
+        304,
+        12,
+        316,
+        24,
+        304,
+        36
+      ]
+    },
+    {
+      "type": "rect",
+      "background": "rgb(133,202,255)",
+      "borderColor": "rgba(151, 151, 151, 1)",
+      "dashColor": "rgba(44, 47, 80, 1)",
+      "pixelPerfect": true,
+      "layoutH": "left",
+      "layoutV": "top",
+      "anchorY": 0,
+      "rect": [
+        4,
+        3.5,
+        4,
+        1
+      ]
+    },
+    {
+      "type": "rect",
+      "background": "rgb(133,202,255)",
+      "borderColor": "rgba(151, 151, 151, 1)",
+      "dashColor": "rgba(44, 47, 80, 1)",
+      "pixelPerfect": true,
+      "layoutH": "right",
+      "layoutV": "top",
+      "anchorY": 0,
+      "rect": [
+        312,
+        3.5,
+        4,
+        1
+      ]
+    },
+    {
+      "type": "rect",
+      "background": "rgb(133,202,255)",
+      "borderColor": "rgba(151, 151, 151, 1)",
+      "dashColor": "rgba(44, 47, 80, 1)",
+      "pixelPerfect": true,
+      "opacity": 0.6,
+      "layoutH": "leftright",
+      "layoutV": "bottom",
+      "anchorY": 0,
+      "rect": [
+        12,
+        355.7,
+        296,
+        0.6
+      ]
+    },
+    {
+      "type": "rect",
+      "background": "rgb(133,202,255)",
+      "borderColor": "rgba(151, 151, 151, 1)",
+      "dashColor": "rgba(44, 47, 80, 1)",
+      "pixelPerfect": true,
+      "layoutH": "left",
+      "layoutV": "bottom",
+      "anchorY": 0,
+      "rect": [
+        4,
+        355.5,
+        4,
+        1
+      ]
+    },
+    {
+      "type": "rect",
+      "background": "rgb(133,202,255)",
+      "borderColor": "rgba(151, 151, 151, 1)",
+      "dashColor": "rgba(44, 47, 80, 1)",
+      "pixelPerfect": true,
+      "layoutH": "right",
+      "layoutV": "bottom",
+      "anchorY": 0,
+      "rect": [
+        312,
+        355.5,
+        4,
+        1
+      ]
+    },
+    {
+      "type": "ht.drawing.dynamicPanel",
+      "layoutH": "leftright",
+      "layoutV": "topbottom",
+      "displayName": "dynamicPanel",
+      "rect": [
+        20,
+        60,
+        280,
+        280
+      ],
+      "columns": {
+        "func": "attr@columns"
+      },
+      "dataSource": {
+        "func": "attr@dataSource"
+      },
+      "icon": {
+        "func": "attr@icon",
+        "value": "symbols/Drawing/容器/数据.json"
+      },
+      "rowHeight": {
+        "func": "attr@rowHeight",
+        "value": 32
+      },
+      "columnWidth": {
+        "func": "attr@columnWidth",
+        "value": 280
+      },
+      "rowGap": {
+        "func": "attr@rowGap"
+      },
+      "columnGap": {
+        "func": "attr@columnGap"
+      }
+    },
+    {
+      "type": "ht.drawing.commonAnimation",
+      "layoutH": "left",
+      "layoutV": "top",
+      "displayName": "commonAnimation",
+      "rect": [
+        -2,
+        -2,
+        12,
+        12
+      ],
+      "image": {
+        "func": "attr@image",
+        "value": "symbols/Drawing/布局/三角2.json"
+      },
+      "padding": {
+        "func": "attr@padding",
+        "value": [
+          0
+        ]
+      },
+      "interval": {
+        "func": "attr@interval"
+      },
+      "transition": {
+        "func": "attr@transition"
+      },
+      "rotateEnabled": {
+        "func": "attr@rotateEnabled",
+        "value": false
+      },
+      "rotateStep": {
+        "func": "attr@rotateStep",
+        "value": 0.01745
+      },
+      "rotateStepwise": {
+        "func": "attr@rotateStepwise"
+      },
+      "rotateStepwiseDuration": {
+        "func": "attr@rotateStepwiseDuration"
+      },
+      "rotateValues": {
+        "func": "attr@rotateValues"
+      },
+      "rotatePingpong": {
+        "func": "attr@rotatePingpong"
+      },
+      "blendEnabled": {
+        "func": "attr@blendEnabled"
+      },
+      "blendPingpong": {
+        "func": "attr@blendPingpong"
+      },
+      "blendStep": {
+        "func": "attr@blendStep"
+      },
+      "blendColors": {
+        "func": "attr@blendColors"
+      },
+      "opacityEnabled": {
+        "func": "attr@opacityEnabled",
+        "value": true
+      },
+      "opacityPingpong": {
+        "func": "attr@opacityPingpong"
+      },
+      "opacityStep": {
+        "func": "attr@opacityStep",
+        "value": 0.04
+      },
+      "opacityValues": {
+        "func": "attr@opacityValues",
+        "value": [
+          0,
+          0.6,
+          1
+        ]
+      },
+      "scaleEnabled": {
+        "func": "attr@scaleEnabled"
+      },
+      "scalePingpong": {
+        "func": "attr@scalePingpong"
+      },
+      "scaleStep": {
+        "func": "attr@scaleStep"
+      },
+      "scaleDirection": {
+        "func": "attr@scaleDirection"
+      },
+      "scaleValues": {
+        "func": "attr@scaleValues"
+      },
+      "stretch": {
+        "func": "attr@stretch"
+      },
+      "imageAnchorX": {
+        "func": "attr@imageAnchorX"
+      },
+      "imageAnchorY": {
+        "func": "attr@imageAnchorY"
+      },
+      "imageOffsetX": {
+        "func": "attr@imageOffsetX"
+      },
+      "imageOffsetY": {
+        "func": "attr@imageOffsetY"
+      },
+      "hSkewAngle": {
+        "func": "attr@hSkewAngle"
+      },
+      "vSkewAngle": {
+        "func": "attr@vSkewAngle"
+      }
+    },
+    {
+      "type": "ht.drawing.commonAnimation",
+      "layoutH": "right",
+      "layoutV": "bottom",
+      "displayName": "commonAnimation",
+      "rotation": 3.14159,
+      "rect": [
+        310,
+        350,
+        12,
+        12
+      ],
+      "image": {
+        "func": "attr@image",
+        "value": "symbols/Drawing/布局/三角2.json"
+      },
+      "padding": {
+        "func": "attr@padding",
+        "value": [
+          0
+        ]
+      },
+      "interval": {
+        "func": "attr@interval"
+      },
+      "transition": {
+        "func": "attr@transition"
+      },
+      "rotateEnabled": {
+        "func": "attr@rotateEnabled",
+        "value": false
+      },
+      "rotateStep": {
+        "func": "attr@rotateStep",
+        "value": 0.01745
+      },
+      "rotateStepwise": {
+        "func": "attr@rotateStepwise"
+      },
+      "rotateStepwiseDuration": {
+        "func": "attr@rotateStepwiseDuration"
+      },
+      "rotateValues": {
+        "func": "attr@rotateValues"
+      },
+      "rotatePingpong": {
+        "func": "attr@rotatePingpong"
+      },
+      "blendEnabled": {
+        "func": "attr@blendEnabled"
+      },
+      "blendPingpong": {
+        "func": "attr@blendPingpong"
+      },
+      "blendStep": {
+        "func": "attr@blendStep"
+      },
+      "blendColors": {
+        "func": "attr@blendColors"
+      },
+      "opacityEnabled": {
+        "func": "attr@opacityEnabled",
+        "value": true
+      },
+      "opacityPingpong": {
+        "func": "attr@opacityPingpong"
+      },
+      "opacityStep": {
+        "func": "attr@opacityStep",
+        "value": 0.04
+      },
+      "opacityValues": {
+        "func": "attr@opacityValues",
+        "value": [
+          0,
+          0.6,
+          1
+        ]
+      },
+      "scaleEnabled": {
+        "func": "attr@scaleEnabled"
+      },
+      "scalePingpong": {
+        "func": "attr@scalePingpong"
+      },
+      "scaleStep": {
+        "func": "attr@scaleStep"
+      },
+      "scaleDirection": {
+        "func": "attr@scaleDirection"
+      },
+      "scaleValues": {
+        "func": "attr@scaleValues"
+      },
+      "stretch": {
+        "func": "attr@stretch"
+      },
+      "imageAnchorX": {
+        "func": "attr@imageAnchorX"
+      },
+      "imageAnchorY": {
+        "func": "attr@imageAnchorY"
+      },
+      "imageOffsetX": {
+        "func": "attr@imageOffsetX"
+      },
+      "imageOffsetY": {
+        "func": "attr@imageOffsetY"
+      },
+      "hSkewAngle": {
+        "func": "attr@hSkewAngle"
+      },
+      "vSkewAngle": {
+        "func": "attr@vSkewAngle"
+      }
+    }
+  ],
+  "dynamicSize": true
+}

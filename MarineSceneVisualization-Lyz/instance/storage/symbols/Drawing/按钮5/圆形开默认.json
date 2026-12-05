@@ -1,0 +1,113 @@
+{
+  "modified": "Mon Apr 14 2025 19:12:26 GMT+0800 (中国标准时间)",
+  "background": "rgba(0, 0, 0, 1)",
+  "dataBindings": [],
+  "width": 52,
+  "height": 52,
+  "fitSize": true,
+  "comps": [
+    {
+      "type": "roundRect",
+      "background": "rgba(216, 216, 216, 1)",
+      "borderColor": "rgba(151, 151, 151, 1)",
+      "gradientPack": [
+        "linear",
+        0.5,
+        0.5,
+        0.5,
+        1,
+        0.5,
+        "rgba(35, 87, 150, 0.40)",
+        1,
+        "rgba(97,176,255,0.60)"
+      ],
+      "cornerRadius": 26,
+      "layoutH": "leftright",
+      "layoutV": "topbottom",
+      "rect": [
+        0,
+        0,
+        52,
+        52
+      ]
+    },
+    {
+      "type": "roundRect",
+      "background": "rgba(216, 216, 216, 1)",
+      "borderWidth": 1.5,
+      "borderColor": "rgba(151, 151, 151, 1)",
+      "gradientPack": [
+        "radial",
+        0,
+        0,
+        1,
+        0,
+        "rgba(120, 201, 255, 1)",
+        1,
+        "rgba(84, 146, 240, 0.00)"
+      ],
+      "borderGradientPack": [
+        "linear",
+        0,
+        0,
+        1,
+        1,
+        0.1789,
+        "rgba(184, 230, 255, 1)",
+        0.63913,
+        "rgba(57, 138, 204, 0.00)",
+        0.86697,
+        "rgba(92, 187, 250, 0.78)"
+      ],
+      "cornerRadius": 23,
+      "opacity": 0.8,
+      "layoutH": "leftright",
+      "layoutV": "topbottom",
+      "displayName": "椭圆形",
+      "rect": [
+        3,
+        3,
+        46,
+        46
+      ]
+    },
+    {
+      "type": "roundRect",
+      "background": "rgba(216, 216, 216, 1)",
+      "borderColor": "rgba(151, 151, 151, 1)",
+      "gradientPack": [
+        "radial",
+        1,
+        1,
+        1,
+        0,
+        "rgba(107, 209, 255, 1)",
+        0.8,
+        "rgba(66, 134, 237, 0.00)"
+      ],
+      "borderGradientPack": [
+        "linear",
+        0,
+        0,
+        1,
+        1,
+        0,
+        "rgba(184, 230, 255, 1)",
+        0.63913,
+        "rgba(57, 70, 204, 0.00)",
+        1,
+        "rgba(156, 196, 243, 0.78)"
+      ],
+      "cornerRadius": 20,
+      "opacity": 0.8,
+      "layoutH": "leftright",
+      "layoutV": "topbottom",
+      "rect": [
+        6,
+        6,
+        40,
+        40
+      ]
+    }
+  ]
+}

@@ -1,0 +1,152 @@
+{
+  "modified": "Mon Apr 14 2025 19:21:44 GMT+0800 (中国标准时间)",
+  "background": "rgb(0,0,0)",
+  "dataBindings": [],
+  "width": 52,
+  "height": 52,
+  "fitSize": true,
+  "comps": [
+    {
+      "type": "roundRect",
+      "background": "#D8D8D8",
+      "borderColor": "#979797",
+      "gradientPack": [
+        "linear",
+        0.5,
+        0.5,
+        0.5,
+        1,
+        0.5,
+        "rgba(35,77,150,0.40)",
+        1,
+        "rgba(97,163,255,0.60)"
+      ],
+      "cornerRadius": 26,
+      "opacity": 0.6,
+      "layoutH": "leftright",
+      "layoutV": "topbottom",
+      "rect": [
+        0,
+        0,
+        52,
+        52
+      ]
+    },
+    {
+      "type": "roundRect",
+      "background": "#D8D8D8",
+      "borderWidth": 1.5,
+      "borderColor": "#979797",
+      "gradientPack": [
+        "radial",
+        0,
+        0,
+        0.75,
+        0,
+        "rgba(255,255,255,0.6)",
+        1,
+        "rgba(255,255,255,0.00)"
+      ],
+      "borderGradientPack": [
+        "linear",
+        0,
+        0,
+        1,
+        1,
+        0.1789,
+        "rgba(255,255,255,0.6)",
+        0.63913,
+        "rgba(255,255,255,0.00)",
+        0.86697,
+        "rgba(255,255,255,0.3)"
+      ],
+      "cornerRadius": 23,
+      "opacity": 0.8,
+      "layoutH": "leftright",
+      "layoutV": "topbottom",
+      "displayName": "椭圆形",
+      "rect": [
+        3,
+        3,
+        46,
+        46
+      ]
+    },
+    {
+      "type": "roundRect",
+      "background": "#D8D8D8",
+      "borderColor": "#979797",
+      "gradientPack": [
+        "radial",
+        1,
+        1,
+        1,
+        0,
+        "rgb(255,255,255)",
+        0.8,
+        "rgba(255,255,255,0.00)"
+      ],
+      "borderGradientPack": [
+        "linear",
+        0,
+        0,
+        1,
+        1,
+        0,
+        "rgb(184,234,255)",
+        0.63913,
+        "rgba(57,77,204,0.00)",
+        1,
+        "rgba(156,200,243,0.78)"
+      ],
+      "cornerRadius": 20,
+      "opacity": 0.2,
+      "layoutH": "leftright",
+      "layoutV": "topbottom",
+      "rect": [
+        6,
+        6,
+        40,
+        40
+      ]
+    },
+    {
+      "type": "roundRect",
+      "background": "#D8D8D8",
+      "borderColor": "#979797",
+      "gradientPack": [
+        "radial",
+        0,
+        0,
+        1,
+        0,
+        "rgb(255,255,255)",
+        0.8,
+        "rgba(255,255,255,0.00)"
+      ],
+      "borderGradientPack": [
+        "linear",
+        0,
+        0,
+        1,
+        1,
+        0,
+        "rgb(184,234,255)",
+        0.63913,
+        "rgba(57,77,204,0.00)",
+        1,
+        "rgba(156,200,243,0.78)"
+      ],
+      "cornerRadius": 20,
+      "opacity": 0.4,
+      "layoutH": "leftright",
+      "layoutV": "topbottom",
+      "rect": [
+        6,
+        6,
+        40,
+        40
+      ]
+    }
+  ]
+}

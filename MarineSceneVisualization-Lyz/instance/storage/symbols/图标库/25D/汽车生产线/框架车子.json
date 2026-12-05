@@ -1,0 +1,49 @@
+{
+  "modified": "Tue Apr 08 2025 17:00:10 GMT+0800 (GMT+08:00)",
+  "background": "rgb(0,0,0)",
+  "dataBindings": [],
+  "cacheRule": true,
+  "width": 72,
+  "height": 58.57321,
+  "comps": [
+    {
+      "type": "image",
+      "name": "symbols/图标库/25D/汽车生产线/设备/底座车骨架.json",
+      "pixelPerfect": true,
+      "prefix": 21532,
+      "displayName": "底座车骨架",
+      "rect": [
+        0,
+        15.57321,
+        72,
+        43
+      ]
+    },
+    {
+      "type": "image",
+      "name": "symbols/图标库/25D/汽车生产线/设备/焊接车门立.json",
+      "pixelPerfect": true,
+      "prefix": 21533,
+      "displayName": "焊接车门立",
+      "rect": [
+        15,
+        0,
+        57,
+        41
+      ]
+    },
+    {
+      "type": "image",
+      "name": "symbols/图标库/25D/汽车生产线/设备/焊接车门立.json",
+      "pixelPerfect": true,
+      "prefix": 21534,
+      "displayName": "焊接车门立",
+      "rect": [
+        0,
+        12.99571,
+        57,
+        41
+      ]
+    }
+  ]
+}

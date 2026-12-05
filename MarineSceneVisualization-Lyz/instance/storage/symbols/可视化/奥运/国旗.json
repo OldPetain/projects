@@ -1,0 +1,57 @@
+{
+  "modified": "Thu Aug 22 2024 12:00:51 GMT+0800 (GMT+08:00)",
+  "background": "rgb(209,213,230)",
+  "dataBindings": [
+    {
+      "attr": "flag",
+      "valueType": "Image"
+    }
+  ],
+  "width": 65.62885,
+  "height": 46.52673,
+  "comps": [
+    {
+      "type": "rect",
+      "background": "#edeaff",
+      "borderColor": "#979797",
+      "gradientPack": [
+        "linear",
+        0.5,
+        0,
+        0.5,
+        1,
+        0,
+        "#f3f5f9",
+        1,
+        "#edeaff"
+      ],
+      "pixelPerfect": true,
+      "shadow": true,
+      "shadowColor": "rgba(180,188,224,0.2)",
+      "shadowBlur": 4,
+      "shadowOffsetX": 0,
+      "shadowOffsetY": 1,
+      "rect": [
+        0,
+        0,
+        65.62885,
+        46.52673
+      ]
+    },
+    {
+      "type": "image",
+      "name": {
+        "func": "attr@flag",
+        "value": "assets/2D/奥运/国旗/中国.png"
+      },
+      "pixelPerfect": true,
+      "displayName": "国旗-2",
+      "rect": [
+        4.06859,
+        4.13322,
+        57.49166,
+        38.26029
+      ]
+    }
+  ]
+}

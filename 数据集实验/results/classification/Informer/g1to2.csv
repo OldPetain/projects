@@ -1,0 +1,2 @@
+model,accuracy,precision,recall,f1,duration
+Informer,1.0,1.0,1.0,1.0,71.6312346458435

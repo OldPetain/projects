@@ -1,0 +1,23 @@
+{
+  "modified": "Fri May 09 2025 17:46:19 GMT+0800 (中国标准时间)",
+  "background": "rgb(0,0,0)",
+  "dataBindings": [],
+  "cacheRule": true,
+  "width": 64,
+  "height": 4,
+  "fitSize": true,
+  "comps": [
+    {
+      "type": "roundRect",
+      "background": "rgb(133,202,255)",
+      "fillClipDirection": "right",
+      "cornerRadius": 2,
+      "rect": [
+        0,
+        0,
+        64,
+        4
+      ]
+    }
+  ]
+}

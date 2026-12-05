@@ -1,0 +1,21 @@
+{
+  "modelType": "obj",
+  "mtl": "assets/3d66.com_JCI54551674063.mtl",
+  "matDef": {
+    "d3393cb5_5902_435a_914f_e5268f211c57": {
+      "type": "litePhong",
+      "map": "assets/3d66-export-JCI54551674063-034.jpg"
+    },
+    "d5d786bf_571e_4568_b076_db2a1bac2cd9": {
+      "type": "litePhong",
+      "map": "..\\textures\\3d66-export-JCI54551674063-035.jpg"
+    }
+  },
+  "cube": true,
+  "center": true,
+  "ignoreNormal": false,
+  "obj": "assets/3d66.com_JCI54551674063.obj",
+  "model3d": true,
+  "prefix": "",
+  "part": false
+}

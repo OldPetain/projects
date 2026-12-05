@@ -1,0 +1,11 @@
+{
+  "modelType": "gltf",
+  "cube": true,
+  "url": "assets/模型库/冷却设备/lixin.gltf",
+  "prefix": "assets/模型库/冷却设备/",
+  "center": true,
+  "rotationInterpolation": false,
+  "flipY": false,
+  "playAutomatically": false,
+  "matDef": {}
+}

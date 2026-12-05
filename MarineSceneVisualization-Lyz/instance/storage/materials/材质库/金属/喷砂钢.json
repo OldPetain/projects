@@ -1,0 +1,11 @@
+{
+  "map": "assets/材质库/metal-金属/Metal_Treated_shrpcapc/shrpcapc_1K_d.jpg",
+  "alphaTest": 0.4,
+  "emissiveMap": "assets/材质库/metal-金属/Metal_Treated_sgpccjoc/sgpccjoc_1K_r.jpg",
+  "normalMap": "assets/材质库/metal-金属/Metal_Treated_shrpcapc/shrpcapc_1K_n.jpg",
+  "envMap": "assets/模型库/通用/材质贴图/环境-HDR/Default.hdr",
+  "fresnelIntensity": 2.19,
+  "metalness": 1,
+  "roughnessMap": "assets/材质库/metal-金属/Metal_Treated_shrpcapc/shrpcapc_1K_m.jpg",
+  "type": "pbr"
+}

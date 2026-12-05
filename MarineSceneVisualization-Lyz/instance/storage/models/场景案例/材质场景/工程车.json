@@ -1,0 +1,10 @@
+{
+  "modelType": "fbx",
+  "cube": true,
+  "url": "assets/场景案例/材质场景/gcc_04.fbx",
+  "center": true,
+  "rotationInterpolation": false,
+  "flipY": true,
+  "playAutomatically": false,
+  "matDef": {}
+}

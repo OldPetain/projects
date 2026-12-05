@@ -1,0 +1,70 @@
+{
+  "modified": "Mon May 12 2025 09:29:54 GMT+0800 (中国标准时间)",
+  "background": "rgba(0, 0, 0, 1)",
+  "dataBindings": [
+    {
+      "attr": "name",
+      "valueType": "Multiline"
+    },
+    {
+      "attr": "value",
+      "valueType": "Multiline"
+    }
+  ],
+  "gridEnabled": true,
+  "gridBlockSize": 4,
+  "width": 280,
+  "height": 40,
+  "fitSize": true,
+  "comps": [
+    {
+      "type": "rect",
+      "background": "rgba(8,20,42,0.4)",
+      "borderWidth": 1,
+      "borderColor": "rgba(71,133,255,0.3)",
+      "layoutH": "leftright",
+      "layoutV": "topbottom",
+      "rect": [
+        0.5,
+        0.5,
+        279,
+        39
+      ]
+    },
+    {
+      "type": "text",
+      "text": {
+        "func": "attr@name",
+        "value": "Device Name"
+      },
+      "color": "rgb(133,202,255)",
+      "font": "16px D-DIN-PRO-Medium",
+      "layoutH": "left",
+      "layoutV": "center",
+      "rect": [
+        8,
+        0,
+        80,
+        40
+      ]
+    },
+    {
+      "type": "text",
+      "text": {
+        "func": "attr@value",
+        "value": "CNC"
+      },
+      "align": "right",
+      "color": "rgb(255,255,255)",
+      "font": "16px D-DIN-PRO-Medium",
+      "layoutH": "right",
+      "layoutV": "center",
+      "rect": [
+        192,
+        0,
+        80,
+        40
+      ]
+    }
+  ]
+}

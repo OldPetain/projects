@@ -1,0 +1,111 @@
+{
+  "modified": "Fri Oct 16 2020 12:10:06 GMT+0800 (中国标准时间)",
+  "background": "rgb(0,0,0)",
+  "width": 24,
+  "height": 24,
+  "comps": [
+    {
+      "type": "shape",
+      "borderWidth": 1,
+      "borderColor": "rgb(247,247,247)",
+      "borderCap": "round",
+      "points": [
+        4.5,
+        12.37,
+        16.29,
+        12.37
+      ]
+    },
+    {
+      "type": "shape",
+      "borderWidth": 1,
+      "borderColor": "rgb(247,247,247)",
+      "borderCap": "round",
+      "points": [
+        4.5,
+        15.21,
+        13.43,
+        15.21
+      ]
+    },
+    {
+      "type": "shape",
+      "borderWidth": 1,
+      "borderColor": "rgb(247,247,247)",
+      "borderCap": "round",
+      "points": [
+        7.36,
+        18.06,
+        13.43,
+        18.06
+      ]
+    },
+    {
+      "type": "shape",
+      "borderWidth": 1,
+      "borderColor": "rgb(247,247,247)",
+      "borderCap": "round",
+      "opacity": 0.6,
+      "points": [
+        7.36,
+        9.53,
+        13.43,
+        9.53
+      ]
+    },
+    {
+      "type": "shape",
+      "borderWidth": 1,
+      "borderColor": "rgb(247,247,247)",
+      "borderCap": "round",
+      "points": [
+        16.29,
+        5.94,
+        17.9862,
+        6.03464,
+        19.33063,
+        7.45616,
+        19.33063,
+        9.155,
+        19.33063,
+        10.85384,
+        17.9862,
+        12.27536,
+        16.29,
+        12.37
+      ],
+      "segments": [
+        1,
+        4,
+        4
+      ]
+    },
+    {
+      "type": "shape",
+      "borderWidth": 1,
+      "borderColor": "rgb(247,247,247)",
+      "borderCap": "round",
+      "points": [
+        13.43,
+        15.21,
+        14.16691,
+        15.27179,
+        14.74052,
+        15.89551,
+        14.74052,
+        16.635,
+        14.74052,
+        17.37449,
+        14.16691,
+        17.99821,
+        13.43,
+        18.06
+      ],
+      "segments": [
+        1,
+        4,
+        4
+      ]
+    }
+  ]
+}

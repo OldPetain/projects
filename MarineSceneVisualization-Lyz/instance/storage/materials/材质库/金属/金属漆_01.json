@@ -1,0 +1,13 @@
+{
+  "diffuse": [
+    0.8,
+    0.8,
+    0.8
+  ],
+  "map": "assets/材质库/metal-金属/花纹金属板/金属灰漆皮_d.jpg",
+  "alphaTest": 0,
+  "normalMap": "assets/材质库/metal-金属/颗粒_n.jpg",
+  "envMap": "assets/模型库/通用/材质贴图/环境-HDR/Default.hdr",
+  "roughnessMap": "assets/材质库/metal-金属/花纹金属板/金属灰漆皮_r.jpg",
+  "type": "pbr"
+}

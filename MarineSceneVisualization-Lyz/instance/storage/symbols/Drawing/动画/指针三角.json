@@ -1,0 +1,57 @@
+{
+  "modified": "Wed May 07 2025 17:30:39 GMT+0800 (中国标准时间)",
+  "background": "rgb(99,99,99)",
+  "dataBindings": [],
+  "width": 16,
+  "height": 32,
+  "comps": [
+    {
+      "type": "shape",
+      "background": "#DCE5EF",
+      "borderColor": "#979797",
+      "fillRule": "evenodd",
+      "gradientPack": [
+        "linear",
+        0,
+        0.5,
+        1,
+        0.5,
+        0,
+        "rgba(82,145,255,0.6)",
+        1,
+        "rgb(120,196,255)"
+      ],
+      "pixelPerfect": true,
+      "shadow": true,
+      "shadowColor": "rgb(51,134,222)",
+      "shadowOffsetX": 0,
+      "shadowOffsetY": 0,
+      "points": [
+        0,
+        27,
+        11,
+        16,
+        0,
+        5,
+        0,
+        0,
+        16,
+        16,
+        0,
+        32,
+        0,
+        27
+      ],
+      "segments": [
+        1,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        5
+      ]
+    }
+  ]
+}

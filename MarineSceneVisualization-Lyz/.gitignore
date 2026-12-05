@@ -1,0 +1,36 @@
+# Node.js
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-lock.yaml
+
+# Logs
+logs
+*.log
+
+# Runtime
+.env
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDEs
+.vscode/
+.idea/
+
+# Build output
+dist/
+build/
+out/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Misc
+*.swp
+*.swo
+/server/node_modules/
+/.idea/

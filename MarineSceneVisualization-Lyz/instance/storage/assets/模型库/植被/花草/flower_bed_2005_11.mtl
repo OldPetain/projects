@@ -1,0 +1,31 @@
+
+
+
+newmtl M05Props07AV1
+	Ns 10.0000
+	Ni 1.5000
+	d 1.0000
+	Tr 0.0000
+	Tf 1.0000 1.0000 1.0000 
+	illum 2
+	Ka 0.5880 0.5880 0.5880
+	Kd 0.5880 0.5880 0.5880
+	Ks 0.0000 0.0000 0.0000
+	Ke 0.0000 0.0000 0.0000
+	map_Ka assets/模型库/植被/花草/flower_bed_2005_11.png
+	map_Kd assets/模型库/植被/花草/flower_bed_2005_11.png
+	
+
+newmtl Standardmaterial36
+	Ns 10.0000
+	Ni 1.5000
+	d 1.0000
+	Tr 0.0000
+	Tf 1.0000 1.0000 1.0000 
+	illum 2
+	Ka 0.5880 0.5880 0.5880
+	Kd 0.5880 0.5880 0.5880
+	Ks 0.0000 0.0000 0.0000
+	Ke 0.0000 0.0000 0.0000
+	map_Ka assets/模型库/植被/花草/flower_bed_2005_11.jpg
+	map_Kd assets/模型库/植被/花草/flower_bed_2005_11.jpg

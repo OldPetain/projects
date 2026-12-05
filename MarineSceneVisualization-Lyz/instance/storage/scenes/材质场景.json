@@ -1,0 +1,332 @@
+{
+  "v": "8.0.1",
+  "p": {
+    "background": "rgb(0,0,0)",
+    "layers": [
+      {
+        "name": "0",
+        "visible": true,
+        "selectable": true,
+        "movable": true,
+        "editable": true
+      }
+    ],
+    "envmap": [
+      {
+        "type": "sphere",
+        "image": {
+          "width": 1024,
+          "height": 512,
+          "comps": [
+            {
+              "image": "assets/场景案例/材质场景/kloppenheim_02_1k.hdr",
+              "type": "__ht_envmap_bg__",
+              "offset": 0.83333,
+              "getValue": "__ht__function(G){var X=O(Y,G);return X===IW&&a.properties&&(G=a.properties[G])?G.defaultValue:X}",
+              "getColor": "__ht__function(G,X){return DZ(!0===X?G:Y.getValue(G))}"
+            }
+          ],
+          "uuid": "2B9E79D1-40D7-461D-AE2E-C1DBDC9BF128"
+        },
+        "intensity": 1,
+        "name": "默认HDR"
+      },
+      {
+        "type": "sphere",
+        "name": "logoHDR",
+        "image": {
+          "width": 1024,
+          "height": 512,
+          "comps": [
+            {
+              "image": "assets/场景案例/材质场景/empty_warehouse_01_1k.hdr",
+              "offset": 0.25,
+              "type": "__ht_envmap_bg__",
+              "getValue": "__ht__function(G){var X=O(Y,G);return X===IW&&a.properties&&(G=a.properties[G])?G.defaultValue:X}",
+              "getColor": "__ht__function(G,X){return DZ(!0===X?G:Y.getValue(G))}"
+            }
+          ],
+          "uuid": "D809203A-94D2-4FF4-AC6F-593814A39E46"
+        }
+      }
+    ],
+    "envmapType": "new",
+    "autoAdjustIndex": true,
+    "hierarchicalRendering": true
+  },
+  "a": {
+    "sceneNear": 1,
+    "sceneFar": 10000000,
+    "sceneFovy": 1.48353,
+    "sceneGridEnabled": false,
+    "sceneSkyboxType": "color",
+    "sceneSkyboxDiameter": 11546993.8368,
+    "sceneSkyboxLight": false,
+    "sceneSkyboxLightMask": 4294967295,
+    "sceneSkyboxBlurSize": 0,
+    "sceneFogEnable": true,
+    "sceneFogColor": "rgb(74,74,74)",
+    "sceneFogNear": 1200,
+    "sceneFogFar": 2450,
+    "sceneShadowEnabled": true,
+    "sceneShadowDegreeX": -25,
+    "sceneShadowDegreeZ": 45,
+    "sceneShadowIntensity": 1,
+    "sceneShadowQuality": "ultra",
+    "sceneShadowType": "soft",
+    "sceneShadowRadius": 1,
+    "sceneBloom": true,
+    "sceneBloomStrength": 0.305,
+    "sceneBloomThreshold": 0.775,
+    "sceneBloomRadius": 0.375,
+    "sceneHueSaturationColorIndex": 0,
+    "sceneOrthographic": false,
+    "sceneOrthoWidth": 3616.03505,
+    "sceneHeadlightDirection": "shadow",
+    "sceneSortable": true,
+    "sceneFxaa": true,
+    "sceneShadowBounding": [
+      0,
+      0,
+      0,
+      1200
+    ],
+    "sceneSkyboxColor": [
+      "linear",
+      0.5,
+      0.22579,
+      0.5,
+      1,
+      0,
+      "rgb(0,0,0)",
+      1,
+      "rgb(201,201,201)"
+    ],
+    "sceneSkyboxBodyColor": "rgb(240,240,240)",
+    "splitPosition": 0,
+    "sceneSkyboxImage": "assets/场景案例/材质场景/Sunny_000.jpg",
+    "sceneFlowEffectGroupAlias": {
+      "1": "01"
+    },
+    "sceneToneMapping": "aces",
+    "toolTipEnable": false,
+    "ht.animationSpeeds": [],
+    "sceneLightGruopAlias": {
+      "1": "01"
+    },
+    "sceneClipboxGroupAlias": {
+      "1": "01"
+    }
+  },
+  "d": [
+    {
+      "c": "ht.Node",
+      "i": 17634,
+      "p": {
+        "displayName": "工程车",
+        "position": {
+          "x": -0.3549,
+          "y": 159.98235
+        },
+        "anchorElevation": 0,
+        "elevation": -28.07751
+      },
+      "s": {
+        "shape3d": "models/场景案例/材质场景/工程车.json",
+        "light.mask": 3,
+        "effect.flow.mask": 1,
+        "3d.clipbox.mask": 0,
+        "3d.reflectable": false,
+        "envmap": 1,
+        "matDef": {
+          "jicangxiangjiao": "materials/材质场景/jicangxiangjiao.json",
+          "jinshuyaogang": "materials/材质场景/jinshuyaogang.json",
+          "zhengjijinshu": "materials/材质场景/zhengjijinshu.json",
+          "huangsedaiqi04": "materials/材质场景/huangsedaiqi04.json",
+          "huangsedaiqi02": "materials/材质场景/huangsedaiqi02.json",
+          "lambert1": "materials/材质场景/lambert1.json",
+          "luntai": "materials/材质场景/luntai.json",
+          "heisedaiqijins": "materials/材质场景/heisedaiqijins.json",
+          "dengboli": "materials/材质场景/dengboli.json",
+          "jicangzuoyi": "materials/材质场景/jicangzuoyi.json",
+          "boli": "materials/材质场景/boli.json",
+          "huangsedaiqi01": "materials/材质场景/huangsedaiqi01.json",
+          "zuoyi": "materials/材质场景/zuoyi.json",
+          "huangsedaiqi03": "materials/材质场景/huangsedaiqi03.json",
+          "mat_Archmodels_115_002_03": "materials/材质场景/mat_Archmodels_115_002_03.json",
+          "mingpai": "materials/材质场景/mingpai.json"
+        },
+        "2d.selectable": false,
+        "3d.selectable": false,
+        "2d.editable": false,
+        "3d.editable": false,
+        "2d.movable": false,
+        "3d.movable": false,
+        "shape3d.transmission": true,
+        "envmap.probe": 1,
+        "headlight.ambientIntensity": 0.7
+      },
+      "a": {
+        "ht.blueprintId": "167602649070517874",
+        "ht.blueprint": {
+          "p": [
+            324.75169,
+            566.56654
+          ],
+          "c": [
+            {
+              "i": "event$init",
+              "p": [
+                479.03671,
+                559.11489
+              ],
+              "c": [
+                {
+                  "i": "action$playFbxAnimation",
+                  "p": [
+                    667.90659,
+                    595.80888
+                  ],
+                  "c": [
+                    {
+                      "i": "tool$delayOnce",
+                      "p": [
+                        834.0014,
+                        648.4665
+                      ],
+                      "c": [
+                        {
+                          "i": "result$input",
+                          "p": [
+                            950.55133,
+                            665.26649
+                          ],
+                          "c": [],
+                          "v": "3000"
+                        }
+                      ]
+                    }
+                  ],
+                  "v": {
+                    "name": "Scene",
+                    "speed": "1",
+                    "start": "0"
+                  }
+                }
+              ]
+            }
+          ],
+          "a": []
+        }
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 17635,
+      "p": {
+        "displayName": "ground_01",
+        "anchorElevation": 0,
+        "scale": {
+          "x": 1,
+          "y": 1.05
+        },
+        "width": 1024,
+        "height": 3072,
+        "tall": 56.94212,
+        "elevation": -2.50454
+      },
+      "s": {
+        "shape3d": "models/场景案例/材质场景/ground_01.json",
+        "light.mask": 1,
+        "effect.flow.mask": 1,
+        "3d.clipbox.mask": 2,
+        "shadow.cast": false,
+        "3d.reflectable": false,
+        "envmap": 1,
+        "matDef": {
+          "dimian": "materials/材质场景/dimian.json"
+        },
+        "2d.selectable": false,
+        "3d.selectable": false,
+        "2d.editable": false,
+        "3d.editable": false,
+        "2d.movable": false,
+        "3d.movable": false
+      },
+      "a": {
+        "ht.animationList": {
+          "循环02": {
+            "x_p": [
+              {
+                "time": 0,
+                "value": 0
+              },
+              {
+                "time": 149.9,
+                "value": 0
+              },
+              {
+                "time": 150,
+                "value": 0
+              },
+              {
+                "time": 300,
+                "value": 0
+              }
+            ],
+            "y_p": [
+              {
+                "time": 0,
+                "value": -2.50454
+              },
+              {
+                "time": 149.9,
+                "value": -2.50454
+              },
+              {
+                "time": 150,
+                "value": -2.50454
+              },
+              {
+                "time": 300,
+                "value": -2.50454
+              }
+            ],
+            "z_p": [
+              {
+                "time": 0,
+                "value": 0
+              },
+              {
+                "time": 149.9,
+                "value": -3072
+              },
+              {
+                "time": 150,
+                "value": 3072
+              },
+              {
+                "time": 300,
+                "value": 0
+              }
+            ],
+            "repeat": true,
+            "endTime": 300
+          }
+        }
+      }
+    }
+  ],
+  "scene": {
+    "eye": [
+      -311,
+      253,
+      545
+    ],
+    "center": [
+      -0.3549,
+      -28.07751,
+      159
+    ]
+  }
+}

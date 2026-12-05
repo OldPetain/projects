@@ -1,0 +1,30 @@
+{
+  "modified": "Wed Aug 21 2024 18:17:01 GMT+0800 (中国标准时间)",
+  "background": "rgb(0,0,0)",
+  "animation": {},
+  "width": 128,
+  "height": 32,
+  "comps": [
+    {
+      "type": "ht.drawing.commonAnimation",
+      "displayName": "commonAnimation",
+      "rect": [
+        0,
+        0,
+        128,
+        32
+      ],
+      "image": "symbols/Drawing/告警按钮动画单元.json",
+      "rotateStep": 0,
+      "padding": [
+        0
+      ],
+      "blendStep": 0.01,
+      "blendColors": [
+        "rgb(255,255,255)"
+      ],
+      "opacityEnabled": true,
+      "opacityStep": 0.04
+    }
+  ]
+}

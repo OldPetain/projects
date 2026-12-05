@@ -1,0 +1,46 @@
+{
+  "modified": "Fri May 16 2025 17:16:55 GMT+0800 (中国标准时间)",
+  "background": "rgb(117,117,117)",
+  "dataBindings": [],
+  "gridEnabled": true,
+  "gridBlockSize": 2,
+  "width": 16,
+  "height": 16,
+  "comps": [
+    {
+      "type": "roundRect",
+      "background": "#D8D8D8",
+      "borderWidth": 1,
+      "borderColor": "rgba(91,181,249,0.2)",
+      "gradientPack": [
+        "linear",
+        0.5,
+        0,
+        0.5,
+        1,
+        0,
+        "rgba(91,181,249,0.8)",
+        1,
+        "rgba(56,120,232,0.6)"
+      ],
+      "cornerRadius": 2,
+      "rect": [
+        0.5,
+        0.5,
+        15,
+        15
+      ]
+    },
+    {
+      "type": "image",
+      "name": "symbols/Drawing/关闭.json",
+      "displayName": "关闭",
+      "rect": [
+        2,
+        2,
+        12,
+        12
+      ]
+    }
+  ]
+}

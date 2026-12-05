@@ -1,0 +1,36 @@
+{
+  "dataset_dir": "/home/dhys/数据集实验/dataset/processed",
+  "output_dir": "/home/dhys/数据集实验/results/reproduction/robust_transfer_conformal_all12",
+  "experiments": [
+    "g1to2",
+    "g1to3",
+    "g1to4",
+    "g2to1",
+    "g2to3",
+    "g2to4",
+    "g3to1",
+    "g3to2",
+    "g3to4",
+    "g4to1",
+    "g4to2",
+    "g4to3"
+  ],
+  "calibration_sizes": [
+    5,
+    10,
+    20,
+    50,
+    100
+  ],
+  "n_repeats": 5,
+  "alpha": 0.00135,
+  "shrinkage_c": 20.0,
+  "calibration_pool_fraction": 0.2,
+  "stride": 15,
+  "model_seed": 42,
+  "max_epochs": 100,
+  "patience": 10,
+  "batch_size": 32,
+  "force_recompute": false,
+  "sigma_k": 3.0
+}

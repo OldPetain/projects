@@ -1,0 +1,156 @@
+{
+  "modified": "Fri Jan 21 2022 21:59:11 GMT+0800 (GMT+08:00)",
+  "width": 32,
+  "height": 30,
+  "animation": {
+    "animationVersion": "0.16",
+    "164277319796269": {
+      "未命名_0": {
+        "s_move": [
+          {
+            "animationType": "s_move",
+            "time": 0,
+            "value": {
+              "x": 16,
+              "y": 15,
+              "width": 25.9194,
+              "height": 25.91938,
+              "anchorX": 0.5,
+              "anchorY": 0.5
+            }
+          },
+          {
+            "animationType": "s_move",
+            "time": 60,
+            "value": {
+              "x": 16,
+              "y": 8.34718,
+              "width": 25.9194,
+              "height": 25.91938,
+              "anchorX": 0.5,
+              "anchorY": 0.5
+            }
+          },
+          {
+            "animationType": "s_move",
+            "time": 120,
+            "value": {
+              "x": 16,
+              "y": 15,
+              "width": 25.9194,
+              "height": 25.91938,
+              "anchorX": 0.5,
+              "anchorY": 0.5
+            }
+          }
+        ],
+        "repeat": true,
+        "endTime": 120
+      }
+    },
+    "164277322365042": {
+      "未命名_0": {
+        "s_move": [
+          {
+            "animationType": "s_move",
+            "time": 0,
+            "value": {
+              "x": 16.0005,
+              "y": 15.0005,
+              "width": 0.001,
+              "height": 0.001,
+              "anchorX": 0.5,
+              "anchorY": 0.5
+            },
+            "animationCurve": "Linear"
+          },
+          {
+            "animationType": "s_move",
+            "time": 60,
+            "value": {
+              "x": 16.0005,
+              "y": 8.34668,
+              "width": 0.001,
+              "height": 0.001,
+              "anchorX": 0.5,
+              "anchorY": 0.5
+            }
+          },
+          {
+            "animationType": "s_move",
+            "time": 120,
+            "value": {
+              "x": 16.0005,
+              "y": 15.0005,
+              "width": 0.001,
+              "height": 0.001,
+              "anchorX": 0.5,
+              "anchorY": 0.5
+            }
+          }
+        ],
+        "repeat": true,
+        "endTime": 120
+      }
+    }
+  },
+  "comps": [
+    {
+      "type": "shape",
+      "borderWidth": 2.9907,
+      "borderColor": "#3e3a31",
+      "pixelPerfect": true,
+      "prefix": "164277319796269",
+      "points": [
+        28.9597,
+        11.48066,
+        28.9597,
+        4.37117,
+        23.10948,
+        -1.47903,
+        16,
+        -1.47903,
+        8.89052,
+        -1.47903,
+        3.0403,
+        4.37117,
+        3.0403,
+        11.48066,
+        3.0403,
+        18.59013,
+        8.89052,
+        24.44035,
+        16,
+        24.44035,
+        23.10948,
+        24.44035,
+        28.9597,
+        18.59013,
+        28.9597,
+        11.48066
+      ],
+      "segments": [
+        1,
+        4,
+        4,
+        4,
+        4
+      ]
+    },
+    {
+      "type": "text",
+      "text": "M",
+      "align": "center",
+      "color": "#3e3a31",
+      "font": "bold 8.972098960549511px D-DINExp-Bold, \"D-DIN Exp\"",
+      "pixelPerfect": true,
+      "prefix": "164277322365042",
+      "rect": [
+        16,
+        11.48013,
+        0.001,
+        0.001
+      ]
+    }
+  ]
+}

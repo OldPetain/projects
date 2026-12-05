@@ -1,0 +1,861 @@
+{
+  "modified": "Fri Apr 18 2025 18:03:59 GMT+0800 (中国标准时间)",
+  "background": "rgb(0,0,0)",
+  "dataBindings": [
+    {
+      "attr": "hover",
+      "valueType": "Percentage",
+      "fixed": true
+    },
+    {
+      "attr": "dataModel",
+      "valueType": "DataModel",
+      "name": "drawing.datamodel",
+      "extraInfo": {
+        "dragToChildEnabled": false,
+        "buildDataModelPropertises": "__ht__function(properties) {\n        var properties = properties.slice(1, properties.length);\n        properties.push.apply(properties, ht.drawing.extraInfo.pie3d.dataModel);\n        return properties;\n    }"
+      }
+    },
+    {
+      "attr": "name",
+      "valueType": "Multiline"
+    },
+    {
+      "attr": "handleEvent",
+      "valueType": "Function",
+      "name": "drawing.handleevent",
+      "extraInfo": {
+        "arguments": [
+          [
+            "DrawingEvent",
+            "event",
+            "drawing.arg.event"
+          ],
+          [
+            "ht.Node",
+            "data",
+            "drawing.arg.data"
+          ],
+          [
+            "ht.graph.GraphView | ht.graph3d.Graph3dView",
+            "view",
+            "drawing.arg.view"
+          ]
+        ]
+      }
+    }
+  ],
+  "gridEnabled": true,
+  "gridBlockSize": 4,
+  "xAlignmentGuides": [
+    111.1
+  ],
+  "yAlignmentGuides": [
+    118
+  ],
+  "width": 448,
+  "height": 256,
+  "boundExtend": 20,
+  "fitSize": true,
+  "interactive": true,
+  "comps": [
+    {
+      "type": "shape",
+      "borderWidth": 1.5,
+      "borderPattern": null,
+      "fillRule": "evenodd",
+      "borderGradientPack": [
+        "linear",
+        0.5,
+        1,
+        0.5,
+        0,
+        0,
+        "rgb(196,239,255)",
+        1,
+        "rgba(33,103,255,0.00)"
+      ],
+      "pixelPerfect": true,
+      "opacity": 0.3,
+      "layoutH": "left",
+      "layoutV": "center",
+      "composite": "lighter",
+      "anchorY": 0.42144,
+      "scaleX": 1.2,
+      "rotation": {
+        "func": "__ht__function(data, view) {\nvar hover = data.a(\"hover\")\nreturn -Math.PI/6 + hover * Math.PI/3\n}",
+        "value": -0.5236
+      },
+      "points": [
+        111.12949,
+        42.23325,
+        160.83511,
+        42.23325,
+        201.12949,
+        82.52767,
+        201.12949,
+        132.23325,
+        201.12949,
+        181.93894,
+        160.83511,
+        222.23325,
+        111.12949,
+        222.23325,
+        61.42387,
+        222.23325,
+        21.12949,
+        181.93894,
+        21.12949,
+        132.23325,
+        21.12949,
+        82.52767,
+        61.42387,
+        42.23325,
+        111.12949,
+        42.23325
+      ],
+      "segments": [
+        1,
+        4,
+        4,
+        4,
+        4,
+        5
+      ]
+    },
+    {
+      "type": "ht.drawing.pie3d",
+      "layoutH": "left",
+      "layoutV": "center",
+      "displayName": "pie3d",
+      "rotation": {
+        "func": "__ht__function(data, view) {\nvar hover = data.a(\"hover\")\nreturn -Math.PI/6 + hover * Math.PI/3\n}",
+        "value": -0.5236
+      },
+      "rect": [
+        -8.8,
+        -1.78564,
+        240,
+        240
+      ],
+      "onClick": "__ht__function(event, data, view, point, width, height) {return ht.drawing.pie3dInteractor.onClick.apply(this, arguments);}",
+      "onDoubleClick": "__ht__function(event, data, view, point, width, height) {return ht.drawing.pie3dInteractor.onDoubleClick.apply(this, arguments);}",
+      "onContextMenu": "__ht__function(event, data, view, point, width, height) {return ht.drawing.pie3dInteractor.onContextMenu.apply(this, arguments);}",
+      "onDown": "__ht__function(event, data, view, point, width, height) {return ht.drawing.pie3dInteractor.onDown.apply(this, arguments);}",
+      "onUp": "__ht__function(event, data, view, point, width, height) {return ht.drawing.pie3dInteractor.onUp.apply(this, arguments);}",
+      "onMove": "__ht__function(event, data, view, point, width, height) {return ht.drawing.pie3dInteractor.onMove.apply(this, arguments);}",
+      "onEnter": "__ht__function(event, data, view, point, width, height) {return ht.drawing.pie3dInteractor.onEnter.apply(this, arguments);}",
+      "onHover": "__ht__function(event, data, view, point, width, height) {return ht.drawing.pie3dInteractor.onHover.apply(this, arguments);}",
+      "onLeave": "__ht__function(event, data, view, point, width, height) {return ht.drawing.pie3dInteractor.onLeave.apply(this, arguments);}",
+      "onBeginDrag": "__ht__function(event, data, view, point, width, height) {return ht.drawing.pie3dInteractor.onBeginDrag.apply(this, arguments);}",
+      "onDrag": "__ht__function(event, data, view, point, width, height) {return ht.drawing.pie3dInteractor.onDrag.apply(this, arguments);}",
+      "onEndDrag": "__ht__function(event, data, view, point, width, height) {return ht.drawing.pie3dInteractor.onEndDrag.apply(this, arguments);}",
+      "onScroll": "__ht__function(event, data, view, point, width, height) {return ht.drawing.pie3dInteractor.onScroll.apply(this, arguments);}",
+      "dataModel": {
+        "func": "attr@dataModel",
+        "value": "__ht__dataModel{\"v\":\"7.2.7\",\"p\":{\"autoAdjustIndex\":true,\"hierarchicalRendering\":false},\"d\":[{\"c\":\"ht.Data\",\"i\":22,\"p\":{\"displayName\":\"名称1\"},\"s\":{\"height\":8},\"a\":{\"value\":19}},{\"c\":\"ht.Data\",\"i\":23,\"p\":{\"displayName\":\"名称2\"},\"s\":{\"height\":12},\"a\":{\"value\":8}},{\"c\":\"ht.Data\",\"i\":24,\"p\":{\"displayName\":\"名称3\"},\"s\":{\"height\":16},\"a\":{\"value\":4}}]}"
+      },
+      "topColors": [
+        [
+          "linear",
+          0.5,
+          0,
+          0.5,
+          1,
+          0,
+          "rgba(145, 217, 255, 1)",
+          1,
+          "rgba(67, 157, 255, 1)"
+        ],
+        [
+          "linear",
+          0.5,
+          0,
+          0.5,
+          1,
+          0,
+          "rgba(230, 238, 249, 1.00)",
+          1,
+          "rgba(214, 227, 245, 1)"
+        ],
+        [
+          "linear",
+          0.5,
+          0,
+          0.5,
+          1,
+          0,
+          "rgba(190, 255, 236, 1.00)",
+          1,
+          "rgba(131, 255, 219, 1)"
+        ],
+        [
+          "linear",
+          0.5,
+          0,
+          0.5,
+          1,
+          0,
+          "rgba(255, 163, 163, 1)",
+          1,
+          "rgba(255, 99, 99, 1)"
+        ],
+        [
+          "linear",
+          0.5,
+          0,
+          0.5,
+          1,
+          0,
+          "rgba(179, 222, 255, 1)",
+          1,
+          "rgba(120, 197, 255, 1)"
+        ],
+        [
+          "linear",
+          0.5,
+          0,
+          0.5,
+          1,
+          0,
+          "rgba(219, 212, 255, 1)",
+          1,
+          "rgba(188, 176, 255, 1)"
+        ]
+      ],
+      "bottomColors": [],
+      "outerArcColors": [
+        [
+          "linear",
+          0.5,
+          0,
+          0.5,
+          1,
+          0,
+          "rgba(3,108,255,0.80)",
+          1,
+          "rgb(125,186,255)"
+        ],
+        [
+          "linear",
+          0.5,
+          0,
+          0.5,
+          1,
+          0,
+          "rgba(185,206,240,0.8)",
+          1,
+          "rgb(212,227,250)"
+        ],
+        [
+          "linear",
+          0.5,
+          0,
+          0.5,
+          1,
+          0,
+          "rgba(39,196,152,0.8)",
+          1,
+          "rgb(112,255,215)"
+        ],
+        [
+          "linear",
+          0.5,
+          0,
+          0.5,
+          1,
+          0,
+          "rgba(255,59,59,0.8)",
+          1,
+          "rgb(255,94,94)"
+        ],
+        [
+          "linear",
+          0.5,
+          0,
+          0.5,
+          1,
+          0,
+          "rgba(23, 166, 255, 0.80)",
+          1,
+          "rgba(23, 131, 255, 0.3)"
+        ],
+        [
+          "linear",
+          0.5,
+          0,
+          0.5,
+          1,
+          0,
+          "rgba(185, 171, 255, 0.8)",
+          1,
+          "rgba(123, 98, 255, 0.3)"
+        ]
+      ],
+      "innerArcColors": [
+        [
+          "linear",
+          0.5,
+          0,
+          0.5,
+          1,
+          0,
+          "rgba(77, 126, 255, 0.8)",
+          1,
+          "rgba(25, 89, 255, 0.3)"
+        ],
+        [
+          "linear",
+          0.5,
+          0,
+          0.5,
+          1,
+          0,
+          "rgba(194, 217, 252, 0.8)",
+          1,
+          "rgba(143, 184, 238, 0.3)"
+        ],
+        [
+          "linear",
+          0.5,
+          0,
+          0.5,
+          1,
+          0,
+          "rgba(112, 255, 215, 0.8)",
+          1,
+          "rgba(47, 249, 191, 0.3)"
+        ],
+        [
+          "linear",
+          0.5,
+          0,
+          0.5,
+          1,
+          0,
+          "rgba(255, 94, 94, 0.80)",
+          1,
+          "rgba(255, 59, 59, 0.30)"
+        ],
+        [
+          "linear",
+          0.5,
+          0,
+          0.5,
+          1,
+          0,
+          "rgba(23, 166, 255, 0.80)",
+          1,
+          "rgba(23, 131, 255, 0.3)"
+        ],
+        [
+          "linear",
+          0.5,
+          0,
+          0.5,
+          1,
+          0,
+          "rgba(185, 171, 255, 0.8)",
+          1,
+          "rgba(123, 98, 255, 0.3)"
+        ]
+      ],
+      "startFaceColors": [
+        [
+          "linear",
+          0.5,
+          0,
+          0.5,
+          1,
+          0,
+          "rgba(3,108,255,0.80)",
+          1,
+          "rgb(125,186,255)"
+        ],
+        [
+          "linear",
+          0.5,
+          0,
+          0.5,
+          1,
+          0,
+          "rgba(185,206,240,0.8)",
+          1,
+          "rgb(212,227,250)"
+        ],
+        [
+          "linear",
+          0.5,
+          0,
+          0.5,
+          1,
+          0,
+          "rgba(39,196,152,0.8)",
+          1,
+          "rgb(112,255,215)"
+        ],
+        [
+          "linear",
+          0.5,
+          0,
+          0.5,
+          1,
+          0,
+          "rgba(255,59,59,0.8)",
+          1,
+          "rgb(255,94,94)"
+        ],
+        [
+          "linear",
+          0.5,
+          0,
+          0.5,
+          1,
+          0,
+          "rgba(23, 166, 255, 0.80)",
+          1,
+          "rgba(23, 131, 255, 0.3)"
+        ],
+        [
+          "linear",
+          0.5,
+          0,
+          0.5,
+          1,
+          0,
+          "rgba(185, 171, 255, 0.8)",
+          1,
+          "rgba(123, 98, 255, 0.3)"
+        ]
+      ],
+      "endFaceColors": [
+        [
+          "linear",
+          0.5,
+          0,
+          0.5,
+          1,
+          0,
+          "rgba(3,108,255,0.80)",
+          1,
+          "rgb(125,186,255)"
+        ],
+        [
+          "linear",
+          0.5,
+          0,
+          0.5,
+          1,
+          0,
+          "rgba(185,206,240,0.8)",
+          1,
+          "rgb(212,227,250)"
+        ],
+        [
+          "linear",
+          0.5,
+          0,
+          0.5,
+          1,
+          0,
+          "rgba(39,196,152,0.8)",
+          1,
+          "rgb(112,255,215)"
+        ],
+        [
+          "linear",
+          0.5,
+          0,
+          0.5,
+          1,
+          0,
+          "rgba(255,59,59,0.8)",
+          1,
+          "rgb(255,94,94)"
+        ],
+        [
+          "linear",
+          0.5,
+          0,
+          0.5,
+          1,
+          0,
+          "rgba(23, 166, 255, 0.80)",
+          1,
+          "rgba(23, 131, 255, 0.3)"
+        ],
+        [
+          "linear",
+          0.5,
+          0,
+          0.5,
+          1,
+          0,
+          "rgba(185, 171, 255, 0.8)",
+          1,
+          "rgba(123, 98, 255, 0.3)"
+        ]
+      ],
+      "centerY": 0.55,
+      "innerRadius": {
+        "func": "__ht__function(data, view) {\nvar hover = data.a(\"hover\")\nreturn 0.5-hover * 0.1\n}",
+        "value": 0.5
+      },
+      "outerRadius": {
+        "func": "__ht__function(data, view) {\nvar hover = data.a(\"hover\")\nreturn 0.7+hover * 0.06\n}",
+        "value": 0.7
+      },
+      "barHeight": 12,
+      "offset": {
+        "func": "__ht__function(data, view) {\nvar hover = data.a(\"hover\")\nreturn hover * 6\n}"
+      },
+      "scale": 1.2,
+      "startAngle": 45,
+      "transition": {
+        "enabled": true,
+        "duration": 100
+      },
+      "itemStyle": {
+        "topFaceBlacknessValue": 0,
+        "bottomFaceBlacknessValue": 0,
+        "innerFaceBlacknessValue": 0,
+        "outerFaceBlacknessValue": 0,
+        "startFaceBlacknessValue": 0,
+        "endFaceBlacknessValue": 0,
+        "topFaceBorderWidth": 0,
+        "innerFaceBorderColor": [
+          "linear",
+          0,
+          0.5,
+          1,
+          0.5,
+          0,
+          "rgba(255,255,255,0)",
+          0.5,
+          "rgba(255,255,255,0.5)",
+          1,
+          "rgba(255,255,255,0)"
+        ],
+        "innerFaceBorderWidth": 1,
+        "outerFaceBorderColor": [
+          "linear",
+          0,
+          0.5,
+          1,
+          0.5,
+          0,
+          "rgba(255,255,255,0)",
+          0.5,
+          "rgba(255,255,255,0.5)",
+          1,
+          "rgba(255,255,255,0)"
+        ],
+        "outerFaceBorderWidth": 1
+      },
+      "outerLabelStyle": {
+        "visible": false,
+        "rotate": 0,
+        "rotateType": "fromRotate",
+        "font": "14px arial, sans-serif",
+        "percentPrecision": 2,
+        "overflow": "clip",
+        "ellipsis": "...",
+        "alignTo": "none",
+        "edgeDistance": 0,
+        "distanceToLabelLine": 5,
+        "borderWidth": 0,
+        "borderDashOffset": 0,
+        "cornerRadius": 0,
+        "shadowBlur": 6,
+        "shadowOffsetX": 3,
+        "shadowOffsetY": 3
+      },
+      "hoverStyle": {
+        "offset": 0,
+        "focusable": false,
+        "blurOpacity": 0.5,
+        "cursor": "pointer"
+      },
+      "selectStyle": {
+        "offset": 0
+      },
+      "toolTipImage": "symbols/Drawing/图表/悬浮提示_01.json",
+      "getToolTipSize": "__ht__function(info, data, view) {return {width:200,height:40}}",
+      "getToolTipAttr": "__ht__function(info, data, view) {return {\n    name: info.name,\n    value:info.value\n}}",
+      "handleEvent": {
+        "func": "attr@handleEvent"
+      }
+    },
+    {
+      "type": "image",
+      "name": "symbols/Drawing/三角.json",
+      "opacity": 0.4,
+      "layoutH": "left",
+      "displayName": "三角",
+      "rect": [
+        140,
+        98,
+        64,
+        128
+      ]
+    },
+    {
+      "type": "shape",
+      "borderWidth": 1,
+      "fillRule": "evenodd",
+      "gradientPack": [
+        "radial",
+        0.5,
+        0,
+        1.30632,
+        0.3087,
+        "rgba(92,143,255,0.00)",
+        1,
+        "rgba(145,211,255,0.80)"
+      ],
+      "borderGradientPack": [
+        "linear",
+        0.5,
+        0.5,
+        0.5,
+        1,
+        0.14783,
+        "rgba(69,174,255,0.00)",
+        0.97391,
+        "rgb(230,247,255)"
+      ],
+      "pixelPerfect": true,
+      "layoutH": "left",
+      "layoutV": "center",
+      "anchorY": 0.45522,
+      "scaleX": 1.2,
+      "rotation": {
+        "func": "__ht__function(data, view) {\nvar hover = data.a(\"hover\")\nreturn -Math.PI/6 + hover * Math.PI/3\n}",
+        "value": -0.5236
+      },
+      "points": [
+        111.05053,
+        74.25441,
+        137.56021,
+        74.25441,
+        159.05053,
+        95.74474,
+        159.05053,
+        122.25441,
+        159.05053,
+        148.76409,
+        137.56021,
+        170.25441,
+        111.05053,
+        170.25441,
+        84.54085,
+        170.25441,
+        63.05053,
+        148.76409,
+        63.05053,
+        122.25441,
+        63.05053,
+        95.74474,
+        84.54085,
+        74.25441,
+        111.05053,
+        74.25441
+      ],
+      "segments": [
+        1,
+        4,
+        4,
+        4,
+        4,
+        5
+      ]
+    },
+    {
+      "type": "shape",
+      "borderWidth": 1,
+      "fillRule": "evenodd",
+      "gradientPack": [
+        "radial",
+        0.5,
+        0,
+        1.30632,
+        0.3087,
+        "rgba(92,160,255,0.00)",
+        1,
+        "rgba(145,226,255,0.8)"
+      ],
+      "borderGradientPack": [
+        "linear",
+        0.5,
+        0.5,
+        0.5,
+        1,
+        0.14783,
+        "rgba(69,174,255,0.00)",
+        0.97391,
+        "rgb(128,215,255)"
+      ],
+      "pixelPerfect": true,
+      "layoutH": "left",
+      "layoutV": "center",
+      "anchorY": 0.56438,
+      "scaleX": 1.2,
+      "rotation": {
+        "func": "__ht__function(data, view) {\nvar hover = data.a(\"hover\")\nreturn -Math.PI/6 + hover * Math.PI/3\n}",
+        "value": -0.5236
+      },
+      "points": [
+        111.05411,
+        81.84143,
+        128.72723,
+        81.84143,
+        143.05411,
+        96.16832,
+        143.05411,
+        113.84143,
+        143.05411,
+        131.51455,
+        128.72723,
+        145.84143,
+        111.05411,
+        145.84143,
+        93.38099,
+        145.84143,
+        79.05411,
+        131.51455,
+        79.05411,
+        113.84143,
+        79.05411,
+        96.16832,
+        93.38099,
+        81.84143,
+        111.05411,
+        81.84143
+      ],
+      "segments": [
+        1,
+        4,
+        4,
+        4,
+        4,
+        5
+      ]
+    },
+    {
+      "type": "ht.drawing.commonAnimation",
+      "layoutH": "left",
+      "displayName": "commonAnimation",
+      "anchorY": 0.54779,
+      "scaleX": 1.2,
+      "rotation": {
+        "func": "__ht__function(data, view) {\nvar hover = data.a(\"hover\")\nreturn -Math.PI/6 + hover * Math.PI/3\n}",
+        "value": -0.5236
+      },
+      "rect": [
+        67.0925,
+        69.82261,
+        88,
+        88
+      ],
+      "image": "symbols/Drawing/旋转6.json",
+      "padding": [
+        0
+      ]
+    },
+    {
+      "type": "ht.drawing.chartLegend",
+      "layoutH": "leftright",
+      "layoutV": "center",
+      "displayName": "chartLegend",
+      "anchorX": 1,
+      "rect": {
+        "func": "__ht__function(data, view) {\nvar hover = data.a(\"hover\")\nreturn [212+hover * 40,8,236,240]\n}",
+        "value": [
+          212,
+          8,
+          236,
+          240
+        ]
+      },
+      "onClick": "__ht__function(event, data, view, point, width, height) {return ht.drawing.chartLegendInteractor.onClick.apply(this, arguments);}",
+      "onDoubleClick": "__ht__function(event, data, view, point, width, height) {return ht.drawing.chartLegendInteractor.onDoubleClick.apply(this, arguments);}",
+      "onContextMenu": "__ht__function(event, data, view, point, width, height) {return ht.drawing.chartLegendInteractor.onContextMenu.apply(this, arguments);}",
+      "onDown": "__ht__function(event, data, view, point, width, height) {return ht.drawing.chartLegendInteractor.onDown.apply(this, arguments);}",
+      "onUp": "__ht__function(event, data, view, point, width, height) {return ht.drawing.chartLegendInteractor.onUp.apply(this, arguments);}",
+      "onMove": "__ht__function(event, data, view, point, width, height) {return ht.drawing.chartLegendInteractor.onMove.apply(this, arguments);}",
+      "onEnter": "__ht__function(event, data, view, point, width, height) {return ht.drawing.chartLegendInteractor.onEnter.apply(this, arguments);}",
+      "onHover": "__ht__function(event, data, view, point, width, height) {return ht.drawing.chartLegendInteractor.onHover.apply(this, arguments);}",
+      "onLeave": "__ht__function(event, data, view, point, width, height) {return ht.drawing.chartLegendInteractor.onLeave.apply(this, arguments);}",
+      "onBeginDrag": "__ht__function(event, data, view, point, width, height) {return ht.drawing.chartLegendInteractor.onBeginDrag.apply(this, arguments);}",
+      "onDrag": "__ht__function(event, data, view, point, width, height) {return ht.drawing.chartLegendInteractor.onDrag.apply(this, arguments);}",
+      "onEndDrag": "__ht__function(event, data, view, point, width, height) {return ht.drawing.chartLegendInteractor.onEndDrag.apply(this, arguments);}",
+      "onScroll": "__ht__function(event, data, view, point, width, height) {return ht.drawing.chartLegendInteractor.onScroll.apply(this, arguments);}",
+      "dataModel": {
+        "func": "attr@dataModel",
+        "value": "__ht__dataModel{\"v\":\"7.2.7\",\"p\":{\"autoAdjustIndex\":true,\"hierarchicalRendering\":false},\"d\":[{\"c\":\"ht.Data\",\"i\":25,\"p\":{\"displayName\":\"名称1\"},\"a\":{\"value\":10}},{\"c\":\"ht.Data\",\"i\":26,\"p\":{\"displayName\":\"名称2\"},\"a\":{\"value\":4}},{\"c\":\"ht.Data\",\"i\":27,\"p\":{\"displayName\":\"名称3\"},\"a\":{\"value\":12}}]}"
+      },
+      "align": "left",
+      "hGap": 0,
+      "vGap": 48,
+      "colors": [
+        "rgb(94,182,255)",
+        "rgb(184,184,197)",
+        "rgb(149,219,191)",
+        "rgb(251,150,150)",
+        "rgb(252,182,154)",
+        "rgb(98,245,242)",
+        "#68d48f",
+        "rgb(138,117,255)"
+      ],
+      "padding": [
+        0
+      ],
+      "labelStyle": {
+        "font": "14px arial, sans-serif",
+        "percentPrecision": 2,
+        "overflow": "clip",
+        "ellipsis": "...",
+        "padding": [
+          0
+        ],
+        "width": 168,
+        "height": 44,
+        "draw": "__ht__function(g, info, data, view) {var node = new ht.Data();\nnode.a(\"name\",info.data.getDisplayName())\nnode.a(\"value\",info.data.a(\"value\"));\nnode.a(\"percent\",info.data.a(\"percent\"));\nnode.a(\"unit\",\" \");\nnode.a(\"color\",info.params.colors[info.index]);\n\nvar offset = 0\nvar hover = data.a(\"hover\")||0\nif (info.index == 1)\noffset = 40 - hover * 40\nif (info.index == 2)\noffset = 8 - hover * 8\nht.Default.drawImage(g,ht.Default.getImage('symbols/Drawing/图表/图例_01.json'), info.rect.x + offset, info.rect.y, info.rect.width, info.rect.height, node, null, null);}",
+        "borderWidth": 0,
+        "borderDashOffset": 0,
+        "cornerRadius": [
+          0
+        ]
+      },
+      "iconStyle": {
+        "orientation": "left",
+        "iconBlend": true,
+        "width": 0,
+        "height": 0,
+        "cornerRadius": [
+          0
+        ],
+        "gap": 0
+      }
+    },
+    {
+      "type": "text",
+      "text": {
+        "func": "attr@name",
+        "value": "名称"
+      },
+      "align": "center",
+      "color": "rgb(255,255,255)",
+      "font": "Italic bold 18px simhei",
+      "pixelPerfect": true,
+      "layoutH": "left",
+      "layoutV": "center",
+      "rect": [
+        57.2,
+        94.75026,
+        100,
+        40
+      ]
+    }
+  ]
+}

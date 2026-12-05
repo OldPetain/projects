@@ -1,0 +1,7 @@
+-- 实验数据库初始化。OLTP 与数据仓库物理隔离。
+CREATE DATABASE IF NOT EXISTS edu_oltp
+  CHARACTER SET utf8mb4 COLLATE utf8mb4_0900_ai_ci;
+
+CREATE DATABASE IF NOT EXISTS edu_dw
+  CHARACTER SET utf8mb4 COLLATE utf8mb4_0900_ai_ci;
+

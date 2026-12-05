@@ -1,0 +1,50 @@
+{
+  "modified": "Wed Apr 16 2025 15:20:42 GMT+0800 (中国标准时间)",
+  "background": "rgba(79, 79, 79, 1)",
+  "dataBindings": [],
+  "width": 140,
+  "height": 140,
+  "animation": {
+    "1732182929517461": {
+      "未命名_0": {
+        "s_angle": [
+          0,
+          0,
+          0,
+          0,
+          400,
+          6.28319,
+          0,
+          0
+        ],
+        "r": true,
+        "e": 400
+      }
+    }
+  },
+  "comps": [
+    {
+      "type": "arc",
+      "borderWidth": 1,
+      "borderColor": "rgba(151, 151, 151, 1)",
+      "borderGradientPack": [
+        "linear",
+        1,
+        0.5,
+        0,
+        0.5,
+        0,
+        "rgb(92,173,255)",
+        1,
+        "rgba(0,81,255,0.00)"
+      ],
+      "arcClose": false,
+      "rect": [
+        0.5,
+        0.5,
+        139,
+        139
+      ]
+    }
+  ]
+}

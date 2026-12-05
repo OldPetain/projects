@@ -1,0 +1,52 @@
+{
+  "modified": "Tue May 20 2025 17:57:07 GMT+0800 (GMT+08:00)",
+  "dataBindings": [
+    {
+      "attr": "wether",
+      "valueType": "Multiline"
+    }
+  ],
+  "width": 320,
+  "height": 360,
+  "fitSize": true,
+  "comps": [
+    {
+      "type": "image",
+      "stretch": "uniform",
+      "name": "symbols/Drawing/empty简.json",
+      "layoutH": "leftright",
+      "layoutV": "topbottom",
+      "displayName": "empty",
+      "rect": [
+        0,
+        0,
+        320,
+        320
+      ]
+    },
+    {
+      "type": "text",
+      "text": {
+        "func": "attr@wether",
+        "value": "暂无数据"
+      },
+      "align": "center",
+      "color": "#a6e4ff",
+      "font": "16px SourceHanSansCN-Regular",
+      "pixelPerfect": true,
+      "layoutH": "center",
+      "layoutV": "bottom",
+      "shadowColor": "rgb(10,53,112)",
+      "shadowBlur": 0,
+      "shadowOffsetX": 0,
+      "shadowOffsetY": 4,
+      "anchorX": 0,
+      "rect": [
+        124,
+        320,
+        72,
+        32
+      ]
+    }
+  ]
+}

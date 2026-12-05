@@ -1,0 +1,32 @@
+{
+  "modified": "Wed May 27 2020 11:37:17 GMT+0800 (中国标准时间)",
+  "width": 16,
+  "height": 16,
+  "comps": [
+    {
+      "type": "oval",
+      "background": "#FEB64D",
+      "borderWidth": 1,
+      "borderColor": "rgb(124,145,155)",
+      "pixelPerfect": true,
+      "rect": [
+        1,
+        1,
+        14,
+        14
+      ]
+    },
+    {
+      "type": "text",
+      "text": "L",
+      "align": "center",
+      "rect": [
+        0.38365,
+        1,
+        15.61635,
+        15
+      ]
+    }
+  ],
+  "prefix": ""
+}

@@ -1,0 +1,272 @@
+{
+  "modified": "Tue Apr 08 2025 18:14:10 GMT+0800 (GMT+08:00)",
+  "background": "rgb(0,0,0)",
+  "dataBindings": [
+    {
+      "attr": "direction",
+      "valueType": "String",
+      "name": "editor.valuetype.direction",
+      "extraInfo": {
+        "enum": {
+          "values": [
+            "left",
+            "right",
+            "pingpong"
+          ],
+          "i18nLabels": [
+            "drawing.toleft",
+            "drawing.toright",
+            "drawing.pingpong"
+          ]
+        }
+      }
+    },
+    {
+      "attr": "speed",
+      "valueType": "PositiveNumber",
+      "name": "drawing.speed"
+    }
+  ],
+  "width": 254,
+  "height": 18,
+  "fitSize": true,
+  "comps": [
+    {
+      "type": "shape",
+      "gradientPack": [
+        "linear",
+        0,
+        0.5,
+        1,
+        0.5,
+        0,
+        "#20232a",
+        0,
+        "#21242b",
+        0.13,
+        "#383d48",
+        0.26,
+        "#494f5c",
+        0.38,
+        "#545a69",
+        0.5,
+        "#575e6d",
+        0.62,
+        "#545a69",
+        0.74,
+        "#494f5c",
+        0.87,
+        "#383d48",
+        1,
+        "#21242b",
+        1,
+        "#20232a"
+      ],
+      "pixelPerfect": true,
+      "points": [
+        62.77473,
+        0,
+        218.26928,
+        0,
+        218.26928,
+        0,
+        218.26928,
+        0,
+        218.26928,
+        11.99804,
+        218.26928,
+        11.99804,
+        218.26928,
+        11.99804,
+        62.77473,
+        11.99804,
+        62.77473,
+        11.99804,
+        62.77473,
+        11.99804,
+        62.77473,
+        0,
+        62.77473,
+        0,
+        62.77473,
+        0
+      ],
+      "segments": [
+        1,
+        2,
+        3,
+        2,
+        3,
+        2,
+        3,
+        2,
+        3,
+        5
+      ]
+    },
+    {
+      "type": "shape",
+      "background": "#20232a",
+      "pixelPerfect": true,
+      "points": [
+        62.77473,
+        0.99984,
+        218.26928,
+        0.99984,
+        218.26928,
+        0.99984,
+        218.26928,
+        0.99984,
+        218.26928,
+        10.9982,
+        218.26928,
+        10.9982,
+        218.26928,
+        10.9982,
+        62.77473,
+        10.9982,
+        62.77473,
+        10.9982,
+        62.77473,
+        10.9982,
+        62.77473,
+        0.99984,
+        62.77473,
+        0.99984,
+        62.77473,
+        0.99984
+      ],
+      "segments": [
+        1,
+        2,
+        3,
+        2,
+        3,
+        2,
+        3,
+        2,
+        3,
+        5
+      ]
+    },
+    {
+      "type": "ht.drawing.marquee",
+      "displayName": "marquee",
+      "rect": [
+        59.76845,
+        -1.38058,
+        139.88888,
+        15.23914
+      ],
+      "onClick": "__ht__function(event, data, view, point, width, height) {return ht.drawing.marqueeInteractor.onClick.apply(this, arguments);}",
+      "onDoubleClick": "__ht__function(event, data, view, point, width, height) {return ht.drawing.marqueeInteractor.onDoubleClick.apply(this, arguments);}",
+      "onContextMenu": "__ht__function(event, data, view, point, width, height) {return ht.drawing.marqueeInteractor.onContextMenu.apply(this, arguments);}",
+      "onDown": "__ht__function(event, data, view, point, width, height) {return ht.drawing.marqueeInteractor.onDown.apply(this, arguments);}",
+      "onUp": "__ht__function(event, data, view, point, width, height) {return ht.drawing.marqueeInteractor.onUp.apply(this, arguments);}",
+      "onMove": "__ht__function(event, data, view, point, width, height) {return ht.drawing.marqueeInteractor.onMove.apply(this, arguments);}",
+      "onEnter": "__ht__function(event, data, view, point, width, height) {return ht.drawing.marqueeInteractor.onEnter.apply(this, arguments);}",
+      "onHover": "__ht__function(event, data, view, point, width, height) {return ht.drawing.marqueeInteractor.onHover.apply(this, arguments);}",
+      "onLeave": "__ht__function(event, data, view, point, width, height) {return ht.drawing.marqueeInteractor.onLeave.apply(this, arguments);}",
+      "onBeginDrag": "__ht__function(event, data, view, point, width, height) {return ht.drawing.marqueeInteractor.onBeginDrag.apply(this, arguments);}",
+      "onDrag": "__ht__function(event, data, view, point, width, height) {return ht.drawing.marqueeInteractor.onDrag.apply(this, arguments);}",
+      "onEndDrag": "__ht__function(event, data, view, point, width, height) {return ht.drawing.marqueeInteractor.onEndDrag.apply(this, arguments);}",
+      "onScroll": "__ht__function(event, data, view, point, width, height) {return ht.drawing.marqueeInteractor.onScroll.apply(this, arguments);}",
+      "iconConfig": [
+        {
+          "icon": "symbols/图标库/IoT设备/水泥厂/粒子.json",
+          "width": 68,
+          "height": 6,
+          "gap": 6
+        }
+      ],
+      "direction": {
+        "func": "attr@direction"
+      },
+      "connect": true,
+      "connectGap": 0,
+      "speed": {
+        "func": "attr@speed",
+        "value": 0.8
+      }
+    },
+    {
+      "type": "shape",
+      "gradientPack": [
+        "linear",
+        0.49987,
+        0,
+        0.49987,
+        1.00058,
+        0,
+        "#20232a",
+        0,
+        "#21242b",
+        0.13,
+        "#383d48",
+        0.26,
+        "#494f5c",
+        0.38,
+        "#545a69",
+        0.5,
+        "#575e6d",
+        0.62,
+        "#545a69",
+        0.74,
+        "#494f5c",
+        0.87,
+        "#383d48",
+        1,
+        "#21242b",
+        1,
+        "#20232a"
+      ],
+      "pixelPerfect": true,
+      "layoutH": "right",
+      "points": [
+        218.26928,
+        17.29717,
+        202.59184,
+        17.29717,
+        181.04537,
+        0,
+        218.26928,
+        0,
+        218.26928,
+        17.29717,
+        218.26928,
+        17.29717
+      ],
+      "segments": [
+        1,
+        2,
+        2,
+        2,
+        2,
+        2,
+        5
+      ]
+    },
+    {
+      "type": "rect",
+      "background": "#232F3A",
+      "borderColor": "#979797",
+      "rect": [
+        218.26928,
+        2.73898,
+        35.73072,
+        7
+      ]
+    },
+    {
+      "type": "rect",
+      "background": "#232F3A",
+      "borderColor": "#979797",
+      "rect": [
+        0,
+        2.73898,
+        62.77472,
+        7
+      ]
+    }
+  ]
+}

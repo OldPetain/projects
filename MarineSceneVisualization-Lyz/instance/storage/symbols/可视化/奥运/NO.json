@@ -1,0 +1,74 @@
+{
+  "modified": "Wed Aug 21 2024 15:00:44 GMT+0800 (GMT+08:00)",
+  "dataBindings": [
+    {
+      "attr": "rank",
+      "valueType": "Multiline"
+    }
+  ],
+  "width": 53.28201,
+  "height": 53.28201,
+  "comps": [
+    {
+      "type": "oval",
+      "background": "#D8D8D8",
+      "borderWidth": 3,
+      "borderColor": "#979797",
+      "gradientPack": [
+        "linear",
+        0.5,
+        0,
+        0.5,
+        1,
+        0,
+        "rgb(255,255,255)",
+        0.33945,
+        "rgba(254,254,254,0.87)",
+        1,
+        "rgba(255,255,255,0.00)"
+      ],
+      "borderGradientPack": [
+        "linear",
+        0.5,
+        0,
+        0.5,
+        1,
+        0,
+        "rgba(255,255,255,0.00)",
+        1,
+        "rgba(255,255,255,0.50)"
+      ],
+      "pixelPerfect": true,
+      "layoutH": "scale",
+      "layoutV": "scale",
+      "shadowColor": "rgba(17,0,255,0.29)",
+      "shadowBlur": 8,
+      "shadowOffsetY": 6,
+      "rect": [
+        0,
+        0,
+        53.28201,
+        53.28201
+      ]
+    },
+    {
+      "type": "text",
+      "text": {
+        "func": "attr@rank",
+        "value": "1"
+      },
+      "align": "center",
+      "color": "rgb(62,64,128)",
+      "font": "bold 24px Arial",
+      "layoutH": "leftright",
+      "layoutV": "topbottom",
+      "displayName": "",
+      "rect": [
+        16.71827,
+        7.67905,
+        19.84547,
+        37.9239
+      ]
+    }
+  ]
+}

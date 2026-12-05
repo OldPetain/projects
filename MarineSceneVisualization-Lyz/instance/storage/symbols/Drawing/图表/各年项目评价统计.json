@@ -1,0 +1,1570 @@
+{
+  "modified": "Mon Apr 21 2025 15:51:27 GMT+0800 (中国标准时间)",
+  "background": "rgb(0,0,0)",
+  "dataBindings": [
+    {
+      "attr": "name1",
+      "valueType": "Multiline"
+    },
+    {
+      "attr": "value1",
+      "valueType": "Number"
+    },
+    {
+      "attr": "unit1",
+      "valueType": "String"
+    },
+    {
+      "attr": "value2",
+      "valueType": "Number"
+    },
+    {
+      "attr": "name2",
+      "valueType": "Multiline"
+    },
+    {
+      "attr": "unit2",
+      "valueType": "String"
+    },
+    {
+      "attr": "name3",
+      "valueType": "Multiline"
+    },
+    {
+      "attr": "value3",
+      "valueType": "Number"
+    },
+    {
+      "attr": "unit3",
+      "valueType": "String"
+    },
+    {
+      "attr": "name4",
+      "valueType": "Multiline"
+    },
+    {
+      "attr": "value4",
+      "valueType": "Number"
+    },
+    {
+      "attr": "unit4",
+      "valueType": "String"
+    }
+  ],
+  "xAlignmentGuides": [
+    -293
+  ],
+  "width": 448,
+  "height": 256,
+  "fitSize": true,
+  "interactive": true,
+  "animation": {
+    "animationVersion": "0.18",
+    "1649745653292249": {
+      "未命名_0": {
+        "s_angle": [
+          {
+            "animationType": "s_angle",
+            "time": 0,
+            "value": 0,
+            "animationCurve": "Sine.easeInOut"
+          },
+          {
+            "animationType": "s_angle",
+            "time": 200,
+            "value": 6.28319
+          }
+        ],
+        "repeat": true,
+        "endTime": 200
+      }
+    },
+    "1647573602960851": {
+      "未命名_0": {
+        "s_angle": [
+          {
+            "animationType": "s_angle",
+            "time": 0,
+            "value": 0
+          },
+          {
+            "animationType": "s_angle",
+            "time": 200,
+            "value": 1.5708
+          }
+        ],
+        "repeat": true,
+        "endTime": 200
+      }
+    },
+    "1641811009240866": {
+      "未命名_0": {
+        "s_angle": [
+          {
+            "animationType": "s_angle",
+            "time": 0,
+            "value": -6.28319
+          },
+          {
+            "animationType": "s_angle",
+            "time": 200,
+            "value": 0
+          }
+        ],
+        "repeat": true,
+        "endTime": 200
+      }
+    },
+    "1641811039357462": {
+      "未命名_0": {
+        "s_angle": [
+          {
+            "animationType": "s_angle",
+            "time": 0,
+            "value": 6.28319
+          },
+          {
+            "animationType": "s_angle",
+            "time": 200,
+            "value": 0
+          }
+        ],
+        "repeat": true,
+        "endTime": 200
+      }
+    },
+    "1641811009240137": {
+      "未命名_0": {
+        "s_angle": [
+          {
+            "animationType": "s_angle",
+            "time": 0,
+            "value": -3.14159
+          },
+          {
+            "animationType": "s_angle",
+            "time": 200,
+            "value": 3.14159
+          }
+        ],
+        "repeat": true,
+        "endTime": 200
+      }
+    },
+    "1643452756033880": {
+      "未命名_0": {
+        "s_angle": [
+          {
+            "animationType": "s_angle",
+            "time": 0,
+            "value": 0
+          },
+          {
+            "animationType": "s_angle",
+            "time": 200,
+            "value": -6.28319
+          }
+        ],
+        "repeat": true,
+        "endTime": 200
+      }
+    },
+    "1643452593080205": {
+      "未命名_0": {
+        "s_angle": [
+          {
+            "animationType": "s_angle",
+            "time": 0,
+            "value": 0
+          },
+          {
+            "animationType": "s_angle",
+            "time": 200,
+            "value": 6.28319
+          }
+        ],
+        "repeat": true,
+        "endTime": 200
+      }
+    },
+    "1647573660807542": {
+      "未命名_0": {
+        "s_opacity": [
+          {
+            "animationType": "s_opacity",
+            "time": 0,
+            "value": 1
+          },
+          {
+            "animationType": "s_opacity",
+            "time": 20,
+            "value": 0
+          },
+          {
+            "animationType": "s_opacity",
+            "time": 40,
+            "value": 1
+          },
+          {
+            "animationType": "s_opacity",
+            "time": 60,
+            "value": 0
+          },
+          {
+            "animationType": "s_opacity",
+            "time": 80,
+            "value": 1
+          },
+          {
+            "animationType": "s_opacity",
+            "time": 100,
+            "value": 0
+          },
+          {
+            "animationType": "s_opacity",
+            "time": 120,
+            "value": 1
+          }
+        ],
+        "repeat": true,
+        "endTime": 200
+      }
+    },
+    "1649746437532412": {
+      "未命名_0": {
+        "s_angle": [
+          {
+            "animationType": "s_angle",
+            "time": 0,
+            "value": 6.28319
+          },
+          {
+            "animationType": "s_angle",
+            "time": 200,
+            "value": 0
+          }
+        ],
+        "repeat": true,
+        "endTime": 200
+      }
+    },
+    "1732619411211128": {
+      "未命名_1": {
+        "s_move": [
+          0,
+          {
+            "x": 160,
+            "y": 90,
+            "w": 0,
+            "h": 0,
+            "ax": 0.5,
+            "ay": 0.5
+          },
+          "Quad.easeIn",
+          0,
+          80,
+          {
+            "x": 160,
+            "y": 90,
+            "w": 200,
+            "h": 200,
+            "ax": 0.5,
+            "ay": 0.5
+          },
+          0,
+          0
+        ],
+        "s_opacity": [
+          0,
+          0,
+          0,
+          0,
+          40,
+          1,
+          0,
+          0,
+          80,
+          0,
+          0,
+          0
+        ],
+        "r": true,
+        "e": 140
+      }
+    },
+    "1732619411211717": {
+      "未命名_0": {
+        "s_angle": [
+          0,
+          0,
+          "Quart.easeInOut",
+          0,
+          400,
+          12.56637,
+          0,
+          0
+        ],
+        "r": true,
+        "e": 400
+      }
+    }
+  },
+  "comps": [
+    {
+      "type": "roundRect",
+      "background": "rgb(0,0,0)",
+      "borderColor": "#979797",
+      "gradientPack": [
+        "linear",
+        0,
+        0.5,
+        1,
+        0.5,
+        0,
+        "rgba(39,123,227,0.80)",
+        1,
+        "rgba(37,94,217,0.00)"
+      ],
+      "opacity": 0.2,
+      "anchorX": 0,
+      "anchorY": 0,
+      "rect": [
+        0,
+        18,
+        219,
+        105
+      ]
+    },
+    {
+      "type": "roundRect",
+      "background": "rgb(0,0,0)",
+      "borderColor": "#979797",
+      "gradientPack": [
+        "linear",
+        0,
+        0.5,
+        1,
+        0.5,
+        0,
+        "rgba(37,94,217,0.00)",
+        1,
+        "rgba(39,123,227,0.80)"
+      ],
+      "opacity": 0.2,
+      "anchorX": 1,
+      "anchorY": 0,
+      "rect": [
+        229,
+        18,
+        219,
+        105
+      ]
+    },
+    {
+      "type": "roundRect",
+      "background": "rgb(0,0,0)",
+      "borderColor": "#979797",
+      "gradientPack": [
+        "linear",
+        0,
+        0.5,
+        1,
+        0.5,
+        0,
+        "rgba(37,94,217,0.00)",
+        1,
+        "rgba(39,123,227,0.80)"
+      ],
+      "opacity": 0.2,
+      "anchorX": 1,
+      "anchorY": 0,
+      "rect": [
+        229,
+        133,
+        219,
+        105
+      ]
+    },
+    {
+      "type": "roundRect",
+      "background": "rgb(0,0,0)",
+      "borderColor": "#979797",
+      "gradientPack": [
+        "linear",
+        0,
+        0.5,
+        1,
+        0.5,
+        0,
+        "rgba(39,123,227,0.80)",
+        1,
+        "rgba(37,94,217,0.00)"
+      ],
+      "opacity": 0.2,
+      "anchorX": 0,
+      "anchorY": 0,
+      "rect": [
+        0,
+        133,
+        219,
+        105
+      ]
+    },
+    {
+      "type": "oval",
+      "background": "#D8D8D8",
+      "borderColor": "rgb(189,189,189)",
+      "gradientPack": [
+        "radial",
+        0.5,
+        0,
+        1.30632,
+        0,
+        "rgba(54,154,255,0.80)",
+        0.6913,
+        "rgba(92,143,255,0.00)"
+      ],
+      "borderGradientPack": [
+        "linear",
+        0.5,
+        1,
+        0.5,
+        0,
+        0,
+        "rgba(255,255,255,0.4)",
+        0.23478,
+        "rgba(255,255,255,0.00)",
+        0.5087,
+        "rgba(255,255,255,0.70)",
+        0.76522,
+        "rgba(255,255,255,0.4)",
+        1,
+        "rgba(255,255,255,0.8)"
+      ],
+      "opacity": 0.5,
+      "layoutH": "center",
+      "layoutV": "center",
+      "shadowColor": "rgb(255,255,255)",
+      "shadowBlur": 8,
+      "shadowOffsetX": 0,
+      "shadowOffsetY": 0,
+      "rect": [
+        134,
+        38,
+        180,
+        180
+      ]
+    },
+    {
+      "type": "shape",
+      "background": "rgba(255,60,0,0)",
+      "borderColor": "#979797",
+      "gradient": "radial.center",
+      "gradientColor": "rgb(255,206,10)",
+      "fillRule": "evenodd",
+      "gradientPack": [
+        "radial",
+        0.5,
+        0.5,
+        0.5,
+        0.65217,
+        "rgb(250,199,70)",
+        1,
+        "rgba(255,117,48,0)"
+      ],
+      "pixelPerfect": true,
+      "opacity": 0,
+      "layoutH": "center",
+      "layoutV": "center",
+      "prefix": "1647573099940620",
+      "points": [
+        254,
+        88,
+        254,
+        88,
+        254,
+        88,
+        254,
+        88,
+        254,
+        88,
+        254,
+        88,
+        254,
+        88,
+        254,
+        88,
+        254,
+        88,
+        254,
+        88,
+        254,
+        88,
+        254,
+        88,
+        254,
+        88,
+        254,
+        88,
+        254,
+        88,
+        254,
+        88,
+        254,
+        88,
+        254,
+        88,
+        254,
+        88,
+        254,
+        88,
+        254,
+        88,
+        254,
+        88,
+        254,
+        88,
+        254,
+        88,
+        254,
+        88,
+        254,
+        88,
+        254,
+        88,
+        254,
+        88,
+        254,
+        88,
+        254,
+        88,
+        254,
+        88,
+        254,
+        88,
+        254,
+        88,
+        254,
+        88
+      ],
+      "segments": [
+        1,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        5,
+        1,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        5
+      ]
+    },
+    {
+      "type": "roundRect",
+      "background": "#D8D8D8",
+      "borderColor": "#979797",
+      "gradientPack": [
+        "linear",
+        0.5,
+        1,
+        0.5,
+        0,
+        0,
+        "rgba(64,132,227,0.5)",
+        1,
+        "rgb(121,185,237)"
+      ],
+      "rect": [
+        16,
+        38,
+        12,
+        12
+      ]
+    },
+    {
+      "type": "roundRect",
+      "background": "#D8D8D8",
+      "borderColor": "#979797",
+      "gradientPack": [
+        "linear",
+        0.5,
+        1,
+        0.5,
+        0,
+        0,
+        "#e9e9e9",
+        1,
+        "rgb(176,176,176)"
+      ],
+      "rect": [
+        420,
+        38,
+        12,
+        12
+      ]
+    },
+    {
+      "type": "text",
+      "text": {
+        "func": "attr@name1",
+        "value": "优秀"
+      },
+      "color": "rgb(255,255,255)",
+      "font": "16px simhei",
+      "pixelPerfect": true,
+      "opacity": 0.8,
+      "anchorX": 1,
+      "rect": [
+        38,
+        36,
+        60,
+        16
+      ]
+    },
+    {
+      "type": "text",
+      "text": {
+        "func": "attr@name2",
+        "value": "良好"
+      },
+      "color": "rgb(255,255,255)",
+      "font": "16px simhei",
+      "pixelPerfect": true,
+      "opacity": 0.8,
+      "anchorX": 1,
+      "rect": [
+        38,
+        204,
+        60,
+        16
+      ]
+    },
+    {
+      "type": "text",
+      "text": {
+        "func": "attr@name4",
+        "value": "不及格"
+      },
+      "align": "right",
+      "color": "rgb(255,255,255)",
+      "font": "16px simhei",
+      "pixelPerfect": true,
+      "opacity": 0.8,
+      "anchorX": 0,
+      "rect": [
+        350,
+        36,
+        60,
+        16
+      ]
+    },
+    {
+      "type": "text",
+      "text": {
+        "func": "attr@name3",
+        "value": "及格"
+      },
+      "align": "right",
+      "color": "rgb(255,255,255)",
+      "font": "16px simhei",
+      "pixelPerfect": true,
+      "opacity": 0.8,
+      "anchorX": 0,
+      "rect": [
+        350,
+        204,
+        60,
+        16
+      ]
+    },
+    {
+      "type": "roundRect",
+      "background": "#D8D8D8",
+      "borderColor": "#979797",
+      "gradientPack": [
+        "linear",
+        0.5,
+        1,
+        0.5,
+        0,
+        0,
+        "rgba(100,201,206,0.5)",
+        1,
+        "rgb(117,235,219)"
+      ],
+      "rect": [
+        16,
+        206,
+        12,
+        12
+      ]
+    },
+    {
+      "type": "roundRect",
+      "background": "#D8D8D8",
+      "borderColor": "#979797",
+      "gradientPack": [
+        "linear",
+        0.5,
+        1,
+        0.5,
+        0,
+        0,
+        "rgba(129,132,222,0.50)",
+        1,
+        "rgb(192,176,255)"
+      ],
+      "rect": [
+        420,
+        206,
+        12,
+        12
+      ]
+    },
+    {
+      "type": "ht.drawing.count",
+      "displayName": "count",
+      "rect": [
+        10,
+        74.5,
+        100,
+        32
+      ],
+      "value": {
+        "func": "attr@value1",
+        "value": 93
+      },
+      "unit": {
+        "func": "attr@unit1",
+        "value": "个"
+      },
+      "labelStyle": {
+        "width": 12,
+        "lineHeight": 0,
+        "color": "rgb(158,211,255)",
+        "font": "24px D-DIN-PRO-Medium",
+        "align": "center",
+        "vAlign": "middle",
+        "shadowBlur": 6,
+        "shadowOffsetX": 3,
+        "shadowOffsetY": 3
+      },
+      "unitLabelStyle": {
+        "color": "rgba(158,211,255,0.6)",
+        "font": "14px Trebuchet MS",
+        "align": "left",
+        "vAlign": "middle",
+        "offsetX": 0,
+        "offsetY": 4,
+        "shadowBlur": 6,
+        "shadowOffsetX": 3,
+        "shadowOffsetY": 3
+      }
+    },
+    {
+      "type": "ht.drawing.count",
+      "displayName": "count",
+      "rect": [
+        338,
+        74.5,
+        100,
+        32
+      ],
+      "value": {
+        "func": "attr@value4",
+        "value": 86
+      },
+      "unit": {
+        "func": "attr@unit4",
+        "value": "个"
+      },
+      "labelStyle": {
+        "width": 12,
+        "lineHeight": 0,
+        "color": "rgb(230,230,230)",
+        "font": "24px D-DIN-PRO-Medium",
+        "align": "center",
+        "vAlign": "middle",
+        "shadowBlur": 6,
+        "shadowOffsetX": 3,
+        "shadowOffsetY": 3
+      },
+      "unitLabelStyle": {
+        "color": "rgba(230,230,230,0.6)",
+        "font": "14px Trebuchet MS",
+        "align": "left",
+        "vAlign": "middle",
+        "offsetX": 0,
+        "offsetY": 4,
+        "shadowBlur": 6,
+        "shadowOffsetX": 3,
+        "shadowOffsetY": 3
+      }
+    },
+    {
+      "type": "ht.drawing.count",
+      "displayName": "count",
+      "rect": [
+        10,
+        149.5,
+        100,
+        32
+      ],
+      "value": {
+        "func": "attr@value2",
+        "value": 55
+      },
+      "unit": {
+        "func": "attr@unit2",
+        "value": "个"
+      },
+      "labelStyle": {
+        "width": 12,
+        "lineHeight": 0,
+        "color": "rgb(138,227,215)",
+        "font": "24px D-DIN-PRO-Medium",
+        "align": "center",
+        "vAlign": "middle",
+        "shadowBlur": 6,
+        "shadowOffsetX": 3,
+        "shadowOffsetY": 3
+      },
+      "unitLabelStyle": {
+        "color": "rgba(138,227,215,0.6)",
+        "font": "14px Trebuchet MS",
+        "align": "left",
+        "vAlign": "middle",
+        "offsetX": 0,
+        "offsetY": 4,
+        "shadowBlur": 6,
+        "shadowOffsetX": 3,
+        "shadowOffsetY": 3
+      }
+    },
+    {
+      "type": "ht.drawing.count",
+      "displayName": "count",
+      "rect": [
+        338,
+        149.5,
+        100,
+        32
+      ],
+      "value": {
+        "func": "attr@value3",
+        "value": 65
+      },
+      "unit": {
+        "func": "attr@unit3",
+        "value": "个"
+      },
+      "labelStyle": {
+        "width": 12,
+        "lineHeight": 0,
+        "color": "rgb(187,172,250)",
+        "font": "24px D-DIN-PRO-Medium",
+        "align": "center",
+        "vAlign": "middle",
+        "shadowBlur": 6,
+        "shadowOffsetX": 3,
+        "shadowOffsetY": 3
+      },
+      "unitLabelStyle": {
+        "color": "rgba(187,172,250,0.6)",
+        "font": "14px Trebuchet MS",
+        "align": "left",
+        "vAlign": "middle",
+        "offsetX": 0,
+        "offsetY": 4,
+        "shadowBlur": 6,
+        "shadowOffsetX": 3,
+        "shadowOffsetY": 3
+      }
+    },
+    {
+      "type": "ht.drawing.commonAnimation",
+      "displayName": "commonAnimation",
+      "rect": [
+        136,
+        40,
+        176,
+        176
+      ],
+      "image": "symbols/Drawing/图表/旋转1.json",
+      "padding": [
+        0
+      ],
+      "rotateStep": 0.03491,
+      "opacityEnabled": true,
+      "opacityStep": 0.02,
+      "opacityValues": [
+        0.5,
+        1
+      ]
+    },
+    {
+      "type": "ht.drawing.commonAnimation",
+      "displayName": "commonAnimation",
+      "rect": [
+        124,
+        28,
+        200,
+        200
+      ],
+      "image": "symbols/Drawing/图表/旋转2.json",
+      "padding": [
+        0
+      ],
+      "rotateStep": -0.00698,
+      "opacityEnabled": true,
+      "opacityStep": 0.02,
+      "opacityValues": [
+        0.5,
+        1
+      ]
+    },
+    {
+      "type": "oval",
+      "borderColor": "rgb(189,189,189)",
+      "borderGradientPack": [
+        "linear",
+        0.5,
+        1,
+        0.5,
+        0,
+        0,
+        "rgba(255,255,255,0.4)",
+        0.23478,
+        "rgba(255,255,255,0.00)",
+        0.5087,
+        "rgba(255,255,255,0.70)",
+        0.76522,
+        "rgba(255,255,255,0.4)",
+        1,
+        "rgba(255,255,255,0.8)"
+      ],
+      "opacity": 0.5,
+      "shadowColor": "rgb(255,255,255)",
+      "shadowBlur": 8,
+      "shadowOffsetX": 0,
+      "shadowOffsetY": 0,
+      "rect": [
+        160,
+        64,
+        128,
+        128
+      ]
+    },
+    {
+      "type": "oval",
+      "borderWidth": 1,
+      "borderColor": "rgb(189,189,189)",
+      "borderGradientPack": [
+        "linear",
+        0.5,
+        1,
+        0.5,
+        0,
+        0,
+        "rgba(181,214,255,0.40)",
+        0.22609,
+        "rgba(92,132,219,0.00)",
+        0.53478,
+        "rgba(158,207,255,0.70)",
+        0.8,
+        "rgba(75,122,222,0.20)",
+        1,
+        "rgba(133,206,255,0.80)"
+      ],
+      "shadowColor": "rgb(255,255,255)",
+      "shadowOffsetX": 0,
+      "shadowOffsetY": 0,
+      "rect": [
+        160,
+        64,
+        128,
+        128
+      ]
+    },
+    {
+      "type": "shape",
+      "background": "rgba(255,60,0,0)",
+      "borderColor": "#979797",
+      "gradient": "radial.center",
+      "gradientColor": "rgb(255,206,10)",
+      "fillRule": "evenodd",
+      "gradientPack": [
+        "radial",
+        0.5,
+        0.5,
+        0.5,
+        0.65217,
+        "rgb(250,199,70)",
+        1,
+        "rgba(255,117,48,0)"
+      ],
+      "pixelPerfect": true,
+      "opacity": 0,
+      "prefix": "1732619411211128",
+      "points": [
+        166,
+        128,
+        166,
+        128,
+        166,
+        128,
+        166,
+        128,
+        166,
+        128,
+        166,
+        128,
+        166,
+        128,
+        166,
+        128,
+        166,
+        128,
+        166,
+        128,
+        166,
+        128,
+        166,
+        128,
+        166,
+        128,
+        166,
+        128,
+        166,
+        128,
+        166,
+        128,
+        166,
+        128,
+        166,
+        128,
+        166,
+        128,
+        166,
+        128,
+        166,
+        128,
+        166,
+        128,
+        166,
+        128,
+        166,
+        128,
+        166,
+        128,
+        166,
+        128,
+        166,
+        128,
+        166,
+        128,
+        166,
+        128,
+        166,
+        128,
+        166,
+        128,
+        166,
+        128,
+        166,
+        128,
+        166,
+        128
+      ],
+      "segments": [
+        1,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        5,
+        1,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        5
+      ]
+    },
+    {
+      "type": "oval",
+      "background": "#D8D8D8",
+      "borderColor": "#979797",
+      "gradientPack": [
+        "radial",
+        0.5,
+        0,
+        1.30632,
+        0.3087,
+        "rgba(92,143,255,0.00)",
+        1,
+        "rgba(145,211,255,0.80)"
+      ],
+      "borderGradientPack": [
+        "linear",
+        0.5,
+        1,
+        0.5,
+        0,
+        0,
+        "rgba(255,255,255,0.4)",
+        0.23478,
+        "rgba(255,255,255,0.00)",
+        0.5087,
+        "rgba(255,255,255,0.5)",
+        0.76522,
+        "rgba(255,255,255,0.2)",
+        1,
+        "rgba(255,255,255,0.6)"
+      ],
+      "shadowColor": "rgb(255,231,135)",
+      "shadowBlur": 12,
+      "shadowOffsetX": 0,
+      "rect": [
+        174,
+        78,
+        100,
+        100
+      ]
+    },
+    {
+      "type": "oval",
+      "background": "#D8D8D8",
+      "borderColor": "#979797",
+      "gradientPack": [
+        "linear",
+        0.5,
+        0,
+        0.5,
+        1,
+        0,
+        "rgba(255,255,255,0.40)",
+        1,
+        "rgba(38,38,38,0)"
+      ],
+      "rect": [
+        204,
+        108,
+        40,
+        40
+      ]
+    },
+    {
+      "type": "shape",
+      "dash": true,
+      "dashPattern": [
+        0.6,
+        1.2
+      ],
+      "dashOffset": 1,
+      "dashColor": "rgb(255,255,255)",
+      "dashWidth": 0.6,
+      "pixelPerfect": true,
+      "opacity": 0.4,
+      "prefix": "1641811075745902",
+      "points": [
+        260,
+        128,
+        260,
+        108.25098,
+        243.74901,
+        92,
+        224,
+        92,
+        204.25099,
+        92,
+        188,
+        108.25098,
+        188,
+        128,
+        188,
+        147.74901,
+        204.25099,
+        164,
+        224,
+        164,
+        243.74901,
+        164,
+        260,
+        147.74901,
+        260,
+        128
+      ],
+      "segments": [
+        1,
+        4,
+        4,
+        4,
+        4
+      ]
+    },
+    {
+      "type": "shape",
+      "borderWidth": 0.5,
+      "borderColor": "rgb(112,212,255)",
+      "opacity": 0.5,
+      "prefix": "1732619411211717",
+      "points": [
+        232,
+        128,
+        216,
+        128,
+        224,
+        120,
+        224,
+        136,
+        230.22206,
+        128,
+        230.22206,
+        124.58668,
+        227.41332,
+        121.77794,
+        224,
+        121.77794,
+        220.58668,
+        121.77794,
+        217.77794,
+        124.58668,
+        217.77794,
+        128,
+        217.77794,
+        131.41332,
+        220.58668,
+        134.22206,
+        224,
+        134.22206,
+        227.41332,
+        134.22206,
+        230.22206,
+        131.41332,
+        230.22206,
+        128
+      ],
+      "segments": [
+        1,
+        2,
+        1,
+        2,
+        1,
+        4,
+        4,
+        4,
+        4
+      ]
+    },
+    {
+      "type": "shape",
+      "gradientPack": [
+        "linear",
+        0.5,
+        1,
+        0.5,
+        0,
+        0,
+        "#7b7b7b",
+        1,
+        "#313131"
+      ],
+      "pixelPerfect": true,
+      "points": [
+        229,
+        128,
+        229,
+        125.25708,
+        226.74293,
+        123,
+        224,
+        123,
+        221.25708,
+        123,
+        219,
+        125.25708,
+        219,
+        128,
+        219,
+        130.74292,
+        221.25708,
+        133,
+        224,
+        133,
+        226.74293,
+        133,
+        229,
+        130.74292,
+        229,
+        128
+      ],
+      "segments": [
+        1,
+        4,
+        4,
+        4,
+        4
+      ]
+    },
+    {
+      "type": "ht.drawing.commonAnimation",
+      "displayName": "commonAnimation",
+      "rect": [
+        202,
+        106,
+        44,
+        44
+      ],
+      "image": "symbols/Drawing/图表/旋转3.json",
+      "padding": [
+        0
+      ],
+      "rotateStep": 0.03491,
+      "opacityEnabled": true,
+      "opacityStep": 0.02,
+      "opacityValues": [
+        0.5,
+        1
+      ]
+    },
+    {
+      "type": "ht.drawing.commonAnimation",
+      "displayName": "commonAnimation",
+      "rect": [
+        202,
+        106,
+        44,
+        44
+      ],
+      "image": "symbols/Drawing/图表/旋转4.json",
+      "padding": [
+        0
+      ],
+      "rotateStep": -0.02618,
+      "opacityEnabled": true,
+      "opacityStep": 0.02,
+      "opacityValues": [
+        0.5,
+        1
+      ]
+    },
+    {
+      "type": "ht.drawing.commonAnimation",
+      "displayName": "commonAnimation",
+      "rect": [
+        220,
+        124,
+        8,
+        8
+      ],
+      "image": "symbols/Drawing/图表/闪烁1.json",
+      "padding": [
+        0
+      ],
+      "rotateEnabled": false,
+      "rotateStep": -0.02618,
+      "opacityEnabled": true,
+      "opacityStep": 0.02
+    },
+    {
+      "type": "ht.drawing.commonAnimation",
+      "displayName": "commonAnimation",
+      "rect": [
+        104,
+        8,
+        240,
+        240
+      ],
+      "image": "symbols/Drawing/旋转5.json",
+      "padding": [
+        0
+      ],
+      "rotateStep": 0.00524,
+      "opacityEnabled": true,
+      "opacityStep": 0.02,
+      "opacityValues": [
+        0.5,
+        1
+      ]
+    },
+    {
+      "type": "ht.drawing.pie",
+      "pixelPerfect": true,
+      "displayName": "pie",
+      "rect": [
+        106,
+        10,
+        236,
+        236
+      ],
+      "onClick": "__ht__function(event, data, view, point, width, height) {return ht.drawing.pieInteractor.onClick.apply(this, arguments);}",
+      "onDoubleClick": "__ht__function(event, data, view, point, width, height) {return ht.drawing.pieInteractor.onDoubleClick.apply(this, arguments);}",
+      "onContextMenu": "__ht__function(event, data, view, point, width, height) {return ht.drawing.pieInteractor.onContextMenu.apply(this, arguments);}",
+      "onDown": "__ht__function(event, data, view, point, width, height) {return ht.drawing.pieInteractor.onDown.apply(this, arguments);}",
+      "onUp": "__ht__function(event, data, view, point, width, height) {return ht.drawing.pieInteractor.onUp.apply(this, arguments);}",
+      "onMove": "__ht__function(event, data, view, point, width, height) {return ht.drawing.pieInteractor.onMove.apply(this, arguments);}",
+      "onEnter": "__ht__function(event, data, view, point, width, height) {return ht.drawing.pieInteractor.onEnter.apply(this, arguments);}",
+      "onHover": "__ht__function(event, data, view, point, width, height) {return ht.drawing.pieInteractor.onHover.apply(this, arguments);}",
+      "onLeave": "__ht__function(event, data, view, point, width, height) {return ht.drawing.pieInteractor.onLeave.apply(this, arguments);}",
+      "onBeginDrag": "__ht__function(event, data, view, point, width, height) {return ht.drawing.pieInteractor.onBeginDrag.apply(this, arguments);}",
+      "onDrag": "__ht__function(event, data, view, point, width, height) {return ht.drawing.pieInteractor.onDrag.apply(this, arguments);}",
+      "onEndDrag": "__ht__function(event, data, view, point, width, height) {return ht.drawing.pieInteractor.onEndDrag.apply(this, arguments);}",
+      "onScroll": "__ht__function(event, data, view, point, width, height) {return ht.drawing.pieInteractor.onScroll.apply(this, arguments);}",
+      "dataModel": "__ht__dataModel{\"v\":\"7.2.7\",\"p\":{\"autoAdjustIndex\":true,\"hierarchicalRendering\":false},\"d\":[{\"c\":\"ht.Data\",\"i\":8,\"p\":{\"displayName\":\"优秀\"},\"a\":{\"value\":93}},{\"c\":\"ht.Data\",\"i\":9,\"p\":{\"displayName\":\"良好\"},\"a\":{\"value\":55}},{\"c\":\"ht.Data\",\"i\":10,\"p\":{\"displayName\":\"及格\"},\"a\":{\"value\":86}},{\"c\":\"ht.Data\",\"i\":11,\"p\":{\"displayName\":\"不及格\"},\"a\":{\"value\":65}}]}",
+      "colors": [
+        [
+          "linear",
+          0,
+          0,
+          1,
+          1,
+          0,
+          "rgb(94,199,255)",
+          1,
+          "rgba(64,132,227,0.5)"
+        ],
+        [
+          "linear",
+          0,
+          0,
+          1,
+          1,
+          0,
+          "rgb(117,235,219)",
+          1,
+          "rgba(100,201,206,0.5)"
+        ],
+        [
+          "linear",
+          0,
+          0,
+          1,
+          1,
+          0,
+          "rgb(182,160,232)",
+          1,
+          "rgba(121,120,222,0.50)"
+        ],
+        [
+          "linear",
+          0,
+          0,
+          1,
+          1,
+          0,
+          "rgb(235,235,235)",
+          1,
+          "rgba(216,216,216,0.5)"
+        ],
+        [
+          "linear",
+          0,
+          0,
+          1,
+          1,
+          0,
+          "rgb(255,217,66)",
+          1,
+          "rgba(255,193,36,0.5)"
+        ],
+        "rgb(98,245,242)",
+        "rgb(104,212,143)",
+        "rgb(138,117,255)"
+      ],
+      "borderColors": [
+        "rgb(189,232,255)",
+        "rgb(196,255,247)",
+        "rgb(234,224,255)",
+        "rgb(242,242,242)",
+        [
+          "linear",
+          0,
+          0,
+          1,
+          1,
+          0,
+          "rgb(255,217,66)",
+          1,
+          "rgba(255,193,36,0.5)"
+        ],
+        "rgb(98,245,242)",
+        "rgb(104,212,143)",
+        "rgb(138,117,255)"
+      ],
+      "innerRadius": 0.58,
+      "outerRadius": 0.7,
+      "clockwise": false,
+      "startAngle": 90,
+      "initTransitionType": "expandFromArcStartAngle",
+      "transition": {
+        "enabled": true,
+        "duration": 500,
+        "easing": "easeBoth"
+      },
+      "itemStyle": {
+        "gradientFromCenter": false,
+        "innerCornerRadius": 0,
+        "outerCornerRadius": 0,
+        "shadowBlur": 0,
+        "shadowOffsetX": 0,
+        "shadowOffsetY": 0,
+        "innerBorderVisible": false,
+        "borderWidth": 0.01,
+        "borderPattern": [],
+        "borderDashOffset": 0,
+        "borderCap": "butt",
+        "borderJoin": "round"
+      },
+      "outerLabelStyle": {
+        "visible": false,
+        "rotate": 0,
+        "rotateType": "fromRotate",
+        "font": "14px arial, sans-serif",
+        "percentPrecision": 2,
+        "overflow": "clip",
+        "ellipsis": "...",
+        "alignTo": "none",
+        "edgeDistance": 0,
+        "distanceToLabelLine": 5,
+        "borderWidth": 0,
+        "borderDashOffset": 0,
+        "cornerRadius": 0,
+        "shadowBlur": 6,
+        "shadowOffsetX": 3,
+        "shadowOffsetY": 3
+      },
+      "hoverStyle": {
+        "scaleSize": 8,
+        "focusable": true,
+        "blurOpacity": 0.7,
+        "cursor": "pointer",
+        "itemStyle": {
+          "borderWidth": 3
+        }
+      },
+      "toolTipImage": "symbols/Drawing/图表/悬浮提示_01.json",
+      "getToolTipSize": "__ht__function(info, data, view) {return {width:200,height:40}}",
+      "getToolTipAttr": "__ht__function(info, data, view) {return {\n    name: info.name,\n    value:info.value\n}}"
+    }
+  ]
+}

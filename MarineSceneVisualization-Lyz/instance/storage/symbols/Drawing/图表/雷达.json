@@ -1,0 +1,312 @@
+{
+  "modified": "Wed Apr 23 2025 16:55:48 GMT+0800 (中国标准时间)",
+  "background": "#141414",
+  "dataBindings": [],
+  "width": 312,
+  "height": 200,
+  "boundExtend": 24,
+  "fitSize": true,
+  "interactive": true,
+  "comps": [
+    {
+      "type": "ht.drawing.radar",
+      "pixelPerfect": true,
+      "layoutH": "center",
+      "layoutV": "center",
+      "displayName": "radar",
+      "anchorY": 0,
+      "rect": [
+        0,
+        -20,
+        312,
+        240
+      ],
+      "onClick": "__ht__function(event, data, view, point, width, height) {return ht.drawing.radarInteractor.onClick.apply(this, arguments);}",
+      "onDoubleClick": "__ht__function(event, data, view, point, width, height) {return ht.drawing.radarInteractor.onDoubleClick.apply(this, arguments);}",
+      "onContextMenu": "__ht__function(event, data, view, point, width, height) {return ht.drawing.radarInteractor.onContextMenu.apply(this, arguments);}",
+      "onDown": "__ht__function(event, data, view, point, width, height) {return ht.drawing.radarInteractor.onDown.apply(this, arguments);}",
+      "onUp": "__ht__function(event, data, view, point, width, height) {return ht.drawing.radarInteractor.onUp.apply(this, arguments);}",
+      "onMove": "__ht__function(event, data, view, point, width, height) {return ht.drawing.radarInteractor.onMove.apply(this, arguments);}",
+      "onEnter": "__ht__function(event, data, view, point, width, height) {return ht.drawing.radarInteractor.onEnter.apply(this, arguments);}",
+      "onHover": "__ht__function(event, data, view, point, width, height) {return ht.drawing.radarInteractor.onHover.apply(this, arguments);}",
+      "onLeave": "__ht__function(event, data, view, point, width, height) {return ht.drawing.radarInteractor.onLeave.apply(this, arguments);}",
+      "onBeginDrag": "__ht__function(event, data, view, point, width, height) {return ht.drawing.radarInteractor.onBeginDrag.apply(this, arguments);}",
+      "onDrag": "__ht__function(event, data, view, point, width, height) {return ht.drawing.radarInteractor.onDrag.apply(this, arguments);}",
+      "onEndDrag": "__ht__function(event, data, view, point, width, height) {return ht.drawing.radarInteractor.onEndDrag.apply(this, arguments);}",
+      "onScroll": "__ht__function(event, data, view, point, width, height) {return ht.drawing.radarInteractor.onScroll.apply(this, arguments);}",
+      "dataModel": "__ht__dataModel{\"v\":\"7.2.7\",\"p\":{\"autoAdjustIndex\":true,\"hierarchicalRendering\":false},\"d\":[{\"c\":\"ht.Data\",\"i\":34,\"p\":{\"displayName\":\"series1\"},\"s\":{\"areaStyle\":{\"visible\":true,\"color\":[\"radial\",0.5,0,1,0,\"rgba(105,202,255,0.80)\",1,\"rgba(43,132,255,0.2)\"]},\"labelStyle\":{\"visible\":true,\"position\":\"inside\",\"distance\":4,\"color\":[\"linear\",0.5,0,0.5,1,0,\"rgb(255,255,255)\",1,\"rgba(255,255,255,0.6)\"],\"font\":\"14px D-DIN-PRO-Medium\",\"shadowColor\":\"rgba(42,69,125,0.6)\",\"shadowBlur\":4,\"shadowOffsetX\":0,\"shadowOffsetY\":4}},\"a\":{\"value\":[5,4,5,3,4]}}]}",
+      "colors": [
+        "rgb(102,237,255)",
+        "rgb(20,62,179)",
+        "rgb(0,153,255)",
+        "rgb(119,110,255)",
+        "rgb(104,212,143)",
+        "rgb(255,145,145)",
+        "rgb(255,201,211)",
+        "rgb(255,179,79)",
+        "rgb(255,208,69)"
+      ],
+      "symbolStyle": {
+        "icon": "symbols/Drawing/雷达点.json",
+        "width": 12,
+        "height": 12,
+        "offset": 0,
+        "shadowBlur": 6,
+        "shadowOffsetX": 3,
+        "shadowOffsetY": 3
+      },
+      "labelStyle": {
+        "visible": true,
+        "position": "inside",
+        "distance": 10,
+        "align": "center",
+        "vAlign": "middle",
+        "offset": -24,
+        "rotate": 0,
+        "color": "rgb(184,223,255)",
+        "font": "14px arial, sans-serif",
+        "overflow": "clip",
+        "ellipsis": "...",
+        "borderWidth": 0,
+        "borderDashOffset": 0,
+        "cornerRadius": 0,
+        "shadowBlur": 6,
+        "shadowOffsetX": 3,
+        "shadowOffsetY": 3
+      },
+      "legendStyle": {
+        "visible": false,
+        "orientation": "top",
+        "size": 24,
+        "align": "center",
+        "vAlign": "middle",
+        "boxDirection": "left-top",
+        "hGap": 20,
+        "vGap": 5,
+        "padding": [
+          2
+        ],
+        "labelStyle": {
+          "font": "14px arial, sans-serif",
+          "overflow": "clip",
+          "ellipsis": "...",
+          "padding": [
+            0
+          ],
+          "borderWidth": 0,
+          "borderDashOffset": 0,
+          "cornerRadius": [
+            0
+          ]
+        },
+        "iconStyle": {
+          "orientation": "left",
+          "width": 12,
+          "height": 12,
+          "cornerRadius": [
+            2
+          ],
+          "gap": 10
+        },
+        "invisibleStyle": {
+          "labelColor": "rgb(207,207,207)",
+          "iconColor": "rgb(207,207,207)"
+        },
+        "toolTipEnabled": true
+      },
+      "outerRadius": 72,
+      "clockwise": true,
+      "isCircle": true,
+      "indicator": [
+        {
+          "name": "名称1",
+          "min": 0,
+          "max": 5
+        },
+        {
+          "name": "名称2",
+          "max": 5
+        },
+        {
+          "name": "名称3",
+          "max": 5
+        },
+        {
+          "name": "名称4",
+          "max": 5
+        },
+        {
+          "name": "名称5"
+        }
+      ],
+      "nameGap": 4,
+      "axisName": {
+        "visible": true,
+        "color": "rgb(255,255,255)",
+        "font": "10px D-DIN-PRO-Medium",
+        "lineHeight": 20,
+        "overflow": "clip",
+        "ellipsis": "...",
+        "padding": [
+          0,
+          4,
+          0,
+          4
+        ],
+        "width": 26,
+        "height": 14,
+        "background": [
+          "linear",
+          0.5,
+          0,
+          0.5,
+          0.91821,
+          0,
+          "rgba(26,74,176,0.2)",
+          1,
+          "rgba(31,98,181,0.4)"
+        ],
+        "borderColor": "rgba(31,98,181,0.4)",
+        "borderWidth": 1,
+        "borderDashOffset": 0,
+        "cornerRadius": [
+          2
+        ],
+        "shadowBlur": 6,
+        "shadowOffsetX": 3,
+        "shadowOffsetY": 3
+      },
+      "axisLabel": {
+        "visible": false,
+        "gapToLine": 8,
+        "rotate": 0,
+        "color": "rgb(255,255,255)",
+        "font": "14px arial, sans-serif",
+        "overflow": "clip",
+        "ellipsis": "...",
+        "width": 28,
+        "height": 20,
+        "minLabelVisible": true,
+        "maxLabelVisible": true,
+        "borderWidth": 0,
+        "borderDashOffset": 0,
+        "cornerRadius": 0,
+        "shadowBlur": 6,
+        "shadowOffsetX": 3,
+        "shadowOffsetY": 3
+      },
+      "axisLine": {
+        "visible": true,
+        "color": "rgba(204,246,255,0.10)",
+        "width": 1,
+        "dashOffset": 0,
+        "cap": "round",
+        "join": "round",
+        "innerSymbol": "none",
+        "innerSymbolWidth": 10,
+        "innerSymbolHeight": 15,
+        "innerSymbolOffset": 0,
+        "outerSymbol": "none",
+        "outerSymbolWidth": 10,
+        "outerSymbolHeight": 15,
+        "outerSymbolOffset": 0
+      },
+      "splitLine": {
+        "visible": true,
+        "color": "rgba(204,246,255,0.10)",
+        "width": 1,
+        "pattern": [
+          1,
+          2
+        ],
+        "dashOffset": 0,
+        "cap": "butt",
+        "join": "round"
+      },
+      "splitArea": {
+        "visible": true,
+        "color": [
+          "rgba(0,12,43,0.3)",
+          "rgba(0,12,43,0.2)"
+        ]
+      },
+      "toolTipOption": {
+        "background": "rgba(0,0,0,0)",
+        "backgroundImage": "symbols/Drawing/tooltip背景.json",
+        "titleVisible": true,
+        "titleBackground": [
+          "linear",
+          0.5,
+          0,
+          0.5,
+          1,
+          0,
+          "rgba(64,159,255,0.3)",
+          1,
+          "rgba(10,77,194,0.18)"
+        ],
+        "hPadding": 8,
+        "vPadding": 4,
+        "titleHeight": 28,
+        "itemHeight": 28,
+        "vGap": 0,
+        "labelStyle": {
+          "color": "rgba(255,255,255,0.8)",
+          "font": "14px SourceHanSansCN-Regular",
+          "labelValueGap": 6,
+          "titleColor": "rgb(255,255,255)",
+          "titleFont": "14px SourceHanSansCN-Regular",
+          "titleAlign": "center",
+          "nameColor": "rgba(255,255,255,0.8)",
+          "colonVisible": true,
+          "valueColor": "rgb(255,255,255)",
+          "valueFont": "bold 14px D-DIN-PRO-Medium",
+          "unitColor": "rgba(255,255,255,0.6)",
+          "unitFont": "12px SourceHanSansCN-Regular",
+          "unitAlign": "right",
+          "shadowBlur": 6,
+          "shadowOffsetX": 3,
+          "shadowOffsetY": 3
+        },
+        "iconStyle": {
+          "width": 6,
+          "height": 6,
+          "cornerRadius": [
+            2
+          ],
+          "gap": 4,
+          "backgroundVisible": true,
+          "borderWidth": 0,
+          "borderColorBrightness": 40,
+          "iconBlend": true
+        },
+        "borderStyle": {
+          "color": "rgba(228, 231, 237, 0.10)",
+          "width": 0,
+          "pattern": [],
+          "dashOffset": 0,
+          "cap": "butt",
+          "join": "round",
+          "cornerRadius": [
+            2
+          ]
+        }
+      }
+    },
+    {
+      "type": "image",
+      "name": "symbols/Drawing/雷达图背景.json",
+      "pixelPerfect": true,
+      "opacity": 0.5,
+      "layoutH": "center",
+      "layoutV": "center",
+      "displayName": "雷达图背景",
+      "rect": [
+        84,
+        28,
+        144,
+        144
+      ]
+    }
+  ]
+}

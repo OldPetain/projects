@@ -1,0 +1,310 @@
+{
+  "modified": "Wed Apr 23 2025 16:30:55 GMT+0800 (中国标准时间)",
+  "background": "#141414",
+  "dataBindings": [
+    {
+      "attr": "value",
+      "valueType": "Number",
+      "name": "drawing.value",
+      "extraInfo": {
+        "span": 3
+      }
+    }
+  ],
+  "width": 200,
+  "height": 200,
+  "comps": [
+    {
+      "type": "ht.drawing.gauge",
+      "pixelPerfect": true,
+      "opacity": 0.4,
+      "displayName": "gauge",
+      "rect": [
+        0,
+        0,
+        200,
+        200
+      ],
+      "startAngle": -3.83972,
+      "endAngle": 0.69813,
+      "ticks": [],
+      "labels": [],
+      "lines": [],
+      "pointerVisible": false,
+      "pointerWidth": 60,
+      "pointerOffsetX": -4,
+      "pointerColor": null,
+      "valueLineRadius": 88,
+      "valueLineWidth": 32,
+      "valueLineCap": "butt",
+      "valueLineColor": [
+        "linear",
+        0.5,
+        0,
+        0.5,
+        1,
+        0,
+        "rgba(38,105,222,0)",
+        0.3,
+        "rgba(4,102,222,0.6)",
+        0.7,
+        "rgb(133,218,255)",
+        1,
+        "rgba(48,193,255,0.00)"
+      ]
+    },
+    {
+      "type": "ht.drawing.gauge",
+      "pixelPerfect": true,
+      "shadowColor": "rgb(255,255,255)",
+      "shadowOffsetX": 0,
+      "shadowOffsetY": 0,
+      "displayName": "gauge",
+      "rect": [
+        0,
+        0,
+        200,
+        200
+      ],
+      "value": {
+        "func": "attr@value",
+        "value": 100
+      },
+      "startAngle": -3.83972,
+      "endAngle": 0.69813,
+      "ticks": [
+        {
+          "position": "inside",
+          "radius": 0.95,
+          "length": 4,
+          "width": 2,
+          "interval": 10,
+          "color": "rgb(255,255,255)"
+        }
+      ],
+      "labels": [
+        {
+          "radius": 0.55,
+          "font": "10px D-DIN-PRO-Medium",
+          "color": "rgb(255,255,255)",
+          "interval": 10
+        }
+      ],
+      "lines": [
+        {
+          "radius": 1,
+          "width": 32,
+          "cap": "butt",
+          "color": "rgba(32,85,199,0.20)",
+          "fitValueColor": false,
+          "gradientAlongShape": true
+        }
+      ],
+      "pointerIcon": {
+        "width": 100,
+        "height": 20,
+        "comps": [
+          {
+            "type": "shape",
+            "gradientPack": [
+              "linear",
+              0,
+              0.5,
+              1,
+              0.5,
+              0,
+              "rgb(110,182,255)",
+              1,
+              "rgb(110,255,175)"
+            ],
+            "shadow": true,
+            "shadowColor": "rgb(255,255,255)",
+            "shadowBlur": 3,
+            "shadowOffsetX": 0,
+            "shadowOffsetY": 0,
+            "shadowInset": true,
+            "points": "__ht__list[\n  {\n    \"x\": 100,\n    \"y\": 10\n  },\n  {\n    \"x\": 5,\n    \"y\": 7\n  },\n  {\n    \"x\": 5,\n    \"y\": 13\n  },\n  {\n    \"x\": 100,\n    \"y\": 10\n  }\n]",
+            "segments": "__ht__list[\n  1,\n  2,\n  2,\n  2,\n  5\n]",
+            "unionRect": {
+              "x": 5,
+              "y": 7,
+              "width": 95,
+              "height": 6
+            }
+          }
+        ]
+      },
+      "pointerWidth": 60,
+      "pointerOffsetX": -4,
+      "pointerColor": null,
+      "valueLineRadius": 100,
+      "valueLineWidth": 32,
+      "valueLineCap": "butt",
+      "valueLineColor": [
+        "linear",
+        0,
+        0.5,
+        1,
+        0.5,
+        0,
+        "rgba(4,102,222,0.6)",
+        1,
+        "rgb(133,218,255)"
+      ],
+      "gradientAlongShape": false
+    },
+    {
+      "type": "ht.drawing.gauge",
+      "pixelPerfect": true,
+      "opacity": 0.4,
+      "displayName": "gauge",
+      "rect": [
+        0,
+        0,
+        200,
+        200
+      ],
+      "startAngle": -3.83972,
+      "endAngle": 0.69813,
+      "ticks": [],
+      "labels": [],
+      "lines": [],
+      "pointerVisible": false,
+      "pointerWidth": 60,
+      "pointerOffsetX": -4,
+      "pointerColor": null,
+      "valueLineRadius": 70,
+      "valueLineWidth": 2,
+      "valueLineCap": "butt",
+      "valueLineColor": [
+        "linear",
+        0.5,
+        0,
+        0.5,
+        1,
+        0,
+        "rgba(89,150,255,0.00)",
+        0.3,
+        "rgb(74,140,255)",
+        0.7,
+        "rgb(125,255,209)",
+        1,
+        "rgba(92,255,198,0.00)"
+      ]
+    },
+    {
+      "type": "oval",
+      "background": "#D8D8D8",
+      "borderWidth": 1,
+      "borderColor": "#979797",
+      "gradientPack": [
+        "linear",
+        1,
+        0,
+        0,
+        1,
+        0,
+        "rgb(92,255,211)",
+        1,
+        "rgb(0,166,255)"
+      ],
+      "borderGradientPack": [
+        "linear",
+        0.5,
+        0,
+        0.5,
+        1,
+        0,
+        "rgb(255,255,255)",
+        1,
+        "rgb(79,234,255)"
+      ],
+      "rect": [
+        94,
+        94,
+        12,
+        12
+      ]
+    },
+    {
+      "type": "oval",
+      "background": "#D8D8D8",
+      "borderColor": "#979797",
+      "gradientPack": [
+        "radial",
+        0.25,
+        0.25,
+        1,
+        0,
+        "rgb(255,255,255)",
+        1,
+        "rgba(0,200,255,0)"
+      ],
+      "borderGradientPack": [
+        "linear",
+        0.5,
+        0,
+        0.5,
+        1,
+        0,
+        "rgb(255,255,255)",
+        1,
+        "rgb(79,234,255)"
+      ],
+      "rect": [
+        93.5,
+        93.5,
+        13,
+        13
+      ]
+    },
+    {
+      "type": "oval",
+      "borderWidth": 8,
+      "borderColor": "#979797",
+      "borderGradientPack": [
+        "radial",
+        0,
+        0,
+        0.5,
+        0,
+        "rgb(255,255,255)",
+        1,
+        "rgba(255,255,255,0)"
+      ],
+      "opacity": 0.5,
+      "rect": [
+        28,
+        28,
+        144,
+        144
+      ]
+    },
+    {
+      "type": "oval",
+      "borderWidth": 2,
+      "borderColor": "#979797",
+      "borderGradientPack": [
+        "radial",
+        0,
+        0,
+        1,
+        0,
+        "rgb(250,255,255)",
+        0.33028,
+        "rgba(186,235,255,0.49)",
+        0.68349,
+        "rgba(140,222,255,0.12)",
+        1,
+        "rgba(125,216,255,0.00)"
+      ],
+      "opacity": 0.8,
+      "rect": [
+        1,
+        1,
+        198,
+        198
+      ]
+    }
+  ]
+}

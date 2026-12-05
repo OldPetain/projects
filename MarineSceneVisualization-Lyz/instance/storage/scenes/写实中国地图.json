@@ -1,0 +1,3789 @@
+{
+  "v": "7.6.0-dev9",
+  "p": {
+    "layers": [
+      {
+        "name": "0",
+        "visible": true,
+        "selectable": true,
+        "movable": true,
+        "editable": true
+      }
+    ],
+    "envmap": [
+      {
+        "type": "sphere",
+        "image": "assets/模型库/通用/环境贴图/环境光/天空.jpg"
+      }
+    ],
+    "envmapType": "new",
+    "autoAdjustIndex": true,
+    "hierarchicalRendering": true
+  },
+  "a": {
+    "sceneFar": 100000,
+    "sceneOrthoWidth": 1576.21926,
+    "sceneBloomStrength": 0.59,
+    "sceneBloomThreshold": 0.81,
+    "sceneBloomRadius": 1.27,
+    "sceneDofAperture": 0.009,
+    "sceneHighlightMode": "hover",
+    "sceneHighlightColor": "rgb(255,179,0)",
+    "sceneHighlightWidth": 1,
+    "sceneHighlightType": "soft",
+    "sceneHighlightGlow": 0.955,
+    "sceneHighlightStrength": 2.32,
+    "sceneFogEnable": true,
+    "sceneFogColor": "rgba(255,255,255,1)",
+    "sceneFogNear": 200,
+    "sceneFogFar": 200000,
+    "sceneSortable": true,
+    "sceneUvClipEnabled": true,
+    "sceneGridEnabled": false,
+    "sceneShadowEnabled": true,
+    "sceneShadowDegreeX": 23.61516,
+    "sceneShadowDegreeZ": 1.44901,
+    "sceneShadowIntensity": 1,
+    "sceneShadowType": "soft",
+    "sceneShadowRadius": 0.8,
+    "sceneShadowBias": 0,
+    "sceneSkyboxLight": true,
+    "sceneSkyboxColor": [
+      "radial",
+      0.5,
+      1,
+      0.5,
+      0.02614,
+      "rgb(103,141,163)",
+      0.49135,
+      "rgb(99,135,173)",
+      1,
+      "rgb(136,154,179)"
+    ],
+    "sceneSkyboxDiameter": 115458.50799,
+    "sceneHueSaturationHue": [
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0
+    ],
+    "sceneHueSaturationSaturation": [
+      -7,
+      -45,
+      0,
+      -60,
+      -21,
+      -21,
+      0
+    ],
+    "sceneHueSaturationLightness": [
+      0,
+      0,
+      -1,
+      0,
+      0,
+      0,
+      0
+    ],
+    "sceneSkyboxBodyColor": "rgb(194,201,209)",
+    "sceneFlowEffectGroupAlias": {
+      "1": "底图扫描"
+    },
+    "xAlignmentGuides": [
+      11255
+    ]
+  },
+  "d": [
+    {
+      "c": "ht.Block",
+      "i": 97,
+      "p": {
+        "displayName": "基础",
+        "anchorElevation": 0.49065,
+        "width": 16735.914,
+        "height": 16735.914,
+        "tall": 16735.914
+      },
+      "s": {
+        "light.mask": 1,
+        "effect.flow.mask": 1,
+        "3d.clipbox.mask": 1,
+        "3d.reflectable": false,
+        "2d.selectable": false,
+        "3d.selectable": false,
+        "2d.editable": false,
+        "2d.movable": false,
+        "3d.editable": false,
+        "3d.movable": false,
+        "texture.cache": true
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 75,
+      "p": {
+        "parent": {
+          "__i": 97
+        },
+        "scale": {
+          "x": 334.71828,
+          "y": 334.71828
+        },
+        "scaleTall": -334.71828,
+        "width": 50,
+        "height": 50,
+        "tall": 50,
+        "elevation": 156.48735
+      },
+      "s": {
+        "shape3d": "sphere",
+        "shape3d.color": "#D8D8D8",
+        "light.mask": 1,
+        "effect.flow.mask": 1,
+        "3d.clipbox.mask": 1,
+        "shadow.cast": false,
+        "shadow.receive": false,
+        "2d.selectable": false,
+        "3d.selectable": false,
+        "shape3d.image": "assets/模型库/通用/天空球/素月分辉明河共影.jpg",
+        "shape3d.reverse.flip": true,
+        "texture.cache": true,
+        "body.color": "rgb(22,44,59)"
+      }
+    },
+    {
+      "c": "ht.Shape",
+      "i": 76,
+      "p": {
+        "displayName": "镜面",
+        "parent": {
+          "__i": 97
+        },
+        "position": {
+          "x": 291.39006,
+          "y": 784.29606
+        },
+        "anchorElevation": 1,
+        "scale": {
+          "x": 2.71515,
+          "y": 2.71515
+        },
+        "scaleTall": 2.71515,
+        "width": 4669.73029,
+        "height": 4786.41815,
+        "tall": 10,
+        "elevation": -70.85937,
+        "segments": {
+          "__a": [
+            1,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4
+          ]
+        },
+        "points": {
+          "__a": [
+            {
+              "x": 358.4684,
+              "e": -75.85937,
+              "y": -1593.16689
+            },
+            {
+              "x": 358.4684,
+              "e": -75.85937,
+              "y": -1593.16689
+            },
+            {
+              "x": 1317.45976,
+              "e": -75.85937,
+              "y": -1500.1961
+            },
+            {
+              "x": 1895.26143,
+              "e": -75.85937,
+              "y": -927.4791
+            },
+            {
+              "x": 2473.0631,
+              "e": -75.85937,
+              "y": -354.76211
+            },
+            {
+              "x": 2615.80597,
+              "e": -75.85937,
+              "y": 183.38913
+            },
+            {
+              "x": 2607.39069,
+              "e": -75.85937,
+              "y": 734.03365
+            },
+            {
+              "x": 2598.97542,
+              "e": -75.85937,
+              "y": 1284.67816
+            },
+            {
+              "x": 2626.25521,
+              "e": -75.85937,
+              "y": 1779.77023
+            },
+            {
+              "x": 2048.45354,
+              "e": -75.85937,
+              "y": 2396.21811
+            },
+            {
+              "x": 1470.65186,
+              "e": -75.85937,
+              "y": 3012.66598
+            },
+            {
+              "x": 876.98655,
+              "e": -75.85937,
+              "y": 3149.48001
+            },
+            {
+              "x": 358.4684,
+              "e": -75.85937,
+              "y": 3163.49257
+            },
+            {
+              "x": -160.04975,
+              "e": -75.85937,
+              "y": 3177.50514
+            },
+            {
+              "x": -675.91474,
+              "e": -75.85937,
+              "y": 3068.71623
+            },
+            {
+              "x": -1271.30704,
+              "e": -75.85937,
+              "y": 2452.26836
+            },
+            {
+              "x": -1866.69934,
+              "e": -75.85937,
+              "y": 1835.82049
+            },
+            {
+              "x": -2043.47509,
+              "e": -75.85937,
+              "y": 1230.70995
+            },
+            {
+              "x": -2023.10081,
+              "e": -75.85937,
+              "y": 697.70108
+            },
+            {
+              "x": -2002.72654,
+              "e": -75.85937,
+              "y": 164.69221
+            },
+            {
+              "x": -1652.66299,
+              "e": -75.85937,
+              "y": -399.57281
+            },
+            {
+              "x": -1189.80995,
+              "e": -75.85937,
+              "y": -842.40923
+            },
+            {
+              "x": -513.69339,
+              "e": -75.85937,
+              "y": -1608.91301
+            },
+            {
+              "x": 347.34798,
+              "e": -75.85937,
+              "y": -1592.68128
+            },
+            {
+              "x": 347.34798,
+              "e": -75.85937,
+              "y": -1592.68128
+            }
+          ]
+        },
+        "thickness": -1,
+        "closePath": true
+      },
+      "s": {
+        "shape3d.color": "#D8D8D8",
+        "shape.background": "rgba(156,156,156,0.4)",
+        "light.mask": 1,
+        "effect.flow.mask": 1,
+        "3d.clipbox.mask": 1,
+        "shadow.cast": false,
+        "shadow.receive": false,
+        "3d.reflectable": false,
+        "shape3d.reflector": true,
+        "shape3d.reflector.blur": 0.7,
+        "2d.selectable": false,
+        "3d.selectable": false,
+        "texture.cache": true
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 91,
+      "p": {
+        "displayName": "线框",
+        "parent": {
+          "__i": 97
+        },
+        "position": {
+          "x": 155.32098,
+          "y": 575.21567
+        },
+        "anchorElevation": 0,
+        "width": 2357.52136,
+        "height": 2357.5213,
+        "elevation": -37.1496
+      },
+      "s": {
+        "shape3d": "models/场景案例/写实中国地图_01/线框.json",
+        "light.mask": 1,
+        "effect.flow.mask": 1,
+        "3d.clipbox.mask": 1,
+        "shadow.cast": false,
+        "shadow.receive": false,
+        "3d.reflectable": false,
+        "shape3d.transparent": true,
+        "shape3d.reverse.flip": true,
+        "body.color": "rgb(255,217,0)",
+        "headlight.ambientIntensity": 5,
+        "texture.mipmap.max": 1,
+        "texture.cache": true,
+        "2d.selectable": false,
+        "3d.selectable": false,
+        "2d.editable": false,
+        "2d.movable": false,
+        "3d.editable": false,
+        "3d.movable": false,
+        "shape3d.opacity": 0.9
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 77,
+      "p": {
+        "displayName": "中国网格",
+        "parent": {
+          "__i": 97
+        },
+        "position": {
+          "x": 159.52124,
+          "y": 595.27878
+        },
+        "anchorElevation": 0,
+        "width": 2285.51221,
+        "height": 1677.83746,
+        "tall": -1,
+        "elevation": -34.86661
+      },
+      "s": {
+        "shape3d": "models/场景案例/写实中国地图_01/网格.json",
+        "light.mask": 1,
+        "3d.clipbox.mask": 1,
+        "shadow.cast": false,
+        "shadow.receive": false,
+        "3d.reflectable": false,
+        "shape3d.transparent": true,
+        "shape3d.uv.scale": [
+          0.8,
+          0.8
+        ],
+        "shape3d.uv.offset": [
+          0,
+          0
+        ],
+        "shape3d.opacity": 0.94,
+        "2d.selectable": false,
+        "3d.selectable": false,
+        "texture.cache": true
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 138,
+      "p": {
+        "displayName": "世界网格",
+        "parent": {
+          "__i": 97
+        },
+        "position": {
+          "x": 346.87036,
+          "y": 1014.21948
+        },
+        "anchorElevation": 1,
+        "scale": {
+          "x": 77.40565,
+          "y": 77.40565
+        },
+        "scaleTall": 77.40565,
+        "width": 50,
+        "height": 50,
+        "tall": 50,
+        "elevation": -67.04652
+      },
+      "s": {
+        "shape3d": "cylinder",
+        "shape3d.color": "#D8D8D8",
+        "light.mask": 1,
+        "effect.flow.mask": 1,
+        "3d.clipbox.mask": 1,
+        "shadow.cast": false,
+        "shadow.receive": false,
+        "3d.reflectable": false,
+        "shape3d.visible": false,
+        "shape3d.bottom.visible": false,
+        "shape3d.from.visible": false,
+        "shape3d.to.visible": false,
+        "shape3d.top.image": "assets/场景案例/写实中国地图_01/lattice_1005_02.png",
+        "shape3d.top.uv.scale": [
+          30,
+          30
+        ],
+        "shape3d.reverse.flip": true,
+        "shape3d.transparent": true,
+        "shape3d.opacity": 0.29,
+        "2d.selectable": false,
+        "3d.selectable": false,
+        "2d.editable": false,
+        "2d.movable": false,
+        "3d.editable": false,
+        "3d.movable": false
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 28,
+      "p": {
+        "displayName": "世界地图底图",
+        "parent": {
+          "__i": 97
+        },
+        "position": {
+          "x": 346.87036,
+          "y": 1014.21948
+        },
+        "anchorElevation": 1,
+        "width": 5240.95361,
+        "height": 5425.90186,
+        "elevation": -67.04652
+      },
+      "s": {
+        "shape3d": "models/场景案例/写实中国地图_01/世界地图底图.json",
+        "effect.flow.mask": 2,
+        "3d.clipbox.mask": 1,
+        "shadow.cast": false,
+        "shape3d.transparent": true,
+        "shape3d.opacity": 0.3,
+        "body.color": "rgb(110,110,110)",
+        "2d.selectable": false,
+        "3d.selectable": false,
+        "2d.editable": false,
+        "2d.movable": false,
+        "3d.editable": false,
+        "3d.movable": false,
+        "texture.cache": true,
+        "envmap": 0.07,
+        "headlight.ambientIntensity": 1.27
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 6,
+      "p": {
+        "displayName": "地图阴影",
+        "parent": {
+          "__i": 97
+        },
+        "position": {
+          "x": 147.58276,
+          "y": 599.06644
+        },
+        "anchorElevation": 0,
+        "width": 2498.72851,
+        "height": 2498.72894,
+        "elevation": -62.73616
+      },
+      "s": {
+        "shape3d": "models/场景案例/写实中国地图_01/地图阴影.json",
+        "light.mask": 1,
+        "effect.flow.mask": 1,
+        "3d.clipbox.mask": 1,
+        "shadow.cast": false,
+        "shadow.receive": false,
+        "shape3d.transparent": true,
+        "shape3d.opacity": 1,
+        "2d.selectable": false,
+        "3d.selectable": false,
+        "2d.editable": false,
+        "2d.movable": false,
+        "3d.editable": false,
+        "3d.movable": false,
+        "texture.cache": true
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 11,
+      "p": {
+        "displayName": "海域线",
+        "parent": {
+          "__i": 97
+        },
+        "position": {
+          "x": 571.34338,
+          "y": 1577.72321
+        },
+        "anchorElevation": 0,
+        "scale": {
+          "x": 1.05754,
+          "y": 1
+        },
+        "width": 543.55261,
+        "height": 817.85437,
+        "elevation": -68.62799
+      },
+      "s": {
+        "shape3d": "models/场景案例/写实中国地图_01/海域线.json",
+        "light.mask": 1,
+        "effect.flow.mask": 1,
+        "3d.clipbox.mask": 1,
+        "shadow.receive": false,
+        "2d.selectable": false,
+        "3d.selectable": false,
+        "wf.combineTriangle": 2,
+        "wf.color": "rgb(255,157,0)",
+        "wf.normEpsilon": 203,
+        "texture.cache": true
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 150,
+      "p": {
+        "displayName": "南沙群岛",
+        "parent": {
+          "__i": 97
+        },
+        "position": {
+          "x": 493.70023,
+          "y": 1767.7682
+        },
+        "scale": {
+          "x": 13.17383,
+          "y": 12.08608
+        },
+        "scaleTall": 8.37345,
+        "width": 24.76407,
+        "height": 21.37716,
+        "tall": 0.68641,
+        "elevation": -67.19237
+      },
+      "s": {
+        "shape3d": "models/场景案例/写实中国地图_01/南沙群岛.json",
+        "texture.cache": true,
+        "wf.combineTriangle": 3,
+        "wf.color": "rgba(87,205,255,0.32)",
+        "body.color": "rgb(71,134,222)",
+        "shadow.cast": false,
+        "shadow.receive": false,
+        "wf.geometry": true,
+        "2d.selectable": false,
+        "3d.selectable": false,
+        "bloom": true,
+        "3d.reflectable": false
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 151,
+      "p": {
+        "displayName": "西沙群岛",
+        "parent": {
+          "__i": 97
+        },
+        "position": {
+          "x": 541.60662,
+          "y": 1525.27543
+        },
+        "scale": {
+          "x": 12.31494,
+          "y": 12.31494
+        },
+        "scaleTall": 5.15033,
+        "width": 22.10916,
+        "height": 11.81102,
+        "tall": 1.1046,
+        "elevation": -67.17674
+      },
+      "s": {
+        "shape3d": "models/场景案例/写实中国地图_01/西沙群岛.json",
+        "texture.cache": true,
+        "wf.geometry": true,
+        "wf.combineTriangle": 2,
+        "wf.color": "rgba(87,205,255,0.32)",
+        "body.color": "rgb(71,134,222)",
+        "envmap": 0.14,
+        "shadow.cast": false,
+        "wf.normEpsilon": 361,
+        "2d.selectable": false,
+        "3d.selectable": false,
+        "bloom": true,
+        "3d.reflectable": false
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 146,
+      "p": {
+        "displayName": "雷达圈",
+        "parent": {
+          "__i": 97
+        },
+        "rotationX": -1.5708,
+        "position": {
+          "x": 283.70395,
+          "y": 696.52773
+        },
+        "scale": {
+          "x": 1.01578,
+          "y": 1.01578
+        },
+        "scaleTall": 1.01578,
+        "width": 2048,
+        "height": 2,
+        "tall": -1,
+        "elevation": -70.17394
+      },
+      "s": {
+        "shape3d": "billboard",
+        "shape3d.image": "assets/模型库/通用/特效贴图/radar_06.png",
+        "shape3d.transparent": true,
+        "light.mask": 1,
+        "effect.flow.mask": 1,
+        "3d.clipbox.mask": 1,
+        "shadow.cast": false,
+        "shadow.receive": false,
+        "3d.reflectable": false,
+        "texture.scale": 4,
+        "shape3d.reverse.flip": true,
+        "shape3d.opacity": 0.68,
+        "2d.selectable": false,
+        "3d.selectable": false,
+        "body.color": "rgb(255,255,255)"
+      },
+      "a": {
+        "image2d.url": "assets/模型库/通用/特效贴图/radar_06.png"
+      }
+    },
+    {
+      "c": "ht.Block",
+      "i": 38,
+      "p": {
+        "displayName": "省份板块",
+        "position": {
+          "x": 346.87036,
+          "y": 1014.21948
+        },
+        "anchor": {
+          "x": 0.58197,
+          "y": 0.74969
+        },
+        "anchorElevation": -0.4318,
+        "width": 2285.5122,
+        "height": 1677.8374,
+        "tall": 23.38134,
+        "elevation": -69.66699
+      },
+      "s": {
+        "light.mask": 1,
+        "effect.flow.mask": 1,
+        "3d.clipbox.mask": 1,
+        "3d.reflectable": false,
+        "2d.selectable": false,
+        "3d.selectable": false,
+        "texture.cache": true,
+        "body.color": "rgb(194,194,194)"
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 1,
+      "p": {
+        "displayName": "广东",
+        "parent": {
+          "__i": 38
+        },
+        "position": {
+          "x": 497.29651,
+          "y": 1245.9704
+        },
+        "anchorElevation": 1,
+        "width": 278.073,
+        "height": 213.31531,
+        "tall": 13.65213,
+        "elevation": -36.18959
+      },
+      "s": {
+        "shape3d": "models/场景案例/写实中国地图_01/广东.json",
+        "light.mask": 1,
+        "effect.flow.mask": 1,
+        "3d.clipbox.mask": 1,
+        "shadow.receive": false,
+        "wf.geometry": true,
+        "wf.combineTriangle": 2,
+        "wf.color": "rgb(255,208,0)",
+        "wf.normEpsilon": 208,
+        "envmap": 0.03,
+        "headlight.ambientIntensity": 1.48,
+        "texture.cache": true,
+        "body.color": "rgba(194,194,194,1)",
+        "shape3d.opacity": 1
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 2,
+      "p": {
+        "displayName": "广西",
+        "parent": {
+          "__i": 38
+        },
+        "position": {
+          "x": 307.05255,
+          "y": 1205.01898
+        },
+        "anchorElevation": 1,
+        "width": 280.7323,
+        "height": 202.36975,
+        "tall": 13.65213,
+        "elevation": -36.18959
+      },
+      "s": {
+        "shape3d": "models/场景案例/写实中国地图_01/广西.json",
+        "light.mask": 1,
+        "effect.flow.mask": 1,
+        "3d.clipbox.mask": 1,
+        "shadow.receive": false,
+        "wf.geometry": true,
+        "wf.combineTriangle": 2,
+        "wf.color": "rgb(255,208,0)",
+        "envmap": 0.03,
+        "headlight.ambientIntensity": 1.48,
+        "texture.cache": true,
+        "body.color": "rgba(194,194,194,1)",
+        "shape3d.opacity": 1
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 3,
+      "p": {
+        "displayName": "安徽",
+        "parent": {
+          "__i": 38
+        },
+        "position": {
+          "x": 640.39789,
+          "y": 861.84524
+        },
+        "anchorElevation": 1,
+        "width": 176.28332,
+        "height": 230.25519,
+        "tall": 13.65213,
+        "elevation": -36.18959
+      },
+      "s": {
+        "shape3d": "models/场景案例/写实中国地图_01/安徽.json",
+        "light.mask": 1,
+        "effect.flow.mask": 1,
+        "3d.clipbox.mask": 1,
+        "shadow.receive": false,
+        "wf.geometry": true,
+        "wf.combineTriangle": 2,
+        "wf.color": "rgb(255,208,0)",
+        "envmap": 0.03,
+        "headlight.ambientIntensity": 1.48,
+        "texture.cache": true,
+        "body.color": "rgba(194,194,194,1)",
+        "shape3d.opacity": 1
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 4,
+      "p": {
+        "displayName": "北京",
+        "parent": {
+          "__i": 38
+        },
+        "position": {
+          "x": 610.81012,
+          "y": 484.74974
+        },
+        "anchorElevation": 1,
+        "width": 76.79407,
+        "height": 78.28372,
+        "tall": 13.65213,
+        "elevation": -36.18959
+      },
+      "s": {
+        "shape3d": "models/场景案例/写实中国地图_01/北京.json",
+        "light.mask": 1,
+        "effect.flow.mask": 1,
+        "3d.clipbox.mask": 1,
+        "shadow.receive": false,
+        "wf.geometry": true,
+        "wf.combineTriangle": 2,
+        "wf.color": "rgb(255,208,0)",
+        "envmap": 0.03,
+        "headlight.ambientIntensity": 1.48,
+        "texture.cache": true,
+        "body.color": "rgba(194,194,194,1)",
+        "shape3d.opacity": 1
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 5,
+      "p": {
+        "displayName": "重庆",
+        "parent": {
+          "__i": 38
+        },
+        "position": {
+          "x": 287.19128,
+          "y": 942.42685
+        },
+        "anchorElevation": 1,
+        "width": 181.81421,
+        "height": 173.3963,
+        "tall": 13.65213,
+        "elevation": -36.18959
+      },
+      "s": {
+        "shape3d": "models/场景案例/写实中国地图_01/重庆.json",
+        "light.mask": 1,
+        "effect.flow.mask": 1,
+        "3d.clipbox.mask": 1,
+        "shadow.receive": false,
+        "wf.geometry": true,
+        "wf.combineTriangle": 2,
+        "wf.color": "rgb(255,208,0)",
+        "envmap": 0.03,
+        "headlight.ambientIntensity": 1.48,
+        "texture.cache": true,
+        "body.color": "rgba(194,194,194,1)",
+        "shape3d.opacity": 1
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 7,
+      "p": {
+        "displayName": "福建",
+        "parent": {
+          "__i": 38
+        },
+        "tag": "图扑站",
+        "position": {
+          "x": 673.801,
+          "y": 1121.06274
+        },
+        "anchorElevation": 1,
+        "width": 170.91229,
+        "height": 196.30859,
+        "tall": 13.65213,
+        "elevation": -36.18959
+      },
+      "s": {
+        "shape3d": "models/场景案例/写实中国地图_01/福建.json",
+        "light.mask": 1,
+        "effect.flow.mask": 1,
+        "3d.clipbox.mask": 1,
+        "shadow.receive": false,
+        "wf.geometry": true,
+        "wf.combineTriangle": 2,
+        "wf.color": "rgb(255,208,0)",
+        "envmap": 0.03,
+        "headlight.ambientIntensity": 1.48,
+        "texture.cache": true,
+        "body.color": "rgba(194,194,194,1)",
+        "shape3d.opacity": 1,
+        "interactive": true
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 8,
+      "p": {
+        "displayName": "甘肃",
+        "parent": {
+          "__i": 38
+        },
+        "position": {
+          "x": 19.50946,
+          "y": 598.58691
+        },
+        "anchorElevation": 1,
+        "width": 607.56384,
+        "height": 479.78174,
+        "tall": 13.65213,
+        "elevation": -36.18959
+      },
+      "s": {
+        "shape3d": "models/场景案例/写实中国地图_01/甘肃.json",
+        "light.mask": 1,
+        "effect.flow.mask": 1,
+        "3d.clipbox.mask": 1,
+        "shadow.receive": false,
+        "wf.geometry": true,
+        "wf.combineTriangle": 2,
+        "wf.color": "rgb(255,208,0)",
+        "envmap": 0.03,
+        "headlight.ambientIntensity": 1.48,
+        "texture.cache": true,
+        "body.color": "rgba(194,194,194,1)",
+        "shape3d.opacity": 1
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 9,
+      "p": {
+        "displayName": "贵州",
+        "parent": {
+          "__i": 38
+        },
+        "position": {
+          "x": 244.52039,
+          "y": 1080.17822
+        },
+        "anchorElevation": 1,
+        "width": 220.07422,
+        "height": 191.35767,
+        "tall": 13.65213,
+        "elevation": -36.18959
+      },
+      "s": {
+        "shape3d": "models/场景案例/写实中国地图_01/贵州.json",
+        "light.mask": 1,
+        "effect.flow.mask": 1,
+        "3d.clipbox.mask": 1,
+        "shadow.receive": false,
+        "wf.geometry": true,
+        "wf.combineTriangle": 2,
+        "wf.color": "rgb(255,208,0)",
+        "envmap": 0.03,
+        "headlight.ambientIntensity": 1.48,
+        "texture.cache": true,
+        "body.color": "rgba(194,194,194,1)",
+        "shape3d.opacity": 1
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 10,
+      "p": {
+        "displayName": "海南",
+        "parent": {
+          "__i": 38
+        },
+        "position": {
+          "x": 364.80811,
+          "y": 1394.81146
+        },
+        "anchorElevation": 1,
+        "width": 92.03857,
+        "height": 78.7721,
+        "tall": 13.65213,
+        "elevation": -36.18959
+      },
+      "s": {
+        "shape3d": "models/场景案例/写实中国地图_01/海南.json",
+        "light.mask": 1,
+        "effect.flow.mask": 1,
+        "3d.clipbox.mask": 1,
+        "shadow.receive": false,
+        "wf.geometry": true,
+        "wf.combineTriangle": 2,
+        "wf.color": "rgb(255,208,0)",
+        "envmap": 0.03,
+        "headlight.ambientIntensity": 1.48,
+        "texture.cache": true,
+        "body.color": "rgba(194,194,194,1)",
+        "shape3d.opacity": 1
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 12,
+      "p": {
+        "displayName": "河北",
+        "parent": {
+          "__i": 38
+        },
+        "position": {
+          "x": 618.3981,
+          "y": 525.34171
+        },
+        "anchorElevation": 1,
+        "width": 236.64435,
+        "height": 315.44379,
+        "tall": 13.65213,
+        "elevation": -36.18959
+      },
+      "s": {
+        "shape3d": "models/场景案例/写实中国地图_01/河北.json",
+        "light.mask": 1,
+        "effect.flow.mask": 1,
+        "3d.clipbox.mask": 1,
+        "shadow.receive": false,
+        "wf.geometry": true,
+        "wf.combineTriangle": 2,
+        "wf.color": "rgb(255,208,0)",
+        "envmap": 0.03,
+        "headlight.ambientIntensity": 1.48,
+        "texture.cache": true,
+        "body.color": "rgba(194,194,194,1)",
+        "shape3d.opacity": 1
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 13,
+      "p": {
+        "displayName": "河南",
+        "parent": {
+          "__i": 38
+        },
+        "position": {
+          "x": 501.11206,
+          "y": 780.08862
+        },
+        "anchorElevation": 1,
+        "width": 233.30737,
+        "height": 222.66223,
+        "tall": 13.65213,
+        "elevation": -36.18959
+      },
+      "s": {
+        "shape3d": "models/场景案例/写实中国地图_01/河南.json",
+        "light.mask": 1,
+        "effect.flow.mask": 1,
+        "3d.clipbox.mask": 1,
+        "shadow.receive": false,
+        "wf.geometry": true,
+        "wf.combineTriangle": 2,
+        "wf.color": "rgb(255,208,0)",
+        "envmap": 0.03,
+        "headlight.ambientIntensity": 1.48,
+        "texture.cache": true,
+        "body.color": "rgba(194,194,194,1)",
+        "shape3d.opacity": 1
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 14,
+      "p": {
+        "displayName": "黑龙江",
+        "parent": {
+          "__i": 38
+        },
+        "position": {
+          "x": 1044.1376,
+          "y": 41.43173
+        },
+        "anchorElevation": 1,
+        "width": 516.27948,
+        "height": 570.14325,
+        "tall": 13.65213,
+        "elevation": -36.18959
+      },
+      "s": {
+        "shape3d": "models/场景案例/写实中国地图_01/黑龙江.json",
+        "light.mask": 1,
+        "effect.flow.mask": 1,
+        "3d.clipbox.mask": 1,
+        "shadow.receive": false,
+        "wf.geometry": true,
+        "wf.combineTriangle": 2,
+        "wf.color": "rgb(255,208,0)",
+        "envmap": 0.03,
+        "headlight.ambientIntensity": 1.48,
+        "texture.cache": true,
+        "body.color": "rgba(194,194,194,1)",
+        "shape3d.opacity": 1
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 15,
+      "p": {
+        "displayName": "湖北",
+        "parent": {
+          "__i": 38
+        },
+        "position": {
+          "x": 454.67529,
+          "y": 900.30991
+        },
+        "anchorElevation": 1,
+        "width": 288.0918,
+        "height": 183.9201,
+        "tall": 13.65213,
+        "elevation": -36.18959
+      },
+      "s": {
+        "shape3d": "models/场景案例/写实中国地图_01/湖北.json",
+        "light.mask": 1,
+        "effect.flow.mask": 1,
+        "3d.clipbox.mask": 1,
+        "shadow.receive": false,
+        "wf.geometry": true,
+        "wf.combineTriangle": 2,
+        "wf.color": "rgb(255,208,0)",
+        "envmap": 0.03,
+        "headlight.ambientIntensity": 1.48,
+        "texture.cache": true,
+        "body.color": "rgba(194,194,194,1)",
+        "shape3d.opacity": 1
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 16,
+      "p": {
+        "displayName": "湖南",
+        "parent": {
+          "__i": 38
+        },
+        "position": {
+          "x": 427.60315,
+          "y": 1060.60718
+        },
+        "anchorElevation": 1,
+        "width": 202.77271,
+        "height": 228.63452,
+        "tall": 13.65213,
+        "elevation": -36.18959
+      },
+      "s": {
+        "shape3d": "models/场景案例/写实中国地图_01/湖南.json",
+        "light.mask": 1,
+        "effect.flow.mask": 1,
+        "3d.clipbox.mask": 1,
+        "shadow.receive": false,
+        "wf.geometry": true,
+        "wf.combineTriangle": 2,
+        "wf.color": "rgb(255,208,0)",
+        "envmap": 0.03,
+        "headlight.ambientIntensity": 1.48,
+        "texture.cache": true,
+        "body.color": "rgba(194,194,194,1)",
+        "shape3d.opacity": 1
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 17,
+      "p": {
+        "displayName": "吉林",
+        "parent": {
+          "__i": 38
+        },
+        "position": {
+          "x": 982.55395,
+          "y": 315.33583
+        },
+        "anchorElevation": 1,
+        "width": 358.8291,
+        "height": 278.8107,
+        "tall": 13.65213,
+        "elevation": -36.18959
+      },
+      "s": {
+        "shape3d": "models/场景案例/写实中国地图_01/吉林.json",
+        "light.mask": 1,
+        "effect.flow.mask": 1,
+        "3d.clipbox.mask": 1,
+        "shadow.receive": false,
+        "wf.geometry": true,
+        "wf.combineTriangle": 2,
+        "wf.color": "rgb(255,208,0)",
+        "envmap": 0.03,
+        "headlight.ambientIntensity": 1.48,
+        "texture.cache": true,
+        "body.color": "rgba(194,194,194,1)",
+        "shape3d.opacity": 1
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 18,
+      "p": {
+        "displayName": "江苏",
+        "parent": {
+          "__i": 38
+        },
+        "position": {
+          "x": 711.50092,
+          "y": 822.17053
+        },
+        "anchorElevation": 1,
+        "width": 207.82361,
+        "height": 192.73413,
+        "tall": 13.65213,
+        "elevation": -36.18959
+      },
+      "s": {
+        "shape3d": "models/场景案例/写实中国地图_01/江苏.json",
+        "light.mask": 1,
+        "effect.flow.mask": 1,
+        "3d.clipbox.mask": 1,
+        "shadow.receive": false,
+        "wf.geometry": true,
+        "wf.combineTriangle": 2,
+        "wf.color": "rgb(255,208,0)",
+        "envmap": 0.03,
+        "headlight.ambientIntensity": 1.48,
+        "texture.cache": true,
+        "body.color": "rgba(194,194,194,1)",
+        "shape3d.opacity": 1
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 19,
+      "p": {
+        "displayName": "江西",
+        "parent": {
+          "__i": 38
+        },
+        "position": {
+          "x": 595.0072,
+          "y": 1064.61462
+        },
+        "anchorElevation": 1,
+        "width": 181.95142,
+        "height": 233.54126,
+        "tall": 13.65213,
+        "elevation": -36.18959
+      },
+      "s": {
+        "shape3d": "models/场景案例/写实中国地图_01/江西.json",
+        "light.mask": 1,
+        "effect.flow.mask": 1,
+        "3d.clipbox.mask": 1,
+        "shadow.receive": false,
+        "wf.geometry": true,
+        "wf.combineTriangle": 2,
+        "wf.color": "rgb(255,208,0)",
+        "envmap": 0.03,
+        "headlight.ambientIntensity": 1.48,
+        "texture.cache": true,
+        "body.color": "rgba(194,194,194,1)",
+        "shape3d.opacity": 1
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 20,
+      "p": {
+        "displayName": "辽宁",
+        "parent": {
+          "__i": 38
+        },
+        "position": {
+          "x": 828.22308,
+          "y": 440.83176
+        },
+        "anchorElevation": 1,
+        "width": 257.60266,
+        "height": 235.05084,
+        "tall": 13.65213,
+        "elevation": -36.18959
+      },
+      "s": {
+        "shape3d": "models/场景案例/写实中国地图_01/辽宁.json",
+        "light.mask": 1,
+        "effect.flow.mask": 1,
+        "3d.clipbox.mask": 1,
+        "shadow.receive": false,
+        "wf.geometry": true,
+        "wf.combineTriangle": 2,
+        "wf.color": "rgb(255,208,0)",
+        "envmap": 0.03,
+        "headlight.ambientIntensity": 1.48,
+        "texture.cache": true,
+        "body.color": "rgba(194,194,194,1)",
+        "shape3d.opacity": 1
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 21,
+      "p": {
+        "displayName": "内蒙古",
+        "parent": {
+          "__i": 38
+        },
+        "position": {
+          "x": 431.29431,
+          "y": 195.39038
+        },
+        "anchorElevation": 1,
+        "width": 1072.39575,
+        "height": 849.86426,
+        "tall": 13.65213,
+        "elevation": -36.18959
+      },
+      "s": {
+        "shape3d": "models/场景案例/写实中国地图_01/内蒙古.json",
+        "light.mask": 1,
+        "effect.flow.mask": 1,
+        "3d.clipbox.mask": 1,
+        "shadow.receive": false,
+        "wf.geometry": true,
+        "wf.combineTriangle": 2,
+        "wf.color": "rgb(255,208,0)",
+        "envmap": 0.03,
+        "headlight.ambientIntensity": 1.48,
+        "texture.cache": true,
+        "body.color": "rgba(194,194,194,1)",
+        "shape3d.opacity": 1
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 23,
+      "p": {
+        "displayName": "青海",
+        "parent": {
+          "__i": 38
+        },
+        "position": {
+          "x": -139.39233,
+          "y": 708.8302
+        },
+        "anchorElevation": 1,
+        "width": 506.47461,
+        "height": 346.45972,
+        "tall": 13.65213,
+        "elevation": -36.18959
+      },
+      "s": {
+        "shape3d": "models/场景案例/写实中国地图_01/青海.json",
+        "light.mask": 1,
+        "effect.flow.mask": 1,
+        "3d.clipbox.mask": 1,
+        "shadow.receive": false,
+        "wf.geometry": true,
+        "wf.combineTriangle": 2,
+        "wf.color": "rgb(255,208,0)",
+        "envmap": 0.03,
+        "headlight.ambientIntensity": 1.48,
+        "texture.cache": true,
+        "body.color": "rgba(194,194,194,1)",
+        "shape3d.opacity": 1
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 24,
+      "p": {
+        "displayName": "山东",
+        "parent": {
+          "__i": 38
+        },
+        "position": {
+          "x": 695.66208,
+          "y": 668.65588
+        },
+        "anchorElevation": 1,
+        "width": 291.15424,
+        "height": 180.76733,
+        "tall": 13.65213,
+        "elevation": -36.18959
+      },
+      "s": {
+        "shape3d": "models/场景案例/写实中国地图_01/山东.json",
+        "light.mask": 1,
+        "effect.flow.mask": 1,
+        "3d.clipbox.mask": 1,
+        "shadow.receive": false,
+        "wf.geometry": true,
+        "wf.combineTriangle": 2,
+        "wf.color": "rgb(255,208,0)",
+        "envmap": 0.03,
+        "headlight.ambientIntensity": 1.48,
+        "texture.cache": true,
+        "body.color": "rgba(194,194,194,1)",
+        "shape3d.opacity": 1
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 25,
+      "p": {
+        "displayName": "山西",
+        "parent": {
+          "__i": 38
+        },
+        "position": {
+          "x": 460.14917,
+          "y": 605.4695
+        },
+        "anchorElevation": 1,
+        "width": 160.90161,
+        "height": 288.75717,
+        "tall": 13.65213,
+        "elevation": -36.18959
+      },
+      "s": {
+        "shape3d": "models/场景案例/写实中国地图_01/山西.json",
+        "light.mask": 1,
+        "effect.flow.mask": 1,
+        "3d.clipbox.mask": 1,
+        "shadow.receive": false,
+        "wf.geometry": true,
+        "wf.combineTriangle": 2,
+        "wf.color": "rgb(255,208,0)",
+        "envmap": 0.03,
+        "headlight.ambientIntensity": 1.48,
+        "texture.cache": true,
+        "body.color": "rgba(194,194,194,1)",
+        "shape3d.opacity": 1
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 26,
+      "p": {
+        "displayName": "陕西",
+        "parent": {
+          "__i": 38
+        },
+        "position": {
+          "x": 310.70947,
+          "y": 696.94113
+        },
+        "anchorElevation": 1,
+        "width": 213.30908,
+        "height": 359.93622,
+        "tall": 13.65213,
+        "elevation": -36.18959
+      },
+      "s": {
+        "shape3d": "models/场景案例/写实中国地图_01/陕西.json",
+        "light.mask": 1,
+        "effect.flow.mask": 1,
+        "3d.clipbox.mask": 1,
+        "shadow.receive": false,
+        "wf.geometry": true,
+        "wf.combineTriangle": 2,
+        "wf.color": "rgb(255,208,0)",
+        "envmap": 0.03,
+        "headlight.ambientIntensity": 1.48,
+        "texture.cache": true,
+        "body.color": "rgba(194,194,194,1)",
+        "shape3d.opacity": 1
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 27,
+      "p": {
+        "displayName": "上海",
+        "parent": {
+          "__i": 38
+        },
+        "position": {
+          "x": 795.79141,
+          "y": 896.32462
+        },
+        "anchorElevation": 1,
+        "width": 41.93951,
+        "height": 52.06329,
+        "tall": 13.65213,
+        "elevation": -36.18959
+      },
+      "s": {
+        "shape3d": "models/场景案例/写实中国地图_01/上海.json",
+        "light.mask": 1,
+        "effect.flow.mask": 1,
+        "3d.clipbox.mask": 1,
+        "shadow.receive": false,
+        "wf.geometry": true,
+        "wf.combineTriangle": 2,
+        "wf.color": "rgb(255,208,0)",
+        "envmap": 0.03,
+        "headlight.ambientIntensity": 1.48,
+        "texture.cache": true,
+        "body.color": "rgba(194,194,194,1)",
+        "shape3d.opacity": 1
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 29,
+      "p": {
+        "displayName": "四川",
+        "parent": {
+          "__i": 38
+        },
+        "position": {
+          "x": 109.62805,
+          "y": 939.57385
+        },
+        "anchorElevation": 1,
+        "width": 414.16162,
+        "height": 355.11841,
+        "tall": 13.65213,
+        "elevation": -36.18959
+      },
+      "s": {
+        "shape3d": "models/场景案例/写实中国地图_01/四川.json",
+        "light.mask": 1,
+        "effect.flow.mask": 1,
+        "3d.clipbox.mask": 1,
+        "shadow.receive": false,
+        "wf.geometry": true,
+        "wf.combineTriangle": 2,
+        "wf.color": "rgb(255,208,0)",
+        "envmap": 0.03,
+        "headlight.ambientIntensity": 1.48,
+        "texture.cache": true,
+        "body.color": "rgba(194,194,194,1)",
+        "shape3d.opacity": 1
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 30,
+      "p": {
+        "displayName": "台湾",
+        "parent": {
+          "__i": 38
+        },
+        "position": {
+          "x": 779.81552,
+          "y": 1216.85254
+        },
+        "anchorElevation": 1,
+        "width": 73.98273,
+        "height": 138.11768,
+        "tall": 13.65213,
+        "elevation": -36.18959
+      },
+      "s": {
+        "shape3d": "models/场景案例/写实中国地图_01/台湾.json",
+        "light.mask": 1,
+        "effect.flow.mask": 1,
+        "3d.clipbox.mask": 1,
+        "shadow.receive": false,
+        "wf.geometry": true,
+        "wf.combineTriangle": 2,
+        "wf.color": "rgb(255,208,0)",
+        "envmap": 0.03,
+        "headlight.ambientIntensity": 1.48,
+        "texture.cache": true,
+        "body.color": "rgba(194,194,194,1)",
+        "shape3d.opacity": 1
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 31,
+      "p": {
+        "displayName": "天津",
+        "parent": {
+          "__i": 38
+        },
+        "position": {
+          "x": 644.63605,
+          "y": 525.49014
+        },
+        "anchorElevation": 1,
+        "width": 49.3219,
+        "height": 81.43634,
+        "tall": 13.65213,
+        "elevation": -36.18959
+      },
+      "s": {
+        "shape3d": "models/场景案例/写实中国地图_01/天津.json",
+        "light.mask": 1,
+        "effect.flow.mask": 1,
+        "3d.clipbox.mask": 1,
+        "shadow.receive": false,
+        "wf.geometry": true,
+        "wf.combineTriangle": 2,
+        "wf.color": "rgb(255,208,0)",
+        "envmap": 0.03,
+        "headlight.ambientIntensity": 1.48,
+        "texture.cache": true,
+        "body.color": "rgba(194,194,194,1)",
+        "shape3d.opacity": 1
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 32,
+      "p": {
+        "displayName": "西藏",
+        "parent": {
+          "__i": 38
+        },
+        "position": {
+          "x": -417.27918,
+          "y": 873.56781
+        },
+        "anchorElevation": 1,
+        "width": 768.7854,
+        "height": 420.61389,
+        "tall": 13.65213,
+        "elevation": -36.18959
+      },
+      "s": {
+        "shape3d": "models/场景案例/写实中国地图_01/西藏.json",
+        "light.mask": 1,
+        "effect.flow.mask": 1,
+        "3d.clipbox.mask": 1,
+        "shadow.receive": false,
+        "wf.geometry": true,
+        "wf.combineTriangle": 2,
+        "wf.color": "rgb(255,208,0)",
+        "envmap": 0.03,
+        "headlight.ambientIntensity": 1.48,
+        "texture.cache": true,
+        "body.color": "rgba(194,194,194,1)",
+        "shape3d.opacity": 1
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 33,
+      "p": {
+        "displayName": "香港",
+        "parent": {
+          "__i": 38
+        },
+        "position": {
+          "x": 524.22412,
+          "y": 1266.90674
+        },
+        "anchorElevation": 1,
+        "width": 20.68408,
+        "height": 14.43115,
+        "tall": 13.65213,
+        "elevation": -36.18959
+      },
+      "s": {
+        "shape3d": "models/场景案例/写实中国地图_01/香港.json",
+        "light.mask": 1,
+        "effect.flow.mask": 1,
+        "3d.clipbox.mask": 1,
+        "shadow.receive": false,
+        "wf.geometry": true,
+        "wf.combineTriangle": 2,
+        "wf.color": "rgb(255,208,0)",
+        "envmap": 0.03,
+        "headlight.ambientIntensity": 1.48,
+        "texture.cache": true,
+        "body.color": "rgba(194,194,194,1)",
+        "shape3d.opacity": 1
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 34,
+      "p": {
+        "displayName": "新疆",
+        "parent": {
+          "__i": 38
+        },
+        "position": {
+          "x": -558.66241,
+          "y": 389.29016
+        },
+        "anchorElevation": 1,
+        "width": 849.1449,
+        "height": 743.53955,
+        "tall": 13.65213,
+        "elevation": -36.18959
+      },
+      "s": {
+        "shape3d": "models/场景案例/写实中国地图_01/新疆.json",
+        "light.mask": 1,
+        "effect.flow.mask": 1,
+        "3d.clipbox.mask": 1,
+        "shadow.receive": false,
+        "wf.geometry": true,
+        "wf.combineTriangle": 2,
+        "wf.color": "rgb(255,208,0)",
+        "envmap": 0.03,
+        "headlight.ambientIntensity": 1.48,
+        "texture.cache": true,
+        "body.color": "rgba(194,194,194,1)",
+        "shape3d.opacity": 1
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 35,
+      "p": {
+        "displayName": "云南",
+        "parent": {
+          "__i": 38
+        },
+        "position": {
+          "x": 69.02557,
+          "y": 1150.09177
+        },
+        "anchorElevation": 1,
+        "width": 321.48328,
+        "height": 331.45123,
+        "tall": 13.65213,
+        "elevation": -36.18959
+      },
+      "s": {
+        "shape3d": "models/场景案例/写实中国地图_01/云南.json",
+        "light.mask": 1,
+        "effect.flow.mask": 1,
+        "3d.clipbox.mask": 1,
+        "shadow.receive": false,
+        "wf.geometry": true,
+        "wf.combineTriangle": 2,
+        "wf.color": "rgb(255,208,0)",
+        "envmap": 0.03,
+        "headlight.ambientIntensity": 1.48,
+        "texture.cache": true,
+        "body.color": "rgba(194,194,194,1)",
+        "shape3d.opacity": 1
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 36,
+      "p": {
+        "displayName": "浙江",
+        "parent": {
+          "__i": 38
+        },
+        "position": {
+          "x": 750.72064,
+          "y": 986.27548
+        },
+        "anchorElevation": 1,
+        "width": 163.53003,
+        "height": 171.22052,
+        "tall": 13.65213,
+        "elevation": -36.18959
+      },
+      "s": {
+        "shape3d": "models/场景案例/写实中国地图_01/浙江.json",
+        "light.mask": 1,
+        "effect.flow.mask": 1,
+        "3d.clipbox.mask": 1,
+        "shadow.receive": false,
+        "wf.geometry": true,
+        "wf.combineTriangle": 2,
+        "wf.color": "rgb(255,208,0)",
+        "envmap": 0.03,
+        "headlight.ambientIntensity": 1.48,
+        "texture.cache": true,
+        "body.color": "rgba(194,194,194,1)",
+        "shape3d.opacity": 1
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 37,
+      "p": {
+        "displayName": "宁夏",
+        "parent": {
+          "__i": 38
+        },
+        "position": {
+          "x": 221.47076,
+          "y": 622.90903
+        },
+        "anchorElevation": 1,
+        "width": 124.79016,
+        "height": 192.15692,
+        "tall": 13.65213,
+        "elevation": -36.18959
+      },
+      "s": {
+        "shape3d": "models/场景案例/写实中国地图_01/宁夏.json",
+        "light.mask": 1,
+        "effect.flow.mask": 1,
+        "3d.clipbox.mask": 1,
+        "shadow.receive": false,
+        "wf.geometry": true,
+        "wf.combineTriangle": 2,
+        "wf.color": "rgb(255,208,0)",
+        "envmap": 0.03,
+        "headlight.ambientIntensity": 1.48,
+        "texture.cache": true,
+        "body.color": "rgba(194,194,194,1)",
+        "shape3d.opacity": 1
+      }
+    },
+    {
+      "c": "ht.Shape",
+      "i": 148,
+      "p": {
+        "displayName": "钓鱼岛",
+        "parent": {
+          "__i": 38
+        },
+        "position": {
+          "x": 887.90238,
+          "y": 1117.29627
+        },
+        "anchorElevation": 0,
+        "scale": {
+          "x": 0.07369,
+          "y": 0.07369
+        },
+        "scaleTall": 0.07369,
+        "width": 34.29387,
+        "height": 24.04066,
+        "tall": 1,
+        "elevation": -59.57093,
+        "segments": {
+          "__a": [
+            1,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2
+          ]
+        },
+        "points": {
+          "__a": [
+            {
+              "x": 899.04301,
+              "y": 1109.41806,
+              "e": -5
+            },
+            {
+              "x": 893.86532,
+              "y": 1108.34815,
+              "e": -5
+            },
+            {
+              "x": 889.12196,
+              "y": 1105.27594,
+              "e": -5
+            },
+            {
+              "x": 882.77747,
+              "y": 1106.37006,
+              "e": -5
+            },
+            {
+              "x": 875.69134,
+              "y": 1110.79169,
+              "e": -5
+            },
+            {
+              "x": 871.58302,
+              "y": 1116.87523,
+              "e": -5
+            },
+            {
+              "x": 870.75544,
+              "y": 1124.24691,
+              "e": -5
+            },
+            {
+              "x": 873.15135,
+              "y": 1127.89445,
+              "e": -5
+            },
+            {
+              "x": 876.46721,
+              "y": 1129.3166,
+              "e": -5
+            },
+            {
+              "x": 879.49748,
+              "y": 1127.66939,
+              "e": -5
+            },
+            {
+              "x": 881.41336,
+              "y": 1122.11048,
+              "e": -5
+            },
+            {
+              "x": 885.36901,
+              "y": 1118.39368,
+              "e": -5
+            },
+            {
+              "x": 895.95235,
+              "y": 1117.65983,
+              "e": -5
+            },
+            {
+              "x": 902.13367,
+              "y": 1119.03346,
+              "e": -5
+            },
+            {
+              "x": 905.04931,
+              "y": 1115.04767,
+              "e": -5
+            },
+            {
+              "x": 902.47708,
+              "y": 1109.41806,
+              "e": -5
+            }
+          ]
+        },
+        "thickness": -1
+      },
+      "s": {
+        "shape3d.color": "#D8D8D8",
+        "shape.background": "rgba(156,156,156,0.4)",
+        "light.mask": 1,
+        "effect.flow.mask": 1,
+        "3d.clipbox.mask": 1,
+        "shadow.cast": false,
+        "shadow.receive": false,
+        "3d.reflectable": false,
+        "2d.selectable": false,
+        "3d.selectable": false,
+        "2d.editable": false,
+        "2d.movable": false,
+        "3d.editable": false,
+        "3d.movable": false
+      }
+    },
+    {
+      "c": "ht.Block",
+      "i": 73,
+      "p": {
+        "displayName": "地名标签",
+        "position": {
+          "x": -480.03696,
+          "y": 475.83648
+        },
+        "anchor": {
+          "x": 0.05073,
+          "y": 0.28809
+        },
+        "width": 1669.40734,
+        "height": 1307.69732,
+        "tall": 2.10345,
+        "elevation": -35.28962
+      },
+      "s": {
+        "light.mask": 1,
+        "effect.flow.mask": 1,
+        "3d.clipbox.mask": 1,
+        "3d.reflectable": false,
+        "2d.selectable": false,
+        "3d.selectable": false,
+        "2d.editable": false,
+        "2d.movable": false,
+        "3d.editable": false,
+        "3d.movable": false,
+        "texture.cache": true,
+        "texture.mipmap.max": 1
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 39,
+      "p": {
+        "displayName": "地名标签",
+        "parent": {
+          "__i": 73
+        },
+        "rotationX": -1.5708,
+        "position": {
+          "x": -480.03696,
+          "y": 475.83648
+        },
+        "scale": {
+          "x": 1.02031,
+          "y": 1.02031
+        },
+        "scaleTall": 1.02031,
+        "width": 166,
+        "height": 2,
+        "elevation": -35.28962
+      },
+      "s": {
+        "shape3d": "billboard",
+        "shape3d.image": "symbols/场景案例/点位标签/地名标签.json",
+        "shape3d.transparent": true,
+        "light.mask": 1,
+        "effect.flow.mask": 1,
+        "3d.clipbox.mask": 1,
+        "shadow.cast": false,
+        "shadow.receive": false,
+        "3d.reflectable": false,
+        "texture.scale": 5,
+        "2d.selectable": false,
+        "3d.selectable": false,
+        "2d.editable": false,
+        "2d.movable": false,
+        "3d.editable": false,
+        "3d.movable": false,
+        "texture.cache": true,
+        "texture.mipmap.max": 1
+      },
+      "a": {
+        "image2d.url": "symbols/场景案例/点位标签/地名标签.json",
+        "name": "新疆"
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 40,
+      "p": {
+        "displayName": "地名标签",
+        "parent": {
+          "__i": 73
+        },
+        "rotationX": -1.5708,
+        "position": {
+          "x": -414.23727,
+          "y": 877.05948
+        },
+        "scale": {
+          "x": 1.05163,
+          "y": 1.05163
+        },
+        "scaleTall": 1.05163,
+        "width": 166,
+        "height": 2,
+        "tall": 50,
+        "elevation": -35.28962
+      },
+      "s": {
+        "shape3d": "billboard",
+        "shape3d.image": "symbols/场景案例/点位标签/地名标签.json",
+        "shape3d.transparent": true,
+        "light.mask": 1,
+        "effect.flow.mask": 1,
+        "3d.clipbox.mask": 1,
+        "shadow.cast": false,
+        "shadow.receive": false,
+        "3d.reflectable": false,
+        "texture.scale": 5,
+        "2d.selectable": false,
+        "3d.selectable": false,
+        "2d.editable": false,
+        "2d.movable": false,
+        "3d.editable": false,
+        "3d.movable": false,
+        "texture.cache": true,
+        "texture.mipmap.max": 1
+      },
+      "a": {
+        "image2d.url": "symbols/场景案例/点位标签/地名标签.json",
+        "name": "西藏"
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 44,
+      "p": {
+        "displayName": "地名标签",
+        "parent": {
+          "__i": 73
+        },
+        "rotationX": -1.5708,
+        "position": {
+          "x": 92.83351,
+          "y": 924.46464
+        },
+        "scale": {
+          "x": 0.73837,
+          "y": 0.73837
+        },
+        "scaleTall": 0.73837,
+        "width": 166,
+        "height": 2,
+        "tall": 50,
+        "elevation": -35.28962
+      },
+      "s": {
+        "shape3d": "billboard",
+        "shape3d.image": "symbols/场景案例/点位标签/地名标签.json",
+        "shape3d.transparent": true,
+        "light.mask": 1,
+        "effect.flow.mask": 1,
+        "3d.clipbox.mask": 1,
+        "shadow.cast": false,
+        "shadow.receive": false,
+        "3d.reflectable": false,
+        "texture.scale": 5,
+        "2d.selectable": false,
+        "3d.selectable": false,
+        "2d.editable": false,
+        "2d.movable": false,
+        "3d.editable": false,
+        "3d.movable": false,
+        "texture.cache": true,
+        "texture.mipmap.max": 1
+      },
+      "a": {
+        "image2d.url": "symbols/场景案例/点位标签/地名标签.json",
+        "name": "四川"
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 45,
+      "p": {
+        "displayName": "地名标签",
+        "parent": {
+          "__i": 73
+        },
+        "rotationX": -1.5708,
+        "position": {
+          "x": 52.58266,
+          "y": 1179.9903
+        },
+        "scale": {
+          "x": 0.69138,
+          "y": 0.69138
+        },
+        "scaleTall": 0.69138,
+        "width": 166,
+        "height": 2,
+        "tall": 50,
+        "elevation": -35.28962
+      },
+      "s": {
+        "shape3d": "billboard",
+        "shape3d.image": "symbols/场景案例/点位标签/地名标签.json",
+        "shape3d.transparent": true,
+        "light.mask": 1,
+        "effect.flow.mask": 1,
+        "3d.clipbox.mask": 1,
+        "shadow.cast": false,
+        "shadow.receive": false,
+        "3d.reflectable": false,
+        "texture.scale": 5,
+        "2d.selectable": false,
+        "3d.selectable": false,
+        "2d.editable": false,
+        "2d.movable": false,
+        "3d.editable": false,
+        "3d.movable": false,
+        "texture.cache": true,
+        "texture.mipmap.max": 1
+      },
+      "a": {
+        "image2d.url": "symbols/场景案例/点位标签/地名标签.json",
+        "name": "云南"
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 46,
+      "p": {
+        "displayName": "地名标签",
+        "parent": {
+          "__i": 73
+        },
+        "rotationX": -1.5708,
+        "position": {
+          "x": 314.47189,
+          "y": 1211.8822
+        },
+        "scale": {
+          "x": 0.69138,
+          "y": 0.69138
+        },
+        "scaleTall": 0.69138,
+        "width": 166,
+        "height": 2,
+        "tall": 50,
+        "elevation": -35.28962
+      },
+      "s": {
+        "shape3d": "billboard",
+        "shape3d.image": "symbols/场景案例/点位标签/地名标签.json",
+        "shape3d.transparent": true,
+        "light.mask": 1,
+        "effect.flow.mask": 1,
+        "3d.clipbox.mask": 1,
+        "shadow.cast": false,
+        "shadow.receive": false,
+        "3d.reflectable": false,
+        "texture.scale": 5,
+        "2d.selectable": false,
+        "3d.selectable": false,
+        "2d.editable": false,
+        "2d.movable": false,
+        "3d.editable": false,
+        "3d.movable": false,
+        "texture.cache": true,
+        "texture.mipmap.max": 1
+      },
+      "a": {
+        "image2d.url": "symbols/场景案例/点位标签/地名标签.json",
+        "name": "广西"
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 47,
+      "p": {
+        "displayName": "地名标签",
+        "parent": {
+          "__i": 73
+        },
+        "rotationX": -1.5708,
+        "position": {
+          "x": 505.12807,
+          "y": 1211.73842
+        },
+        "scale": {
+          "x": 0.69138,
+          "y": 0.69138
+        },
+        "scaleTall": 0.69138,
+        "width": 166,
+        "height": 2,
+        "tall": 50,
+        "elevation": -35.28962
+      },
+      "s": {
+        "shape3d": "billboard",
+        "shape3d.image": "symbols/场景案例/点位标签/地名标签.json",
+        "shape3d.transparent": true,
+        "light.mask": 1,
+        "effect.flow.mask": 1,
+        "3d.clipbox.mask": 1,
+        "shadow.cast": false,
+        "shadow.receive": false,
+        "3d.reflectable": false,
+        "texture.scale": 5,
+        "2d.selectable": false,
+        "3d.selectable": false,
+        "2d.editable": false,
+        "2d.movable": false,
+        "3d.editable": false,
+        "3d.movable": false,
+        "texture.cache": true,
+        "texture.mipmap.max": 1
+      },
+      "a": {
+        "image2d.url": "symbols/场景案例/点位标签/地名标签.json",
+        "name": "广东"
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 69,
+      "p": {
+        "displayName": "地名标签",
+        "parent": {
+          "__i": 73
+        },
+        "rotationX": -1.5708,
+        "position": {
+          "x": 360.24011,
+          "y": 1389.52025
+        },
+        "scale": {
+          "x": 0.69138,
+          "y": 0.69138
+        },
+        "scaleTall": 0.69138,
+        "width": 166,
+        "height": 2,
+        "tall": 50,
+        "elevation": -35.28962
+      },
+      "s": {
+        "shape3d": "billboard",
+        "shape3d.image": "symbols/场景案例/点位标签/地名标签.json",
+        "shape3d.transparent": true,
+        "light.mask": 1,
+        "effect.flow.mask": 1,
+        "3d.clipbox.mask": 1,
+        "shadow.cast": false,
+        "shadow.receive": false,
+        "3d.reflectable": false,
+        "texture.scale": 5,
+        "2d.selectable": false,
+        "3d.selectable": false,
+        "2d.editable": false,
+        "2d.movable": false,
+        "3d.editable": false,
+        "3d.movable": false,
+        "texture.cache": true,
+        "texture.mipmap.max": 1
+      },
+      "a": {
+        "image2d.url": "symbols/场景案例/点位标签/地名标签.json",
+        "name": "海南"
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 48,
+      "p": {
+        "displayName": "地名标签",
+        "parent": {
+          "__i": 73
+        },
+        "rotationX": -1.5708,
+        "position": {
+          "x": 431.57784,
+          "y": 1047.20001
+        },
+        "scale": {
+          "x": 0.74948,
+          "y": 0.74948
+        },
+        "scaleTall": 0.74948,
+        "width": 166,
+        "height": 2,
+        "tall": 50,
+        "elevation": -35.28962
+      },
+      "s": {
+        "shape3d": "billboard",
+        "shape3d.image": "symbols/场景案例/点位标签/地名标签.json",
+        "shape3d.transparent": true,
+        "light.mask": 1,
+        "effect.flow.mask": 1,
+        "3d.clipbox.mask": 1,
+        "shadow.cast": false,
+        "shadow.receive": false,
+        "3d.reflectable": false,
+        "texture.scale": 5,
+        "2d.selectable": false,
+        "3d.selectable": false,
+        "2d.editable": false,
+        "2d.movable": false,
+        "3d.editable": false,
+        "3d.movable": false,
+        "texture.cache": true,
+        "texture.mipmap.max": 1
+      },
+      "a": {
+        "image2d.url": "symbols/场景案例/点位标签/地名标签.json",
+        "name": "湖南"
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 62,
+      "p": {
+        "displayName": "地名标签",
+        "parent": {
+          "__i": 73
+        },
+        "rotationX": -1.5708,
+        "position": {
+          "x": 576.2653,
+          "y": 1047.20001
+        },
+        "scale": {
+          "x": 0.68197,
+          "y": 0.68197
+        },
+        "scaleTall": 0.68197,
+        "width": 166,
+        "height": 2,
+        "tall": 50,
+        "elevation": -35.28962
+      },
+      "s": {
+        "shape3d": "billboard",
+        "shape3d.image": "symbols/场景案例/点位标签/地名标签.json",
+        "shape3d.transparent": true,
+        "light.mask": 1,
+        "effect.flow.mask": 1,
+        "3d.clipbox.mask": 1,
+        "shadow.cast": false,
+        "shadow.receive": false,
+        "3d.reflectable": false,
+        "texture.scale": 5,
+        "2d.selectable": false,
+        "3d.selectable": false,
+        "2d.editable": false,
+        "2d.movable": false,
+        "3d.editable": false,
+        "3d.movable": false,
+        "texture.cache": true,
+        "texture.mipmap.max": 1
+      },
+      "a": {
+        "image2d.url": "symbols/场景案例/点位标签/地名标签.json",
+        "name": "江西"
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 49,
+      "p": {
+        "displayName": "地名标签",
+        "parent": {
+          "__i": 73
+        },
+        "rotationX": -1.5708,
+        "position": {
+          "x": 244.28741,
+          "y": 1081.01318
+        },
+        "scale": {
+          "x": 0.69138,
+          "y": 0.69138
+        },
+        "scaleTall": 0.69138,
+        "width": 166,
+        "height": 2,
+        "tall": 50,
+        "elevation": -35.28962
+      },
+      "s": {
+        "shape3d": "billboard",
+        "shape3d.image": "symbols/场景案例/点位标签/地名标签.json",
+        "shape3d.transparent": true,
+        "light.mask": 1,
+        "effect.flow.mask": 1,
+        "3d.clipbox.mask": 1,
+        "shadow.cast": false,
+        "shadow.receive": false,
+        "3d.reflectable": false,
+        "texture.scale": 5,
+        "2d.selectable": false,
+        "3d.selectable": false,
+        "2d.editable": false,
+        "2d.movable": false,
+        "3d.editable": false,
+        "3d.movable": false,
+        "texture.cache": true,
+        "texture.mipmap.max": 1
+      },
+      "a": {
+        "image2d.url": "symbols/场景案例/点位标签/地名标签.json",
+        "name": "贵州"
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 50,
+      "p": {
+        "displayName": "地名标签",
+        "parent": {
+          "__i": 73
+        },
+        "rotationX": -1.5708,
+        "position": {
+          "x": 281.34445,
+          "y": 966.17557
+        },
+        "scale": {
+          "x": 0.64653,
+          "y": 0.64653
+        },
+        "scaleTall": 0.64653,
+        "width": 166,
+        "height": 2,
+        "tall": 50,
+        "elevation": -35.28962
+      },
+      "s": {
+        "shape3d": "billboard",
+        "shape3d.image": "symbols/场景案例/点位标签/地名标签.json",
+        "shape3d.transparent": true,
+        "light.mask": 1,
+        "effect.flow.mask": 1,
+        "3d.clipbox.mask": 1,
+        "shadow.cast": false,
+        "shadow.receive": false,
+        "3d.reflectable": false,
+        "texture.scale": 5,
+        "2d.selectable": false,
+        "3d.selectable": false,
+        "2d.editable": false,
+        "2d.movable": false,
+        "3d.editable": false,
+        "3d.movable": false,
+        "texture.cache": true,
+        "texture.mipmap.max": 1
+      },
+      "a": {
+        "image2d.url": "symbols/场景案例/点位标签/地名标签.json",
+        "name": "重庆"
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 51,
+      "p": {
+        "displayName": "地名标签",
+        "parent": {
+          "__i": 73
+        },
+        "rotationX": -1.5708,
+        "position": {
+          "x": 335.59335,
+          "y": 744.63875
+        },
+        "scale": {
+          "x": 0.65512,
+          "y": 0.65512
+        },
+        "scaleTall": 0.65512,
+        "width": 166,
+        "height": 2,
+        "tall": 50,
+        "elevation": -35.28962
+      },
+      "s": {
+        "shape3d": "billboard",
+        "shape3d.image": "symbols/场景案例/点位标签/地名标签.json",
+        "shape3d.transparent": true,
+        "light.mask": 1,
+        "effect.flow.mask": 1,
+        "3d.clipbox.mask": 1,
+        "shadow.cast": false,
+        "shadow.receive": false,
+        "3d.reflectable": false,
+        "texture.scale": 5,
+        "2d.selectable": false,
+        "3d.selectable": false,
+        "2d.editable": false,
+        "2d.movable": false,
+        "3d.editable": false,
+        "3d.movable": false,
+        "texture.cache": true,
+        "texture.mipmap.max": 1
+      },
+      "a": {
+        "image2d.url": "symbols/场景案例/点位标签/地名标签.json",
+        "name": "陕西"
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 52,
+      "p": {
+        "displayName": "地名标签",
+        "parent": {
+          "__i": 73
+        },
+        "rotationX": -1.5708,
+        "position": {
+          "x": 226.088,
+          "y": 617.67951
+        },
+        "scale": {
+          "x": 0.76544,
+          "y": 0.76544
+        },
+        "scaleTall": 0.76544,
+        "width": 166,
+        "height": 2,
+        "tall": 50,
+        "elevation": -35.28962
+      },
+      "s": {
+        "shape3d": "billboard",
+        "shape3d.image": "symbols/场景案例/点位标签/地名标签.json",
+        "shape3d.transparent": true,
+        "light.mask": 1,
+        "effect.flow.mask": 1,
+        "3d.clipbox.mask": 1,
+        "shadow.cast": false,
+        "shadow.receive": false,
+        "3d.reflectable": false,
+        "texture.scale": 5,
+        "2d.selectable": false,
+        "3d.selectable": false,
+        "2d.editable": false,
+        "2d.movable": false,
+        "3d.editable": false,
+        "3d.movable": false,
+        "texture.cache": true,
+        "texture.mipmap.max": 1
+      },
+      "a": {
+        "image2d.url": "symbols/场景案例/点位标签/地名标签.json",
+        "name": "宁夏"
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 53,
+      "p": {
+        "displayName": "地名标签",
+        "parent": {
+          "__i": 73
+        },
+        "rotationX": -1.5708,
+        "position": {
+          "x": 451.47315,
+          "y": 617.67951
+        },
+        "scale": {
+          "x": 0.52188,
+          "y": 0.52188
+        },
+        "scaleTall": 0.52188,
+        "width": 166,
+        "height": 2,
+        "tall": 50,
+        "elevation": -35.28962
+      },
+      "s": {
+        "shape3d": "billboard",
+        "shape3d.image": "symbols/场景案例/点位标签/地名标签.json",
+        "shape3d.transparent": true,
+        "light.mask": 1,
+        "effect.flow.mask": 1,
+        "3d.clipbox.mask": 1,
+        "shadow.cast": false,
+        "shadow.receive": false,
+        "3d.reflectable": false,
+        "texture.scale": 5,
+        "2d.selectable": false,
+        "3d.selectable": false,
+        "2d.editable": false,
+        "2d.movable": false,
+        "3d.editable": false,
+        "3d.movable": false,
+        "texture.cache": true,
+        "texture.mipmap.max": 1
+      },
+      "a": {
+        "image2d.url": "symbols/场景案例/点位标签/地名标签.json",
+        "name": "山西"
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 54,
+      "p": {
+        "displayName": "地名标签",
+        "parent": {
+          "__i": 73
+        },
+        "rotationX": -1.5708,
+        "position": {
+          "x": 564.16336,
+          "y": 565.91307
+        },
+        "scale": {
+          "x": 0.68794,
+          "y": 0.68794
+        },
+        "scaleTall": 0.68794,
+        "width": 166,
+        "height": 2,
+        "tall": 50,
+        "elevation": -35.28962
+      },
+      "s": {
+        "shape3d": "billboard",
+        "shape3d.image": "symbols/场景案例/点位标签/地名标签.json",
+        "shape3d.transparent": true,
+        "light.mask": 1,
+        "effect.flow.mask": 1,
+        "3d.clipbox.mask": 1,
+        "shadow.cast": false,
+        "shadow.receive": false,
+        "3d.reflectable": false,
+        "texture.scale": 5,
+        "2d.selectable": false,
+        "3d.selectable": false,
+        "2d.editable": false,
+        "2d.movable": false,
+        "3d.editable": false,
+        "3d.movable": false,
+        "texture.cache": true,
+        "texture.mipmap.max": 1
+      },
+      "a": {
+        "image2d.url": "symbols/场景案例/点位标签/地名标签.json",
+        "name": "河北"
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 57,
+      "p": {
+        "displayName": "地名标签",
+        "parent": {
+          "__i": 73
+        },
+        "rotationX": -1.5708,
+        "position": {
+          "x": 668.75548,
+          "y": 670.93452
+        },
+        "scale": {
+          "x": 0.73592,
+          "y": 0.73592
+        },
+        "scaleTall": 0.73592,
+        "width": 166,
+        "height": 2,
+        "tall": 50,
+        "elevation": -35.28962
+      },
+      "s": {
+        "shape3d": "billboard",
+        "shape3d.image": "symbols/场景案例/点位标签/地名标签.json",
+        "shape3d.transparent": true,
+        "light.mask": 1,
+        "effect.flow.mask": 1,
+        "3d.clipbox.mask": 1,
+        "shadow.cast": false,
+        "shadow.receive": false,
+        "3d.reflectable": false,
+        "texture.scale": 5,
+        "2d.selectable": false,
+        "3d.selectable": false,
+        "2d.editable": false,
+        "2d.movable": false,
+        "3d.editable": false,
+        "3d.movable": false,
+        "texture.cache": true,
+        "texture.mipmap.max": 1
+      },
+      "a": {
+        "image2d.url": "symbols/场景案例/点位标签/地名标签.json",
+        "name": "山东"
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 58,
+      "p": {
+        "displayName": "地名标签",
+        "parent": {
+          "__i": 73
+        },
+        "rotationX": -1.5708,
+        "position": {
+          "x": 734.16302,
+          "y": 818.91169
+        },
+        "scale": {
+          "x": 0.66949,
+          "y": 0.66949
+        },
+        "scaleTall": 0.66949,
+        "width": 166,
+        "height": 2,
+        "tall": 50,
+        "elevation": -35.28962
+      },
+      "s": {
+        "shape3d": "billboard",
+        "shape3d.image": "symbols/场景案例/点位标签/地名标签.json",
+        "shape3d.transparent": true,
+        "light.mask": 1,
+        "effect.flow.mask": 1,
+        "3d.clipbox.mask": 1,
+        "shadow.cast": false,
+        "shadow.receive": false,
+        "3d.reflectable": false,
+        "texture.scale": 5,
+        "2d.selectable": false,
+        "3d.selectable": false,
+        "2d.editable": false,
+        "2d.movable": false,
+        "3d.editable": false,
+        "3d.movable": false,
+        "texture.cache": true,
+        "texture.mipmap.max": 1
+      },
+      "a": {
+        "image2d.url": "symbols/场景案例/点位标签/地名标签.json",
+        "name": "江苏"
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 59,
+      "p": {
+        "displayName": "地名标签",
+        "parent": {
+          "__i": 73
+        },
+        "rotationX": -1.5708,
+        "position": {
+          "x": 632.32127,
+          "y": 875.86525
+        },
+        "scale": {
+          "x": 0.67088,
+          "y": 0.67088
+        },
+        "scaleTall": 0.67088,
+        "width": 166,
+        "height": 2,
+        "tall": 50,
+        "elevation": -35.28962
+      },
+      "s": {
+        "shape3d": "billboard",
+        "shape3d.image": "symbols/场景案例/点位标签/地名标签.json",
+        "shape3d.transparent": true,
+        "light.mask": 1,
+        "effect.flow.mask": 1,
+        "3d.clipbox.mask": 1,
+        "shadow.cast": false,
+        "shadow.receive": false,
+        "3d.reflectable": false,
+        "texture.scale": 5,
+        "2d.selectable": false,
+        "3d.selectable": false,
+        "2d.editable": false,
+        "2d.movable": false,
+        "3d.editable": false,
+        "3d.movable": false,
+        "texture.cache": true,
+        "texture.mipmap.max": 1
+      },
+      "a": {
+        "image2d.url": "symbols/场景案例/点位标签/地名标签.json",
+        "name": "安徽"
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 63,
+      "p": {
+        "displayName": "地名标签",
+        "parent": {
+          "__i": 73
+        },
+        "rotationX": -1.5708,
+        "position": {
+          "x": 749.94894,
+          "y": 987.26866
+        },
+        "scale": {
+          "x": 0.62221,
+          "y": 0.62221
+        },
+        "scaleTall": 0.62221,
+        "width": 166,
+        "height": 2,
+        "tall": 50,
+        "elevation": -35.28962
+      },
+      "s": {
+        "shape3d": "billboard",
+        "shape3d.image": "symbols/场景案例/点位标签/地名标签.json",
+        "shape3d.transparent": true,
+        "light.mask": 1,
+        "effect.flow.mask": 1,
+        "3d.clipbox.mask": 1,
+        "shadow.cast": false,
+        "shadow.receive": false,
+        "3d.reflectable": false,
+        "texture.scale": 5,
+        "2d.selectable": false,
+        "3d.selectable": false,
+        "2d.editable": false,
+        "2d.movable": false,
+        "3d.editable": false,
+        "3d.movable": false,
+        "texture.cache": true,
+        "texture.mipmap.max": 1
+      },
+      "a": {
+        "image2d.url": "symbols/场景案例/点位标签/地名标签.json",
+        "name": "浙江"
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 65,
+      "p": {
+        "displayName": "地名标签",
+        "parent": {
+          "__i": 73
+        },
+        "rotationX": -1.5708,
+        "position": {
+          "x": 669.37464,
+          "y": 1111.8807
+        },
+        "scale": {
+          "x": 0.69927,
+          "y": 0.69927
+        },
+        "scaleTall": 0.69927,
+        "width": 166,
+        "height": 2,
+        "tall": 50,
+        "elevation": -35.28962
+      },
+      "s": {
+        "shape3d": "billboard",
+        "shape3d.image": "symbols/场景案例/点位标签/地名标签.json",
+        "shape3d.transparent": true,
+        "light.mask": 1,
+        "effect.flow.mask": 1,
+        "3d.clipbox.mask": 1,
+        "shadow.cast": false,
+        "shadow.receive": false,
+        "3d.reflectable": false,
+        "texture.scale": 5,
+        "2d.selectable": false,
+        "3d.selectable": false,
+        "2d.editable": false,
+        "2d.movable": false,
+        "3d.editable": false,
+        "3d.movable": false,
+        "texture.cache": true,
+        "texture.mipmap.max": 1
+      },
+      "a": {
+        "image2d.url": "symbols/场景案例/点位标签/地名标签.json",
+        "name": "福建"
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 66,
+      "p": {
+        "displayName": "地名标签",
+        "parent": {
+          "__i": 73
+        },
+        "rotationX": -1.5708,
+        "position": {
+          "x": 772.86628,
+          "y": 1217.02746
+        },
+        "scale": {
+          "x": 0.57354,
+          "y": 0.57354
+        },
+        "scaleTall": 0.57354,
+        "width": 166,
+        "height": 2,
+        "tall": 50,
+        "elevation": -35.28962
+      },
+      "s": {
+        "shape3d": "billboard",
+        "shape3d.image": "symbols/场景案例/点位标签/地名标签.json",
+        "shape3d.transparent": true,
+        "light.mask": 1,
+        "effect.flow.mask": 1,
+        "3d.clipbox.mask": 1,
+        "shadow.cast": false,
+        "shadow.receive": false,
+        "3d.reflectable": false,
+        "texture.scale": 5,
+        "2d.selectable": false,
+        "3d.selectable": false,
+        "2d.editable": false,
+        "2d.movable": false,
+        "3d.editable": false,
+        "3d.movable": false,
+        "texture.cache": true,
+        "texture.mipmap.max": 1
+      },
+      "a": {
+        "image2d.url": "symbols/场景案例/点位标签/地名标签.json",
+        "name": "台湾"
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 67,
+      "p": {
+        "displayName": "地名标签",
+        "parent": {
+          "__i": 73
+        },
+        "rotationX": -1.5708,
+        "position": {
+          "x": 541.83293,
+          "y": 1268.40587
+        },
+        "scale": {
+          "x": 0.4712,
+          "y": 0.4712
+        },
+        "scaleTall": 0.4712,
+        "width": 166,
+        "height": 2,
+        "tall": 50,
+        "elevation": -35.28962
+      },
+      "s": {
+        "shape3d": "billboard",
+        "shape3d.image": "symbols/场景案例/点位标签/地名标签.json",
+        "shape3d.transparent": true,
+        "light.mask": 1,
+        "effect.flow.mask": 1,
+        "3d.clipbox.mask": 1,
+        "shadow.cast": false,
+        "shadow.receive": false,
+        "3d.reflectable": false,
+        "texture.scale": 5,
+        "2d.selectable": false,
+        "3d.selectable": false,
+        "2d.editable": false,
+        "2d.movable": false,
+        "3d.editable": false,
+        "3d.movable": false,
+        "texture.cache": true,
+        "texture.mipmap.max": 1
+      },
+      "a": {
+        "image2d.url": "symbols/场景案例/点位标签/地名标签.json",
+        "name": "香港"
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 68,
+      "p": {
+        "displayName": "地名标签",
+        "parent": {
+          "__i": 73
+        },
+        "rotationX": -1.5708,
+        "position": {
+          "x": 499.64021,
+          "y": 1280.99667
+        },
+        "scale": {
+          "x": 0.42605,
+          "y": 0.42605
+        },
+        "scaleTall": 0.42605,
+        "width": 166,
+        "height": 2,
+        "tall": 50,
+        "elevation": -35.28962
+      },
+      "s": {
+        "shape3d": "billboard",
+        "shape3d.image": "symbols/场景案例/点位标签/地名标签.json",
+        "shape3d.transparent": true,
+        "light.mask": 1,
+        "effect.flow.mask": 1,
+        "3d.clipbox.mask": 1,
+        "shadow.cast": false,
+        "shadow.receive": false,
+        "3d.reflectable": false,
+        "texture.scale": 5,
+        "2d.selectable": false,
+        "3d.selectable": false,
+        "2d.editable": false,
+        "2d.movable": false,
+        "3d.editable": false,
+        "3d.movable": false,
+        "texture.cache": true,
+        "texture.mipmap.max": 1
+      },
+      "a": {
+        "image2d.url": "symbols/场景案例/点位标签/地名标签.json",
+        "name": "澳门"
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 64,
+      "p": {
+        "displayName": "地名标签",
+        "parent": {
+          "__i": 73
+        },
+        "rotationX": -1.5708,
+        "position": {
+          "x": 793.52621,
+          "y": 906.12587
+        },
+        "scale": {
+          "x": 0.57354,
+          "y": 0.57354
+        },
+        "scaleTall": 0.57354,
+        "width": 166,
+        "height": 2,
+        "tall": 50,
+        "elevation": -35.28962
+      },
+      "s": {
+        "shape3d": "billboard",
+        "shape3d.image": "symbols/场景案例/点位标签/地名标签.json",
+        "shape3d.transparent": true,
+        "light.mask": 1,
+        "effect.flow.mask": 1,
+        "3d.clipbox.mask": 1,
+        "shadow.cast": false,
+        "shadow.receive": false,
+        "3d.reflectable": false,
+        "texture.scale": 5,
+        "2d.selectable": false,
+        "3d.selectable": false,
+        "2d.editable": false,
+        "2d.movable": false,
+        "3d.editable": false,
+        "3d.movable": false,
+        "texture.cache": true,
+        "texture.mipmap.max": 1
+      },
+      "a": {
+        "image2d.url": "symbols/场景案例/点位标签/地名标签.json",
+        "name": "上海"
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 60,
+      "p": {
+        "displayName": "地名标签",
+        "parent": {
+          "__i": 73
+        },
+        "rotationX": -1.5708,
+        "position": {
+          "x": 498.74877,
+          "y": 779.54661
+        },
+        "scale": {
+          "x": 0.72854,
+          "y": 0.72854
+        },
+        "scaleTall": 0.72854,
+        "width": 166,
+        "height": 2,
+        "tall": 50,
+        "elevation": -35.28962
+      },
+      "s": {
+        "shape3d": "billboard",
+        "shape3d.image": "symbols/场景案例/点位标签/地名标签.json",
+        "shape3d.transparent": true,
+        "light.mask": 1,
+        "effect.flow.mask": 1,
+        "3d.clipbox.mask": 1,
+        "shadow.cast": false,
+        "shadow.receive": false,
+        "3d.reflectable": false,
+        "texture.scale": 5,
+        "2d.selectable": false,
+        "3d.selectable": false,
+        "2d.editable": false,
+        "2d.movable": false,
+        "3d.editable": false,
+        "3d.movable": false,
+        "texture.cache": true,
+        "texture.mipmap.max": 1
+      },
+      "a": {
+        "image2d.url": "symbols/场景案例/点位标签/地名标签.json",
+        "name": "河南"
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 61,
+      "p": {
+        "displayName": "地名标签",
+        "parent": {
+          "__i": 73
+        },
+        "rotationX": -1.5708,
+        "position": {
+          "x": 457.13611,
+          "y": 903.39873
+        },
+        "scale": {
+          "x": 0.7739,
+          "y": 0.7739
+        },
+        "scaleTall": 0.7739,
+        "width": 166,
+        "height": 2,
+        "tall": 50,
+        "elevation": -35.28962
+      },
+      "s": {
+        "shape3d": "billboard",
+        "shape3d.image": "symbols/场景案例/点位标签/地名标签.json",
+        "shape3d.transparent": true,
+        "light.mask": 1,
+        "effect.flow.mask": 1,
+        "3d.clipbox.mask": 1,
+        "shadow.cast": false,
+        "shadow.receive": false,
+        "3d.reflectable": false,
+        "texture.scale": 5,
+        "2d.selectable": false,
+        "3d.selectable": false,
+        "2d.editable": false,
+        "2d.movable": false,
+        "3d.editable": false,
+        "3d.movable": false,
+        "texture.cache": true,
+        "texture.mipmap.max": 1
+      },
+      "a": {
+        "image2d.url": "symbols/场景案例/点位标签/地名标签.json",
+        "name": "湖北"
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 55,
+      "p": {
+        "displayName": "地名标签",
+        "parent": {
+          "__i": 73
+        },
+        "rotationX": -1.5708,
+        "position": {
+          "x": 643.91391,
+          "y": 480.68683
+        },
+        "scale": {
+          "x": 0.70565,
+          "y": 0.70565
+        },
+        "scaleTall": 0.70565,
+        "width": 166,
+        "height": 2,
+        "tall": 50,
+        "elevation": -35.28962
+      },
+      "s": {
+        "shape3d": "billboard",
+        "shape3d.image": "symbols/场景案例/点位标签/地名标签_02.json",
+        "shape3d.transparent": true,
+        "light.mask": 1,
+        "effect.flow.mask": 1,
+        "3d.clipbox.mask": 1,
+        "shadow.cast": false,
+        "shadow.receive": false,
+        "3d.reflectable": false,
+        "texture.scale": 5,
+        "2d.selectable": false,
+        "3d.selectable": false,
+        "2d.editable": false,
+        "2d.movable": false,
+        "3d.editable": false,
+        "3d.movable": false,
+        "texture.cache": true,
+        "texture.mipmap.max": 1
+      },
+      "a": {
+        "image2d.url": "symbols/场景案例/点位标签/地名标签_02.json",
+        "name": "北京"
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 70,
+      "p": {
+        "displayName": "地名标签",
+        "parent": {
+          "__i": 73
+        },
+        "rotationX": -1.5708,
+        "position": {
+          "x": 852.80664,
+          "y": 426.52314
+        },
+        "scale": {
+          "x": 0.75903,
+          "y": 0.75903
+        },
+        "scaleTall": 0.75903,
+        "width": 166,
+        "height": 2,
+        "tall": 50,
+        "elevation": -35.28962
+      },
+      "s": {
+        "shape3d": "billboard",
+        "shape3d.image": "symbols/场景案例/点位标签/地名标签.json",
+        "shape3d.transparent": true,
+        "light.mask": 1,
+        "effect.flow.mask": 1,
+        "3d.clipbox.mask": 1,
+        "shadow.cast": false,
+        "shadow.receive": false,
+        "3d.reflectable": false,
+        "texture.scale": 5,
+        "2d.selectable": false,
+        "3d.selectable": false,
+        "2d.editable": false,
+        "2d.movable": false,
+        "3d.editable": false,
+        "3d.movable": false,
+        "texture.cache": true,
+        "texture.mipmap.max": 1
+      },
+      "a": {
+        "image2d.url": "symbols/场景案例/点位标签/地名标签.json",
+        "name": "辽宁"
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 71,
+      "p": {
+        "displayName": "地名标签",
+        "parent": {
+          "__i": 73
+        },
+        "rotationX": -1.5708,
+        "position": {
+          "x": 993.08255,
+          "y": 327.35722
+        },
+        "scale": {
+          "x": 0.8525,
+          "y": 0.8525
+        },
+        "scaleTall": 0.8525,
+        "width": 166,
+        "height": 2,
+        "tall": 50,
+        "elevation": -35.28962
+      },
+      "s": {
+        "shape3d": "billboard",
+        "shape3d.image": "symbols/场景案例/点位标签/地名标签.json",
+        "shape3d.transparent": true,
+        "light.mask": 1,
+        "effect.flow.mask": 1,
+        "3d.clipbox.mask": 1,
+        "shadow.cast": false,
+        "shadow.receive": false,
+        "3d.reflectable": false,
+        "texture.scale": 5,
+        "2d.selectable": false,
+        "3d.selectable": false,
+        "2d.editable": false,
+        "2d.movable": false,
+        "3d.editable": false,
+        "3d.movable": false,
+        "texture.cache": true,
+        "texture.mipmap.max": 1
+      },
+      "a": {
+        "image2d.url": "symbols/场景案例/点位标签/地名标签.json",
+        "name": "吉林"
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 72,
+      "p": {
+        "displayName": "地名标签",
+        "parent": {
+          "__i": 73
+        },
+        "rotationX": -1.5708,
+        "position": {
+          "x": 1034.31559,
+          "y": 120.30294
+        },
+        "scale": {
+          "x": 0.84782,
+          "y": 0.84782
+        },
+        "scaleTall": 0.84782,
+        "width": 166,
+        "height": 2,
+        "tall": 50,
+        "elevation": -35.28962
+      },
+      "s": {
+        "shape3d": "billboard",
+        "shape3d.image": "symbols/场景案例/点位标签/地名标签.json",
+        "shape3d.transparent": true,
+        "light.mask": 1,
+        "effect.flow.mask": 1,
+        "3d.clipbox.mask": 1,
+        "shadow.cast": false,
+        "shadow.receive": false,
+        "3d.reflectable": false,
+        "texture.scale": 5,
+        "2d.selectable": false,
+        "3d.selectable": false,
+        "2d.editable": false,
+        "2d.movable": false,
+        "3d.editable": false,
+        "3d.movable": false,
+        "texture.cache": true,
+        "texture.mipmap.max": 1
+      },
+      "a": {
+        "image2d.url": "symbols/场景案例/点位标签/地名标签.json",
+        "name": "黑龙江"
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 56,
+      "p": {
+        "displayName": "地名标签",
+        "parent": {
+          "__i": 73
+        },
+        "rotationX": -1.5708,
+        "position": {
+          "x": 642.64627,
+          "y": 531.36869
+        },
+        "scale": {
+          "x": 0.66898,
+          "y": 0.66898
+        },
+        "scaleTall": 0.66898,
+        "width": 166,
+        "height": 2,
+        "tall": 50,
+        "elevation": -35.28962
+      },
+      "s": {
+        "shape3d": "billboard",
+        "shape3d.image": "symbols/场景案例/点位标签/地名标签.json",
+        "shape3d.transparent": true,
+        "light.mask": 1,
+        "effect.flow.mask": 1,
+        "3d.clipbox.mask": 1,
+        "shadow.cast": false,
+        "shadow.receive": false,
+        "3d.reflectable": false,
+        "texture.scale": 5,
+        "2d.selectable": false,
+        "3d.selectable": false,
+        "2d.editable": false,
+        "2d.movable": false,
+        "3d.editable": false,
+        "3d.movable": false,
+        "texture.cache": true,
+        "texture.mipmap.max": 1
+      },
+      "a": {
+        "image2d.url": "symbols/场景案例/点位标签/地名标签.json",
+        "name": "天津"
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 41,
+      "p": {
+        "displayName": "地名标签",
+        "parent": {
+          "__i": 73
+        },
+        "rotationX": -1.5708,
+        "position": {
+          "x": -141.26104,
+          "y": 685.54166
+        },
+        "scale": {
+          "x": 1.04641,
+          "y": 1.04641
+        },
+        "scaleTall": 1.04641,
+        "width": 166,
+        "height": 2,
+        "tall": 50,
+        "elevation": -35.28962
+      },
+      "s": {
+        "shape3d": "billboard",
+        "shape3d.image": "symbols/场景案例/点位标签/地名标签.json",
+        "shape3d.transparent": true,
+        "light.mask": 1,
+        "effect.flow.mask": 1,
+        "3d.clipbox.mask": 1,
+        "shadow.cast": false,
+        "shadow.receive": false,
+        "3d.reflectable": false,
+        "texture.scale": 5,
+        "2d.selectable": false,
+        "3d.selectable": false,
+        "2d.editable": false,
+        "2d.movable": false,
+        "3d.editable": false,
+        "3d.movable": false,
+        "texture.cache": true,
+        "texture.mipmap.max": 1
+      },
+      "a": {
+        "image2d.url": "symbols/场景案例/点位标签/地名标签.json",
+        "name": "青海"
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 42,
+      "p": {
+        "displayName": "地名标签",
+        "parent": {
+          "__i": 73
+        },
+        "rotationX": -1.5708,
+        "position": {
+          "x": -99.21905,
+          "y": 490.73255
+        },
+        "scale": {
+          "x": 0.895,
+          "y": 0.895
+        },
+        "scaleTall": 0.895,
+        "width": 166,
+        "height": 2,
+        "tall": 50,
+        "elevation": -35.28962
+      },
+      "s": {
+        "shape3d": "billboard",
+        "shape3d.image": "symbols/场景案例/点位标签/地名标签.json",
+        "shape3d.transparent": true,
+        "light.mask": 1,
+        "effect.flow.mask": 1,
+        "3d.clipbox.mask": 1,
+        "shadow.cast": false,
+        "shadow.receive": false,
+        "3d.reflectable": false,
+        "texture.scale": 5,
+        "2d.selectable": false,
+        "3d.selectable": false,
+        "2d.editable": false,
+        "2d.movable": false,
+        "3d.editable": false,
+        "3d.movable": false,
+        "texture.cache": true,
+        "texture.mipmap.max": 1
+      },
+      "a": {
+        "image2d.url": "symbols/场景案例/点位标签/地名标签.json",
+        "name": "甘肃"
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 43,
+      "p": {
+        "displayName": "地名标签",
+        "parent": {
+          "__i": 73
+        },
+        "rotationX": -1.5708,
+        "position": {
+          "x": 335.9914,
+          "y": 432.993
+        },
+        "scale": {
+          "x": 0.90544,
+          "y": 0.90544
+        },
+        "scaleTall": 0.90544,
+        "width": 166,
+        "height": 2,
+        "tall": 50,
+        "elevation": -35.28962
+      },
+      "s": {
+        "shape3d": "billboard",
+        "shape3d.image": "symbols/场景案例/点位标签/地名标签.json",
+        "shape3d.transparent": true,
+        "light.mask": 1,
+        "effect.flow.mask": 1,
+        "3d.clipbox.mask": 1,
+        "shadow.cast": false,
+        "shadow.receive": false,
+        "3d.reflectable": false,
+        "texture.scale": 5,
+        "2d.selectable": false,
+        "3d.selectable": false,
+        "2d.editable": false,
+        "2d.movable": false,
+        "3d.editable": false,
+        "3d.movable": false,
+        "texture.cache": true,
+        "texture.mipmap.max": 1
+      },
+      "a": {
+        "image2d.url": "symbols/场景案例/点位标签/地名标签.json",
+        "name": "内蒙古"
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 152,
+      "p": {
+        "position": {
+          "x": 872.95129,
+          "y": 1119.19229
+        },
+        "anchorElevation": 1,
+        "scale": {
+          "x": 0.17681,
+          "y": 0.17681
+        },
+        "scaleTall": 0.17681,
+        "width": 50,
+        "height": 50,
+        "tall": 50,
+        "elevation": -69.32911
+      },
+      "s": {
+        "shape3d": "cylinder",
+        "shape3d.color": "rgb(255,255,255)",
+        "light.mask": 1,
+        "effect.flow.mask": 1,
+        "3d.clipbox.mask": 1,
+        "shadow.cast": false,
+        "shadow.receive": false,
+        "3d.reflectable": false,
+        "shape3d.visible": false,
+        "shape3d.bottom.visible": false,
+        "shape3d.from.visible": false,
+        "shape3d.to.visible": false,
+        "2d.selectable": false,
+        "3d.selectable": false
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 153,
+      "p": {
+        "position": {
+          "x": 883.27532,
+          "y": 1105.89121
+        },
+        "anchorElevation": 1,
+        "scale": {
+          "x": 0.17681,
+          "y": 0.17681
+        },
+        "scaleTall": 0.17681,
+        "width": 50,
+        "height": 50,
+        "tall": 50,
+        "elevation": -69.32911
+      },
+      "s": {
+        "shape3d": "cylinder",
+        "shape3d.color": "rgb(255,255,255)",
+        "light.mask": 1,
+        "effect.flow.mask": 1,
+        "3d.clipbox.mask": 1,
+        "shadow.cast": false,
+        "shadow.receive": false,
+        "3d.reflectable": false,
+        "shape3d.visible": false,
+        "shape3d.bottom.visible": false,
+        "shape3d.from.visible": false,
+        "shape3d.to.visible": false,
+        "2d.selectable": false,
+        "3d.selectable": false
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 154,
+      "p": {
+        "position": {
+          "x": 933.26542,
+          "y": 1099.31616
+        },
+        "anchorElevation": 1,
+        "scale": {
+          "x": 0.17681,
+          "y": 0.17681
+        },
+        "scaleTall": 0.17681,
+        "width": 50,
+        "height": 50,
+        "tall": 50,
+        "elevation": -69.32911
+      },
+      "s": {
+        "shape3d": "cylinder",
+        "shape3d.color": "rgb(255,255,255)",
+        "light.mask": 1,
+        "effect.flow.mask": 1,
+        "3d.clipbox.mask": 1,
+        "shadow.cast": false,
+        "shadow.receive": false,
+        "3d.reflectable": false,
+        "shape3d.visible": false,
+        "shape3d.bottom.visible": false,
+        "shape3d.from.visible": false,
+        "shape3d.to.visible": false,
+        "2d.selectable": false,
+        "3d.selectable": false
+      }
+    }
+  ],
+  "modified": "Mon Aug 22 2022 14:21:29 GMT+0800 (GMT+08:00)",
+  "contentRect": {
+    "x": -8367.957,
+    "y": -8367.957,
+    "width": 16735.914,
+    "height": 16735.914
+  },
+  "scene": {
+    "eye": [
+      345.90841,
+      2495.38265,
+      1913.31369
+    ],
+    "center": [
+      297.37657,
+      -555.23559,
+      771.00461
+    ]
+  }
+}

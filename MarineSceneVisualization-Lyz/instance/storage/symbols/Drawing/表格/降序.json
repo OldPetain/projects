@@ -1,0 +1,74 @@
+{
+  "modified": "Tue Apr 15 2025 14:45:19 GMT+0800 (中国标准时间)",
+  "background": "rgb(0,0,0)",
+  "width": 12,
+  "height": 12,
+  "comps": [
+    {
+      "type": "circle",
+      "background": "rgba(9, 57, 137, 0.1)",
+      "borderWidth": 0.5,
+      "borderColor": "rgba(92,176,255,0.20)",
+      "layoutH": "leftright",
+      "layoutV": "topbottom",
+      "rect": [
+        0.25,
+        0.25,
+        11.5,
+        11.5
+      ]
+    },
+    {
+      "type": "shape",
+      "background": "rgb(79,170,255)",
+      "borderColor": "#979797",
+      "fillRule": "evenodd",
+      "pixelPerfect": true,
+      "opacity": 0.4,
+      "points": [
+        2,
+        5.5,
+        5.5,
+        2,
+        5.5,
+        10,
+        4.3,
+        10,
+        4.3,
+        4.8,
+        3.6,
+        5.5,
+        2,
+        5.5,
+        2,
+        5.5
+      ]
+    },
+    {
+      "type": "shape",
+      "background": "#9dcdfa",
+      "borderColor": "#979797",
+      "fillRule": "evenodd",
+      "pixelPerfect": true,
+      "rotation": 3.14159,
+      "points": [
+        6.5,
+        5.5,
+        10,
+        2,
+        10,
+        10,
+        8.8,
+        10,
+        8.8,
+        4.8,
+        8.1,
+        5.5,
+        6.5,
+        5.5,
+        6.5,
+        5.5
+      ]
+    }
+  ]
+}

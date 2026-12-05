@@ -1,0 +1,12 @@
+{
+  "s3": [
+    0.04,
+    0.04,
+    0.04
+  ],
+  "mtl": "assets/模型库/交通/车辆/车10.mtl",
+  "obj": "assets/模型库/交通/车辆/车10.obj",
+  "image": "",
+  "prefix": "",
+  "modelType": "obj"
+}

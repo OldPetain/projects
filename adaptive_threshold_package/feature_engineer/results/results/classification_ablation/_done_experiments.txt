@@ -1,0 +1,17 @@
+e1
+e2
+e3
+e4
+e5
+g1to2
+g1to3
+g1to4
+g2to1
+g2to3
+g2to4
+g3to1
+g3to2
+g3to4
+g4to1
+g4to2
+g4to3

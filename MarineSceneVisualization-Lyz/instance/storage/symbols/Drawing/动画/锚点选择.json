@@ -1,0 +1,334 @@
+{
+  "modified": "Tue May 06 2025 18:15:43 GMT+0800 (中国标准时间)",
+  "background": "rgb(0,0,0)",
+  "dataBindings": [
+    {
+      "attr": "offsetX",
+      "valueType": "Number",
+      "fixed": true,
+      "defaultValue": 0
+    },
+    {
+      "attr": "offsetY",
+      "valueType": "Number",
+      "fixed": true,
+      "defaultValue": 0
+    },
+    {
+      "attr": "handleEvent",
+      "valueType": "Function",
+      "name": "drawing.handleevent",
+      "group": "drawing.title.function",
+      "extraInfo": {
+        "arguments": [
+          [
+            "DrawingButtonEvent",
+            "event",
+            "drawing.arg.event"
+          ],
+          [
+            "ht.Node",
+            "data",
+            "drawing.arg.data"
+          ],
+          [
+            "ht.graph.GraphView | ht.graph3d.Graph3dView",
+            "view",
+            "drawing.arg.view"
+          ]
+        ]
+      }
+    }
+  ],
+  "width": 150,
+  "height": 150,
+  "fitSize": true,
+  "comps": [
+    {
+      "type": "roundRect",
+      "background": "rgba(0,92,184,0.01)",
+      "borderWidth": 1,
+      "borderColor": "rgba(166,195,255,0.10)",
+      "dashColor": "#2C3E50",
+      "cornerRadius": 2,
+      "pixelPerfect": true,
+      "shadow": true,
+      "shadowColor": "rgba(77,157,255,0.5)",
+      "shadowBlur": 24,
+      "shadowOffsetX": 0,
+      "shadowOffsetY": 0,
+      "shadowInset": true,
+      "rect": [
+        0,
+        0,
+        150,
+        150
+      ]
+    },
+    {
+      "type": "shape",
+      "borderWidth": 1,
+      "borderColor": "rgb(133,202,255)",
+      "borderPattern": [
+        2
+      ],
+      "borderGradientPack": [
+        "linear",
+        0.5,
+        0,
+        0.5,
+        1,
+        0,
+        "rgb(133,202,255)",
+        0.12,
+        "rgba(133,202,255,0.4)",
+        0.88,
+        "rgba(133,202,255,0.4)",
+        1,
+        "rgb(133,202,255)"
+      ],
+      "points": [
+        75,
+        0,
+        75,
+        150
+      ]
+    },
+    {
+      "type": "shape",
+      "borderWidth": 1,
+      "borderColor": "rgb(133,202,255)",
+      "borderPattern": [
+        2
+      ],
+      "borderGradientPack": [
+        "linear",
+        0,
+        0.5,
+        1,
+        0.5,
+        0,
+        "rgb(133,202,255)",
+        0.12,
+        "rgba(133,202,255,0.4)",
+        0.88,
+        "rgba(133,202,255,0.4)",
+        1,
+        "rgb(133,202,255)"
+      ],
+      "points": [
+        0,
+        75,
+        150,
+        75
+      ]
+    },
+    {
+      "type": "shape",
+      "borderWidth": 1,
+      "borderColor": "rgb(133,202,255)",
+      "dashColor": "#2C3E50",
+      "pixelPerfect": true,
+      "points": [
+        0,
+        6,
+        0,
+        2,
+        0,
+        1.44772,
+        0.19526,
+        0.97631,
+        0.58579,
+        0.58579,
+        0.97631,
+        0.19526,
+        1.44772,
+        0,
+        2,
+        0,
+        6,
+        0
+      ],
+      "segments": [
+        1,
+        2,
+        4,
+        4,
+        2
+      ]
+    },
+    {
+      "type": "shape",
+      "borderWidth": 1,
+      "borderColor": "rgb(133,202,255)",
+      "dashColor": "#2C3E50",
+      "pixelPerfect": true,
+      "layoutH": "right",
+      "layoutV": "top",
+      "points": [
+        144,
+        0,
+        148,
+        0,
+        148.55228,
+        0,
+        149.02369,
+        0.19526,
+        149.41421,
+        0.58579,
+        149.80474,
+        0.97631,
+        150,
+        1.44772,
+        150,
+        2,
+        150,
+        6
+      ],
+      "segments": [
+        1,
+        2,
+        4,
+        4,
+        2
+      ]
+    },
+    {
+      "type": "shape",
+      "borderWidth": 1,
+      "borderColor": "rgb(133,202,255)",
+      "dashColor": "#2C3E50",
+      "pixelPerfect": true,
+      "layoutH": "right",
+      "layoutV": "bottom",
+      "points": [
+        150,
+        144,
+        150,
+        148,
+        150,
+        148.55228,
+        149.80474,
+        149.02369,
+        149.41421,
+        149.41421,
+        149.02369,
+        149.80474,
+        148.55228,
+        150,
+        148,
+        150,
+        144,
+        150
+      ],
+      "segments": [
+        1,
+        2,
+        4,
+        4,
+        2
+      ]
+    },
+    {
+      "type": "shape",
+      "borderWidth": 1,
+      "borderColor": "rgb(133,202,255)",
+      "dashColor": "#2C3E50",
+      "pixelPerfect": true,
+      "layoutH": "left",
+      "layoutV": "bottom",
+      "points": [
+        6,
+        150,
+        2,
+        150,
+        1.44772,
+        150,
+        0.97631,
+        149.80474,
+        0.58579,
+        149.41421,
+        0.19526,
+        149.02369,
+        0,
+        148.55228,
+        0,
+        148,
+        0,
+        144
+      ],
+      "segments": [
+        1,
+        2,
+        4,
+        4,
+        2
+      ]
+    },
+    {
+      "type": "ht.drawing.button",
+      "layoutH": "scale",
+      "layoutV": "scale",
+      "displayName": "button",
+      "rect": {
+        "func": "__ht__function(data, view) {\nreturn [67+data.a(\"offsetX\"),67+data.a(\"offsetY\"),16,16]\n}",
+        "value": [
+          67,
+          67,
+          16,
+          16
+        ]
+      },
+      "onClick": "__ht__function(event, data, view, point, width, height) {return ht.drawing.buttonInteractor.onClick.apply(this, arguments);}",
+      "onDoubleClick": "__ht__function(event, data, view, point, width, height) {return ht.drawing.buttonInteractor.onDoubleClick.apply(this, arguments);}",
+      "onContextMenu": "__ht__function(event, data, view, point, width, height) {return ht.drawing.buttonInteractor.onContextMenu.apply(this, arguments);}",
+      "onDown": "__ht__function(event, data, view, point, width, height) {return ht.drawing.buttonInteractor.onDown.apply(this, arguments);}",
+      "onUp": "__ht__function(event, data, view, point, width, height) {return ht.drawing.buttonInteractor.onUp.apply(this, arguments);}",
+      "onMove": "__ht__function(event, data, view, point, width, height) {return ht.drawing.buttonInteractor.onMove.apply(this, arguments);}",
+      "onEnter": "__ht__function(event, data, view, point, width, height) {return ht.drawing.buttonInteractor.onEnter.apply(this, arguments);}",
+      "onHover": "__ht__function(event, data, view, point, width, height) {return ht.drawing.buttonInteractor.onHover.apply(this, arguments);}",
+      "onLeave": "__ht__function(event, data, view, point, width, height) {return ht.drawing.buttonInteractor.onLeave.apply(this, arguments);}",
+      "onBeginDrag": "__ht__function(event, data, view, point, width, height) {return ht.drawing.buttonInteractor.onBeginDrag.apply(this, arguments);}",
+      "onDrag": "__ht__function(event, data, view, point, width, height) {var offsetX = data.a(\"offsetX\") || 0\nvar offsetY = data.a(\"offsetY\") || 0\ndata.a(\"offsetX\", Math.min(75, Math.max(-75, offsetX + event.movementX)))\ndata.a(\"offsetY\", Math.min(75, Math.max(-75, offsetY + event.movementY)))\n// return ht.drawing.buttonInteractor.onDrag.apply(this, arguments);}",
+      "onEndDrag": "__ht__function(event, data, view, point, width, height) {return ht.drawing.buttonInteractor.onEndDrag.apply(this, arguments);}",
+      "onScroll": "__ht__function(event, data, view, point, width, height) {return ht.drawing.buttonInteractor.onScroll.apply(this, arguments);}",
+      "background": "rgb(133,202,255)",
+      "labelStyle": {
+        "visible": false,
+        "color": "#0d2b55",
+        "font": "13px SourceHanSansCN-Regular",
+        "shadowBlur": 6,
+        "shadowOffsetX": 3,
+        "shadowOffsetY": 3
+      },
+      "iconStyle": {
+        "position": "left",
+        "width": 14,
+        "height": 14,
+        "gap": 4,
+        "color": "#0d2b55"
+      },
+      "borderStyle": {
+        "color": "rgba(61,171,255,0.6)",
+        "width": 4,
+        "dashOffset": 0,
+        "cap": "butt",
+        "join": "round",
+        "cornerRadius": [
+          0.5
+        ]
+      },
+      "hoverStyle": {
+        "background": "rgb(176,221,255)",
+        "scale": 1
+      },
+      "activeStyle": {
+        "background": "rgb(57,159,237)",
+        "scale": 1
+      },
+      "handleEvent": {
+        "func": "attr@handleEvent"
+      }
+    }
+  ]
+}

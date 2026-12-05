@@ -1,0 +1,150 @@
+{
+  "modified": "Thu Apr 17 2025 09:31:01 GMT+0800 (中国标准时间)",
+  "background": "rgb(0,0,0)",
+  "gridEnabled": true,
+  "width": 16,
+  "height": 16,
+  "comps": [
+    {
+      "type": "circle",
+      "background": "rgba(255,255,255,0.4)",
+      "borderWidth": 1,
+      "borderColor": "rgb(255,255,255)",
+      "gradientPack": [
+        "radial",
+        0,
+        0,
+        1,
+        0,
+        "rgb(255,255,255)",
+        0.6,
+        "rgba(255,255,255,0.6)",
+        1,
+        "rgba(255,255,255,0)"
+      ],
+      "rect": [
+        4.5,
+        4.5,
+        7,
+        7
+      ]
+    },
+    {
+      "type": "arc",
+      "borderWidth": 1,
+      "borderColor": "rgb(255,255,255)",
+      "borderCap": "round",
+      "arcTo": 4.71239,
+      "arcClose": false,
+      "gray": true,
+      "rect": [
+        6,
+        6,
+        4,
+        4
+      ]
+    },
+    {
+      "type": "shape",
+      "borderWidth": 1,
+      "borderColor": "rgb(255,255,255)",
+      "borderCap": "round",
+      "fillRule": "evenodd",
+      "pixelPerfect": true,
+      "rotation": 3.14159,
+      "points": [
+        8.39415,
+        12.5,
+        7.55736,
+        11.79708,
+        6.77678,
+        10.88352,
+        6.05242,
+        9.75932,
+        6.05243,
+        9.75934,
+        7.98541,
+        6.75934,
+        10.31873,
+        5.25935,
+        13.05241,
+        5.25932,
+        13.7259,
+        5.25932,
+        14.3751,
+        5.35037,
+        15,
+        5.53247
+      ],
+      "segments": [
+        1,
+        4,
+        1,
+        4,
+        4
+      ]
+    },
+    {
+      "type": "shape",
+      "borderWidth": 1,
+      "borderColor": "rgb(255,255,255)",
+      "borderCap": "round",
+      "fillRule": "evenodd",
+      "pixelPerfect": true,
+      "points": [
+        3.00195,
+        10.44082,
+        2.29272,
+        9.78424,
+        1.62541,
+        8.97063,
+        1,
+        8,
+        1.00001,
+        8.00002,
+        2.933,
+        5.00002,
+        5.26631,
+        3.50003,
+        7.99999,
+        3.5,
+        8.76512,
+        3.5,
+        9.4989,
+        3.61751,
+        10.20131,
+        3.85253
+      ],
+      "segments": [
+        1,
+        4,
+        1,
+        4,
+        4
+      ]
+    },
+    {
+      "type": "circle",
+      "background": "rgb(255,255,255)",
+      "borderColor": "rgb(255,255,255)",
+      "rect": [
+        7,
+        7,
+        2,
+        2
+      ]
+    },
+    {
+      "type": "shape",
+      "borderWidth": 1,
+      "borderColor": "rgb(255,255,255)",
+      "borderCap": "round",
+      "points": [
+        3,
+        13,
+        13,
+        3
+      ]
+    }
+  ]
+}

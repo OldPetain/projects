@@ -1,0 +1,130 @@
+{
+  "modified": "Fri May 16 2025 17:13:50 GMT+0800 (中国标准时间)",
+  "background": "#141414",
+  "dataBindings": [
+    {
+      "attr": "title",
+      "valueType": "Multiline"
+    },
+    {
+      "attr": "icon",
+      "valueType": "Image"
+    }
+  ],
+  "gridEnabled": true,
+  "gridBlockSize": 4,
+  "width": 176,
+  "height": 264,
+  "boundExtend": 32,
+  "fitSize": true,
+  "comps": [
+    {
+      "type": "roundRect",
+      "background": "rgba(19,36,66,0.1)",
+      "borderWidth": 1,
+      "borderColor": "rgba(166,195,255,0.10)",
+      "dashColor": "#2C3E50",
+      "cornerRadius": 3.5,
+      "pixelPerfect": true,
+      "layoutH": "leftright",
+      "layoutV": "topbottom",
+      "shadowColor": "rgba(0,0,0,0.6)",
+      "shadowBlur": 16,
+      "shadowOffsetX": 0,
+      "shadowOffsetY": 12,
+      "rect": [
+        0.5,
+        0.5,
+        175,
+        263
+      ]
+    },
+    {
+      "type": "roundRect",
+      "borderWidth": 1,
+      "borderColor": "rgba(166,195,255,0.10)",
+      "dashColor": "#2C3E50",
+      "cornerRadius": 3.5,
+      "pixelPerfect": true,
+      "layoutH": "leftright",
+      "layoutV": "topbottom",
+      "shadow": true,
+      "shadowColor": "rgba(77,157,255,0.4)",
+      "shadowBlur": 12,
+      "shadowOffsetX": 0,
+      "shadowOffsetY": 0,
+      "shadowInset": true,
+      "rect": [
+        0.5,
+        0.5,
+        175,
+        263
+      ]
+    },
+    {
+      "type": "roundRect",
+      "background": "#D8D8D8",
+      "borderColor": "#979797",
+      "gradientPack": [
+        "linear",
+        0.5,
+        0,
+        0.5,
+        1,
+        0,
+        "rgba(52,142,242,0.8)",
+        1,
+        "rgba(31,108,216,0.6)"
+      ],
+      "cornerRadius": [
+        4,
+        0,
+        0,
+        4
+      ],
+      "opacity": 0.4,
+      "layoutH": "leftright",
+      "layoutV": "top",
+      "rect": [
+        0,
+        0,
+        176,
+        32
+      ]
+    },
+    {
+      "type": "text",
+      "text": {
+        "func": "attr@title",
+        "value": "文本"
+      },
+      "color": "rgb(157,205,250)",
+      "font": "16px SourceHanSansCN-Regular",
+      "layoutH": "left",
+      "layoutV": "top",
+      "rect": [
+        32,
+        8,
+        44,
+        16
+      ]
+    },
+    {
+      "type": "image",
+      "color": "rgb(157,205,250)",
+      "name": {
+        "func": "attr@icon",
+        "value": "symbols/Drawing/动画/旋转.json"
+      },
+      "layoutH": "left",
+      "layoutV": "top",
+      "displayName": "旋转",
+      "rect": [
+        8,
+        8,
+        16,
+        16
+      ]
+    }
+  ]
+}

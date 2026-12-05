@@ -1,0 +1,378 @@
+{
+  "modified": "Tue Apr 29 2025 16:30:07 GMT+0800 (中国标准时间)",
+  "background": "rgba(20, 20, 20, 1)",
+  "dataBindings": [],
+  "width": 200,
+  "height": 200,
+  "comps": [
+    {
+      "type": "oval",
+      "background": "rgba(0, 0, 0, 0.2)",
+      "borderWidth": 2,
+      "borderColor": "rgba(255, 255, 255, 0.1)",
+      "gradientPack": [
+        "linear",
+        0,
+        0,
+        1,
+        1,
+        0,
+        "rgba(50, 107, 182, 1)",
+        1,
+        "rgba(9, 27, 72, 1)"
+      ],
+      "borderGradientPack": [
+        "radial",
+        0.15,
+        0.15,
+        1,
+        0,
+        "rgba(255, 255, 255, 1)",
+        0.28899,
+        "rgba(0, 204, 255, 1)",
+        0.60092,
+        "rgba(85, 134, 213, 1)",
+        1,
+        "rgba(60, 99, 149, 1)"
+      ],
+      "rect": [
+        10,
+        10,
+        180,
+        180
+      ]
+    },
+    {
+      "type": "oval",
+      "background": "rgba(216, 216, 216, 1)",
+      "borderColor": "rgba(151, 151, 151, 1)",
+      "gradientPack": [
+        "radial",
+        0.25,
+        0.25,
+        1,
+        0,
+        "rgba(255, 255, 255, 1)",
+        1,
+        "rgba(0, 217, 255, 0)"
+      ],
+      "borderGradientPack": [
+        "linear",
+        0.5,
+        0,
+        0.5,
+        1,
+        0,
+        "rgba(255, 255, 255, 1)",
+        1,
+        "rgba(79, 246, 255, 1)"
+      ],
+      "rect": [
+        93.5,
+        93.5,
+        13,
+        13
+      ]
+    },
+    {
+      "type": "oval",
+      "background": "rgba(0, 0, 0, 0.2)",
+      "borderWidth": 1,
+      "borderColor": "rgba(255, 255, 255, 0.1)",
+      "gradientPack": [
+        "linear",
+        0,
+        0,
+        1,
+        1,
+        0,
+        "rgba(50, 107, 182, 1)",
+        1,
+        "rgba(9, 27, 72, 1)"
+      ],
+      "borderGradientPack": [
+        "linear",
+        0,
+        0,
+        1,
+        1,
+        0,
+        "rgba(255, 255, 255, 1)",
+        0.5,
+        "rgba(255, 255, 255, 0)",
+        1,
+        "rgba(255, 255, 255, 0.3)"
+      ],
+      "shadow": true,
+      "shadowColor": "rgba(6, 23, 58, 1)",
+      "shadowBlur": 12,
+      "shadowOffsetX": 0,
+      "shadowOffsetY": 8,
+      "rect": [
+        48,
+        48,
+        104,
+        104
+      ]
+    },
+    {
+      "type": "oval",
+      "background": "rgba(0, 0, 0, 0.2)",
+      "borderWidth": 1,
+      "borderColor": "rgba(255, 255, 255, 0.1)",
+      "gradientPack": [
+        "linear",
+        0,
+        0,
+        1,
+        1,
+        0,
+        "rgba(50, 107, 182, 1)",
+        1,
+        "rgba(9, 27, 72, 1)"
+      ],
+      "borderGradientPack": [
+        "linear",
+        0,
+        0,
+        1,
+        1,
+        0,
+        "rgba(255, 255, 255, 1)",
+        0.5,
+        "rgba(255, 255, 255, 0)",
+        1,
+        "rgba(255, 255, 255, 0.3)"
+      ],
+      "shadow": true,
+      "shadowColor": "rgba(150, 208, 255, 1)",
+      "shadowBlur": 12,
+      "shadowOffsetX": 0,
+      "shadowOffsetY": 0,
+      "shadowInset": true,
+      "rect": [
+        48,
+        48,
+        104,
+        104
+      ]
+    },
+    {
+      "type": "ht.drawing.gauge",
+      "pixelPerfect": true,
+      "shadowColor": "rgba(255, 255, 255, 1)",
+      "shadowOffsetX": 0,
+      "shadowOffsetY": 0,
+      "displayName": "gauge",
+      "rect": [
+        0,
+        0,
+        200,
+        200
+      ],
+      "value": {
+        "func": "attr@value"
+      },
+      "startAngle": -3.83972,
+      "endAngle": 0.69813,
+      "ticks": [],
+      "labels": [
+        {
+          "radius": 0.75,
+          "font": "10px Verdana",
+          "color": "rgba(255, 255, 255, 1)",
+          "interval": 10
+        }
+      ],
+      "lines": [],
+      "pointerIcon": {
+        "modified": "Mon Mar 31 2025 20:45:53 GMT+0800 (中国标准时间)",
+        "background": "rgba(0, 0, 0, 1)",
+        "width": 200,
+        "height": 200,
+        "comps": [
+          {
+            "type": "shape",
+            "fillRule": "evenodd",
+            "gradientPack": [
+              "radial",
+              0.89962,
+              0.52295,
+              0.572,
+              0,
+              "rgba(196, 243, 255, 1)",
+              0.42202,
+              "rgba(0, 178, 255, 0.5)",
+              1,
+              "rgba(0, 111, 255, 0)"
+            ],
+            "pixelPerfect": true,
+            "shadow": true,
+            "shadowColor": "rgba(18, 69, 197, 1)",
+            "shadowBlur": 24,
+            "shadowOffsetX": 0,
+            "shadowOffsetY": 0,
+            "anchorX": 0,
+            "scaleX": 0.5,
+            "points": "__ht__list[\n  {\n    \"x\": 281.91171,\n    \"y\": 117.80236\n  },\n  {\n    \"x\": 271.95953,\n    \"y\": 145.45628\n  },\n  {\n    \"x\": 229.93604,\n    \"y\": 166.46802\n  },\n  {\n    \"x\": 177.00559,\n    \"y\": 192.93326\n  },\n  {\n    \"x\": 103.00003,\n    \"y\": 193.95866\n  },\n  {\n    \"x\": 105.98327,\n    \"y\": 194\n  },\n  {\n    \"x\": 109.00001,\n    \"y\": 194\n  },\n  {\n    \"x\": 186.87214,\n    \"y\": 193.99998\n  },\n  {\n    \"x\": 241.93607,\n    \"y\": 166.46802\n  },\n  {\n    \"x\": 296.99997,\n    \"y\": 138.93607\n  },\n  {\n    \"x\": 297,\n    \"y\": 100\n  },\n  {\n    \"x\": 296.99997,\n    \"y\": 61.06392\n  },\n  {\n    \"x\": 241.93607,\n    \"y\": 33.53196\n  },\n  {\n    \"x\": 186.87214,\n    \"y\": 6\n  },\n  {\n    \"x\": 109.00001,\n    \"y\": 6\n  },\n  {\n    \"x\": 105.98288,\n    \"y\": 6\n  },\n  {\n    \"x\": 103,\n    \"y\": 6.04133\n  },\n  {\n    \"x\": 177.00556,\n    \"y\": 7.06671\n  },\n  {\n    \"x\": 229.93604,\n    \"y\": 33.53196\n  },\n  {\n    \"x\": 282.73532,\n    \"y\": 59.9316\n  },\n  {\n    \"x\": 284.90686,\n    \"y\": 96.81661\n  },\n  {\n    \"x\": 284.39346,\n    \"y\": 98.93888\n  },\n  {\n    \"x\": 281.75787,\n    \"y\": 100\n  },\n  {\n    \"x\": 277,\n    \"y\": 100\n  },\n  {\n    \"x\": 261,\n    \"y\": 100\n  },\n  {\n    \"x\": 261,\n    \"y\": 100\n  },\n  {\n    \"x\": 284.76022,\n    \"y\": 104.75388\n  },\n  {\n    \"x\": 281.91171,\n    \"y\": 117.80236\n  }\n]",
+            "segments": "__ht__list[\n  1,\n  3,\n  3,\n  3,\n  3,\n  3,\n  3,\n  3,\n  3,\n  3,\n  3,\n  4,\n  2,\n  4,\n  5\n]",
+            "unionRect": {
+              "x": 103,
+              "y": 6,
+              "width": 194,
+              "height": 188
+            }
+          },
+          {
+            "type": "shape",
+            "fillRule": "evenodd",
+            "gradientPack": [
+              "radial",
+              0.89962,
+              0.52295,
+              0.572,
+              0,
+              "rgba(196, 243, 255, 1)",
+              0.42202,
+              "rgba(0, 178, 255, 0.5)",
+              1,
+              "rgba(0, 111, 255, 0)"
+            ],
+            "pixelPerfect": true,
+            "shadow": true,
+            "shadowColor": "rgba(36, 229, 255, 1)",
+            "shadowBlur": 16,
+            "shadowOffsetX": 0,
+            "shadowOffsetY": 0,
+            "anchorX": 0,
+            "scaleX": 0.5,
+            "points": "__ht__list[\n  {\n    \"x\": 281.91171,\n    \"y\": 117.80236\n  },\n  {\n    \"x\": 271.95953,\n    \"y\": 145.45628\n  },\n  {\n    \"x\": 229.93604,\n    \"y\": 166.46802\n  },\n  {\n    \"x\": 177.00559,\n    \"y\": 192.93326\n  },\n  {\n    \"x\": 103.00003,\n    \"y\": 193.95866\n  },\n  {\n    \"x\": 105.98327,\n    \"y\": 194\n  },\n  {\n    \"x\": 109.00001,\n    \"y\": 194\n  },\n  {\n    \"x\": 186.87214,\n    \"y\": 193.99998\n  },\n  {\n    \"x\": 241.93607,\n    \"y\": 166.46802\n  },\n  {\n    \"x\": 296.99997,\n    \"y\": 138.93607\n  },\n  {\n    \"x\": 297,\n    \"y\": 100\n  },\n  {\n    \"x\": 296.99997,\n    \"y\": 61.06392\n  },\n  {\n    \"x\": 241.93607,\n    \"y\": 33.53196\n  },\n  {\n    \"x\": 186.87214,\n    \"y\": 6\n  },\n  {\n    \"x\": 109.00001,\n    \"y\": 6\n  },\n  {\n    \"x\": 105.98288,\n    \"y\": 6\n  },\n  {\n    \"x\": 103,\n    \"y\": 6.04133\n  },\n  {\n    \"x\": 177.00556,\n    \"y\": 7.06671\n  },\n  {\n    \"x\": 229.93604,\n    \"y\": 33.53196\n  },\n  {\n    \"x\": 282.73532,\n    \"y\": 59.9316\n  },\n  {\n    \"x\": 284.90686,\n    \"y\": 96.81661\n  },\n  {\n    \"x\": 284.39346,\n    \"y\": 98.93888\n  },\n  {\n    \"x\": 281.75787,\n    \"y\": 100\n  },\n  {\n    \"x\": 277,\n    \"y\": 100\n  },\n  {\n    \"x\": 261,\n    \"y\": 100\n  },\n  {\n    \"x\": 261,\n    \"y\": 100\n  },\n  {\n    \"x\": 284.76022,\n    \"y\": 104.75388\n  },\n  {\n    \"x\": 281.91171,\n    \"y\": 117.80236\n  }\n]",
+            "segments": "__ht__list[\n  1,\n  3,\n  3,\n  3,\n  3,\n  3,\n  3,\n  3,\n  3,\n  3,\n  3,\n  4,\n  2,\n  4,\n  5\n]",
+            "unionRect": {
+              "x": 103,
+              "y": 6,
+              "width": 194,
+              "height": 188
+            }
+          },
+          {
+            "type": "shape",
+            "fillRule": "evenodd",
+            "gradientPack": [
+              "radial",
+              0.89962,
+              0.52295,
+              0.572,
+              0,
+              "rgba(196, 243, 255, 1)",
+              0.42202,
+              "rgba(0, 178, 255, 0.5)",
+              1,
+              "rgba(0, 111, 255, 0)"
+            ],
+            "pixelPerfect": true,
+            "shadow": true,
+            "shadowColor": "rgba(156, 243, 255, 1)",
+            "shadowBlur": 8,
+            "shadowOffsetX": 0,
+            "shadowOffsetY": 0,
+            "anchorX": 0,
+            "scaleX": 0.5,
+            "points": "__ht__list[\n  {\n    \"x\": 281.91171,\n    \"y\": 117.80236\n  },\n  {\n    \"x\": 271.95953,\n    \"y\": 145.45628\n  },\n  {\n    \"x\": 229.93604,\n    \"y\": 166.46802\n  },\n  {\n    \"x\": 177.00559,\n    \"y\": 192.93326\n  },\n  {\n    \"x\": 103.00003,\n    \"y\": 193.95866\n  },\n  {\n    \"x\": 105.98327,\n    \"y\": 194\n  },\n  {\n    \"x\": 109.00001,\n    \"y\": 194\n  },\n  {\n    \"x\": 186.87214,\n    \"y\": 193.99998\n  },\n  {\n    \"x\": 241.93607,\n    \"y\": 166.46802\n  },\n  {\n    \"x\": 296.99997,\n    \"y\": 138.93607\n  },\n  {\n    \"x\": 297,\n    \"y\": 100\n  },\n  {\n    \"x\": 296.99997,\n    \"y\": 61.06392\n  },\n  {\n    \"x\": 241.93607,\n    \"y\": 33.53196\n  },\n  {\n    \"x\": 186.87214,\n    \"y\": 6\n  },\n  {\n    \"x\": 109.00001,\n    \"y\": 6\n  },\n  {\n    \"x\": 105.98288,\n    \"y\": 6\n  },\n  {\n    \"x\": 103,\n    \"y\": 6.04133\n  },\n  {\n    \"x\": 177.00556,\n    \"y\": 7.06671\n  },\n  {\n    \"x\": 229.93604,\n    \"y\": 33.53196\n  },\n  {\n    \"x\": 282.73532,\n    \"y\": 59.9316\n  },\n  {\n    \"x\": 284.90686,\n    \"y\": 96.81661\n  },\n  {\n    \"x\": 284.39346,\n    \"y\": 98.93888\n  },\n  {\n    \"x\": 281.75787,\n    \"y\": 100\n  },\n  {\n    \"x\": 277,\n    \"y\": 100\n  },\n  {\n    \"x\": 261,\n    \"y\": 100\n  },\n  {\n    \"x\": 261,\n    \"y\": 100\n  },\n  {\n    \"x\": 284.76022,\n    \"y\": 104.75388\n  },\n  {\n    \"x\": 281.91171,\n    \"y\": 117.80236\n  }\n]",
+            "segments": "__ht__list[\n  1,\n  3,\n  3,\n  3,\n  3,\n  3,\n  3,\n  3,\n  3,\n  3,\n  3,\n  4,\n  2,\n  4,\n  5\n]",
+            "unionRect": {
+              "x": 103,
+              "y": 6,
+              "width": 194,
+              "height": 188
+            }
+          }
+        ]
+      },
+      "pointerWidth": 200,
+      "pointerHeight": 200,
+      "pointerOffsetX": -100,
+      "pointerColor": null,
+      "valueLineVisible": false,
+      "valueLineRadius": 100,
+      "valueLineCap": "butt",
+      "valueLineColor": [
+        "linear",
+        0.5,
+        0,
+        0.5,
+        1,
+        0,
+        "rgba(0, 111, 255, 1)",
+        0.5,
+        "rgba(0, 178, 255, 1)",
+        1,
+        "rgba(0, 255, 192, 1)"
+      ]
+    },
+    {
+      "type": "oval",
+      "background": "rgba(0, 0, 0, 0.2)",
+      "borderColor": "rgba(255, 255, 255, 0.1)",
+      "gradientPack": [
+        "radial",
+        0,
+        0,
+        1,
+        0,
+        "rgba(255, 255, 255, 1)",
+        1,
+        "rgba(255, 255, 255, 0)"
+      ],
+      "borderGradientPack": [
+        "linear",
+        0,
+        0,
+        1,
+        1,
+        0,
+        "rgba(255, 255, 255, 1)",
+        0.5,
+        "rgba(255, 255, 255, 0)",
+        1,
+        "rgba(255, 255, 255, 0.3)"
+      ],
+      "opacity": 0.4,
+      "anchorY": 0,
+      "rect": [
+        56,
+        48,
+        88,
+        88
+      ]
+    },
+    {
+      "type": "text",
+      "text": {
+        "func": "__ht__function(data, view) {\nvar value = data.a(\"value\")\nreturn Math.round(value)\n}",
+        "value": "30"
+      },
+      "align": "center",
+      "gradientPack": [
+        "linear",
+        0,
+        0,
+        1,
+        1,
+        0,
+        "rgba(255, 255, 255, 1)",
+        1,
+        "rgba(255, 255, 255, 0.6)"
+      ],
+      "font": "bold 28px D-DIN-PRO-Medium",
+      "borderWidth": 0.5,
+      "borderColor": "rgba(255, 255, 255, 1)",
+      "rect": [
+        68,
+        80,
+        64,
+        40
+      ]
+    }
+  ]
+}

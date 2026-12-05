@@ -1,0 +1,2 @@
+model,accuracy,precision,recall,f1,duration
+Transformer,0.68,0.836734693877551,0.68,0.5841995841995842,31.362971544265747

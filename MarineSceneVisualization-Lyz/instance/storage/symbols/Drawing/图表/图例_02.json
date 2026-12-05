@@ -1,0 +1,243 @@
+{
+  "modified": "Fri Apr 18 2025 18:40:43 GMT+0800 (中国标准时间)",
+  "background": "rgb(0,0,0)",
+  "dataBindings": [
+    {
+      "attr": "value",
+      "valueType": "Multiline"
+    },
+    {
+      "attr": "percent",
+      "valueType": "Multiline"
+    },
+    {
+      "attr": "name",
+      "valueType": "Multiline"
+    }
+  ],
+  "gridEnabled": true,
+  "gridBlockSize": 4,
+  "xAlignmentGuides": [
+    148
+  ],
+  "width": 240,
+  "height": 32,
+  "fitSize": true,
+  "animation": {
+    "1683611635634733": {
+      "未命名_0": {
+        "s_angle": [
+          0,
+          0,
+          0,
+          0,
+          200,
+          6.28319,
+          0,
+          0
+        ],
+        "r": true,
+        "e": 200,
+        "s_opacity": [
+          0,
+          1,
+          0,
+          0,
+          20,
+          0.4,
+          0,
+          0,
+          80,
+          0.4,
+          0,
+          0,
+          100,
+          1,
+          0,
+          0
+        ]
+      }
+    },
+    "v": "0.22"
+  },
+  "comps": [
+    {
+      "type": "roundRect",
+      "background": "rgba(0,40,97,0.2)",
+      "borderColor": "#979797",
+      "borderGradientPack": [
+        "linear",
+        0.5,
+        0.5,
+        1,
+        1,
+        0,
+        "rgba(89,183,255,0)",
+        1,
+        "rgba(133,202,255,0.4)"
+      ],
+      "cornerRadius": 4,
+      "visible": {
+        "func": "attr@showBg"
+      },
+      "pixelPerfect": true,
+      "rect": [
+        0,
+        0,
+        240,
+        32
+      ]
+    },
+    {
+      "type": "roundRect",
+      "background": "rgba(0,40,97,0.2)",
+      "borderColor": "#979797",
+      "gradientPack": [
+        "linear",
+        0.5,
+        0,
+        0.5,
+        1,
+        0,
+        "rgba(64,159,255,0.4)",
+        1,
+        "rgba(10,77,194,0.2)"
+      ],
+      "borderGradientPack": [
+        "linear",
+        0.5,
+        0.5,
+        1,
+        1,
+        0,
+        "rgba(89,183,255,0)",
+        1,
+        "rgba(133,202,255,0.4)"
+      ],
+      "cornerRadius": 4,
+      "visible": {
+        "func": "attr@hover",
+        "value": false
+      },
+      "pixelPerfect": true,
+      "rect": [
+        0,
+        0,
+        240,
+        32
+      ]
+    },
+    {
+      "type": "text",
+      "text": {
+        "func": "attr@name",
+        "value": "<30天"
+      },
+      "color": "rgb(133,202,255)",
+      "font": "14px SourceHanSansCN-Regular",
+      "layoutH": "left",
+      "layoutV": "center",
+      "anchorX": 0,
+      "rect": [
+        40,
+        8,
+        64,
+        16
+      ]
+    },
+    {
+      "type": "image",
+      "color": {
+        "func": "attr@color"
+      },
+      "name": "symbols/Drawing/圆环.json",
+      "opacity": 0.2,
+      "layoutH": "left",
+      "layoutV": "center",
+      "shadowBlur": 2,
+      "shadowOffsetX": 4,
+      "displayName": "圆环",
+      "rect": [
+        12,
+        6,
+        20,
+        20
+      ]
+    },
+    {
+      "type": "image",
+      "color": {
+        "func": "attr@color"
+      },
+      "name": "symbols/Drawing/圆环.json",
+      "visible": {
+        "func": "attr@showBg"
+      },
+      "layoutH": "left",
+      "layoutV": "center",
+      "shadowBlur": 2,
+      "shadowOffsetX": 4,
+      "displayName": "圆环",
+      "rect": [
+        12,
+        6,
+        20,
+        20
+      ]
+    },
+    {
+      "type": "text",
+      "text": {
+        "func": "attr@value",
+        "value": "43.9"
+      },
+      "align": "right",
+      "color": {
+        "func": "attr@color",
+        "value": "rgb(143,255,186)"
+      },
+      "font": "16px D-DIN-PRO-Medium",
+      "borderColor": null,
+      "layoutH": "right",
+      "layoutV": "center",
+      "shadowColor": "rgb(12,29,54)",
+      "shadowBlur": 8,
+      "shadowOffsetX": 0,
+      "shadowOffsetY": 4,
+      "anchorX": 0,
+      "rect": [
+        184,
+        8,
+        36,
+        16
+      ]
+    },
+    {
+      "type": "text",
+      "text": {
+        "func": "attr@unit",
+        "value": "个"
+      },
+      "color": {
+        "func": "attr@color",
+        "value": "rgb(143,255,186)"
+      },
+      "font": "12px Trebuchet MS",
+      "borderColor": null,
+      "opacity": 0.6,
+      "layoutH": "right",
+      "layoutV": "center",
+      "shadowColor": "rgb(12,29,54)",
+      "shadowBlur": 8,
+      "shadowOffsetX": 0,
+      "shadowOffsetY": 4,
+      "anchorX": 0,
+      "rect": [
+        220,
+        12,
+        12,
+        12
+      ]
+    }
+  ]
+}

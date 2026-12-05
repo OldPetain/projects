@@ -1,0 +1,839 @@
+{
+  "modified": "Tue Jan 04 2022 14:43:56 GMT+0800 (GMT+08:00)",
+  "background": "rgb(0,0,0)",
+  "width": 366,
+  "height": 212,
+  "comps": [
+    {
+      "type": "shape",
+      "background": "#9db7ff",
+      "fillRule": "evenodd",
+      "pixelPerfect": true,
+      "opacity": 0.25,
+      "points": [
+        6,
+        1,
+        6,
+        0,
+        366,
+        0,
+        366,
+        1,
+        6,
+        1
+      ],
+      "segments": [
+        1,
+        2,
+        2,
+        2,
+        2,
+        5
+      ]
+    },
+    {
+      "type": "shape",
+      "background": "#00e4ff",
+      "fillRule": "evenodd",
+      "pixelPerfect": true,
+      "points": [
+        6,
+        1,
+        6,
+        0,
+        16,
+        0,
+        16,
+        1,
+        6,
+        1
+      ],
+      "segments": [
+        1,
+        2,
+        2,
+        2,
+        2,
+        5
+      ]
+    },
+    {
+      "type": "shape",
+      "background": "#00e4ff",
+      "fillRule": "evenodd",
+      "pixelPerfect": true,
+      "points": [
+        355,
+        1,
+        355,
+        0,
+        365,
+        0,
+        365,
+        1,
+        355,
+        1
+      ],
+      "segments": [
+        1,
+        2,
+        2,
+        2,
+        2,
+        5
+      ]
+    },
+    {
+      "type": "shape",
+      "gradientPack": [
+        "linear",
+        0.5,
+        0,
+        0.5,
+        1,
+        0,
+        "#9db7ff",
+        0.014,
+        "#9bb5fc",
+        1,
+        "rgba(0, 23, 37, 0)"
+      ],
+      "pixelPerfect": true,
+      "opacity": 0.2,
+      "points": [
+        5,
+        3,
+        366,
+        3,
+        366,
+        3,
+        366,
+        3,
+        366,
+        28,
+        366,
+        28,
+        366,
+        28,
+        5,
+        28,
+        5,
+        28,
+        5,
+        28,
+        5,
+        3,
+        5,
+        3,
+        5,
+        3
+      ],
+      "segments": [
+        1,
+        2,
+        3,
+        2,
+        3,
+        2,
+        3,
+        2,
+        3,
+        5
+      ]
+    },
+    {
+      "type": "shape",
+      "borderWidth": 1,
+      "borderColor": "#b0d9ff",
+      "pixelPerfect": true,
+      "opacity": 0.2,
+      "points": [
+        38,
+        191,
+        354,
+        191
+      ]
+    },
+    {
+      "type": "shape",
+      "dash": true,
+      "dashPattern": [
+        4,
+        8
+      ],
+      "dashOffset": 1,
+      "dashColor": "#b0d9ff",
+      "dashWidth": 1,
+      "pixelPerfect": true,
+      "opacity": 0.2,
+      "points": [
+        38,
+        163,
+        354,
+        163
+      ]
+    },
+    {
+      "type": "shape",
+      "dash": true,
+      "dashPattern": [
+        4,
+        8
+      ],
+      "dashOffset": 1,
+      "dashColor": "#b0d9ff",
+      "dashWidth": 1,
+      "pixelPerfect": true,
+      "opacity": 0.2,
+      "points": [
+        38,
+        135,
+        354,
+        135
+      ]
+    },
+    {
+      "type": "shape",
+      "dash": true,
+      "dashPattern": [
+        4,
+        8
+      ],
+      "dashOffset": 1,
+      "dashColor": "#b0d9ff",
+      "dashWidth": 1,
+      "pixelPerfect": true,
+      "opacity": 0.2,
+      "points": [
+        38,
+        107,
+        354,
+        107
+      ]
+    },
+    {
+      "type": "shape",
+      "dash": true,
+      "dashPattern": [
+        4,
+        8
+      ],
+      "dashOffset": 1,
+      "dashColor": "#b0d9ff",
+      "dashWidth": 1,
+      "pixelPerfect": true,
+      "opacity": 0.2,
+      "points": [
+        38,
+        79,
+        354,
+        79
+      ]
+    },
+    {
+      "type": "shape",
+      "dash": true,
+      "dashPattern": [
+        4,
+        8
+      ],
+      "dashOffset": 1,
+      "dashColor": "#b0d9ff",
+      "dashWidth": 1,
+      "pixelPerfect": true,
+      "opacity": 0.2,
+      "points": [
+        38,
+        51,
+        354,
+        51
+      ]
+    },
+    {
+      "type": "shape",
+      "background": "#bed0ff",
+      "pixelPerfect": true,
+      "opacity": 0.05,
+      "points": [
+        36,
+        50,
+        76,
+        50,
+        76,
+        50,
+        76,
+        50,
+        76,
+        191,
+        76,
+        191,
+        76,
+        191,
+        36,
+        191,
+        36,
+        191,
+        36,
+        191,
+        36,
+        50,
+        36,
+        50,
+        36,
+        50
+      ],
+      "segments": [
+        1,
+        2,
+        3,
+        2,
+        3,
+        2,
+        3,
+        2,
+        3,
+        5
+      ]
+    },
+    {
+      "type": "shape",
+      "background": "#bed0ff",
+      "pixelPerfect": true,
+      "opacity": 0.05,
+      "points": [
+        116,
+        50,
+        156,
+        50,
+        156,
+        50,
+        156,
+        50,
+        156,
+        191,
+        156,
+        191,
+        156,
+        191,
+        116,
+        191,
+        116,
+        191,
+        116,
+        191,
+        116,
+        50,
+        116,
+        50,
+        116,
+        50
+      ],
+      "segments": [
+        1,
+        2,
+        3,
+        2,
+        3,
+        2,
+        3,
+        2,
+        3,
+        5
+      ]
+    },
+    {
+      "type": "shape",
+      "background": "#bed0ff",
+      "pixelPerfect": true,
+      "opacity": 0.05,
+      "points": [
+        196,
+        50,
+        236,
+        50,
+        236,
+        50,
+        236,
+        50,
+        236,
+        191,
+        236,
+        191,
+        236,
+        191,
+        196,
+        191,
+        196,
+        191,
+        196,
+        191,
+        196,
+        50,
+        196,
+        50,
+        196,
+        50
+      ],
+      "segments": [
+        1,
+        2,
+        3,
+        2,
+        3,
+        2,
+        3,
+        2,
+        3,
+        5
+      ]
+    },
+    {
+      "type": "shape",
+      "background": "#bed0ff",
+      "pixelPerfect": true,
+      "opacity": 0.05,
+      "points": [
+        276,
+        50,
+        316,
+        50,
+        316,
+        50,
+        316,
+        50,
+        316,
+        191,
+        316,
+        191,
+        316,
+        191,
+        276,
+        191,
+        276,
+        191,
+        276,
+        191,
+        276,
+        50,
+        276,
+        50,
+        276,
+        50
+      ],
+      "segments": [
+        1,
+        2,
+        3,
+        2,
+        3,
+        2,
+        3,
+        2,
+        3,
+        5
+      ]
+    },
+    {
+      "type": "text",
+      "text": "6",
+      "color": "#bed0ff",
+      "font": "12px \"Microsoft YaHei\"",
+      "pixelPerfect": true,
+      "rect": [
+        48.42745,
+        200.26141,
+        11.03711,
+        17.61719
+      ]
+    },
+    {
+      "type": "text",
+      "text": "8",
+      "color": "#bed0ff",
+      "font": "12px \"Microsoft YaHei\"",
+      "pixelPerfect": true,
+      "rect": [
+        89.42645,
+        200.26141,
+        11.03711,
+        17.61719
+      ]
+    },
+    {
+      "type": "text",
+      "text": "10",
+      "color": "#bed0ff",
+      "font": "12px \"Microsoft YaHei\"",
+      "pixelPerfect": true,
+      "rect": [
+        130.90789,
+        200.26141,
+        18.07422,
+        17.61719
+      ]
+    },
+    {
+      "type": "text",
+      "text": "12",
+      "color": "#bed0ff",
+      "font": "12px \"Microsoft YaHei\"",
+      "pixelPerfect": true,
+      "rect": [
+        179.90789,
+        200.26141,
+        18.07422,
+        17.61719
+      ]
+    },
+    {
+      "type": "text",
+      "text": "14",
+      "color": "#bed0ff",
+      "font": "12px \"Microsoft YaHei\"",
+      "pixelPerfect": true,
+      "rect": [
+        227.90789,
+        200.26141,
+        18.07422,
+        17.61719
+      ]
+    },
+    {
+      "type": "text",
+      "text": "16",
+      "color": "#bed0ff",
+      "font": "12px \"Microsoft YaHei\"",
+      "pixelPerfect": true,
+      "rect": [
+        276.90789,
+        200.26141,
+        18.07422,
+        17.61719
+      ]
+    },
+    {
+      "type": "text",
+      "text": "18",
+      "color": "#bed0ff",
+      "font": "12px \"Microsoft YaHei\"",
+      "pixelPerfect": true,
+      "rect": [
+        324.90789,
+        200.26141,
+        18.07422,
+        17.61719
+      ]
+    },
+    {
+      "type": "text",
+      "text": "400",
+      "align": "right",
+      "color": "#bed0ff",
+      "font": "12px \"Microsoft YaHei\"",
+      "pixelPerfect": true,
+      "rect": [
+        5,
+        74.26141,
+        25.11133,
+        17.61719
+      ]
+    },
+    {
+      "type": "text",
+      "text": "300",
+      "align": "right",
+      "color": "#bed0ff",
+      "font": "12px \"Microsoft YaHei\"",
+      "pixelPerfect": true,
+      "rect": [
+        5,
+        102.26141,
+        25.11133,
+        17.61719
+      ]
+    },
+    {
+      "type": "text",
+      "text": "200",
+      "align": "right",
+      "color": "#bed0ff",
+      "font": "12px \"Microsoft YaHei\"",
+      "pixelPerfect": true,
+      "rect": [
+        5,
+        129.26141,
+        25.11133,
+        17.61719
+      ]
+    },
+    {
+      "type": "text",
+      "text": "100",
+      "align": "right",
+      "color": "#bed0ff",
+      "font": "12px \"Microsoft YaHei\"",
+      "pixelPerfect": true,
+      "rect": [
+        5,
+        157.26141,
+        25.11133,
+        17.61719
+      ]
+    },
+    {
+      "type": "text",
+      "text": "0",
+      "align": "right",
+      "color": "#bed0ff",
+      "font": "12px \"Microsoft YaHei\"",
+      "pixelPerfect": true,
+      "rect": [
+        19.07422,
+        185.26041,
+        11.03711,
+        17.61719
+      ]
+    },
+    {
+      "type": "text",
+      "text": "500",
+      "align": "right",
+      "color": "#bed0ff",
+      "font": "12px \"Microsoft YaHei\"",
+      "pixelPerfect": true,
+      "rect": [
+        5,
+        46.26141,
+        25.11133,
+        17.61719
+      ]
+    },
+    {
+      "type": "shape",
+      "fillRule": "evenodd",
+      "gradientPack": [
+        "linear",
+        0.50002,
+        1,
+        0.50002,
+        0,
+        0,
+        "#001c41",
+        0.284,
+        "rgba(9, 72, 119, 0)",
+        1,
+        "#21b8ff"
+      ],
+      "pixelPerfect": true,
+      "opacity": 0.6,
+      "points": [
+        36.5,
+        163,
+        142.913,
+        102,
+        205.293,
+        143,
+        278.681,
+        170,
+        304.367,
+        179,
+        349.739,
+        170,
+        349.739,
+        193,
+        37,
+        193
+      ],
+      "segments": [
+        1,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        5
+      ]
+    },
+    {
+      "type": "shape",
+      "borderWidth": 1,
+      "borderColor": "#24c9ff",
+      "pixelPerfect": true,
+      "points": [
+        36.5,
+        163,
+        142.913,
+        102,
+        205.293,
+        143,
+        278.681,
+        170,
+        304.367,
+        179,
+        349.739,
+        170
+      ]
+    },
+    {
+      "type": "shape",
+      "borderWidth": 1,
+      "borderColor": "#24c9ff",
+      "pixelPerfect": true,
+      "opacity": 0.22,
+      "points": [
+        36.5,
+        168,
+        142.913,
+        107,
+        205.293,
+        148,
+        278.681,
+        175,
+        304.367,
+        184,
+        349.739,
+        175
+      ]
+    },
+    {
+      "type": "text",
+      "text": "车位使用趋势",
+      "color": "#ffffff",
+      "font": "14px \"Microsoft YaHei\"",
+      "pixelPerfect": true,
+      "rect": [
+        48,
+        17.38564,
+        88,
+        19.88672
+      ]
+    },
+    {
+      "type": "shape",
+      "fillRule": "evenodd",
+      "gradientPack": [
+        "linear",
+        1.00056,
+        0.50003,
+        0,
+        0.50003,
+        0,
+        "#bdcfff",
+        0.014,
+        "#bacdfc",
+        1,
+        "rgba(0, 25, 41, 0)"
+      ],
+      "pixelPerfect": true,
+      "points": [
+        23,
+        17.061,
+        29.28,
+        17.061,
+        36.18,
+        26.72,
+        27.9,
+        35,
+        22,
+        35,
+        29.9,
+        26.72
+      ],
+      "segments": [
+        1,
+        2,
+        2,
+        2,
+        2,
+        2,
+        5
+      ]
+    },
+    {
+      "type": "shape",
+      "fillRule": "evenodd",
+      "gradientPack": [
+        "linear",
+        1.00056,
+        0.50003,
+        0,
+        0.50003,
+        0,
+        "#bdcfff",
+        0.014,
+        "#bacdfc",
+        1,
+        "rgba(0, 25, 41, 0)"
+      ],
+      "pixelPerfect": true,
+      "opacity": 0.5,
+      "points": [
+        12,
+        17.061,
+        18.28,
+        17.061,
+        25.18,
+        26.72,
+        16.9,
+        35,
+        11,
+        35,
+        18.9,
+        26.72
+      ],
+      "segments": [
+        1,
+        2,
+        2,
+        2,
+        2,
+        2,
+        5
+      ]
+    },
+    {
+      "type": "shape",
+      "fillRule": "evenodd",
+      "gradientPack": [
+        "linear",
+        1.00056,
+        0.50003,
+        0,
+        0.50003,
+        0,
+        "#bdcfff",
+        0.014,
+        "#bacdfc",
+        1,
+        "rgba(0, 25, 41, 0)"
+      ],
+      "pixelPerfect": true,
+      "opacity": 0.1,
+      "points": [
+        1,
+        17.061,
+        7.28,
+        17.061,
+        14.18,
+        26.72,
+        5.9,
+        35,
+        0,
+        35,
+        7.9,
+        26.72
+      ],
+      "segments": [
+        1,
+        2,
+        2,
+        2,
+        2,
+        2,
+        5
+      ]
+    }
+  ]
+}

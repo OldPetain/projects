@@ -1,0 +1,353 @@
+{
+  "modified": "Tue Apr 29 2025 16:37:11 GMT+0800 (中国标准时间)",
+  "background": "rgb(0,0,0)",
+  "dataBindings": [
+    {
+      "attr": "icon",
+      "valueType": "Image"
+    },
+    {
+      "attr": "name",
+      "valueType": "Multiline"
+    },
+    {
+      "attr": "dataModel",
+      "valueType": "DataModel",
+      "name": "drawing.datamodel",
+      "extraInfo": {
+        "dragToChildEnabled": false,
+        "buildDataModelPropertises": "__ht__function(properties) {\n        var properties = properties.slice(1, properties.length);\n        properties.push.apply(properties, ht.drawing.extraInfo.sunburst.ringDataModel);\n        return properties;\n    }"
+      }
+    },
+    {
+      "attr": "plan",
+      "valueType": "PositiveNumber",
+      "name": "drawing.max"
+    }
+  ],
+  "xAlignmentGuides": [
+    -70.2
+  ],
+  "width": 136,
+  "height": 136,
+  "animation": {
+    "1745493521139311": {
+      "未命名_0": {
+        "s_angle": [
+          0,
+          0,
+          0,
+          0,
+          200,
+          6.28319,
+          0,
+          0
+        ],
+        "r": true,
+        "e": 200
+      }
+    },
+    "v": "0.23"
+  },
+  "comps": [
+    {
+      "type": "oval",
+      "background": "rgba(0,0,0,0.2)",
+      "borderWidth": 1,
+      "borderColor": "rgba(255,255,255,0.1)",
+      "gradientPack": [
+        "radial",
+        0,
+        0,
+        1.11389,
+        0.22477,
+        "rgb(64,159,255)",
+        1,
+        "rgba(14,66,156,0.60)"
+      ],
+      "borderGradientPack": [
+        "linear",
+        0.3,
+        0,
+        0.7,
+        1,
+        0,
+        "rgb(255,255,255)",
+        0.5,
+        "rgba(255,255,255,0)",
+        1,
+        "rgba(255,255,255,0.3)"
+      ],
+      "shadow": true,
+      "shadowColor": "rgb(150,201,255)",
+      "shadowBlur": 12,
+      "shadowOffsetX": 0,
+      "shadowOffsetY": 0,
+      "shadowInset": true,
+      "rect": [
+        36,
+        36,
+        64,
+        64
+      ]
+    },
+    {
+      "type": "oval",
+      "background": "rgba(0,0,0,0.2)",
+      "borderColor": "rgba(255,255,255,0.1)",
+      "gradientPack": [
+        "radial",
+        0,
+        0,
+        1,
+        0,
+        "rgb(255,255,255)",
+        1,
+        "rgba(255,255,255,0)"
+      ],
+      "borderGradientPack": [
+        "linear",
+        0,
+        0,
+        1,
+        1,
+        0,
+        "rgb(255,255,255)",
+        0.5,
+        "rgba(255,255,255,0)",
+        1,
+        "rgba(255,255,255,0.3)"
+      ],
+      "opacity": 0.6,
+      "anchorY": 0,
+      "rect": [
+        41.33333,
+        36,
+        53.33333,
+        53.33333
+      ]
+    },
+    {
+      "type": "arc",
+      "borderWidth": 2,
+      "borderColor": "rgb(66,143,219)",
+      "arcFrom": 0,
+      "arcTo": 4.71239,
+      "arcClose": false,
+      "pixelPerfect": true,
+      "opacity": 0.4,
+      "layoutH": "left",
+      "layoutV": "top",
+      "rect": [
+        31,
+        31,
+        74,
+        74
+      ]
+    },
+    {
+      "type": "arc",
+      "borderWidth": 0.5,
+      "borderColor": "rgb(138,196,255)",
+      "arcFrom": -3.14159,
+      "arcTo": 1.5708,
+      "arcClose": false,
+      "pixelPerfect": true,
+      "opacity": 0.8,
+      "layoutH": "left",
+      "layoutV": "top",
+      "rect": [
+        32,
+        32,
+        72,
+        72
+      ]
+    },
+    {
+      "type": "image",
+      "color": "rgb(255,255,255)",
+      "name": {
+        "func": "attr@icon",
+        "value": "symbols/Drawing/比例.json"
+      },
+      "shadow": true,
+      "shadowColor": "rgba(255,255,255,0.6)",
+      "shadowOffsetX": 0,
+      "displayName": "管道",
+      "scaleX": {
+        "func": "__ht__function(data, view) {\nreturn 1+data.a('zoom')*0.2\n}"
+      },
+      "scaleY": {
+        "func": "__ht__function(data, view) {\nreturn 1+data.a('zoom')*0.2\n}"
+      },
+      "rect": [
+        56,
+        50,
+        24,
+        24
+      ]
+    },
+    {
+      "type": "text",
+      "text": {
+        "func": "attr@name",
+        "value": "name"
+      },
+      "align": "center",
+      "color": "rgb(255,255,255)",
+      "font": "12px D-DIN-PRO-Medium",
+      "pixelPerfect": true,
+      "layoutH": "left",
+      "layoutV": "top",
+      "rect": [
+        44,
+        76,
+        48,
+        12
+      ]
+    },
+    {
+      "type": "ht.drawing.ring",
+      "displayName": "ring",
+      "rect": [
+        4,
+        4,
+        128,
+        128
+      ],
+      "onClick": "__ht__function(event, data, view, point, width, height) {return ht.drawing.sunburstInteractor.onClick.apply(this, arguments);}",
+      "onDoubleClick": "__ht__function(event, data, view, point, width, height) {return ht.drawing.sunburstInteractor.onDoubleClick.apply(this, arguments);}",
+      "onContextMenu": "__ht__function(event, data, view, point, width, height) {return ht.drawing.sunburstInteractor.onContextMenu.apply(this, arguments);}",
+      "onDown": "__ht__function(event, data, view, point, width, height) {return ht.drawing.sunburstInteractor.onDown.apply(this, arguments);}",
+      "onUp": "__ht__function(event, data, view, point, width, height) {return ht.drawing.sunburstInteractor.onUp.apply(this, arguments);}",
+      "onMove": "__ht__function(event, data, view, point, width, height) {return ht.drawing.sunburstInteractor.onMove.apply(this, arguments);}",
+      "onEnter": "__ht__function(event, data, view, point, width, height) {return ht.drawing.sunburstInteractor.onEnter.apply(this, arguments);}",
+      "onHover": "__ht__function(event, data, view, point, width, height) {return ht.drawing.sunburstInteractor.onHover.apply(this, arguments);}",
+      "onLeave": "__ht__function(event, data, view, point, width, height) {return ht.drawing.sunburstInteractor.onLeave.apply(this, arguments);}",
+      "onBeginDrag": "__ht__function(event, data, view, point, width, height) {return ht.drawing.sunburstInteractor.onBeginDrag.apply(this, arguments);}",
+      "onDrag": "__ht__function(event, data, view, point, width, height) {return ht.drawing.sunburstInteractor.onDrag.apply(this, arguments);}",
+      "onEndDrag": "__ht__function(event, data, view, point, width, height) {return ht.drawing.sunburstInteractor.onEndDrag.apply(this, arguments);}",
+      "onScroll": "__ht__function(event, data, view, point, width, height) {return ht.drawing.sunburstInteractor.onScroll.apply(this, arguments);}",
+      "dataModel": {
+        "func": "attr@dataModel",
+        "value": "__ht__dataModel{\"v\":\"7.2.7\",\"p\":{\"autoAdjustIndex\":true,\"hierarchicalRendering\":false},\"d\":[{\"c\":\"ht.Data\",\"i\":2,\"p\":{\"displayName\":\"Finished\"},\"s\":{\"icon\":\"symbols/Drawing/完成.json\"},\"a\":{\"value\":856,\"icon\":\"symbols/Drawing/加油站.json\"}},{\"c\":\"ht.Data\",\"i\":3,\"p\":{\"displayName\":\"In Transit\"},\"s\":{\"icon\":\"symbols/Drawing/在途.json\"},\"a\":{\"value\":413,\"icon\":\"symbols/Drawing/加气站.json\"}},{\"c\":\"ht.Data\",\"i\":4,\"p\":{\"displayName\":\"Unfinished\"},\"s\":{\"icon\":\"symbols/Drawing/未完成.json\"},\"a\":{\"value\":731,\"nameEng\":\"Gas Station\",\"icon\":\"symbols/Drawing/加氢站.json\"}}]}"
+      },
+      "colors": [
+        [
+          "linear",
+          0.5,
+          0,
+          0.5,
+          1,
+          0,
+          "rgba(145, 217, 255, 1)",
+          1,
+          "rgba(67, 157, 255, 1)"
+        ],
+        [
+          "linear",
+          0.5,
+          0,
+          0.5,
+          1,
+          0,
+          "rgba(230, 238, 249, 1.00)",
+          1,
+          "rgba(214, 227, 245, 1)"
+        ],
+        [
+          "linear",
+          0.5,
+          0,
+          0.5,
+          1,
+          0,
+          "rgba(190, 255, 236, 1.00)",
+          1,
+          "rgba(131, 255, 219, 1)"
+        ],
+        [
+          "linear",
+          0.5,
+          0,
+          0.5,
+          1,
+          0,
+          "rgba(255, 163, 163, 1)",
+          1,
+          "rgba(255, 99, 99, 1)"
+        ],
+        [
+          "linear",
+          0.5,
+          0,
+          0.5,
+          1,
+          0,
+          "rgba(179, 222, 255, 1)",
+          1,
+          "rgba(120, 197, 255, 1)"
+        ],
+        [
+          "linear",
+          0.5,
+          0,
+          0.5,
+          1,
+          0,
+          "rgba(219, 212, 255, 1)",
+          1,
+          "rgba(188, 176, 255, 1)"
+        ]
+      ],
+      "innerRadius": 0.68,
+      "levelGap": 2,
+      "maxValue": 2000,
+      "clockwise": true,
+      "transition": {
+        "enabled": false,
+        "duration": 500
+      },
+      "itemStyle": {
+        "innerCornerRadius": 0,
+        "outerCornerRadius": 0,
+        "shadowBlur": 0,
+        "shadowColor": "rgb(0,0,0)",
+        "shadowOffsetX": 0,
+        "shadowOffsetY": 0,
+        "innerBorderVisible": true,
+        "borderWidth": 0,
+        "borderPattern": [],
+        "borderDashOffset": 0,
+        "borderCap": "butt",
+        "borderJoin": "miter"
+      },
+      "hoverStyle": {
+        "focus": true,
+        "blurOpacity": 0.5,
+        "cursor": "pointer"
+      },
+      "ringBackground": "rgba(14,82,156,0.3)",
+      "toolTipImage": "symbols/Drawing/tooltip背景2.json",
+      "getToolTipSize": "__ht__function(info, data, view) {return { width: 240 , height: 48 }}",
+      "getToolTipAttr": "__ht__function(info, data, view) {return info}"
+    },
+    {
+      "type": "ht.drawing.commonAnimation",
+      "displayName": "commonAnimation",
+      "rect": [
+        36,
+        36,
+        64,
+        64
+      ],
+      "image": "symbols/Drawing/仪表/闪烁.json",
+      "padding": [
+        0
+      ],
+      "rotateStep": 0.01745,
+      "opacityEnabled": true,
+      "opacityStep": 0.06
+    }
+  ]
+}

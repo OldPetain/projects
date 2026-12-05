@@ -1,0 +1,3 @@
+model,class_id,class_name,accuracy,precision,recall,f1,support
+CNN_Autoencoder,0,healthy,0.5406455469216975,1.0,0.5406455469216975,0.7018428709990301,3346
+CNN_Autoencoder,1,fault,1.0,0.8132215336006805,1.0,0.8969908183097648,6692

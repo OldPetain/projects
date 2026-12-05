@@ -1,0 +1,14 @@
+{
+  "diffuse": [
+    0.74118,
+    0.74118,
+    0.74118
+  ],
+  "map": "assets/材质库/asphalt-沥青/asphalt_rough_vlpqdju/vlpqdju_1K_d.jpg",
+  "alphaTest": 0.4,
+  "normalMap": "assets/材质库/asphalt-沥青/asphalt_rough_vlpqdju/vlpqdju_1K_n.jpg",
+  "envMap": "assets/模型库/通用/材质贴图/环境-HDR/Default.hdr",
+  "metalness": 1,
+  "roughnessMap": "assets/材质库/asphalt-沥青/asphalt_rough_vlpqdju/vlpqdju_1K_r.jpg",
+  "type": "pbr"
+}

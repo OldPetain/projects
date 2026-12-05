@@ -1,0 +1,4636 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>海-空声呐探测仿真系统</title>
+    <style>
+        /* ... 基础样式 ... */
+        html, body { margin: 0; padding: 0; width: 100%; height: 100%; overflow: hidden; background: #000; user-select: none; }
+        #graph3d { width: 100%; height: 100%; }
+
+        #loadingMask { position: fixed; top: 0; left: 0; right: 0; bottom: 0; background: #000; z-index: 9999; display: flex; flex-direction: column; align-items: center; justify-content: center; color: #00e5ff; font-family: Arial, sans-serif; transition: opacity 0.5s; }
+        .spinner { width: 50px; height: 50px; border: 5px solid rgba(0, 229, 255, 0.3); border-top: 5px solid #00e5ff; border-radius: 50%; animation: spin 1s linear infinite; margin-bottom: 20px; }
+        @keyframes spin { 0% { transform: rotate(0deg); } 100% { transform: rotate(360deg); } }
+        .loading-text { font-size: 18px; letter-spacing: 2px; }
+
+        /* 配置面板 */
+        #configPanel {
+            position: fixed; top: 0; left: 0; width: 100%; height: 100%;
+            background: rgba(5, 10, 15, 0.98);
+            z-index: 10000;
+            display: flex; flex-direction: column; align-items: center; justify-content: flex-start;
+            font-family: "Microsoft YaHei", Arial, sans-serif;
+            color: #fff;
+            padding-top: 50px;
+            overflow-y: auto;
+        }
+
+        .config-container {
+            display: flex; gap: 20px; flex-wrap: wrap; justify-content: center;
+            max-width: 1400px; width: 90%;
+            margin-bottom: 30px;
+        }
+
+        .config-box {
+            width: 380px;
+            padding: 20px;
+            background: rgba(0, 40, 60, 0.8);
+            border: 1px solid #00e5ff;
+            border-radius: 10px;
+            box-shadow: 0 0 20px rgba(0, 229, 255, 0.1);
+            position: relative;
+        }
+
+        .config-header {
+            font-size: 18px; color: #00e5ff; margin-bottom: 15px;
+            border-bottom: 1px solid rgba(0, 229, 255, 0.3);
+            padding-bottom: 10px; display: flex; justify-content: space-between; align-items: center;
+        }
+
+        .delete-fleet-btn {
+            background: #ff4081; border: none; color: white; border-radius: 4px;
+            cursor: pointer; padding: 2px 8px; font-size: 12px;
+        }
+
+        .form-group {
+            display: flex; justify-content: space-between; align-items: center;
+            margin-bottom: 10px; font-size: 14px;
+        }
+
+        .form-input {
+            width: 50px; padding: 4px;
+            background: rgba(0, 0, 0, 0.5); border: 1px solid #555;
+            color: #00e5ff; text-align: center; font-size: 14px; font-weight: bold;
+            border-radius: 4px; outline: none; transition: border-color 0.3s;
+        }
+        .form-input-radius { width: 70px; }
+        .form-input-long { width: 120px; }
+        .form-input:focus { border-color: #00e5ff; box-shadow: 0 0 5px #00e5ff; }
+        .form-input.error { border-color: #ff4081; background: rgba(255, 64, 129, 0.1); }
+
+        .color-select { background: #000; color: white; border: 1px solid #555; padding: 4px; border-radius: 4px; }
+
+        .action-bar { width: 100%; display: flex; flex-direction: column; align-items: center; gap: 15px; padding-bottom: 50px; }
+
+        .add-fleet-btn {
+            background: transparent; border: 1px dashed #00e5ff; color: #00e5ff;
+            padding: 10px 30px; border-radius: 5px; cursor: pointer; font-size: 16px;
+            transition: all 0.3s;
+        }
+        .add-fleet-btn:hover { background: rgba(0, 229, 255, 0.1); }
+
+        .start-btn {
+            width: 300px; padding: 12px;
+            background: linear-gradient(90deg, #005f73, #0a9396);
+            border: none; border-radius: 5px; color: white;
+            font-size: 18px; letter-spacing: 5px; cursor: pointer;
+            transition: all 0.3s; text-transform: uppercase; font-weight: bold;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+        }
+        .start-btn:hover { background: linear-gradient(90deg, #0a9396, #94d2bd); color: #000; box-shadow: 0 0 20px rgba(0, 229, 255, 0.6); }
+
+        .start-btn-formation {
+            background: linear-gradient(90deg, #6200ea, #b388ff);
+        }
+        .start-btn-formation:hover {
+            background: linear-gradient(90deg, #7c4dff, #d1c4e9);
+            box-shadow: 0 0 20px rgba(179, 136, 255, 0.6);
+        }
+
+        /* Dashboard Styles - 瘦身后的左上角面板 */
+        .dashboard, .vehicle-panel, .log-panel, .vehicle-detail-panel, .vhf-panel {
+            transition: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
+            transform-origin: center;
+            border: 1px solid transparent;
+            box-shadow: none;
+        }
+
+        /* 新增：外部三角形按钮样式 */
+        .external-toggle-btn {
+            position: fixed;
+            width: 30px;
+            height: 30px;
+            background: rgba(0, 0, 0, 0.6);
+            border: 1px solid #00e5ff;
+            border-radius: 4px;
+            color: #00e5ff;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            z-index: 20;
+            transition: all 0.3s;
+            font-size: 12px;
+            opacity: 0;
+            pointer-events: none;
+        }
+
+        .external-toggle-btn:hover {
+            background: rgba(0, 229, 255, 0.3);
+            color: #fff;
+        }
+
+        .external-toggle-btn.visible {
+            opacity: 1;
+            pointer-events: auto;
+        }
+
+        /* 四个外部按钮的定位 */
+        .external-toggle-btn.top-left {
+            top: 10px;
+            left: 10px;
+        }
+
+        .external-toggle-btn.bottom-left {
+            bottom: 90px;
+            left: 10px;
+        }
+
+        .external-toggle-btn.bottom-right {
+            bottom: 90px;
+            right: 10px;
+            width: 30px;
+            height: 30px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 0;
+        }
+
+        /* 修复：VHF面板外部按钮定位 - 确保和舰队声纳日志样式完全一致 */
+        .external-toggle-btn.bottom-right-vhf {
+            bottom: 300px;
+            right: 10px;
+            width: 30px;
+            height: 30px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 0;
+        }
+
+        /* 🔴 修改：VHF电台和舰队声纳日志外部按钮的三角形方向为朝左 */
+        .external-toggle-btn.bottom-right::before,
+        .external-toggle-btn.bottom-right-vhf::before {
+            content: '';
+            width: 0;
+            height: 0;
+            border-style: solid;
+            border-width: 6px 8px 6px 0; /* 朝左的三角形 */
+            border-color: transparent #00e5ff transparent transparent; /* 朝左的三角形 */
+            position: absolute;  /* 新增：绝对定位 */
+            top: 50%;  /* 新增：垂直居中 */
+            left: 50%; /* 新增：水平居中 */
+            transform: translate(-50%, -50%); /* 新增：调整居中位置 */
+        }
+
+        /* 新增：时间进度条外部按钮 */
+        .external-toggle-btn.timeline-center {
+            bottom: 10px;
+            left: 50%;
+            transform: translateX(-50%);
+            z-index: 60;
+        }
+
+        /* 确保面板收起时完全隐藏 */
+        .dashboard.panel-hidden,
+        .vehicle-panel.panel-hidden,
+        .log-panel.panel-hidden,
+        .vhf-panel.panel-hidden,
+        #timelinePanel.panel-hidden {
+            opacity: 0;
+            transform: scale(0.8);
+            pointer-events: none;
+            border: none;
+            padding: 0;
+            margin: 0;
+            width: 0;
+            height: 0;
+            overflow: hidden;
+        }
+
+        /* 新增：时间进度条收起状态 */
+        #timelinePanel.panel-hidden {
+            opacity: 0;
+            transform: translateY(100%);
+            pointer-events: none;
+        }
+
+        .toggle-btn {
+            position: absolute; top: 5px; width: 24px; height: 24px;
+            background: rgba(255, 255, 255, 0.15); border: 1px solid #555; color: #00e5ff;
+            border-radius: 4px; cursor: pointer; display: flex; align-items: center;
+            justify-content: center; font-size: 12px; z-index: 100; pointer-events: auto; transition: all 0.2s;
+        }
+        .toggle-btn:hover { background: rgba(0, 229, 255, 0.3); color: #fff; }
+
+        /* 面板收起时隐藏内部按钮 */
+        .dashboard.panel-hidden .toggle-btn,
+        .vehicle-panel.panel-hidden .toggle-btn,
+        .log-panel.panel-hidden .toggle-btn,
+        .vhf-panel.panel-hidden .toggle-btn,
+        #timelinePanel.panel-hidden .timeline-toggle-btn {
+            display: none;
+        }
+
+        /* 修改：右侧面板内部按钮方向 */
+        .log-panel .toggle-btn,
+        .vhf-panel .toggle-btn {
+            right: auto;
+            left: 5px;
+        }
+
+        .dashboard {
+            position: absolute; top: 20px; left: 20px;
+            background: rgba(0, 0, 0, 0.6); padding: 10px; border-radius: 8px;
+            color: white; font-family: Arial, sans-serif; min-width: 240px;
+            z-index: 10; transform-origin: left top;
+        }
+        .dashboard .toggle-btn { right: 5px; }
+        .dashboard.panel-collapsed { transform: translateX(calc(-100% + 40px)); }
+
+        .dashboard h3 { margin: 0 0 10px 0; font-size: 16px; color: #00e5ff; border-bottom: 1px solid #555; padding-bottom: 5px; padding-right: 30px; }
+
+        .fleet-selector { width: 100%; padding: 5px; background: #222; border: 1px solid #00e5ff; color: white; border-radius: 4px; margin-bottom: 10px; font-size: 14px; outline: none; }
+
+        .status-item { margin-bottom: 8px; font-size: 14px; display: flex; align-items: center; justify-content: space-between;}
+        .highlight { color: #00e5ff; font-weight: bold; margin: 0 5px; }
+
+        .sonar-switch {
+            appearance: none; -webkit-appearance: none;
+            width: 36px; height: 18px;
+            background: #333; border-radius: 10px; border: 1px solid #555;
+            position: relative; cursor: pointer; outline: none; margin-left: 5px;
+            transition: background 0.3s;
+        }
+        .sonar-switch::after {
+            content: ''; position: absolute; top: 1px; left: 1px;
+            width: 14px; height: 14px; background: #888; border-radius: 50%;
+            transition: transform 0.3s, background 0.3s;
+        }
+        .sonar-switch:checked { background: rgba(0, 229, 255, 0.2); border-color: #00e5ff; }
+        .sonar-switch:checked::after { transform: translateX(18px); background: #00e5ff; }
+
+        /* 左下角：列表面板 */
+        .vehicle-panel {
+            position: absolute; bottom: 80px; left: 20px; width: 240px; max-height: 300px;
+            background: rgba(0, 0, 0, 0.7); border: 1px solid #444; border-radius: 8px; padding: 10px;
+            display: flex; flex-direction: column;
+            color: white; font-family: Arial, sans-serif; z-index: 10; transform-origin: left bottom;
+        }
+        .vehicle-panel.panel-collapsed { transform: translateX(calc(-100% + 40px)); }
+        #vehicleList { overflow-y: auto; flex: 1; padding-right: 5px; }
+        .vehicle-panel h3 { margin: 0 0 10px 0; font-size: 16px; color: #00e5ff; border-bottom: 1px solid #555; padding-bottom: 5px; padding-right: 30px; }
+        .vehicle-panel .toggle-btn { right: 5px; }
+
+        /* 载具列表项样式 */
+        .vehicle-item { display: flex; flex-direction: column; background: rgba(255, 255, 255, 0.05); margin-bottom: 8px; padding: 8px; border-radius: 4px; border-left: 3px solid #666; transition: all 0.2s; }
+        .vehicle-item:hover { background: rgba(255, 255, 255, 0.1); }
+        .vehicle-info { display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 5px; font-size: 13px; }
+        .vehicle-name { font-weight: bold; color: #fff; }
+        .vehicle-type { color: #aaa; font-size: 12px; margin-top: 2px; }
+        .vehicle-stats { text-align: right; }
+        .vehicle-speed { color: #00e5ff; font-family: monospace; }
+        .btn-group { display: flex; gap: 5px; }
+        .v-btn { flex: 1; border: none; padding: 4px 0; border-radius: 3px; cursor: pointer; font-size: 12px; color: white; transition: background 0.2s; }
+        .btn-fixed { background: #2196F3; } .btn-fixed:hover { background: #1976D2; }
+        .btn-follow { background: #4CAF50; } .btn-follow:hover { background: #388E3C; }
+        .btn-follow.active { background: #f44336; animation: pulse 1s infinite; }
+
+        /* 新增：合并后的载具详细信息面板 (原声呐+通信) */
+        .vehicle-detail-panel {
+            position: absolute; top: 20px; right: 20px; width: 240px; max-height: 600px;
+            background: rgba(5, 15, 25, 0.9); border: 1px solid #00e5ff; border-radius: 8px;
+            display: none; flex-direction: column; color: #fff; font-family: "Courier New", monospace;
+            z-index: 15; box-shadow: 0 0 20px rgba(0, 229, 255, 0.2);
+            padding: 0;
+            overflow: hidden;
+        }
+
+        .v-detail-header {
+            background: rgba(0, 229, 255, 0.15); padding: 10px;
+            border-bottom: 1px solid #00e5ff;
+        }
+        .v-main-info { font-size: 16px; font-weight: bold; margin-bottom: 8px; display: flex; justify-content: space-between; align-items: center;}
+        .v-sub-info { font-size: 12px; color: #aaa; line-height: 1.5; display: grid; grid-template-columns: 1fr; gap: 5px;}
+        .v-info-label { color: #00e5ff; }
+
+        .v-section-title {
+            padding: 8px 10px; background: rgba(255, 255, 255, 0.05);
+            font-size: 13px; font-weight: bold; border-top: 1px solid #444; border-bottom: 1px solid #444;
+            color: #ddd; display: flex; justify-content: space-between;
+        }
+
+        /* 修改：限制每个列表容器最多显示4行，并添加滚动条 */
+        .v-list-container {
+            flex: 1;
+            min-height: 120px; /* 4行 * 30px = 120px */
+            max-height: 120px; /* 固定高度，确保最多显示4行 */
+            overflow-y: auto; /* 超出部分显示滚动条 */
+            padding: 5px;
+            background: rgba(0, 0, 0, 0.3);
+        }
+
+        /* 修改：设置列表项固定高度，确保每行30px */
+        .sonar-item, .comm-item {
+            display: flex;
+            justify-content: space-between;
+            padding: 6px 8px;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+            font-size: 12px;
+            height: 30px; /* 固定高度 */
+            align-items: center; /* 垂直居中 */
+            box-sizing: border-box; /* 确保padding包含在高度内 */
+        }
+        .sonar-item:last-child, .comm-item:last-child { border-bottom: none; }
+        .relation-foe { color: #ff4081; background: rgba(255,64,129,0.15); padding: 1px 4px; border-radius: 2px; margin-right: 5px; }
+        .relation-friend { color: #00e676; background: rgba(0,230,118,0.15); padding: 1px 4px; border-radius: 2px; margin-right: 5px; }
+
+        /* 日志面板 (右下角, 时间轴上方) */
+        .log-panel {
+            position: absolute; bottom: 80px; right: 20px; width: 450px; height: 180px;
+            background: rgba(0, 0, 0, 0.7); border: 1px solid #555; border-radius: 8px; padding: 10px;
+            color: #ccc; font-family: Consolas, monospace; font-size: 12px; z-index: 10;
+            overflow: hidden; transform-origin: right bottom; display: flex; flex-direction: column;
+        }
+        .log-panel .toggle-btn { top: 5px; left: 5px; right: auto; }
+        .log-panel.panel-collapsed { transform: translateX(calc(100% - 40px)); }
+        .log-panel h3 { margin: 0 0 10px 0; font-size: 16px; color: #00e5ff; border-bottom: 1px solid #555; padding-bottom: 5px; padding-left: 25px; }
+        .log-content { flex: 1; overflow-y: auto; display: flex; flex-direction: column; }
+        .log-entry { margin-bottom: 4px; border-bottom: 1px solid rgba(255,255,255,0.1); padding-bottom: 2px; }
+        .log-time { color: #888; margin-right: 5px; }
+        .log-detector { color: #00e5ff; font-weight: bold; }
+        .log-target { color: #ff9800; }
+        .log-warn { color: #ff4081; font-weight: bold; margin: 0 5px; }
+        .log-info { color: #4CAF50; font-weight: bold; margin: 0 5px; }
+
+        /* 新增：VHF甚高频电台面板 */
+        .vhf-panel {
+            position: absolute; bottom: 310px; right: 20px; width: 450px; height: 100px;
+            background: rgba(0, 0, 0, 0.7); border: 1px solid #4CAF50; border-radius: 8px; padding: 10px;
+            color: #ccc; font-family: Consolas, monospace; font-size: 12px; z-index: 10;
+            overflow: hidden; transform-origin: right bottom; display: flex; flex-direction: column;
+            display: none;
+        }
+        .vhf-panel .toggle-btn { top: 5px; left: 5px; right: auto; }
+        .vhf-panel.panel-collapsed { transform: translateX(calc(100% - 40px)); }
+        .vhf-panel h3 { margin: 0 0 10px 0; font-size: 16px; color: #4CAF50; border-bottom: 1px solid #555; padding-bottom: 5px; padding-left: 25px; }
+        .vhf-content { flex: 1; overflow-y: auto; display: flex; flex-direction: column; }
+        .vhf-entry { margin-bottom: 6px; border-bottom: 1px solid rgba(76, 175, 80, 0.2); padding-bottom: 4px; padding-left: 5px; }
+        .vhf-time { color: #4CAF50; margin-right: 8px; font-weight: bold; }
+        .vhf-text { color: #fff; }
+
+        /* 滚动条通用 - 增强滚动条功能 */
+        ::-webkit-scrollbar { width: 8px; } /* 增加宽度便于点击 */
+        ::-webkit-scrollbar-thumb { background: #555; border-radius: 4px; }
+        ::-webkit-scrollbar-thumb:hover { background: #666; } /* 添加hover效果 */
+        ::-webkit-scrollbar-track { background: rgba(0,0,0,0.1); }
+
+        /* 修复VHF面板滚动条问题 */
+        .vhf-content::-webkit-scrollbar { width: 8px; }
+        .vhf-content::-webkit-scrollbar-thumb { background: #4CAF50; border-radius: 4px; }
+        .vhf-content::-webkit-scrollbar-thumb:hover { background: #66BB6A; }
+        .vhf-content::-webkit-scrollbar-track { background: rgba(0,0,0,0.2); }
+
+        /* 确保滚动区域有正确的z-index */
+        .vhf-content { z-index: 1; }
+
+        /* 底部时间轴组件 - 注意：ID已从timelineContainer改为timelinePanel */
+        #timelinePanel {
+            position: absolute; bottom: 0; left: 0; width: 100%; height: 60px;
+            background: rgba(10, 20, 30, 0.95); border-top: 1px solid #00e5ff;
+            z-index: 50; display: flex; align-items: center; padding: 0 20px;
+            box-sizing: border-box; font-family: "Consolas", monospace;
+            transition: all 0.3s ease;
+        }
+
+        /* 新增：时间轴内部按钮 */
+        .timeline-toggle-btn {
+            position: absolute;
+            top: -24px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 24px;
+            height: 24px;
+            background: rgba(0, 0, 0, 0.6);
+            border: 1px solid #555;
+            color: #00e5ff;
+            border-radius: 4px;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 12px;
+            z-index: 100;
+            pointer-events: auto;
+            transition: all 0.2s;
+        }
+
+        .timeline-toggle-btn:hover {
+            background: rgba(0, 229, 255, 0.3);
+            color: #fff;
+        }
+
+        .play-control-btn {
+            width: 40px; height: 40px; border-radius: 50%;
+            background: #00e5ff; border: none; outline: none; cursor: pointer;
+            display: flex; align-items: center; justify-content: center;
+            font-size: 20px; color: #000; margin-right: 20px; box-shadow: 0 0 10px rgba(0, 229, 255, 0.5);
+            transition: all 0.2s;
+        }
+        .play-control-btn:hover { background: #fff; transform: scale(1.1); }
+        .play-control-btn.paused { background: #ff9800; box-shadow: 0 0 10px rgba(255, 152, 0, 0.5); }
+
+        .timeline-track-container {
+            flex: 1; height: 40px; display: flex; align-items: center; position: relative; margin-right: 20px; cursor: pointer;
+        }
+
+        .timeline-track {
+            width: 100%; height: 6px; background: #333; border-radius: 3px; position: relative;
+        }
+
+        .timeline-progress {
+            position: absolute; top: 0; left: 0; height: 100%; width: 0%;
+            background: linear-gradient(90deg, #005f73, #00e5ff); border-radius: 3px;
+        }
+
+        .timeline-thumb {
+            position: absolute; top: 50%; left: 0%; width: 16px; height: 16px;
+            background: #fff; border: 2px solid #00e5ff; border-radius: 50%;
+            transform: translate(-50%, -50%); box-shadow: 0 0 10px #00e5ff;
+            pointer-events: none; transition: left 0.1s linear;
+        }
+
+        .timeline-hover-tooltip {
+            position: absolute; top: -30px; left: 0; transform: translateX(-50%);
+            background: #000; color: #00e5ff; padding: 2px 6px; border: 1px solid #00e5ff;
+            border-radius: 4px; font-size: 12px; display: none; pointer-events: none;
+        }
+
+        .time-display {
+            font-size: 18px; color: #00e5ff; font-weight: bold; width: 100px; text-align: center;
+        }
+
+        .live-badge {
+            font-size: 10px; background: #ff0000; color: #fff; padding: 2px 4px; border-radius: 2px;
+            margin-right: 10px; opacity: 0; transition: opacity 0.3s;
+        }
+        .live-badge.active { opacity: 1; animation: pulseRed 1s infinite; }
+
+        @keyframes pulseRed { 0% { opacity: 0.5; } 50% { opacity: 1; } 100% { opacity: 0.5; } }
+
+        /* --- 新增：剧本选择模态框样式 --- */
+        .modal-overlay {
+            position: fixed; top: 0; left: 0; width: 100%; height: 100%;
+            background: rgba(0, 0, 0, 0.85); z-index: 20000;
+            display: none; align-items: center; justify-content: center;
+            backdrop-filter: blur(5px);
+        }
+
+        .scenario-modal {
+            width: 800px; max-height: 80vh; background: #0a141e;
+            border: 1px solid #00e5ff; border-radius: 8px;
+            box-shadow: 0 0 30px rgba(0, 229, 255, 0.3);
+            display: flex; flex-direction: column; overflow: hidden;
+            font-family: "Microsoft YaHei", sans-serif;
+        }
+
+        .modal-header {
+            padding: 15px 20px; background: rgba(0, 229, 255, 0.1);
+            border-bottom: 1px solid #00e5ff; color: #00e5ff;
+            font-size: 18px; font-weight: bold; display: flex; justify-content: space-between; align-items: center;
+        }
+
+        .close-modal-btn {
+            background: none; border: none; color: #fff; font-size: 24px; cursor: pointer;
+        }
+        .close-modal-btn:hover { color: #ff4081; }
+
+        .modal-body {
+            padding: 20px; overflow-y: auto; display: flex; gap: 20px;
+        }
+
+        .scenario-list-section { flex: 2; border-right: 1px solid #333; padding-right: 20px; }
+        .upload-section { flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 15px; }
+
+        .section-title { color: #aaa; margin-bottom: 15px; font-size: 14px; border-left: 3px solid #00e5ff; padding-left: 8px; }
+
+        .scenario-item {
+            background: rgba(255, 255, 255, 0.05); border: 1px solid #333;
+            padding: 15px; margin-bottom: 10px; border-radius: 4px; cursor: pointer;
+            transition: all 0.2s;
+        }
+        .scenario-item:hover { background: rgba(0, 229, 255, 0.1); border-color: #00e5ff; }
+        .s-name { color: #fff; font-size: 16px; font-weight: bold; margin-bottom: 5px; }
+        .s-desc { color: #888; font-size: 12px; line-height: 1.4; }
+        .s-meta { color: #00e5ff; font-size: 12px; margin-top: 5px; opacity: 0.7; }
+
+        .upload-box {
+            width: 100%; height: 150px; border: 2px dashed #444; border-radius: 8px;
+            display: flex; flex-direction: column; align-items: center; justify-content: center;
+            color: #666; cursor: pointer; transition: all 0.3s;
+        }
+        .upload-box:hover { border-color: #00e5ff; color: #00e5ff; background: rgba(0, 229, 255, 0.05); }
+        .upload-icon { font-size: 40px; margin-bottom: 10px; }
+
+        .loading-list { color: #888; text-align: center; padding: 20px; font-style: italic; }
+        .error-msg { color: #ff4081; padding: 10px; border: 1px solid #ff4081; background: rgba(255, 64, 129, 0.1); border-radius: 4px; margin-bottom: 10px; display: none; }
+    </style>
+</head>
+<body>
+
+<!-- 🔴 修改：外部三角形按钮 - 调整右侧面板方向为朝左 -->
+<div class="external-toggle-btn top-left" id="externalBtn-mainDashboard" onclick="expandPanel('mainDashboard')" title="展开控制台">▶</div>
+<div class="external-toggle-btn bottom-left" id="externalBtn-vehicleListPanel" onclick="expandPanel('vehicleListPanel')" title="展开舰队监控">▶</div>
+<!-- 修改右侧面板外部按钮方向为朝左 -->
+<div class="external-toggle-btn bottom-right" id="externalBtn-logPanel" onclick="expandPanel('logPanel')" title="展开日志"></div>
+<!-- 修改VHF面板外部按钮，使用CSS三角形确保居中 -->
+<div class="external-toggle-btn bottom-right-vhf" id="externalBtn-vhfPanel" onclick="expandPanel('vhfPanel')" title="展开VHF电台"></div>
+<!-- 新增：时间轴外部按钮 -->
+<div class="external-toggle-btn timeline-center" id="externalBtn-timelinePanel" onclick="expandPanel('timelinePanel')" title="展开时间轴">▲</div>
+
+<div id="configPanel">
+    <div style="font-size: 24px; color: #00e5ff; margin-bottom: 25px; letter-spacing: 3px; border-bottom: 2px solid rgba(0,229,255,0.3); padding-bottom:10px;">
+        ⚙️ 仿真场景参数配置
+    </div>
+
+    <div id="fleetConfigContainer" class="config-container"></div>
+
+    <div class="action-bar">
+        <input type="file" id="storyFileInput" accept=".json" style="display: none;" onchange="handleStoryFile(this)">
+
+        <button class="add-fleet-btn" onclick="addFleetConfig()">+ 添加舰队组</button>
+        <button class="start-btn" style="background: linear-gradient(90deg, #d81b60, #f48fb1);" onclick="triggerStoryUpload()">
+            故事线模式模拟
+        </button>
+        <button class="start-btn" onclick="onStartSimulation('random')">
+            随机模拟
+        </button>
+        <button class="start-btn start-btn-formation" onclick="onStartSimulation('formation')">
+            舰队编组模拟
+        </button>
+    </div>
+</div>
+
+<div id="scenarioModal" class="modal-overlay">
+    <div class="scenario-modal">
+        <div class="modal-header">
+            <span>📚 剧本库</span>
+            <button class="close-modal-btn" onclick="closeScenarioModal()">×</button>
+        </div>
+        <div class="modal-body">
+            <div class="scenario-list-section">
+                <div class="section-title">服务端云剧本</div>
+                <div id="serverScenarioList">
+                    <div class="loading-list">正在加载剧本列表...</div>
+                </div>
+            </div>
+
+            <div class="upload-section">
+                <div class="section-title">本地加载</div>
+                <div class="upload-box" onclick="document.getElementById('storyFileInput').click()">
+                    <div class="upload-icon">📂</div>
+                    <div>点击上传 .json 剧本</div>
+                    <div style="font-size: 12px; margin-top: 5px; color: #444;">支持拖拽上传</div>
+                </div>
+                <div style="font-size: 12px; color: #666; text-align: center;">
+                    * 上传的文件将经过严格的格式校验，不符合规范的剧本将被拒绝加载。
+                </div>
+            </div>
+        </div>
+        <div id="validationError" class="error-msg" style="margin: 20px;"></div>
+    </div>
+</div>
+
+<div id="loadingMask">
+    <div class="spinner"></div>
+    <div class="loading-text">正在初始化海-空声呐探测仿真系统...</div>
+</div>
+
+<div id="graph3d"></div>
+
+<div class="dashboard" id="mainDashboard">
+    <div class="toggle-btn" onclick="collapsePanel('mainDashboard')" title="收起">◀</div>
+    <h3>🚢 仿真系统控制台</h3>
+
+    <div class="status-item">
+        <div style="color:#aaa;">当前观察舰队:</div>
+        <select id="observerFleetSelect" class="fleet-selector" onchange="changeObserverFleet(this.value)" style="width: 120px; margin-left: 5px;">
+        </select>
+    </div>
+
+    <div class="status-item">环境模式：<span id="envMode" class="highlight">水面航行</span></div>
+    <div class="status-item">相机坐标：<span id="camPos" class="highlight">(0, 0, 0)</span></div>
+    <div class="status-item">观察中心：<span id="camCenter" class="highlight">(0, 0, 0)</span></div>
+    <div class="status-item">
+        模型倍数：
+        <select class="model-scale-select" onchange="changeModelScale(this.value)">
+            <option value="1" selected>1x</option>
+            <option value="2">2x</option>
+            <option value="3">3x</option>
+            <option value="4">4x</option>
+            <option value="5">5x</option>
+        </select>
+    </div>
+    <div class="status-item">
+        仿真倍率：
+        <div class="speed-control">
+            <button class="speed-btn" onclick="changeSimulationSpeed(-1)">-</button>
+            <span id="timeScaleDisplay" class="highlight" style="width: 30px; text-align: center;">1x</span>
+            <button class="speed-btn" onclick="changeSimulationSpeed(1)">+</button>
+        </div>
+    </div>
+    <div class="status-item">
+        海面网格: <input type="checkbox" class="sonar-switch" onchange="toggleWorldGrid(this)">
+    </div>
+    <div class="status-item">
+        声呐范围: <input type="checkbox" class="sonar-switch" id="sonarVisToggle" onchange="toggleSonarVisual(this)">
+    </div>
+    <div class="status-item">
+        通信链路: <input type="checkbox" class="sonar-switch" id="commVisToggle" onchange="toggleCommVisual(this)">
+    </div>
+    <div class="status-item">
+        识别标记: <input type="checkbox" class="sonar-switch" id="targetMarkToggle" onchange="toggleTargetMark(this)">
+    </div>
+    <div class="status-item">
+        轨迹模式：
+        <select id="trajectoryModeSelect" onchange="changeTrajectoryMode(this.value)" style="background:#222; color:#00e5ff; border:1px solid #555; padding:2px; border-radius:4px; width: 80px;">
+            <option value="none">不显示</option>
+            <option value="selected" selected>仅选中</option>
+            <option value="all">显示全部</option>
+        </select>
+    </div>
+    <div class="status-item">状态：<span id="fleetStatus" class="highlight">正常巡航</span></div>
+</div>
+
+<div class="vehicle-detail-panel" id="vehicleDetailPanel">
+    <div class="v-detail-header">
+        <div class="v-main-info">
+            <span id="vd-name">--</span>
+            <span id="vd-id" style="font-size:12px; font-weight:normal; opacity:0.7">ID: --</span>
+        </div>
+        <div class="v-sub-info">
+            <div><span class="v-info-label">当前坐标:</span> <span id="vd-pos">(0, 0, 0)</span></div>
+            <div><span class="v-info-label">下一目标:</span> <span id="vd-dest">(0, 0, 0)</span></div>
+            <div><span class="v-info-label">距目标距离:</span> <span id="vd-dist" style="color: #ff9800; font-weight: bold;">--</span> m</div>
+        </div>
+    </div>
+
+    <div class="v-section-title">
+        <span>🛰️ 声呐探测数据</span>
+        <span>R: <span id="vd-sonar-range">--</span> m</span>
+    </div>
+    <div class="v-list-container" id="vd-sonar-list">
+    </div>
+
+    <div class="v-section-title">
+        <span>📶 水声通信网络</span>
+        <span>R: <span id="vd-comm-range">--</span> m</span>
+    </div>
+    <div class="v-list-container" id="vd-comm-list">
+    </div>
+</div>
+
+<div class="vehicle-panel" id="vehicleListPanel">
+    <div class="toggle-btn" onclick="collapsePanel('vehicleListPanel')" title="收起">◀</div>
+    <h3>🚢 舰队实时监控数据</h3>
+    <div id="vehicleList"></div>
+</div>
+
+<!-- 新增：VHF甚高频电台面板 -->
+<div class="vhf-panel" id="vhfPanel">
+    <!-- 修改：内部按钮方向为朝右 -->
+    <div class="toggle-btn" onclick="collapsePanel('vhfPanel')" title="收起">▶</div>
+    <h3>📻 VHF甚高频电台 156.8MHz（16频道）</h3>
+    <div class="vhf-content" id="vhfContent">
+        <div class="vhf-entry">等待剧本加载...</div>
+    </div>
+</div>
+
+<div class="log-panel" id="logPanel">
+    <!-- 修改：内部按钮方向为朝右 -->
+    <div class="toggle-btn" onclick="collapsePanel('logPanel')" title="收起">▶</div>
+    <h3>📋 舰队声呐探测日志</h3>
+    <div class="log-content" id="logContent">
+        <div class="log-entry" data-time="0"><span class="log-time">System</span> 系统准备就绪，等待舰队配置...</div>
+    </div>
+</div>
+
+<!-- 修改：时间轴容器id从timelineContainer改为timelinePanel，以便与其他面板保持一致 -->
+<div id="timelinePanel">
+    <!-- 新增：时间轴内部按钮 -->
+    <div class="timeline-toggle-btn" onclick="collapsePanel('timelinePanel')" title="收起时间轴">▼</div>
+
+    <button id="mainPlayBtn" class="play-control-btn" onclick="toggleGlobalPlay()">⏸</button>
+    <div class="live-badge" id="liveBadge">LIVE</div>
+
+    <div class="timeline-track-container" id="timelineTrackBox" onmousemove="handleTimelineHover(event)" onmouseleave="hideTimelineTooltip()" onclick="handleTimelineClick(event)">
+        <div class="timeline-track">
+            <div class="timeline-progress" id="timelineProgress"></div>
+        </div>
+        <div class="timeline-thumb" id="timelineThumb"></div>
+        <div class="timeline-hover-tooltip" id="timelineTooltip">00:00:00</div>
+    </div>
+
+    <div class="time-display" id="simTimeDisplay">00:00:00</div>
+</div>
+
+<script src='libs/core/ht.js'></script>
+<script src='libs/plugin/ht-modeling.js'></script>
+<script src='libs/plugin/ht-obj.js'></script>
+<script src='libs/plugin/ht-fbx.js'></script>
+
+<script>
+    const KNOT_TO_MS = 0.51444;
+    const KMH_TO_MS = 0.27778;
+    const FPS = 60;
+    const UNIT_SCALE = 10;
+
+    const WATER_LEVEL = 0;
+    const SEA_BED_LEVEL = -1000 * UNIT_SCALE;
+
+    const BASE_CAM_MIN_Y = (SEA_BED_LEVEL / UNIT_SCALE + 50) * UNIT_SCALE;
+    const BASE_CAM_MAX_Y = 3000 * UNIT_SCALE;
+
+    const SUB_MIN_Y = SEA_BED_LEVEL + (50 * UNIT_SCALE);
+    const SUB_MAX_Y = 0;
+    const AIR_MIN_Y = 200 * UNIT_SCALE;
+    const AIR_MAX_Y = 800 * UNIT_SCALE;
+    const HISTORY_TRAIL_COLOR = '#888888';  // 统一的灰色历史轨迹
+    const trajectoryLines = new Map();
+    const PATROL_RANGE = 10000 * UNIT_SCALE;
+    const WORLD_SIZE = 1000000 * UNIT_SCALE;
+
+    const DEFAULT_DETECTION_RADIUS_M = 3000;
+
+    const FLEET_COLORS = {
+        'red': { name: '红色舰队', hex: '#FF3333', label: '🔴' },
+        'blue': { name: '蓝色舰队', hex: '#3388FF', label: '🔵' },
+        'green': { name: '绿色舰队', hex: '#33FF33', label: '🟢' }
+    };
+
+    // 🔧 统一的模型配置表
+    const UNIT_MODEL_CONFIG = {
+        carrier: {
+            model: '/models/模型库/交通/船/航母-辽宁号.json',
+            image: '/models/模型库/交通/船/航母-辽宁号.png',
+            scale: [75, 60, 305],
+            y: 20,
+            baseSpeed: 30,
+            collisionRadius: 200,
+            lookDirection: 'back',
+            category: 'surface',
+            loadType: 'direct'  // 直接加载JSON
+        },
+        warship: {
+            model: '/models/模型库/交通/船/战舰_01.json',
+            image: '/models/模型库/交通/船/战舰_01.png',
+            scale: [20, 45, 180],
+            y: 15,
+            baseSpeed: 30,
+            collisionRadius: 120,
+            lookDirection: 'back',
+            category: 'surface',
+            loadType: 'direct'
+        },
+        submarine: {
+            model: '/models/模型库/交通/船/submarine.json',
+            image: '/models/模型库/交通/船/submarine.png',
+            scale: [100, 30, 20],
+            y: -200,
+            baseSpeed: 28,
+            collisionRadius: 80,
+            lookDirection: 'right',
+            category: 'underwater',
+            loadType: 'direct',  // 改为直接加载
+            placeholder: null    // 不需要占位符
+        },
+        aircraft: {
+            model: './models/anti_submarine/anti_submarine.fbx',
+            scale: [44, 14, 36],          // ← 原 [22,7,18] × 2
+            realScale: 70,                // ← 原 35 × 2（如果有真实比例参考，也建议同步×2）
+            y: 300,
+            baseSpeed: 63,
+            collisionRadius: 200,         // ← 建议同步放大碰撞半径，避免穿模
+            lookDirection: 'left',
+            category: 'air',
+            loadType: 'fbx',
+            placeholder: { shape: 'cylinder', color: '#0099cc' }
+        },
+        sonar: {
+            model: './models/Buoy/nbt_sonar.fbx',
+            scale: [2, 2, 2],
+            realScale: 30,
+            y: 0,
+            baseSpeed: 0,
+            collisionRadius: 100,
+            lookDirection: 'back',
+            category: 'surface',
+            loadType: 'fbx',
+            placeholder: { shape: 'cube', color: '#003366' }
+        }
+    };
+
+    const ENVIRONMENT_MODEL_CONFIG = {
+        island: {
+            model: '/models/场景案例/写实中国地图_01/台湾.json',
+            image: '/models/场景案例/写实中国地图_01/台湾.png',
+            position: [0, 0, 0],
+            scale: [1800, 150, 4000],
+            y: 20,
+            lookDirection: 'back',
+            category: 'surface',
+            loadType: 'direct'
+        }
+    };
+
+    const ResourceManager = {
+        total: 0,
+        loaded: 0,
+        assets: [],
+
+        // 收集所有需要加载的资源
+        init: function() {
+            // 1. 收集单位模型
+            Object.keys(UNIT_MODEL_CONFIG).forEach(key => {
+                const conf = UNIT_MODEL_CONFIG[key];
+                if (conf.model) {
+                    this.assets.push({ type: conf.loadType || 'direct', url: conf.model });
+                }
+                if (conf.image) {
+                    this.assets.push({ type: 'image', url: conf.image });
+                }
+            });
+
+            // 2. 收集场景固定资源
+            Object.keys(ENVIRONMENT_MODEL_CONFIG).forEach(key => {
+                const conf = ENVIRONMENT_MODEL_CONFIG[key];
+                if (conf.model) {
+                    this.assets.push({ type: conf.loadType || 'direct', url: conf.model });
+                }
+                if (conf.image) {
+                    this.assets.push({ type: 'image', url: conf.image });
+                }
+            });
+
+            this.total = this.assets.length;
+            this.startLoading();
+        },
+
+        startLoading: function() {
+            console.log(`🚀 开始预加载 ${this.total} 个资源...`);
+
+            this.assets.forEach(asset => {
+                if (asset.type === 'image') {
+                    // 图片预加载
+                    const img = new Image();
+                    img.onload = () => {
+                        ht.Default.setImage(asset.url, img); // 注册到 HT 缓存
+                        this.loaded++;
+                    };
+                    img.onerror = () => {
+                        console.warn('预加载图片失败:', asset.url);
+                        this.loaded++; // 失败也算完成，避免进度条卡住
+                    };
+                    img.src = asset.url;
+                }
+                else if (asset.type === 'direct') {
+                    // HT JSON 模型预加载 (xhrLoad + setShape3dModel)
+                    ht.Default.xhrLoad(asset.url, (text) => {
+                        try {
+                            const json = ht.Default.parse(text);
+                            // 关键：以 URL 为名注册模型，后续 ship.s('shape3d', url) 将直接命中缓存
+                            ht.Default.setShape3dModel(asset.url, json);
+                        } catch (e) {
+                            console.error('解析 JSON 模型失败:', asset.url);
+                        }
+                        this.loaded++;
+                    });
+                }
+                else if (asset.type === 'fbx') {
+                    // FBX 预加载
+                    ht.Default.getShape3dModel({
+                        modelType: "fbx",
+                        url: asset.url,
+                        cube: true,
+                        center: true
+                    }, (model) => {
+                        // getShape3dModel 内部会自动缓存，这里只需要触发它
+                        this.loaded++;
+                        console.log('FBX 预缓存完成:', asset.url);
+                    });
+                }
+            });
+        }
+    };
+
+    // 页面加载完成后立即触发预加载
+    window.addEventListener('load', () => {
+        // 延迟一点点，让界面先渲染出来
+        setTimeout(() => {
+            ResourceManager.init();
+        }, 500);
+    });
+
+
+    // --- 新增：故事模式全局变量 ---
+    let globalStartTime = 0;   // 故事开始的绝对时间戳 (ms)
+    let globalEndTime = 0;     // 故事结束的绝对时间戳 (ms)
+    let storyDuration = 0;     // 故事总时长 (ms)
+    let isStoryMode = false;   // 标记位
+    let skipHistoryAdd = false;  // 全局控制：true 时跳过添加历史点
+    let globalTimeScale = 1;
+    let globalModelScale = 1;
+    let followedShip = null;
+    let isFollowing = false;
+    let selectedShip = null;
+    let sonarRangeNode = null;
+    let simulationMode = 'random';
+    let trajectoryDisplayMode = 'selected';
+    let isSonarVisualEnabled = false;
+    let isCommVisualEnabled = false;
+    let worldGridNode = null;
+    let storyCameraConfig = null; // 用于存储剧本中的相机配置
+
+    // 新增：VHF数据存储
+    let vhfMessages = []; // 存储从剧本导入的VHF消息
+    let vhfDisplayedMessages = []; // 存储已经显示的消息
+
+    // 轨迹对象
+    let historyVisualNode = null;
+    let projectedVisualNode = null;
+
+    let fleetConfigs = [];
+    let currentObserverFleetId = 0;
+
+    let isTargetMarkEnabled = false;
+
+    let dataModel, graph3d, seaSurface, seaBed;
+    let ships = [];
+
+    // --- 时间轴核心变量 ---
+    let maxSimulationTime = 0;      // 仿真进行的真实最长时间（直播头）
+    let currentRenderTime = 0;      // 当前渲染/查看的时间（播放头）
+    let isReplayMode = false;       // 是否处于回放模式
+    let isPaused = false;
+    let lastFrameTimestamp = 0;
+
+    let fleetCounter = 0;
+
+    // 相机跟随旋转/缩放
+    let followAzimuth = 0;
+    let currentSmoothedShipYaw = 0; // 平滑后的船只航向
+    let followElevation = 20 * Math.PI / 180;
+    let followDistance = 800 * UNIT_SCALE;
+    let isPointerDown = false;
+    let lastPointerX = 0;
+    let lastPointerY = 0;
+
+    // 🔴 修改：面板状态管理 - 添加时间轴面板（注意：id从timelineContainer改为timelinePanel）
+    const panelStates = {
+        mainDashboard: true,      // 默认展开
+        vehicleListPanel: true,   // 默认展开
+        logPanel: true,           // 默认展开
+        vhfPanel: true,           // 默认展开
+        timelinePanel: true       // 新增：时间轴面板默认展开（使用新ID）
+    };
+
+    // 🔴 修复：Tab键控制逻辑 - 正确处理五个面板
+    document.addEventListener('keydown', function(event) {
+        if (event.key === 'Tab') {
+            event.preventDefault(); // 防止Tab键的默认行为
+
+            // 检查所有面板是否全部收起
+            const allPanels = ['mainDashboard', 'vehicleListPanel', 'logPanel', 'vhfPanel', 'timelinePanel'];
+
+            // 过滤掉当前不可见的面板（如非故事模式下的VHF面板）
+            const visiblePanels = allPanels.filter(panelId => {
+                if (panelId === 'vhfPanel' && !isStoryMode) return false;
+                return true;
+            });
+
+            // 检查可见面板是否全部收起
+            const allCollapsed = visiblePanels.every(panelId => !panelStates[panelId]);
+
+            if (allCollapsed) {
+                // 全部收起时：展开所有可见面板
+                visiblePanels.forEach(panelId => {
+                    expandPanel(panelId);
+                });
+            } else {
+                // 其他情况：收起所有面板
+                collapseAllPanels();
+            }
+        }
+    });
+
+    // 🔴 修复：收起所有面板
+    function collapseAllPanels() {
+        Object.keys(panelStates).forEach(panelId => {
+            // 跳过非故事模式下的VHF面板
+            if (panelId === 'vhfPanel' && !isStoryMode) return;
+
+            if (panelStates[panelId]) { // 如果面板当前是展开状态
+                collapsePanel(panelId);
+            }
+        });
+    }
+
+    // 🔴 修改：收起单个面板
+    function collapsePanel(panelId) {
+        const panel = document.getElementById(panelId);
+        if (!panel) return;
+
+        // 收起面板
+        panel.classList.add('panel-hidden');
+        panelStates[panelId] = false;
+
+        // 显示对应的外部按钮
+        const externalBtn = document.getElementById(`externalBtn-${panelId}`);
+        if (externalBtn) {
+            externalBtn.classList.add('visible');
+        }
+    }
+
+    // 🔴 修改：展开单个面板
+    function expandPanel(panelId) {
+        const panel = document.getElementById(panelId);
+        if (!panel) return;
+
+        // 展开面板
+        panel.classList.remove('panel-hidden');
+        panelStates[panelId] = true;
+
+        // 隐藏对应的外部按钮
+        const externalBtn = document.getElementById(`externalBtn-${panelId}`);
+        if (externalBtn) {
+            externalBtn.classList.remove('visible');
+        }
+    }
+
+    // 🔴 修复：初始化面板状态
+    function initPanelStates() {
+        // 确保所有面板默认展开
+        Object.keys(panelStates).forEach(panelId => {
+            // 跳过非故事模式下的VHF面板初始化
+            if (panelId === 'vhfPanel' && !isStoryMode) return;
+
+            const panel = document.getElementById(panelId);
+            if (panel) {
+                panel.classList.remove('panel-hidden');
+                panelStates[panelId] = true;
+            }
+
+            // 隐藏所有外部按钮（因为面板默认展开）
+            const externalBtn = document.getElementById(`externalBtn-${panelId}`);
+            if (externalBtn) {
+                externalBtn.classList.remove('visible');
+            }
+        });
+    }
+
+    // 🔴 修改：显示/隐藏VHF面板
+    function toggleVHFPanel(show) {
+        const vhfPanel = document.getElementById('vhfPanel');
+        const externalBtn = document.getElementById('externalBtn-vhfPanel');
+
+        if (vhfPanel) {
+            if (show) {
+                vhfPanel.style.display = 'flex';
+                expandPanel('vhfPanel');
+                if (externalBtn) externalBtn.style.display = 'block';
+            } else {
+                vhfPanel.style.display = 'none';
+                collapsePanel('vhfPanel');
+                if (externalBtn) externalBtn.style.display = 'none';
+            }
+        }
+    }
+
+    // 新增：更新VHF面板内容 - 修复滚动条问题
+    function updateVHFPanel(currentTime) {
+        if (!isStoryMode) return;
+
+        const currentAbsTime = globalStartTime + currentTime;
+        const vhfContent = document.getElementById('vhfContent');
+
+        // 过滤出已经出现过的消息（时间 <= 当前绝对时间）
+        const visibleMessages = vhfMessages.filter(msg => {
+            const msgTime = new Date(msg.time).getTime();
+            return msgTime <= currentAbsTime;
+        });
+
+        // 按时间排序（从早到晚）
+        visibleMessages.sort((a, b) => {
+            return new Date(a.time).getTime() - new Date(b.time).getTime();
+        });
+
+        // 如果没有消息，显示提示
+        if (visibleMessages.length === 0) {
+            const emptyEntry = document.createElement('div');
+            emptyEntry.className = 'vhf-entry';
+            emptyEntry.innerHTML = '<span class="vhf-text">等待电台通信...</span>';
+            vhfContent.innerHTML = '';
+            vhfContent.appendChild(emptyEntry);
+            return;
+        }
+
+        // 检查是否需要更新内容（避免频繁DOM操作）
+        let needsUpdate = false;
+        if (visibleMessages.length !== vhfDisplayedMessages.length) {
+            needsUpdate = true;
+        } else {
+            for (let i = 0; i < visibleMessages.length; i++) {
+                if (visibleMessages[i].timestamp !== vhfDisplayedMessages[i]?.timestamp) {
+                    needsUpdate = true;
+                    break;
+                }
+            }
+        }
+
+        if (!needsUpdate) return;
+
+        // 保存当前显示的messages
+        vhfDisplayedMessages = [...visibleMessages];
+
+        // 保存当前滚动位置
+        const scrollTop = vhfContent.scrollTop;
+        const scrollHeight = vhfContent.scrollHeight;
+        const clientHeight = vhfContent.clientHeight;
+        const wasScrolledToBottom = Math.abs(scrollHeight - clientHeight - scrollTop) < 10;
+
+        // 清空内容
+        vhfContent.innerHTML = '';
+
+        // 添加消息到面板
+        visibleMessages.forEach(msg => {
+            const entry = document.createElement('div');
+            entry.className = 'vhf-entry';
+
+            // 格式化时间显示（只显示时分秒）
+            const msgDate = new Date(msg.time);
+            const timeStr = `${msgDate.getHours().toString().padStart(2, '0')}:${msgDate.getMinutes().toString().padStart(2, '0')}:${msgDate.getSeconds().toString().padStart(2, '0')}`;
+
+            entry.innerHTML = `<span class="vhf-time">[${timeStr}]</span><span class="vhf-text">${msg.text}</span>`;
+            vhfContent.appendChild(entry);
+        });
+
+        // 恢复滚动位置
+        if (wasScrolledToBottom) {
+            // 滚动到底部
+            vhfContent.scrollTop = vhfContent.scrollHeight;
+        } else {
+            // 保持相对滚动位置
+            const newScrollHeight = vhfContent.scrollHeight;
+            const scrollRatio = scrollTop / (scrollHeight - clientHeight || 1);
+            vhfContent.scrollTop = scrollRatio * (newScrollHeight - clientHeight);
+        }
+
+        // 确保滚动区域正常工作
+        vhfContent.style.overflowY = 'auto';
+    }
+
+    // 新增：从剧本导入VHF数据
+    function importVHFData(scenario) {
+        vhfMessages = [];
+        vhfDisplayedMessages = [];
+
+        if (scenario.VHF && Array.isArray(scenario.VHF)) {
+            vhfMessages = scenario.VHF.map(msg => {
+                return {
+                    time: msg.time,
+                    text: msg.text,
+                    timestamp: new Date(msg.time).getTime()
+                };
+            });
+
+            console.log(`导入 ${vhfMessages.length} 条VHF消息`);
+
+            // 按时间排序
+            vhfMessages.sort((a, b) => a.timestamp - b.timestamp);
+        }
+    }
+
+    function createFleetHTML(id, defaultColor = 'red') {
+        const selRed = defaultColor === 'red' ? 'selected' : '';
+        const selBlue = defaultColor === 'blue' ? 'selected' : '';
+        const selGreen = defaultColor === 'green' ? 'selected' : '';
+
+        return `
+        <div class="config-box" id="fleet-box-${id}" data-id="${id}">
+            <div class="config-header">
+                <span>舰队组 #${id + 1}</span>
+                <button class="delete-fleet-btn" onclick="removeFleetConfig(${id})">删除</button>
+            </div>
+            <div class="form-group">
+                <label>🎨 识别色:</label>
+                <select class="color-select" id="inp-color-${id}">
+                    <option value="red" ${selRed}>🔴 红色</option>
+                    <option value="blue" ${selBlue}>🔵 蓝色</option>
+                    <option value="green" ${selGreen}>🟢 绿色</option>
+                </select>
+            </div>
+            <div class="form-group">
+                <label class="config-label" style="width:120px;">📶 水声通信距离:</label>
+                <input type="number" id="inp-comm-dist-${id}" class="form-input form-input-long" value="30000" min="1000" max="100000" placeholder="1000-100000">
+            </div>
+            <div class="form-group">
+                <label class="config-label">🚢 航母:</label>
+                <div class="input-group">
+                    <input type="number" id="inp-carrier-${id}" class="form-input" value="1" min="0" max="2" placeholder="0-2">
+                    <input type="number" id="inp-carrier-r-${id}" class="form-input form-input-radius" value="3000" min="100" max="20000" placeholder="半径">
+                </div>
+            </div>
+            <div class="form-group">
+                <label class="config-label">⛴️ 驱逐舰:</label>
+                <div class="input-group">
+                    <input type="number" id="inp-warship-${id}" class="form-input" value="2" min="0" max="5" placeholder="0-5">
+                    <input type="number" id="inp-warship-r-${id}" class="form-input form-input-radius" value="6000" min="100" max="20000" placeholder="半径">
+                </div>
+            </div>
+            <div class="form-group">
+                <label class="config-label">🚤 潜艇:</label>
+                <div class="input-group">
+                    <input type="number" id="inp-submarine-${id}" class="form-input" value="2" min="0" max="5" placeholder="0-5">
+                    <input type="number" id="inp-submarine-r-${id}" class="form-input form-input-radius" value="4000" min="100" max="20000" placeholder="半径">
+                </div>
+            </div>
+            <div class="form-group">
+                <label class="config-label">✈️ 反潜机:</label>
+                <div class="input-group">
+                    <input type="number" id="inp-aircraft-${id}" class="form-input" value="1" min="0" max="3" placeholder="0-3">
+                    <input type="number" id="inp-aircraft-r-${id}" class="form-input form-input-radius" value="5000" min="100" max="20000" placeholder="半径">
+                </div>
+            </div>
+            <div class="form-group">
+                <label class="config-label">📡 浮标:</label>
+                <div class="input-group">
+                    <input type="number" id="inp-sonar-${id}" class="form-input" value="2" min="0" max="10" placeholder="0-10">
+                    <input type="number" id="inp-sonar-r-${id}" class="form-input form-input-radius" value="15000" min="100" max="20000" placeholder="半径">
+                </div>
+            </div>
+        </div>`;
+    }
+
+    function addFleetConfig() {
+        const container = document.getElementById('fleetConfigContainer');
+        const currentCount = container.children.length;
+        if (currentCount >= 3) { alert("最多只能配置 3 组舰队！"); return; }
+        const usedColors = new Set();
+        const selects = container.querySelectorAll('.color-select');
+        selects.forEach(sel => usedColors.add(sel.value));
+        const priorities = ['red', 'blue', 'green'];
+        let nextColor = 'red';
+        for (let c of priorities) {
+            if (!usedColors.has(c)) { nextColor = c; break; }
+        }
+        const tempDiv = document.createElement('div');
+        tempDiv.innerHTML = createFleetHTML(fleetCounter++, nextColor);
+        container.appendChild(tempDiv.firstElementChild);
+        updateDeleteButtons();
+    }
+
+    function removeFleetConfig(id) {
+        const el = document.getElementById(`fleet-box-${id}`);
+        if (el) el.remove();
+        updateDeleteButtons();
+    }
+
+    function updateDeleteButtons() {
+        const container = document.getElementById('fleetConfigContainer');
+        const btns = container.querySelectorAll('.delete-fleet-btn');
+        if (container.children.length <= 1) btns.forEach(b => b.style.display = 'none');
+        else btns.forEach(b => b.style.display = 'block');
+    }
+
+    addFleetConfig();
+
+    function validateInput(id, name, maxLimit) {
+        const input = document.getElementById(id);
+        const val = parseInt(input.value);
+        input.classList.remove('error');
+        if (isNaN(val) || val < 0 || val > maxLimit) {
+            alert(`【参数错误】\n${name} 的数量输入有误 (0-${maxLimit})！`);
+            input.classList.add('error'); input.value = 0; input.focus(); return null;
+        }
+        return val;
+    }
+
+    function validateRangeInput(id, name) {
+        const input = document.getElementById(id);
+        const val = parseInt(input.value);
+        input.classList.remove('error');
+        if (isNaN(val) || val < 100 || val > 20000) {
+            alert(`【参数错误】\n${name} 的探测半径必须在 100m 到 20000m 之间！`);
+            input.classList.add('error'); input.value = 3000; input.focus(); return null;
+        }
+        return val;
+    }
+
+    function onStartSimulation(mode) {
+        const boxes = document.querySelectorAll('.config-box');
+        if (boxes.length === 0) { alert("至少需要 1 组舰队！"); return; }
+        let tempConfigs = []; let usedColors = new Set();
+        for (let box of boxes) {
+            const id = box.getAttribute('data-id');
+            const color = document.getElementById(`inp-color-${id}`).value;
+            if (usedColors.has(color)) { alert(`【颜色冲突】\n颜色 ${FLEET_COLORS[color].name} 已被使用！`); return; }
+            usedColors.add(color);
+            const commInput = document.getElementById(`inp-comm-dist-${id}`);
+            let commDist = parseInt(commInput.value);
+            if (isNaN(commDist) || commDist < 1000 || commDist > 100000) { alert("水声通信距离错误！"); commInput.classList.add('error'); return; }
+            commInput.classList.remove('error');
+
+            const c = validateInput(`inp-carrier-${id}`, '航母', 2); if (c === null) return;
+            const w = validateInput(`inp-warship-${id}`, '驱逐舰', 5); if (w === null) return;
+            const s = validateInput(`inp-submarine-${id}`, '潜艇', 5); if (s === null) return;
+            const a = validateInput(`inp-aircraft-${id}`, '反潜机', 3); if (a === null) return;
+            const so = validateInput(`inp-sonar-${id}`, '声呐浮标', 10); if (so === null) return;
+
+            if ((c + w + s + a + so) <= 0) {
+                alert(`【配置错误】\n舰队组 #${parseInt(id) + 1} (${FLEET_COLORS[color].name}) 未配置任何载具！\n请至少添加 1 个单位。`);
+                return;
+            }
+
+            const cr = validateRangeInput(`inp-carrier-r-${id}`, '航母'); if (cr === null) return;
+            const wr = validateRangeInput(`inp-warship-r-${id}`, '驱逐舰'); if (wr === null) return;
+            const sr = validateRangeInput(`inp-submarine-r-${id}`, '潜艇'); if (sr === null) return;
+            const ar = validateRangeInput(`inp-aircraft-r-${id}`, '反潜机'); if (ar === null) return;
+            const sor = validateRangeInput(`inp-sonar-r-${id}`, '声呐浮标'); if (sor === null) return;
+
+            tempConfigs.push({
+                fleetId: tempConfigs.length, colorKey: color,name: FLEET_COLORS[color].name, commRange: commDist * UNIT_SCALE,
+                units: { carrier: { count: c, radius: cr }, warship: { count: w, radius: wr }, submarine: { count: s, radius: sr }, aircraft: { count: a, radius: ar }, sonar: { count: so, radius: sor } }
+            });
+        }
+        fleetConfigs = tempConfigs;
+        currentObserverFleetId = 0;
+        simulationMode = mode;
+
+        const configPanel = document.getElementById('configPanel');
+        configPanel.style.transform = 'translateY(-100%)'; configPanel.style.opacity = '0';
+        setTimeout(() => { configPanel.style.display = 'none'; init(); }, 500);
+    }
+
+    function createWaveTexture() {
+        const canvas = document.createElement('canvas'); canvas.width = 128; canvas.height = 64;
+        const ctx = canvas.getContext('2d'); ctx.clearRect(0,0,128,64);
+        ctx.beginPath(); ctx.moveTo(0, 32);
+        for(let i=0; i<=128; i++) { const y = 32 + 20 * Math.sin((i / 128) * 2 * Math.PI); ctx.lineTo(i, y); }
+        ctx.strokeStyle = '#d500f9'; ctx.lineWidth = 10; ctx.shadowBlur = 20; ctx.shadowColor = '#ea80fc'; ctx.stroke();
+        return canvas.toDataURL();
+    }
+
+    // --- 剧本管理与校验模块 ---
+
+    // 严格校验剧本规范性函数
+    function validateScenario(json) {
+        const err = (msg) => ({ valid: false, error: msg });
+
+        // Root 检查
+        if (!json || typeof json !== 'object') return err("文件格式错误：必须是 JSON 对象");
+
+        // Meta 检查
+        if (!json.meta) return err("缺少根节点 'meta' 信息");
+        if (!json.meta.scenarioName) return err("meta 中缺少 'scenarioName'");
+
+        // Fleets 检查
+        if (!json.fleets || !Array.isArray(json.fleets)) return err("缺少根节点 'fleets' 或不是数组");
+        if (json.fleets.length === 0) return err("'fleets' 数组不能为空，至少包含一个舰队");
+
+        // 遍历 Fleet
+        for (let fIdx = 0; fIdx < json.fleets.length; fIdx++) {
+            const fleet = json.fleets[fIdx];
+            const fleetRef = `Fleet[索引${fIdx}]`;
+
+            if (!fleet.name) return err(`${fleetRef}: 缺少 'name'`);
+            if (!fleet.units || !Array.isArray(fleet.units)) return err(`${fleetRef}: 缺少 'units' 数组`);
+            if (fleet.units.length === 0) return err(`${fleetRef}: 'units' 数组为空`);
+
+            // 遍历 Unit
+            for (let uIdx = 0; uIdx < fleet.units.length; uIdx++) {
+                const unit = fleet.units[uIdx];
+                const unitRef = `${fleetRef} Unit[索引${uIdx}, ID:${unit.id || '未知'}]`;
+
+                if (!unit.id) return err(`${unitRef}: 缺少 'id'`);
+                if (!unit.type) return err(`${unitRef}: 缺少 'type'`);
+
+                // 类型检查
+                const validTypes = ['carrier', 'warship', 'submarine', 'aircraft', 'sonar'];
+                if (!validTypes.includes(unit.type)) return err(`${unitRef}: 'type' 值无效 (${unit.type})，允许值: ${validTypes.join(', ')}`);
+
+                // Keyframes 检查
+                if (!unit.keyframes || !Array.isArray(unit.keyframes)) return err(`${unitRef}: 缺少 'keyframes' 数组`);
+                if (unit.keyframes.length < 1) return err(`${unitRef}: 'keyframes' 至少需要包含 1 帧`);
+
+                // 遍历 Keyframe
+                for (let kIdx = 0; kIdx < unit.keyframes.length; kIdx++) {
+                    const kf = unit.keyframes[kIdx];
+                    const kfRef = `${unitRef} Keyframe[索引${kIdx}]`;
+
+                    if (!Array.isArray(kf) || kf.length < 4) return err(`${kfRef}: 格式错误，必须为 [时间字符串, x, y, z]`);
+
+                    // 时间格式校验
+                    const timeStr = kf[0];
+                    const timestamp = new Date(timeStr).getTime();
+                    if (isNaN(timestamp)) return err(`${kfRef}: 时间字符串无效 ("${timeStr}")`);
+
+                    // 坐标数字校验
+                    if (typeof kf[1] !== 'number' || typeof kf[2] !== 'number' || typeof kf[3] !== 'number') {
+                        return err(`${kfRef}: 坐标值必须为数字`);
+                    }
+                }
+            }
+        }
+
+        return { valid: true };
+    }
+
+    // 触发故事模式 -> 打开模态框
+    function triggerStoryUpload() {
+        const modal = document.getElementById('scenarioModal');
+        modal.style.display = 'flex';
+        fetchScenarioList(); // 打开时拉取列表
+
+        // 清空之前的错误信息
+        document.getElementById('validationError').style.display = 'none';
+        document.getElementById('validationError').innerText = '';
+    }
+
+    function closeScenarioModal() {
+        document.getElementById('scenarioModal').style.display = 'none';
+    }
+
+    // 拉取服务器剧本列表
+    function fetchScenarioList() {
+        const container = document.getElementById('serverScenarioList');
+        container.innerHTML = '<div class="loading-list">正在加载剧本列表...</div>';
+
+        // 假设 list.json 在 scenarios/ 目录下，或者根目录下
+        // 实际上线时应改为 fetch('scenarios/list.json')
+        fetch('scenarios/list.json') // 这里根据实际路径调整，如果 list.json 在根目录
+            .then(response => {
+                if (!response.ok) throw new Error("无法连接到剧本服务器");
+                return response.json();
+            })
+            .then(data => {
+                renderScenarioList(data);
+            })
+            .catch(err => {
+                container.innerHTML = `<div class="loading-list" style="color:#ff4081">加载失败: ${err.message}<br>请检查 list.json 是否存在</div>`;
+            });
+    }
+
+    function renderScenarioList(list) {
+        const container = document.getElementById('serverScenarioList');
+        container.innerHTML = '';
+
+        if (!list || list.length === 0) {
+            container.innerHTML = '<div class="loading-list">暂无可用剧本</div>';
+            return;
+        }
+
+        list.forEach(item => {
+            const el = document.createElement('div');
+            el.className = 'scenario-item';
+            el.onclick = () => loadServerScenario('scenarios/' + item.filename);
+            el.innerHTML = `
+                <div class="s-name">${item.name}</div>
+                <div class="s-desc">${item.description}</div>
+                <div class="s-meta">📄 ${item.filename}</div>
+            `;
+            container.appendChild(el);
+        });
+    }
+
+    // 加载并校验服务器剧本
+    function loadServerScenario(filename) {
+        const errorBox = document.getElementById('validationError');
+        errorBox.style.display = 'none';
+
+        // 假设剧本文件与 HTML 同级，或者在 scenarios/ 文件夹下
+        // 如果文件名为 mission_02.json，尝试 fetch mission_02.json
+        // 建议加上路径前缀，例如： `fetch(filename)` 或 `fetch('scenarios/' + filename)`
+        // 这里直接 fetch filename
+        fetch(filename)
+            .then(res => {
+                if(!res.ok) throw new Error(`文件 ${filename} 下载失败`);
+                return res.json();
+            })
+            .then(json => {
+                processLoadedScenario(json);
+            })
+            .catch(err => {
+                showValidationError(`服务器加载错误: ${err.message}`);
+            });
+    }
+
+    // 修改：处理本地文件上传
+    function handleStoryFile(input) {
+        const file = input.files[0];
+        if (!file) return;
+
+        const reader = new FileReader();
+        reader.onload = function(e) {
+            try {
+                const json = JSON.parse(e.target.result);
+                processLoadedScenario(json);
+            } catch (err) {
+                showValidationError(`JSON 解析失败: ${err.message}`);
+            }
+        };
+        reader.readAsText(file);
+        input.value = ''; // 允许重复上传
+    }
+
+    // 通用处理逻辑：校验 -> 初始化
+    function processLoadedScenario(json) {
+        const result = validateScenario(json);
+
+        if (!result.valid) {
+            showValidationError(`❌ 剧本校验未通过：\n${result.error}`);
+            // 播放一个报警音效（可选）
+            // new Audio('alert.mp3').play().catch(()=>{});
+            return;
+        }
+
+        // 校验通过，关闭模态框并开始
+        closeScenarioModal();
+        // alert(`✅ 校验通过！\n剧本: ${json.meta.scenarioName}\n即将开始演示...`);
+        initStoryMode(json);
+    }
+
+    function showValidationError(msg) {
+        const box = document.getElementById('validationError');
+        box.innerText = msg;
+        box.style.display = 'block';
+    }
+
+    // 初始化故事模式
+    // 修改 initStoryMode 函数中的 parsing 逻辑
+    function initStoryMode(scenario) {
+        isStoryMode = true;
+        fleetConfigs = [];
+
+        storyCameraConfig = scenario.meta.initialCamera || null;
+
+        let minTime = Infinity;
+        let maxTime = -Infinity;
+
+        // 新增：导入VHF数据
+        importVHFData(scenario);
+
+        if (scenario.fleets && Array.isArray(scenario.fleets)) {
+            scenario.fleets.forEach((fConfig, idx) => {
+                const colorKey = fConfig.color || (['red', 'blue', 'green'][idx % 3]);
+
+                // --- 修改点：优先使用 JSON 中的舰队名称，如果没有则使用默认 ---
+                const defaultName = FLEET_COLORS[colorKey] ? FLEET_COLORS[colorKey].name : `舰队 ${idx+1}`;
+                const fleetName = fConfig.name || defaultName;
+
+                const fleetObj = {
+                    fleetId: fConfig.fleetId !== undefined ? fConfig.fleetId : idx,
+                    name: fleetName, // 新增：存储自定义舰队名
+                    colorKey: colorKey,
+                    commRange: (fConfig.commRange || 30000) * UNIT_SCALE,
+                    unitsData: fConfig.units || []
+                };
+
+                // ... (原有时间计算逻辑保持不变) ...
+                fleetObj.unitsData.forEach(unit => {
+                    if (unit.keyframes && unit.keyframes.length > 0) {
+                        unit.keyframes.forEach(kf => {
+                            const t = new Date(kf[0]).getTime();
+                            if (t < minTime) minTime = t;
+                            if (t > maxTime) maxTime = t;
+                        });
+                    }
+                });
+
+                fleetConfigs.push(fleetObj);
+            });
+        }
+
+        if (minTime === Infinity) { alert("剧本中未包含有效的时间关键帧！"); return; }
+
+        globalStartTime = minTime;
+        globalEndTime = maxTime;
+        storyDuration = globalEndTime - globalStartTime;
+
+        simulationMode = 'story';
+        const configPanel = document.getElementById('configPanel');
+        configPanel.style.transform = 'translateY(-100%)';
+        configPanel.style.opacity = '0';
+        setTimeout(() => {
+            configPanel.style.display = 'none';
+            initStoryScene();
+        }, 500);
+    }
+
+    // 故事模式专用的场景初始化（替代 init）
+    function initStoryScene() {
+        dataModel = new ht.DataModel();
+        graph3d = new ht.graph3d.Graph3dView(dataModel);
+        graph3d.addToDOM(document.getElementById('graph3d'));
+
+        graph3d.setGridVisible(false);
+        graph3d.setFar(500000 * UNIT_SCALE);
+        graph3d.setNear(10 * UNIT_SCALE);
+        graph3d.setEye([0, 200 * UNIT_SCALE, 400 * UNIT_SCALE]);
+        graph3d.setCenter([0, 0, 0]);
+        graph3d.setZoomable(false);
+
+        document.getElementById('timeScaleDisplay').innerText = globalTimeScale + "x";
+
+        ht.Default.setImage('waterTexture', createWaterTexture());
+        ht.Default.setImage('sandTexture', createSandTexture());
+        ht.Default.setImage('commWave', createWaveTexture());
+
+        createEnvironment();
+        createIsland();
+        createSonarRangeNode();
+        createTrajectoryNodes();
+
+        // 核心：创建故事实体
+        createStoryFleets();
+
+        initObserverSelect();
+        initVehiclePanel();
+        setupInteraction();
+        initKeyboardControl();
+        initSelectionListener();
+
+        document.getElementById('logContent').innerHTML = ''; // 清空 UI 日志
+        resetDetectionState(); // 清空探测器内部记忆
+
+        // 故事线模式关于摄像机初始位置的控制
+        if (storyCameraConfig) {
+            console.log("📷 应用剧本自定义相机视角...", storyCameraConfig);
+
+            // 确保清除所有选中状态，让相机纯净地停在自定义位置
+            dataModel.getSelectionModel().clearSelection();
+            selectedShip = null;
+            stopFollowing();
+
+            graph3d.setEye([
+                storyCameraConfig.position[0] * UNIT_SCALE,
+                storyCameraConfig.position[1] * UNIT_SCALE,
+                storyCameraConfig.position[2] * UNIT_SCALE
+            ]);
+            graph3d.setCenter([
+                storyCameraConfig.lookAt[0] * UNIT_SCALE,
+                storyCameraConfig.lookAt[1] * UNIT_SCALE,
+                storyCameraConfig.lookAt[2] * UNIT_SCALE
+            ]);
+        }else{
+            resetCameraToCurrentFleet();
+        }
+
+        // 🔴 初始化面板状态
+        initPanelStates();
+
+        // 显示VHF面板
+        toggleVHFPanel(true);
+
+        startGameLoop(); // 复用现有循环
+
+        setTimeout(() => {
+            const mask = document.getElementById('loadingMask');
+            mask.style.opacity = 0;
+            setTimeout(() => { mask.style.display = 'none'; }, 500);
+        }, 1500);
+    }
+
+    function createIsland() {
+        const island = new ht.Node();
+        island.setName('Island');
+        island.p3(
+            ENVIRONMENT_MODEL_CONFIG["island"].position[0],
+            ENVIRONMENT_MODEL_CONFIG["island"].position[1],
+            ENVIRONMENT_MODEL_CONFIG["island"].position[2]
+        ); // 世界中心
+
+        island.s3(
+            ENVIRONMENT_MODEL_CONFIG["island"].scale[0] * UNIT_SCALE,   // X
+            ENVIRONMENT_MODEL_CONFIG["island"].scale[1] * UNIT_SCALE,   // Y
+            ENVIRONMENT_MODEL_CONFIG["island"].scale[2] * UNIT_SCALE    // Z
+        );
+
+        island.s({
+            'shape3d': ENVIRONMENT_MODEL_CONFIG["island"].model,
+            'shape3d.image': ENVIRONMENT_MODEL_CONFIG["island"].image,
+            '3d.selectable': false,
+            '3d.movable': false,
+            '3d.visible': true
+        });
+
+        // 检查 dataModel 是否已初始化
+        if (dataModel && dataModel.add) {
+            dataModel.add(island);
+
+            // 延迟2秒创建领海线，确保场景完全加载
+            setTimeout(() => {
+                createTerritorialSeaLineSafe(island, 2);
+            }, 2000);
+        } else {
+            console.error('dataModel 未准备好，岛屿创建失败');
+        }
+    }
+
+    // 领海线实现（红色）
+    function createTerritorialSeaLineSafe(islandNode, nauticalMiles = 2) {
+        try {
+            if (!islandNode || !dataModel || !ht || !ht.Default) {
+                console.error('前置条件检查失败');
+                return;
+            }
+
+            const NAUTICAL_MILE_TO_METERS = 1852;
+            const territorialRange = nauticalMiles * NAUTICAL_MILE_TO_METERS * UNIT_SCALE;
+
+            console.log(`创建领海线: ${nauticalMiles}海里 = ${(territorialRange/UNIT_SCALE/1000).toFixed(0)}km`);
+
+            const territorialLine = new ht.Polyline();
+            territorialLine.setName(`TerritorialSea_${nauticalMiles}nm`);
+
+            const points = [];
+            const segments = 72;
+            const islandPos = islandNode.p3();
+
+            for (let i = 0; i <= segments; i++) {
+                const angle = (i / segments) * Math.PI * 2;
+                points.push({
+                    x: islandPos[0] + Math.cos(angle) * territorialRange,
+                    y: islandPos[2] + Math.sin(angle) * territorialRange,
+                    e: islandPos[1] + 10 * UNIT_SCALE
+                });
+            }
+
+            territorialLine.setPoints(points);
+
+            territorialLine.s({
+                'shape.border.color': '#FF0000',    // 红色
+                'shape.border.width': 5,
+                '3d.selectable': false,
+                '3d.movable': false,
+                '3d.visible': isStoryMode
+            });
+
+            dataModel.add(territorialLine);
+            console.log('✅ 红色虚线领海线创建成功');
+
+        } catch (error) {
+            console.error('❌ 领海线创建失败:', error.message);
+        }
+    }
+
+    // 创建故事模式下的舰队和单位
+    function createStoryFleets() {
+        fleetConfigs.forEach(fleetCfg => {
+            // 获取颜色信息
+            const colorInfo = FLEET_COLORS[fleetCfg.colorKey];
+
+            // 混合 Info 对象（保留颜色但使用剧本中的舰队名）
+            const mixedInfo = {
+                hex: colorInfo.hex,
+                label: colorInfo.label,
+                name: fleetCfg.name
+            };
+
+            fleetCfg.unitsData.forEach((unitData, index) => {
+                const type = unitData.type || 'warship';
+
+                // 🔧 优化：从配置表获取单位参数
+                const unitConfig = UNIT_MODEL_CONFIG[type];
+
+                if (!unitConfig) {
+                    console.error(`❌ 未知的单位类型: ${type}`);
+                    return;  // 跳过这个单位
+                }
+
+                // 🔧 处理关键帧
+                const processedKeyframes = unitData.keyframes.map(kf => ({
+                    t: new Date(kf[0]).getTime(),
+                    x: kf[1] * UNIT_SCALE,
+                    y: kf[2] * UNIT_SCALE,
+                    z: kf[3] * UNIT_SCALE
+                })).sort((a, b) => a.t - b.t);
+
+                // 🔧 计算起始位置
+                const startPos = processedKeyframes.length > 0 ? {
+                    x: processedKeyframes[0].x,
+                    y: processedKeyframes[0].y,
+                    z: processedKeyframes[0].z
+                } : {
+                    x: 0,
+                    y: unitConfig.y * UNIT_SCALE,
+                    z: 0
+                };
+
+                // 🔧 简化：直接使用配置表构建 config
+                const config = {
+                    // 优先使用 JSON 中的 ID 和名称
+                    id: unitData.id || `${unitConfig.category}-${index}`,
+                    name: unitData.name || `${unitConfig.category}-${index}`,
+
+                    // 从配置表获取基础参数
+                    type: type,
+                    category: unitConfig.category,
+                    model: unitConfig.model || unitConfig.models?.default,  // 兼容两种格式
+                    image: unitConfig.image,
+
+                    // 尺寸（从配置表）
+                    scale: [
+                        unitConfig.scale[0] * UNIT_SCALE,
+                        unitConfig.scale[1] * UNIT_SCALE,
+                        unitConfig.scale[2] * UNIT_SCALE
+                    ],
+
+                    // 位置和速度
+                    y: startPos.y,
+                    baseSpeed: unitConfig.baseSpeed || 1,
+
+                    // 半径
+                    radius: (unitData.radius || unitConfig.collisionRadius) * UNIT_SCALE,
+                    detectionRadius: unitData.detectionRadius || 3000,
+
+                    // 朝向（从配置表获取）
+                    lookDirection: unitConfig.lookDirection,
+
+                    // 高度范围
+                    minY: typeof unitConfig.defaults?.minY === 'string'
+                        ? eval(unitConfig.defaults.minY)
+                        : (unitConfig.minY || -1000 * UNIT_SCALE),
+                    maxY: typeof unitConfig.defaults?.maxY === 'string'
+                        ? eval(unitConfig.defaults.maxY)
+                        : (unitConfig.maxY || 1000 * UNIT_SCALE)
+                };
+
+                // 调用创建函数
+                createShipStoryVariant(
+                    config,
+                    index,
+                    fleetCfg.fleetId,
+                    mixedInfo,
+                    fleetCfg.commRange,
+                    startPos,
+                    processedKeyframes
+                );
+            });
+        });
+    }
+
+    // createShip 的变体，专门用于故事模式，为了不破坏原有的 createShip 逻辑，这里单独封装
+    // 实际上复用 createShip 稍微修改一下会更干净，但为了"不省略增改内容"，我将展示如何修改 createShip 或增加一个变体。
+    // 既然要求"增改"，我直接在原 createShip 基础上增加参数处理逻辑可能有点乱，这里新增一个函数：
+
+    function createShipStoryVariant(config, index, fleetId, colorInfo, commRange, startPos, keyframes) {
+        let ship = new ht.Node();
+        ship.setName(config.name);
+        ship.setTag(config.id);
+
+        ship.s3(config.scale);
+
+        // --- 修正点 1: 初始位置计算 ---
+        // 虽然这里设为 startPos (第一帧)，但如果当前 globalStartTime 处于中间，应该插值。
+        // 不过由于 globalStartTime 取自所有帧的最小值，通常等于某个单位的第一帧时间。
+        // 为确保万无一失，我们稍后会在 updateShipStoryPosition(ship, 0) 中再次校准位置。
+        ship.p3(startPos.x, startPos.y, startPos.z);
+
+        setupShipModel(ship, config);
+
+        ship.s({
+            'label': `[${colorInfo.name}]\n${config.name}`,
+            'label.position': 20, 'label.offset.y': 5 * UNIT_SCALE,
+            'label.background': 'rgba(0,0,0,0.5)', 'label.color': colorInfo.hex,
+            'label.font': '16px arial', 'label.visible': true, 'label.autorotate': true,
+            '3d.movable': false, '3d.selectable': true,
+            'select.color': colorInfo.hex, 'select.width': 3
+        });
+
+        // --- 修正点 2: 预计算初始状态 (isActive) ---
+        // 判定 t=0 (即 globalStartTime) 时，该单位是否应该存在
+        const startTime = keyframes.length > 0 ? keyframes[0].t : 0;
+        const endTime = keyframes.length > 0 ? keyframes[keyframes.length - 1].t : 0;
+
+        // 如果 剧本开始时间 落在该单位的时间范围内，则初始为 Active
+        const isInitiallyActive = (globalStartTime >= startTime && globalStartTime <= endTime);
+
+        // 设置初始可见性
+        ship.s('3d.visible', isInitiallyActive);
+
+        // --- 修正点 3: 预计算初始速度 (SpeedLabel) ---
+        let initialSpeedLabel = "0 kt";
+        if (keyframes.length > 1 && isInitiallyActive) {
+            // 只有当单位处于活跃状态，且至少有两帧时，才计算初始速度
+            // 我们假设初始速度等于第一段路径的速度
+            const k1 = keyframes[0];
+            const k2 = keyframes[1];
+
+            // 计算距离 (m)
+            const dx = (k2.x - k1.x) / UNIT_SCALE;
+            const dy = (k2.y - k1.y) / UNIT_SCALE;
+            const dz = (k2.z - k1.z) / UNIT_SCALE;
+            const distM = Math.sqrt(dx*dx + dy*dy + dz*dz);
+
+            // 计算时间 (s)
+            const timeS = (k2.t - k1.t) / 1000;
+
+            if (timeS > 0) {
+                const speedMs = distM / timeS;
+
+                if (config.type === 'aircraft') {
+                    const speedKmh = (speedMs * 3.6).toFixed(1);
+                    initialSpeedLabel = `${speedKmh} km/h`;
+                } else {
+                    const speedKt = (speedMs * 1.94384).toFixed(1);
+                    initialSpeedLabel = `${speedKt} kt`;
+                }
+            }
+        }
+
+        ship.gameData = {
+            id: config.id,
+            fleetId: fleetId,
+            fleetColor: colorInfo.hex,
+            type: config.type, category: config.category,
+            baseSpeed: 0, speed: 0,
+            radius: config.radius,
+            lookDirection: config.lookDirection,
+            minY: config.minY, maxY: config.maxY,
+            detectionRange: config.detectionRadius * UNIT_SCALE,
+            commRange: commRange,
+            lastFrameDetected: new Map(),
+
+            // ✅ 新增：保存基础缩放和高度，用于动态缩放
+            baseScale: [...config.scale],  // 深拷贝scale数组
+            baseHeight: startPos.y,         // 保存初始高度
+
+
+
+            storyKeyframes: keyframes,
+
+            startTime: startTime,
+            endTime: endTime,
+            isActive: isInitiallyActive, // 使用预计算的值
+
+            speedLabel: initialSpeedLabel, // 使用预计算的值
+
+            historyPoints: [],
+            targetHistory: [],
+            isHostile: true,
+            lastHistoryPos: { x: startPos.x, y: startPos.y, z: startPos.z },
+            livePos: { x: startPos.x, y: startPos.y, z: startPos.z },
+
+            target: keyframes.length > 1 ? {x: keyframes[1].x, y: keyframes[1].y, z: keyframes[1].z} : null
+        };
+
+        dataModel.add(ship);
+        ships.push(ship);
+    // 历史轨迹：一律灰色
+        const historyLine = new ht.Polyline();
+        // historyLine.setName(`${config.id}_HistoryTrail`);
+        historyLine.s({
+            'shape.border.color': HISTORY_TRAIL_COLOR,          // ← 改为固定灰色
+            'shape.border.width': 2,
+            '3d.visible': false,
+            '3d.movable': false,
+            '3d.selectable': false,
+            '3d.light': false
+        });
+        dataModel.add(historyLine);
+
+// 预测轨迹：初始用舰队颜色（后续会动态更新）
+        const projectedLine = new ht.Polyline();
+        // projectedLine.setName(`${config.id}_ProjectedTrail`);
+        projectedLine.s({
+            'shape.border.color': colorInfo.hex + 'AA',         // ← 用舰队颜色 + 半透明
+            'shape.border.width': 1.5,
+            'shape.border.pattern': [8, 8],
+            '3d.visible': false,
+            '3d.movable': false,
+            '3d.selectable': false,
+            '3d.light': false
+        });
+        dataModel.add(projectedLine);
+
+        trajectoryLines.set(ship.getId(), { historyNode: historyLine, projectedNode: projectedLine });
+    }
+
+    // 辅助函数：为了不破坏结构，建议将原 createShip 内部的模型加载代码提取出来，或者你在 createShipStoryVariant 中完整复制一遍。
+    function setupShipModel(ship, config) {
+        const unitConfig = UNIT_MODEL_CONFIG[config.type];
+
+        if (!unitConfig) {
+            console.error(`未知的单位类型: ${config.type}`);
+            return;
+        }
+
+        // 🔧 声呐浮标特殊处理
+        if (config.type === 'sonar') {
+            console.log('🔍 声呐浮标使用特殊加载逻辑（故事模式）');
+
+            ship.s({
+                'shape3d': 'cube',
+                'shape3d.color': '#003366',
+                'shape3d.transparent': true,
+                'shape3d.opacity': 0.5
+            });
+
+            ht.Default.getShape3dModel({
+                modelType: "fbx",
+                url: './models/Buoy/nbt_sonar.fbx',
+                cube: true,
+                center: true
+            }, function(model) {
+                console.log('✅ 声呐浮标模型加载成功（故事模式）');
+
+                ship.s('shape3d', model);
+                const scaleFactor = 30 / 100;
+                ship.s3(
+                    30 * scaleFactor * UNIT_SCALE,
+                    15 * scaleFactor * UNIT_SCALE,
+                    30 * scaleFactor * UNIT_SCALE
+                );
+
+                // ✅ 关键：设置旋转
+                ship.setRotation(0, 0, Math.PI);  // 绕 Z 轴旋转 180 度
+                ship.a('sonarRotationFixed', true);
+
+                setTimeout(() => {
+                    const animations = ship.getAnimationNames();
+                    if (animations && animations.length > 0) {
+                        ship.playAnimation(ship.getDefaultAnimationName() || animations[0], 1.0, 0, 'repeat');
+                    }
+                }, 300);
+            }, function(error) {
+                console.error('❌ 声呐浮标加载失败（故事模式）:', error);
+            });
+        } else {
+            loadShipModel(ship, config.type, unitConfig);
+        }
+    }
+
+    function init() {
+        dataModel = new ht.DataModel();
+        graph3d = new ht.graph3d.Graph3dView(dataModel);
+        graph3d.addToDOM(document.getElementById('graph3d'));
+
+        graph3d.setGridVisible(false);
+        graph3d.setFar(500000 * UNIT_SCALE);
+        graph3d.setNear(10 * UNIT_SCALE);
+        graph3d.setEye([0, 200 * UNIT_SCALE, 400 * UNIT_SCALE]);
+        graph3d.setCenter([0, 0, 0]);
+        graph3d.setZoomable(false);
+
+        document.getElementById('timeScaleDisplay').innerText = globalTimeScale + "x";
+
+        ht.Default.setImage('waterTexture', createWaterTexture());
+        ht.Default.setImage('sandTexture', createSandTexture());
+        ht.Default.setImage('commWave', createWaveTexture());
+
+        createEnvironment();
+        createSonarRangeNode();
+        createTrajectoryNodes();
+
+        fleetConfigs.forEach(cfg => createFleet(cfg));
+
+        initObserverSelect();
+        initVehiclePanel();
+        setupInteraction();
+        initKeyboardControl();
+        initSelectionListener();
+
+        resetCameraToCurrentFleet();
+
+        // 🔴 初始化面板状态
+        initPanelStates();
+
+        // 隐藏VHF面板（非故事模式）
+        toggleVHFPanel(false);
+
+        startGameLoop();
+
+        setTimeout(() => {
+            const mask = document.getElementById('loadingMask');
+            mask.style.opacity = 0;
+            setTimeout(() => { mask.style.display = 'none'; }, 500);
+        }, 1500);
+    }
+
+    function createWaterTexture() {
+        const canvas = document.createElement('canvas'); canvas.width = 512; canvas.height = 512;
+        const ctx = canvas.getContext('2d'); ctx.fillStyle = '#66C8FF'; ctx.fillRect(0, 0, 512, 512);
+        return canvas.toDataURL();
+    }
+    function createSandTexture() {
+        const canvas = document.createElement('canvas'); canvas.width = 512; canvas.height = 512;
+        const ctx = canvas.getContext('2d'); ctx.fillStyle = '#66C8FF'; ctx.fillRect(0, 0, 512, 512);
+        for(let i=0; i<5000; i++) { ctx.fillStyle = Math.random() > 0.5 ? '#222233' : '#111122'; ctx.fillRect(Math.random()*512, Math.random()*512, 2, 2); }
+        return canvas.toDataURL();
+    }
+
+    function createGridTexture() {
+        const size = 256;
+        const canvas = document.createElement('canvas');
+        canvas.width = size;
+        canvas.height = size;
+        const ctx = canvas.getContext('2d');
+
+        ctx.clearRect(0, 0, size, size);
+
+        ctx.strokeStyle = 'rgba(200, 200, 200, 0.5)';
+        ctx.lineWidth = 2;
+        ctx.strokeRect(0, 0, size, size);
+
+        return canvas.toDataURL();
+    }
+
+    function createTrajectoryNodes() {
+        historyVisualNode = new ht.Polyline();
+        // historyVisualNode.setName("HistoryTrajectory");
+        historyVisualNode.s({
+            'shape.border.color': 'rgba(200, 200, 200, 0.8)',
+            'shape.border.width': 2,
+            '3d.visible': false, '3d.movable': false, '3d.selectable': false, '3d.light': false
+        });
+        dataModel.add(historyVisualNode);
+
+        projectedVisualNode = new ht.Polyline();
+        // projectedVisualNode.setName("ProjectedTrajectory");
+        projectedVisualNode.s({
+            'shape.border.color': '#FF9800',
+            'shape.border.width': 3, 'shape.border.pattern': [10, 10],
+            '3d.visible': false, '3d.movable': false, '3d.selectable': false, '3d.light': false
+        });
+        dataModel.add(projectedVisualNode);
+    }
+
+    function updateDynamicSonarModel(radius, cutoffY) {
+        const vs = []; const is = []; const stacks = 30; const slices = 40;
+        const ratio = cutoffY / radius; const maxH = 0.5 * ratio;
+        let startPhi = 0;
+        if (maxH < 0.5 && maxH > -0.5) { startPhi = Math.acos(maxH / 0.5); }
+        else if (maxH >= 0.5) { startPhi = 0; } else { startPhi = Math.PI; }
+        const finalVs = []; const finalIs = [];
+        finalVs.push(0, maxH, 0);
+        for (let i = 0; i <= stacks; i++) {
+            const currentPhi = startPhi + (Math.PI - startPhi) * i / stacks;
+            const y = 0.5 * Math.cos(currentPhi); const r = 0.5 * Math.sin(currentPhi);
+            for (let j = 0; j <= slices; j++) {
+                const theta = 2 * Math.PI * j / slices;
+                finalVs.push(r * Math.cos(theta), y, r * Math.sin(theta));
+            }
+        }
+        for (let j = 0; j < slices; j++) { finalIs.push(0, j + 2, j + 1); }
+        for (let i = 0; i < stacks; i++) {
+            for (let j = 0; j < slices; j++) {
+                const row1 = 1 + i * (slices + 1); const row2 = row1 + (slices + 1);
+                const p1 = row1 + j; const p2 = row2 + j; const p3 = row1 + j + 1; const p4 = row2 + j + 1;
+                finalIs.push(p1, p4, p3); finalIs.push(p1, p2, p4);
+            }
+        }
+        ht.Default.setShape3dModel('dynamic-sonar-sphere', { vs: finalVs, is: finalIs });
+    }
+
+    function initObserverSelect() {
+        const select = document.getElementById('observerFleetSelect');
+        select.innerHTML = '';
+        fleetConfigs.forEach(f => {
+            const opt = document.createElement('option');
+            opt.value = f.fleetId;
+            // --- 修改点：直接使用 fleetConfigs 中的 name (已在 initStoryMode 中处理过) ---
+            // 原代码: opt.innerText = `${FLEET_COLORS[f.colorKey].label} ${FLEET_COLORS[f.colorKey].name}`;
+            opt.innerText = `${FLEET_COLORS[f.colorKey].label} ${f.name}`;
+            select.appendChild(opt);
+        });
+        select.value = currentObserverFleetId;
+    }
+
+    window.changeObserverFleet = function(val) {
+        currentObserverFleetId = parseInt(val);
+        initVehiclePanel();
+        filterLogsByTime(currentRenderTime);
+        document.getElementById('fleetStatus').innerText = '正常巡航';
+        resetCameraToCurrentFleet();
+
+        // 删除这行：updateTrajectoryVisuals();  // 因为颜色固定，不需刷新
+    };
+
+    function resetCameraToCurrentFleet() {
+        // 重置敌我标识
+        for(var i=0;i<ships.length;i++){
+            ships[i].gameData.isHostile = true;
+        }
+
+        // 筛选当前观察舰队的船只
+        const myShips = ships.filter(s => s.gameData.fleetId === currentObserverFleetId);
+
+        if (myShips.length > 0) {
+            for(var i=0;i<myShips.length;i++){
+                myShips[i].gameData.isHostile = false;
+            }
+
+            // --- 修改点：优先寻找当前"已激活"的船只进行聚焦 ---
+            let targetShip = null;
+
+            if (isStoryMode) {
+                // 在故事模式下,查找第一个 active 的单位
+                targetShip = myShips.find(s => s.gameData.isActive);
+
+                if (!targetShip) {
+                    // ✅ 修改:如果没找到活跃单位,清空选中但保持当前视角
+                    dataModel.getSelectionModel().clearSelection();
+                    selectedShip = null;
+                    updateCombinedPanel(null);
+
+                    // 不强制移动相机,保持用户当前视角
+                    // 用户可能正在查看场景的其他部分
+                    console.log(`[舰队切换] 当前时刻 ${formatSimTime(currentRenderTime)} 该舰队暂无活跃单位`);
+                    return;
+                }
+            } else {
+                // 普通模式默认选第一个
+                targetShip = myShips[0];
+            }
+
+            stopFollowing(); // 停止之前的跟随
+
+            if (targetShip) {
+                // 如果找到了活跃单位，选中并聚焦
+                focusOnShipInstant(targetShip);
+                dataModel.getSelectionModel().setSelection(targetShip);
+            }
+        } else {
+            dataModel.getSelectionModel().clearSelection();
+            selectedShip = null;
+            updateCombinedPanel(null);
+        }
+    }
+
+    function createSonarRangeNode() {
+        sonarRangeNode = new ht.Node();
+        sonarRangeNode.setName('SonarRangeVisualizer');
+        sonarRangeNode.s({
+            'shape3d': 'dynamic-sonar-sphere',
+            'shape3d.color': 'rgba(255, 235, 59, 0.2)',
+            'shape3d.transparent': true, 'shape3d.opacity': 0.2, 'shape3d.reverse.cull': true, 'shape3d.light': false,
+            '3d.selectable': false, '3d.movable': false, '3d.visible': false
+        });
+        dataModel.add(sonarRangeNode);
+    }
+
+    // --- 优化版：自适应安全出生点生成 ---
+    function getSafeSpawnPosition(y, minY, maxY, myRadius, myCategory) {
+        // 原始避让阈值是 50 * UNIT_SCALE
+        // 定义两级缓冲：
+        // Level 1: 完美距离 (200 * UNIT_SCALE) -> 保证出生后很久都不会撞
+        // Level 2: 最低限度 (60 * UNIT_SCALE)  -> 只比避让阈值 50 大一点点，保证第一帧不鬼畜
+
+        const tiers = [
+            { buffer: 200 * UNIT_SCALE, attempts: 20 }, // 前20次尝试找宽敞的位置
+            { buffer: 60 * UNIT_SCALE,  attempts: 20 }  // 如果找不到，再试20次找紧凑的位置
+        ];
+
+        for (let tier of tiers) {
+            const currentBuffer = tier.buffer;
+
+            for (let i = 0; i < tier.attempts; i++) {
+                const candidate = getRandomPosition(y, minY, maxY);
+                let isSafe = true;
+
+                for (let otherShip of ships) {
+                    const otherPos = otherShip.p3();
+                    const otherData = otherShip.gameData;
+
+                    // 1. 高度差检查 (不同层的不用避让)
+                    if (Math.abs(candidate.y - otherPos[1]) > 100 * UNIT_SCALE) {
+                        continue;
+                    }
+
+                    // 2. 距离检查
+                    const dx = candidate.x - otherPos[0];
+                    const dz = candidate.z - otherPos[2];
+                    const dist = Math.sqrt(dx * dx + dz * dz);
+
+                    // 核心逻辑：两个半径 + 当前层级的缓冲区
+                    // 注意：这里没有乘 globalModelScale，因为出生时不应该受动态缩放影响太大，或者你可以加上
+                    const safeDist = myRadius + otherData.radius + currentBuffer;
+
+                    if (dist < safeDist) {
+                        isSafe = false;
+                        break;
+                    }
+                }
+
+                if (isSafe) {
+                    // console.log(`✅ 找到安全位置 (Buffer: ${currentBuffer/UNIT_SCALE})`);
+                    return candidate;
+                }
+            }
+        }
+
+        console.warn("⚠️ 地图过于拥挤，无法找到安全位置，强制生成在随机点");
+        return getRandomPosition(y, minY, maxY);
+    }
+
+    function createFleet(config) {
+        const units = config.units;
+        const fleetId = config.fleetId;
+        const colorInfo = FLEET_COLORS[config.colorKey];
+        const commRange = config.commRange;
+
+        // 🎯 简化：舰队编组位置计算
+        let fleetDirX = 0, fleetDirZ = 1;
+        let fleetRightX = 1, fleetRightZ = 0;
+        let fleetStartX = 0, fleetStartZ = 0;
+        let fleetTargetCenterX = 0, fleetTargetCenterZ = 0;
+
+        if (simulationMode === 'formation') {
+            const totalFleets = fleetConfigs.length;
+            const fleetIndex = fleetConfigs.findIndex(f => f.fleetId === fleetId);
+
+            const angleStep = (Math.PI * 2) / totalFleets;
+            const myAngle = fleetIndex * angleStep;
+
+            const R_SPAWN = 6000 * UNIT_SCALE;
+            const R_DEST = 500 * UNIT_SCALE;
+
+            fleetStartX = Math.cos(myAngle) * R_SPAWN;
+            fleetStartZ = Math.sin(myAngle) * R_SPAWN;
+
+            fleetTargetCenterX = Math.cos(myAngle) * R_DEST;
+            fleetTargetCenterZ = Math.sin(myAngle) * R_DEST;
+
+            const dirX = fleetTargetCenterX - fleetStartX;
+            const dirZ = fleetTargetCenterZ - fleetStartZ;
+            const len = Math.sqrt(dirX * dirX + dirZ * dirZ);
+
+            if (len > 0) {
+                fleetDirX = dirX / len;
+                fleetDirZ = dirZ / len;
+                fleetRightX = -fleetDirZ;
+                fleetRightZ = fleetDirX;
+            }
+        }
+
+        // 🎯 简化：统一遍历配置表
+        Object.keys(UNIT_MODEL_CONFIG).forEach(unitType => {
+            const unitConfig = UNIT_MODEL_CONFIG[unitType];
+            const unitInfo = units[unitType];
+
+            if (!unitInfo || unitInfo.count === 0) return;
+
+            for (let i = 0; i < unitInfo.count; i++) {
+                let posOverride = null;
+                let targetOverride = null;
+
+                if (simulationMode === 'formation') {
+                    if (unitType === 'sonar') {
+                        // 声呐浮标：随机分布在中心
+                        const r = Math.random() * 50 * UNIT_SCALE;
+                        const theta = Math.random() * Math.PI * 2;
+                        posOverride = {
+                            x: r * Math.cos(theta),
+                            y: unitConfig.y * UNIT_SCALE,
+                            z: r * Math.sin(theta)
+                        };
+                    } else {
+                        // 其他单位：编队位置计算
+                        let localOffsetX = 0;
+                        let localOffsetZ = 0;
+                        let offsetY = unitConfig.y * UNIT_SCALE;
+
+                        // 🎯 简化：根据类型计算编队偏移
+                        switch(unitType) {
+                            case 'carrier':
+                                localOffsetX = 0;
+                                localOffsetZ = -i * (800 * UNIT_SCALE);
+                                break;
+                            case 'warship':
+                                const wsside = (i % 2 === 0) ? -1 : 1;
+                                const wsrow = Math.floor(i / 2);
+                                localOffsetX = wsside * 400 * UNIT_SCALE;
+                                localOffsetZ = -wsrow * (500 * UNIT_SCALE);
+                                break;
+                            case 'submarine':
+                                const subside = (i % 2 === 0) ? -1 : 1;
+                                const subrow = Math.floor(i / 2);
+                                localOffsetX = subside * 600 * UNIT_SCALE;
+                                localOffsetZ = -subrow * (310 * UNIT_SCALE);
+                                break;
+                            case 'aircraft':
+                                const spread = 500 * UNIT_SCALE;
+                                const startLeft = -((unitInfo.count - 1) * spread) / 2;
+                                localOffsetX = startLeft + i * spread;
+                                localOffsetZ = 0;
+                                offsetY = 400 * UNIT_SCALE;
+                                break;
+                        }
+
+                        const finalStartX = fleetStartX + (fleetRightX * localOffsetX) + (fleetDirX * localOffsetZ);
+                        const finalStartZ = fleetStartZ + (fleetRightZ * localOffsetX) + (fleetDirZ * localOffsetZ);
+                        const finalTargetX = fleetTargetCenterX + (fleetRightX * localOffsetX) + (fleetDirZ * localOffsetZ);
+                        const finalTargetZ = fleetTargetCenterZ + (fleetRightZ * localOffsetX) + (fleetDirZ * localOffsetZ);
+
+                        posOverride = { x: finalStartX, y: offsetY, z: finalStartZ };
+                        targetOverride = { x: finalTargetX, y: offsetY, z: finalTargetZ };
+                    }
+                }
+
+                // 🎯 调用简化后的 createShip
+                createShip(unitType, i, fleetId, colorInfo, commRange, unitInfo.radius, posOverride, targetOverride);
+            }
+        });
+    }
+
+    function createShip(unitType, index, fleetId, colorInfo, commRange, detectionRadius, posOverride = null, targetOverride = null) {
+        const config = UNIT_MODEL_CONFIG[unitType];
+
+        // 🔧 新增：中文类型映射
+        const typeNameMap = {
+            'carrier': '航母',
+            'warship': '驱逐舰',
+            'submarine': '潜艇',
+            'aircraft': '反潜机',
+            'sonar': '声呐浮标'
+        };
+
+        // 创建节点
+        let ship = new ht.Node();
+        // ship.setName(`${colorInfo.label} ${unitType}-${index + 1}`);
+        const chineseName = `${typeNameMap[unitType] || unitType}-${index + 1}`;
+        ship.setName(chineseName);  // ✅ 现在是"航母-1"
+
+        // 计算尺寸
+        const scale = [
+            config.scale[0] * UNIT_SCALE,
+            config.scale[1] * UNIT_SCALE,
+            config.scale[2] * UNIT_SCALE
+        ];
+        ship.s3(scale);
+
+        // 计算位置
+        const minY = config.category === 'underwater' ? SUB_MIN_Y :
+            config.category === 'air' ? AIR_MIN_Y :
+                config.y * UNIT_SCALE;
+        const maxY = config.category === 'underwater' ? SUB_MAX_Y :
+            config.category === 'air' ? AIR_MAX_Y :
+                config.y * UNIT_SCALE;
+
+        // 🟢 修改：如果是随机生成（posOverride 为空），则使用安全生成逻辑
+        let pos = posOverride;
+        if (!pos) {
+            // 传入当前单位的半径，确保生成的点不会和已有的船重叠
+            pos = getSafeSpawnPosition(
+                config.y * UNIT_SCALE,
+                minY,
+                maxY,
+                config.collisionRadius * UNIT_SCALE,
+                config.category
+            );
+        }
+
+        ship.p3(pos.x, pos.y, pos.z);
+
+        // 🔧 根据加载类型设置模型
+        // 🔧 声呐浮标特殊处理（临时硬编码方案）
+        // 🔧 声呐浮标特殊处理
+        if (unitType === 'sonar') {
+            console.log('🔍 声呐浮标使用特殊加载逻辑（随机/编队模式）');
+
+            ship.s({
+                'shape3d': 'cube',
+                'shape3d.color': '#003366',
+                'shape3d.transparent': true,
+                'shape3d.opacity': 0.5
+            });
+
+            ht.Default.getShape3dModel({
+                modelType: "fbx",
+                url: './models/Buoy/nbt_sonar.fbx',
+                cube: true,
+                center: true
+            }, function(model) {
+                console.log('✅ 声呐浮标模型加载成功（随机/编队模式）');
+
+                ship.s('shape3d', model);
+                const scaleFactor = 30 / 100;
+                ship.s3(
+                    30 * scaleFactor * UNIT_SCALE,
+                    15 * scaleFactor * UNIT_SCALE,
+                    30 * scaleFactor * UNIT_SCALE
+                );
+
+                // ✅ 关键：设置旋转
+                ship.setRotation(0, 0, Math.PI);  // 只绕 Z 轴旋转 180 度
+                ship.a('sonarRotationFixed', true);
+
+                setTimeout(() => {
+                    const animations = ship.getAnimationNames();
+                    if (animations && animations.length > 0) {
+                        ship.playAnimation(ship.getDefaultAnimationName() || animations[0], 1.0, 0, 'repeat');
+                    }
+                }, 300);
+            }, function(error) {
+                console.error('❌ 声呐浮标加载失败（随机/编队模式）:', error);
+            });
+        } else {
+            loadShipModel(ship, unitType, config);
+        }
+
+        // 速度计算
+        let speedLabel = "";
+        let initialSpeed = 0;
+        if (unitType === 'aircraft') {
+            speedLabel = `${config.baseSpeed} km/h`;
+            initialSpeed = calculateSpeedFromKph(config.baseSpeed);
+        } else {
+            speedLabel = `${config.baseSpeed} kt`;
+            initialSpeed = calculateSpeedPerFrame(config.baseSpeed);
+        }
+
+        const realLen = config.scale[2];
+
+        // 设置样式
+        ship.s({
+            'label': `${ship.getName()}\n(L:${realLen}m V:${speedLabel})`,
+            'label.position': 20,
+            'label.offset.y': 5 * UNIT_SCALE,
+            'label.background': 'rgba(0,0,0,0.5)',
+            'label.color': colorInfo.hex,
+            'label.font': '16px arial',
+            'label.visible': true,
+            'label.autorotate': true,
+            '3d.movable': false,
+            '3d.selectable': true,
+            'select.color': colorInfo.hex,
+            'select.width': 3
+        });
+
+        // 目标点
+        let targetPos = null;
+        if (config.baseSpeed > 0) {
+            targetPos = targetOverride || getRandomPosition(config.y * UNIT_SCALE, minY, maxY);
+        }
+
+        // 游戏数据
+        ship.gameData = {
+            fleetId: fleetId,
+            fleetColor: colorInfo.hex,
+            type: unitType,
+            category: config.category,
+            baseSpeed: config.baseSpeed,
+            speed: initialSpeed,
+            radius: config.collisionRadius * UNIT_SCALE,
+            lookDirection: config.lookDirection,
+            minY: minY,
+            maxY: maxY,
+            target: targetPos,
+            speedLabel: speedLabel,
+            baseScale: [...scale],
+            baseHeight: config.y * UNIT_SCALE,
+            detectionRange: detectionRadius * UNIT_SCALE,
+            commRange: commRange,
+            lastFrameDetected: new Map(),
+            historyPoints: [],
+            targetHistory: [],
+            isHostile: true,
+            lastHistoryPos: { x: pos.x, y: pos.y, z: pos.z },
+            livePos: { x: pos.x, y: pos.y, z: pos.z }
+        };
+
+        // 初始历史点
+        ship.gameData.historyPoints.push({ x: pos.x, y: pos.y, z: pos.z, t: 0 });
+        if (targetPos) {
+            ship.gameData.targetHistory.push({ t: 0, target: { x: targetPos.x, y: targetPos.y, z: targetPos.z } });
+        }
+
+        dataModel.add(ship);
+        ships.push(ship);
+// 历史轨迹：一律灰色
+        const historyLine = new ht.Polyline();
+        // historyLine.setName(`${ship.getName()}_HistoryTrail`);
+        historyLine.s({
+            'shape.border.color': HISTORY_TRAIL_COLOR,          // ← 固定灰色
+            'shape.border.width': 2,
+            '3d.visible': false,
+            '3d.movable': false,
+            '3d.selectable': false,
+            '3d.light': false
+        });
+        dataModel.add(historyLine);
+
+// 预测轨迹：初始用舰队颜色
+        const projectedLine = new ht.Polyline();
+        // projectedLine.setName(`${ship.getName()}_ProjectedTrail`);
+        projectedLine.s({
+            'shape.border.color': colorInfo.hex + 'AA',         // ← 用舰队颜色 + 半透明
+            'shape.border.width': 1.5,
+            'shape.border.pattern': [8, 8],
+            '3d.visible': false,
+            '3d.movable': false,
+            '3d.selectable': false,
+            '3d.light': false
+        });
+        dataModel.add(projectedLine);
+
+        trajectoryLines.set(ship.getId(), { historyNode: historyLine, projectedNode: projectedLine });
+    }
+
+    // 🔧 新增：统一的模型加载函数
+    // 🔧 新增：统一的模型加载函数
+    function loadShipModel(ship, unitType, config) {
+        switch(config.loadType) {
+            case 'direct':
+                // 航母、驱逐舰：直接加载
+                ship.s('shape3d', config.model);
+                ship.s('shape3d.image', config.image);
+                break;
+
+            case 'fbx':
+                // 反潜机、浮标：FBX异步加载
+                if (config.placeholder) {
+                    ship.s({
+                        'shape3d': config.placeholder.shape,
+                        'shape3d.color': config.placeholder.color,
+                        'shape3d.transparent': true,
+                        'shape3d.opacity': 0.4
+                    });
+                }
+
+                console.log(`🔍 开始加载 ${unitType} FBX模型:`, config.model);
+
+                ht.Default.getShape3dModel({
+                    modelType: "fbx",
+                    url: config.model,
+                    cube: true,
+                    center: true
+                }, function(model) {
+                    console.log(`✅ ${unitType} 模型加载成功`);
+
+                    ship.s('shape3d', model);
+
+                    const scaleFactor = config.realScale / 100;
+                    ship.s3(
+                        config.scale[0] * scaleFactor * UNIT_SCALE,
+                        config.scale[1] * scaleFactor * UNIT_SCALE,
+                        config.scale[2] * scaleFactor * UNIT_SCALE
+                    );
+
+                    // ✅ 声呐浮标特殊旋转处理
+                    if (unitType === 'sonar') {
+                        ship.setRotation(0, 0, Math.PI);  // 只绕 Z 轴旋转 180 度
+                        ship.a('sonarRotationFixed', true);  // 标记为固定旋转
+                    }
+
+                    // 播放动画
+                    setTimeout(() => {
+                        const animations = ship.getAnimationNames();
+                        if (animations && animations.length > 0) {
+                            ship.playAnimation(ship.getDefaultAnimationName() || animations[0], 1.0, 0, 'repeat');
+                        }
+                    }, 300);
+                }, function(error) {
+                    console.error(`❌ ${unitType} 模型加载失败:`, error);
+                });
+                break;
+        }
+    }
+
+    function formatSimTime(ms) {
+        if (ms < 0) ms = 0;
+
+        // 新增：故事模式下显示绝对时间
+        if (isStoryMode && globalStartTime > 0) {
+            const currentAbsTime = globalStartTime + ms;
+            const date = new Date(currentAbsTime);
+
+            const Y = date.getFullYear();
+            const M = (date.getMonth() + 1).toString().padStart(2, '0');
+            const D = date.getDate().toString().padStart(2, '0');
+            const h = date.getHours().toString().padStart(2, '0');
+            const m = date.getMinutes().toString().padStart(2, '0');
+            const s = date.getSeconds().toString().padStart(2, '0');
+
+            return `${Y}-${M}-${D}\n${h}:${m}:${s}`; // 使用换行符优化显示
+        }
+
+        // 原有逻辑：显示相对时间
+        const totalSeconds = Math.floor(ms / 1000);
+        const hours = Math.floor(totalSeconds / 3600);
+        const minutes = Math.floor((totalSeconds % 3600) / 60);
+        const seconds = totalSeconds % 60;
+        const pad = (n) => n < 10 ? '0' + n : n;
+        return `${pad(hours)}:${pad(minutes)}:${pad(seconds)}`;
+    }
+
+    // function logEvent(detector, targetName, action, dist, relation) {
+    //     const logContent = document.getElementById('logContent');
+    //     const timeStr = formatSimTime(currentRenderTime);
+    //     const entry = document.createElement('div');
+    //     entry.className = 'log-entry';
+    //     entry.setAttribute('data-fleet-id', detector.gameData.fleetId);
+    //     // 新增：记录时间戳，用于回放时过滤
+    //     entry.setAttribute('data-timestamp', currentRenderTime);
+    //     if (detector.gameData.fleetId !== currentObserverFleetId) { entry.style.display = 'none'; }
+    //     const actionHtml = action === 'Found' ? `<span class="log-info">📡 发现</span>` : `<span class="log-warn">💨 丢失</span>`;
+    //     const relationHtml = relation === 'hostile' ? `<span class="relation-foe">敌方</span>` : `<span class="relation-friend">友方</span>`;
+    //     entry.innerHTML = `<span class="log-time">[${timeStr}]</span> <span class="log-detector">${detector.getName()}</span> ${actionHtml} ${relationHtml} <span class="log-target">${targetName}</span> (距: ${(dist/UNIT_SCALE).toFixed(0)}m)`;
+    //     logContent.appendChild(entry);
+    //     if (entry.style.display !== 'none') { logContent.scrollTop = logContent.scrollHeight; }
+    // }
+    function logEvent(detector, targetName, action, dist, relation, targetId) {
+        const logContent = document.getElementById('logContent');
+        const timeStr = formatSimTime(currentRenderTime);
+        const entry = document.createElement('div');
+        entry.className = 'log-entry';
+        entry.setAttribute('data-fleet-id', detector.gameData.fleetId);
+        entry.setAttribute('data-timestamp', currentRenderTime);
+        if (detector.gameData.fleetId !== currentObserverFleetId) {
+            entry.style.display = 'none';
+        }
+
+        // 探测者颜色（发出日志的载具所属舰队）
+        const detectorColor = detector.gameData.fleetColor || '#888';
+
+        // 根据targetId查找目标载具，获取它的舰队颜色
+        const targetShip = ships.find(s => s.getId() === targetId);
+        const targetColor = targetShip ? (targetShip.gameData.fleetColor || '#888') : '#888';
+
+        const actionHtml = action === 'Found'
+            ? `<span class="log-info">📡 发现</span>`
+            : `<span class="log-warn">💨 丢失</span>`;
+
+        const relationHtml = relation === 'hostile'
+            ? `<span class="relation-foe">敌方</span>`
+            : `<span class="relation-friend">友方</span>`;
+
+        // 最终日志格式：
+        // [时间] ●(探测者颜色) 探测者名称 发现/丢失 敌方/友方 ●(目标颜色) 目标名称 (距: xxx m)
+        entry.innerHTML = `
+        <span class="log-time">[${timeStr}]</span>
+        <span style="color:${detectorColor}; font-size:14px; margin-right:4px; vertical-align:middle;">●</span>
+        <span class="log-detector">${detector.getName()}</span>
+        ${actionHtml}
+        ${relationHtml}
+        <span style="color:${targetColor}; font-size:14px; margin:0 4px; vertical-align:middle;">●</span>
+        <span class="log-target">${targetName}</span>
+        (距: ${(dist/UNIT_SCALE).toFixed(0)}m)
+    `;
+
+        logContent.appendChild(entry);
+        if (entry.style.display !== 'none') {
+            logContent.scrollTop = logContent.scrollHeight;
+        }
+    }
+
+    function filterLogsByTime(time) {
+        const logContent = document.getElementById('logContent');
+        const entries = logContent.getElementsByClassName('log-entry');
+        for (let i = 0; i < entries.length; i++) {
+            const entry = entries[i];
+            const timestamp = parseFloat(entry.getAttribute('data-timestamp'));
+            const fleetId = parseInt(entry.getAttribute('data-fleet-id'));
+
+            // 条件1: 时间必须早于当前时间
+            const isTimeValid = !isNaN(timestamp) && timestamp <= time;
+
+            // 条件2: 必须属于当前观察者舰队
+            const isFleetValid = (fleetId === currentObserverFleetId);
+
+            if (isTimeValid && isFleetValid) {
+                entry.style.display = 'block';
+            } else {
+                entry.style.display = 'none';
+            }
+        }
+    }
+
+    function updateTargetMarkings(detector) {
+        // 清除所有标记
+        ships.forEach(ship => {
+            ship.s('shape3d.blend', null);
+        });
+
+        if (!isTargetMarkEnabled || !detector) {
+            return;
+        }
+
+
+        const dData = detector.gameData;
+        const dPos = detector.p3();
+        let dOriginX = dPos[0];
+        let dOriginY = dPos[1];
+        let dOriginZ = dPos[2];
+
+        if (dData.category === 'surface' || dData.category === 'air') {
+            dOriginY = 0;
+        }
+
+        ships.forEach(target => {
+            if (detector === target) return;
+            const tData = target.gameData;
+            if (!['carrier', 'warship', 'submarine'].includes(tData.type)) return;
+
+            const tPos = target.p3();
+            let tTargetX = tPos[0];
+            let tTargetY = tPos[1];
+            let tTargetZ = tPos[2];
+
+            if (tData.category === 'surface') tTargetY = 0;
+            if ((dData.category === 'surface' || dData.category === 'air') && tTargetY > 0) return;
+
+            const dist = Math.sqrt(
+                (dOriginX - tTargetX)**2 +
+                (dOriginY - tTargetY)**2 +
+                (dOriginZ - tTargetZ)**2
+            );
+
+            if (dist <= dData.detectionRange) {
+                const unitConfig = UNIT_MODEL_CONFIG[tData.type];
+
+                if (dData.fleetId === tData.fleetId) {
+                    // 友方标记
+                    target.s('shape3d.blend', 'rgba(0, 255, 0, 0.7)');
+                } else {
+                    // 敌方标记
+                    target.s('shape3d.blend', 'rgba(255, 0, 0, 0.7)');
+
+                }
+            }
+        });
+    }
+
+    function updateDetectionSystem(isReplay = false) {
+        //if (!isTargetMarkEnabled) { ships.forEach(ship => { ship.s('shape3d.blend', null); }); }
+        if (!isTargetMarkEnabled) {
+            ships.forEach(ship => {
+                ship.s('shape3d.blend', null);
+            });
+        }
+
+
+        ships.forEach(detector => {
+            const dData = detector.gameData;
+
+            // --- 修改点：如果探测者未激活，跳过 ---
+            if (isStoryMode && !dData.isActive) return;
+
+            const currentFrameDetected = new Map();
+            const dPos = detector.p3();
+            let dOriginX = dPos[0]; let dOriginY = dPos[1]; let dOriginZ = dPos[2];
+
+            if (dData.category === 'surface' || dData.category === 'air') dOriginY = 0;
+
+            ships.forEach(target => {
+                if (detector === target) return;
+                const tData = target.gameData;
+
+                // --- 修改点：如果目标未激活，跳过（不可见 = 不可被探测） ---
+                if (isStoryMode && !tData.isActive) return;
+
+                if (!['carrier', 'warship', 'submarine'].includes(tData.type)) return;
+
+                const tPos = target.p3();
+                let tTargetX = tPos[0]; let tTargetY = tPos[1]; let tTargetZ = tPos[2];
+                if (tData.category === 'surface') tTargetY = 0;
+                if ((dData.category === 'surface' || dData.category === 'air') && tTargetY > 0) return;
+
+                const dist = Math.sqrt((dOriginX - tTargetX)**2 + (dOriginY - tTargetY)**2 + (dOriginZ - tTargetZ)**2);
+
+                if (dist <= dData.detectionRange) {
+                    const relation = (dData.fleetId !== tData.fleetId) ? 'hostile' : 'friendly';
+                    currentFrameDetected.set(target.getId(), { name: target.getName(), type: tData.type, dist: dist, relation: relation, targetId: target.getId() });
+                }
+            });
+
+            // ... (日志逻辑保持不变) ...
+            if (!isReplay) {
+                currentFrameDetected.forEach((info, id) => {
+                    if (!dData.lastFrameDetected.has(id)) { logEvent(detector, info.name, 'Found', info.dist, info.relation,info.targetId); }
+                });
+
+                dData.lastFrameDetected.forEach((val, id) => {
+                    if (!currentFrameDetected.has(id)) { logEvent(detector, val.name, 'Lost', val.dist, val.relation,val.targetId); }
+                });
+            }
+
+            dData.lastFrameDetected.clear();
+            currentFrameDetected.forEach((val, id) => dData.lastFrameDetected.set(id, val));
+        });
+
+        if (selectedShip && isTargetMarkEnabled) { updateTargetMarkings(selectedShip); }
+        if (selectedShip) updateCombinedPanel(selectedShip);
+    }
+
+    const CommSystem = {
+        activeEdges: new Map(),
+        isCapable: function(node) {
+            if (!node || !node.gameData) return false;
+            const t = node.gameData.type;
+            return ['carrier', 'warship', 'submarine'].includes(t);
+        },
+        getMediumType: function(node) {
+            const t = node.gameData.type;
+            if (['carrier', 'warship'].includes(t)) return 'surface';
+            if (t === 'submarine') return 'underwater';
+            return 'none';
+        },
+        canCommunicate: function(nodeA, nodeB) {
+            if (nodeA === nodeB) return false;
+            if (!this.isCapable(nodeA) || !this.isCapable(nodeB)) return false;
+            if (nodeA.gameData.fleetId !== nodeB.gameData.fleetId) return false;
+            const dist = ht.Default.getDistance(nodeA.p3(), nodeB.p3());
+            if (dist > nodeA.gameData.commRange) return false;
+            const typeA = this.getMediumType(nodeA);
+            const typeB = this.getMediumType(nodeB);
+            if (typeA === 'surface' && typeB === 'surface') return false;
+            return true;
+        },
+        update: function() {
+            // 修复：总是先清除所有旧边，确保不会残留旧源节点的连接
+            this.clearAllEdges();
+
+            if (!selectedShip || !this.isCapable(selectedShip)) {
+                return;
+            }
+
+            // 如果可视化未开启，直接返回
+            if (!isCommVisualEnabled) {
+                return;
+            }
+
+            const source = selectedShip;
+            const myFleetId = source.gameData.fleetId;
+            const validTargets = [];
+            ships.forEach(target => {
+                if (target === source) return;
+                if (target.gameData.fleetId !== myFleetId) return;
+                if (this.canCommunicate(source, target)) { validTargets.push(target); }
+            });
+
+            if (isCommVisualEnabled) {
+                validTargets.forEach(t => {
+                    if (!this.activeEdges.has(t.getId())) { this.createEdge(source, t); }
+                });
+            }
+
+            // 数据更新现已统一由 updateCombinedPanel 处理
+            if (isCommVisualEnabled) {
+                this.activeEdges.forEach(edge => {
+                    const length = ht.Default.getDistance(edge.getSource().p3(), edge.getTarget().p3());
+                    const repeatCount = Math.max(1, length / (10 * UNIT_SCALE));
+                    edge.s('shape3d.uv.scale', [repeatCount, 1]);
+                    let offset = edge.a('uv_offset') || 0;
+                    offset -= 0.02 * globalTimeScale;
+                    if(offset < -1000) offset = 0;
+                    edge.a('uv_offset', offset);
+                    edge.s('shape3d.uv.offset', [offset, 0]);
+                });
+            }
+        },
+        createEdge: function(source, target) {
+            const edge = new ht.Edge(source, target);
+            edge.s({
+                'shape3d': 'cylinder', 'shape3d.image': 'commWave', 'shape3d.color': 'rgba(0,0,0,0)',
+                'shape3d.transparent': true, 'shape3d.reverse.cull': true, 'edge.width': 6 * UNIT_SCALE,
+                'edge.type': 'points', 'edge.target': target, 'edge.source': source
+            });
+            edge.a('uv_offset', 0);
+            dataModel.add(edge);
+            this.activeEdges.set(target.getId(), edge);
+        },
+        removeEdge: function(targetId) {
+            const edge = this.activeEdges.get(targetId);
+            if (edge) { dataModel.remove(edge); this.activeEdges.delete(targetId); }
+        },
+        clearAllEdges: function() {
+            this.activeEdges.forEach(edge => dataModel.remove(edge));
+            this.activeEdges.clear();
+        }
+    };
+
+    function initVehiclePanel() {
+        const listContainer = document.getElementById('vehicleList');
+        listContainer.innerHTML = '';
+        const myShips = ships.filter(s => s.gameData.fleetId === currentObserverFleetId);
+
+        const emptyMsg = document.createElement('div');
+        emptyMsg.id = 'vehicleListEmptyMsg';
+        emptyMsg.style.padding = '20px';
+        emptyMsg.style.textAlign = 'center';
+        emptyMsg.style.color = '#888';
+        emptyMsg.style.display = 'none';
+        emptyMsg.innerText = '⏳ 当前时间段无活跃单位';
+        listContainer.appendChild(emptyMsg);
+
+        if (myShips.length === 0) {
+            emptyMsg.style.display = 'block';
+            emptyMsg.innerText = '该舰队无配置单位';
+            return;
+        }
+
+        myShips.forEach(ship => {
+            const data = ship.gameData;
+            const item = document.createElement('div');
+            item.className = 'vehicle-item';
+            item.id = `v-item-${ship.getId()}`;
+
+            if (isStoryMode && !data.isActive) {
+                item.style.display = 'none';
+            }
+
+            item.style.borderLeftColor = data.fleetColor;
+
+            const infoDiv = document.createElement('div');
+            infoDiv.className = 'vehicle-info';
+
+            // --- 修改点：给 vehicle-speed 增加 ID ---
+            infoDiv.innerHTML = `<div><div class="vehicle-name" style="color:${data.fleetColor}">${ship.getName()}</div><div class="vehicle-type">${data.type.toUpperCase()}</div></div><div class="vehicle-stats"><div class="vehicle-speed" id="s-${ship.getId()}">${data.speedLabel}</div><div class="vehicle-height" id="h-${ship.getId()}">--</div></div>`;
+            item.appendChild(infoDiv);
+
+            const btnGroup = document.createElement('div'); btnGroup.className = 'btn-group';
+            const fixedBtn = document.createElement('button');
+            fixedBtn.className = 'v-btn btn-fixed';
+            fixedBtn.innerText = '🎥 固定';
+            fixedBtn.onclick = () => { stopFollowing(); moveToTacticalView(ship); dataModel.getSelectionModel().setSelection(ship); };
+            const followBtn = document.createElement('button');
+            followBtn.className = 'v-btn btn-follow';
+            followBtn.id = `btn-follow-${ship.getId()}`;
+            followBtn.innerText = '🚀 跟随';
+            followBtn.onclick = () => { toggleFollow(ship, followBtn); dataModel.getSelectionModel().setSelection(ship); };
+            btnGroup.appendChild(fixedBtn); btnGroup.appendChild(followBtn); item.appendChild(btnGroup);
+            listContainer.appendChild(item);
+
+            // 保存 DOM 引用
+            ship.heightDOM = document.getElementById(`h-${ship.getId()}`);
+            // --- 修改点：保存速度 DOM 引用 ---
+            ship.speedDOM = document.getElementById(`s-${ship.getId()}`);
+        });
+    }
+
+    function calculateSpeedPerFrame(knots) { return (knots * KNOT_TO_MS / FPS) * globalTimeScale * UNIT_SCALE; }
+    function calculateSpeedFromKph(kph) { return (kph * KMH_TO_MS / FPS) * globalTimeScale * UNIT_SCALE; }
+    function getRandomPosition(currentY, minY, maxY) {
+        const x = (Math.random() - 0.5) * PATROL_RANGE * 2;
+        const z = (Math.random() - 0.5) * PATROL_RANGE * 2;
+        let y = currentY;
+        if (minY !== undefined && maxY !== undefined && minY !== maxY) { y = minY + Math.random() * (maxY - minY); }
+        return { x: x, y: y, z: z };
+    }
+
+    function focusOnShipInstant(node) {
+        const pos = node.p3();
+        let vx, vz;
+        if (node.gameData.target) {
+            let target = node.gameData.target;
+            let dx = target.x - pos[0]; let dz = target.z - pos[2];
+            const dist = Math.sqrt(dx * dx + dz * dz);
+            vx = dist > 0 ? dx / dist : 0; vz = dist > 0 ? dz / dist : 1;
+        } else { vx = 0; vz = 1; }
+        const rx = vz; const rz = -vx;
+        let forwardMultiplier = 2.0; let rightOffsetVal = 200 * UNIT_SCALE;
+        if (node.getName().includes('反潜机')) { forwardMultiplier = 4.0; rightOffsetVal = -200 * UNIT_SCALE; }
+        if (node.gameData.type === 'sonar') { forwardMultiplier = 10.0; rightOffsetVal = 20 * UNIT_SCALE; }
+        const shipLength = node.s3()[2];
+        const forwardOffset = Math.max(50 * UNIT_SCALE, shipLength * forwardMultiplier);
+        const heightOffset = 100 * UNIT_SCALE;
+        const camX = pos[0] + (vx * forwardOffset) + (rx * rightOffsetVal);
+        const camZ = pos[2] + (vz * forwardOffset) + (rz * rightOffsetVal);
+        const camY = pos[1] + heightOffset;
+        graph3d.setEye([camX, camY, camZ]);
+        graph3d.setCenter(pos);
+    }
+
+    // 全局播放/暂停控制
+    window.toggleGlobalPlay = function() {
+        isPaused = !isPaused;
+        const btn = document.getElementById('mainPlayBtn');
+        if (isPaused) {
+            btn.innerText = "▶";
+            btn.classList.add('paused');
+        } else {
+            btn.innerText = "⏸";
+            btn.classList.remove('paused');
+            lastFrameTimestamp = performance.now();
+        }
+    };
+
+    window.changeSimulationSpeed = function(delta) {
+        let newScale = globalTimeScale + delta;
+        if (newScale < 1) newScale = 1;
+        if (newScale > 10) newScale = 10;
+        if (newScale === globalTimeScale) return;
+        globalTimeScale = newScale;
+        document.getElementById('timeScaleDisplay').innerText = globalTimeScale + "x";
+        ships.forEach(ship => {
+            const data = ship.gameData;
+            if (data.baseSpeed > 0) {
+                if (data.type === 'aircraft') data.speed = calculateSpeedFromKph(data.baseSpeed);
+                else data.speed = calculateSpeedPerFrame(data.baseSpeed);
+            }
+        });
+    };
+
+    window.toggleSonarVisual = function(checkbox) {
+        isSonarVisualEnabled = checkbox.checked;
+        if (selectedShip && sonarRangeNode) {
+            sonarRangeNode.s('3d.visible', isSonarVisualEnabled);
+            if (isSonarVisualEnabled) {
+                lastUpdateParams = { id: null };
+                checkAndUpdateSonarModel(selectedShip);
+            }
+        }
+    };
+
+    window.toggleTargetMark = function(checkbox) {
+        isTargetMarkEnabled = checkbox.checked;
+
+        if (!isTargetMarkEnabled) {
+            ships.forEach(ship => {
+                ship.s('shape3d.blend', null);
+            });
+        } else {
+            if (selectedShip) {
+                updateTargetMarkings(selectedShip);
+            }
+        }
+    };
+
+    window.toggleWorldGrid = function(checkbox) {
+        if (!worldGridNode) {
+            ht.Default.setImage('gridTexture', createGridTexture());
+
+            worldGridNode = new ht.Node();
+            worldGridNode.setName('SeaGrid');
+
+            // 缩小网格尺寸以配合跟随逻辑，减小大坐标下的精度抖动
+            const GRID_EXTENT = 50000 * UNIT_SCALE; 
+            worldGridNode.s3(GRID_EXTENT, 1, GRID_EXTENT);
+
+            // 保持稍微抬高一点点，防止和海面重叠闪烁
+            worldGridNode.p3(0, WATER_LEVEL + 0.1 * UNIT_SCALE, 0);
+
+            const uvScale = GRID_EXTENT / (50 * UNIT_SCALE);
+
+            worldGridNode.s({
+                'shape3d': 'plane',
+
+                'shape3d.image': 'gridTexture',
+                'shape3d.uv.scale': [uvScale, uvScale],
+                'shape3d.transparent': true,
+
+                'shape3d.reverse.cull': false,
+
+                '3d.movable': false,
+                '3d.selectable': false,
+                '3d.light': false,
+                '3d.visible': false
+            });
+
+            dataModel.add(worldGridNode);
+        }
+        worldGridNode.s('3d.visible', checkbox.checked);
+    };
+
+    window.toggleCommVisual = function(checkbox) {
+        isCommVisualEnabled = checkbox.checked;
+        CommSystem.update();
+    };
+
+    window.changeTrajectoryMode = function(mode) {
+        trajectoryDisplayMode = mode;
+        updateTrajectoryVisuals();   // ← 立即刷新
+    };
+
+    window.changeModelScale = function(val) {
+        const scale = parseInt(val);
+        globalModelScale = scale;
+        ships.forEach(ship => {
+            const data = ship.gameData;
+            const base = data.baseScale;
+            if (base) {
+                ship.s3(base[0] * scale, base[1] * scale, base[2] * scale);
+                if (data.category === 'surface') {
+                    const newHeight = data.baseHeight * scale;
+                    const pos = ship.p3();
+                    ship.p3(pos[0], newHeight, pos[2]);
+                    data.minY = newHeight;
+                    data.maxY = newHeight;
+                    if (data.target) data.target.y = newHeight;
+                }
+            }
+        });
+    };
+
+    // 新增：更新合并后的载具详细面板
+    function updateCombinedPanel(ship) {
+        // const panel = document.getElementById('vehicleDetailPanel');
+        //
+        // // 如果 ship 为空，或者在故事模式下该 ship 未激活，则隐藏面板
+        // if (!ship || (isStoryMode && !ship.gameData.isActive)) {
+        //     panel.style.display = 'none';
+        //     return;
+        // }
+        //
+        // panel.style.display = 'flex';
+        // const data = ship.gameData;
+        // const pos = ship.p3();
+        //
+        // // 头部基础信息
+        // document.getElementById('vd-name').innerText = ship.getName();
+        // document.getElementById('vd-name').style.color = data.fleetColor;
+        //
+        // // --- 修复点：显示 gameData.id 而不是内部 ID ---
+        // // 原代码: document.getElementById('vd-id').innerText = `ID: ${ship.getId()}`;
+        // document.getElementById('vd-id').innerText = `ID: ${data.id || ship.getId()}`;
+        //
+        // document.getElementById('vd-pos').innerText = `(${ (pos[0]/UNIT_SCALE).toFixed(0) }, ${ (pos[1]/UNIT_SCALE).toFixed(0) }, ${ (pos[2]/UNIT_SCALE).toFixed(0) })`;
+        //
+        // let distStr = "--";
+        // let destStr = "--, --, --";
+        // let currentTarget = ship.gameData.displayTarget || data.target;
+        //
+        // if (currentTarget) {
+        //     destStr = `(${ (currentTarget.x/UNIT_SCALE).toFixed(0) }, ${ (currentTarget.y/UNIT_SCALE).toFixed(0) }, ${ (currentTarget.z/UNIT_SCALE).toFixed(0) })`;
+        //     const dx = currentTarget.x - pos[0];
+        //     const dy = currentTarget.y - pos[1];
+        //     const dz = currentTarget.z - pos[2];
+        //     const dist = Math.sqrt(dx*dx + dy*dy + dz*dz);
+        //     distStr = (dist/UNIT_SCALE).toFixed(0);
+        // }
+        // document.getElementById('vd-dest').innerText = destStr;
+        // document.getElementById('vd-dist').innerText = distStr;
+        //
+        // //声呐列表更新
+        // document.getElementById('vd-sonar-range').innerText = (data.detectionRange / UNIT_SCALE).toFixed(0);
+        // const sonarListDiv = document.getElementById('vd-sonar-list');
+        // sonarListDiv.innerHTML = '';
+        // const detectedMap = data.lastFrameDetected;
+        // if (detectedMap.size === 0) {
+        //     sonarListDiv.innerHTML = '<div style="text-align:center; color:#555; margin-top:10px;">-- 范围内无目标 --</div>';
+        // } else {
+        //     detectedMap.forEach((info, id) => {
+        //         const item = document.createElement('div');
+        //         item.className = 'sonar-item';
+        //         const distM = (info.dist / UNIT_SCALE).toFixed(0);
+        //         const relationClass = info.relation === 'hostile' ? 'relation-foe' : 'relation-friend';
+        //         const relationText = info.relation === 'hostile' ? '敌' : '友';
+        //         item.innerHTML = `<div><span class="${relationClass}">${relationText}</span><span>${info.name}</span></div><span>${distM} m</span>`;
+        //         sonarListDiv.appendChild(item);
+        //     });
+        // }
+        // // 声呐列表更新
+        const panel = document.getElementById('vehicleDetailPanel');
+
+        if (!ship || (isStoryMode && !ship.gameData.isActive)) {
+            panel.style.display = 'none';
+            return;
+        }
+
+        panel.style.display = 'flex';
+        const data = ship.gameData;
+        const pos = ship.p3();
+
+        // 头部基础信息：船名前加舰队颜色点
+        const fleetColor = data.fleetColor;
+        document.getElementById('vd-name').innerHTML = `<span style="color:${fleetColor}; font-size:18px; margin-right:6px;">●</span>${ship.getName()}`;
+        document.getElementById('vd-name').style.color = fleetColor;
+
+        document.getElementById('vd-id').innerText = `ID: ${data.id || ship.getId()}`;
+        document.getElementById('vd-pos').innerText = `(${ (pos[0]/UNIT_SCALE).toFixed(0) }, ${ (pos[1]/UNIT_SCALE).toFixed(0) }, ${ (pos[2]/UNIT_SCALE).toFixed(0) })`;
+
+        let distStr = "--";
+        let destStr = "--, --, --";
+        let currentTarget = ship.gameData.displayTarget || data.target;
+
+        if (currentTarget) {
+            destStr = `(${ (currentTarget.x/UNIT_SCALE).toFixed(0) }, ${ (currentTarget.y/UNIT_SCALE).toFixed(0) }, ${ (currentTarget.z/UNIT_SCALE).toFixed(0) })`;
+            const dx = currentTarget.x - pos[0];
+            const dy = currentTarget.y - pos[1];
+            const dz = currentTarget.z - pos[2];
+            const dist = Math.sqrt(dx*dx + dy*dy + dz*dz);
+            distStr = (dist/UNIT_SCALE).toFixed(0);
+        }
+        document.getElementById('vd-dest').innerText = destStr;
+        document.getElementById('vd-dist').innerText = distStr;
+
+        // 声呐列表更新：每个目标前加颜色点，并在"友/敌"与名字间加点
+        document.getElementById('vd-sonar-range').innerText = (data.detectionRange / UNIT_SCALE).toFixed(0);
+        const sonarListDiv = document.getElementById('vd-sonar-list');
+        sonarListDiv.innerHTML = '';
+        const detectedMap = data.lastFrameDetected;
+        if (detectedMap.size === 0) {
+            sonarListDiv.innerHTML = '<div style="text-align:center; color:#555; margin-top:10px;">-- 范围内无目标 --</div>';
+        } else {
+            detectedMap.forEach((info, id) => {
+                const targetShip = ships.find(s => s.getId() === id);
+                const targetColor = targetShip ? targetShip.gameData.fleetColor : '#888';
+
+                const item = document.createElement('div');
+                item.className = 'sonar-item';
+                const distM = (info.dist / UNIT_SCALE).toFixed(0);
+                const relationClass = info.relation === 'hostile' ? 'relation-foe' : 'relation-friend';
+                const relationText = info.relation === 'hostile' ? '敌' : '友';
+
+                // 格式：目标颜色点 + 友/敌 + 目标颜色点 + 名字
+                item.innerHTML = `
+                <div>
+                    <span class="${relationClass}">${relationText}</span>
+                    <span style="color:${targetColor}; font-size:16px; margin:0 4px;">●</span>
+                    <span>${info.name}</span>
+                </div>
+                <span>${distM} m</span>
+            `;
+                sonarListDiv.appendChild(item);
+            });
+        }
+
+        // 通信列表更新
+        document.getElementById('vd-comm-range').innerText = (data.commRange / UNIT_SCALE).toFixed(0);
+        const commListDiv = document.getElementById('vd-comm-list');
+        commListDiv.innerHTML = '';
+
+        if (!CommSystem.isCapable(ship)) {
+            commListDiv.innerHTML = '<div style="text-align:center; color:#555; margin-top:10px;">-- 非通信节点 --</div>';
+        } else {
+            const myFleetId = data.fleetId;
+            const validTargets = [];
+            ships.forEach(target => {
+                if (target === ship) return;
+                if (target.gameData.fleetId !== myFleetId) return;
+                // isActive 判断
+                if (isStoryMode && !target.gameData.isActive) return;
+
+                if (CommSystem.canCommunicate(ship, target)) { validTargets.push(target); }
+            });
+
+            if (validTargets.length === 0) {
+                commListDiv.innerHTML = '<div style="text-align:center; color:#888; margin-top:10px;">-- 链路中断 --</div>';
+            } else {
+                validTargets.forEach(t => {
+                    const dist = ht.Default.getDistance(pos, t.p3());
+                    const item = document.createElement('div');
+                    item.className = 'comm-item';
+                    item.innerHTML = `<span>${t.getName()}</span> <span>${(dist / UNIT_SCALE).toFixed(0)} m</span>`;
+                    commListDiv.appendChild(item);
+                });
+            }
+        }
+    }
+
+    let lastUpdateParams = { id: null, y: null, radius: null };
+
+    function checkAndUpdateSonarModel(ship) {
+        if (!ship || !sonarRangeNode) return;
+        const data = ship.gameData;
+        const radius = data.detectionRange;
+        const shipPos = ship.p3();
+        const currentY = shipPos[1];
+        let sphereY = currentY;
+        if (data.category === 'surface' || data.category === 'air') { sphereY = 0; }
+        sonarRangeNode.p3(shipPos[0], sphereY, shipPos[2]);
+        let cutoffY = 0 - sphereY;
+        if (lastUpdateParams.id === ship.getId() && Math.abs(lastUpdateParams.cutoffY - cutoffY) < 1 && lastUpdateParams.radius === radius) { return; }
+        lastUpdateParams = { id: ship.getId(), cutoffY: cutoffY, radius: radius };
+        updateDynamicSonarModel(radius, cutoffY);
+        sonarRangeNode.s3(radius * 2, radius * 2, radius * 2);
+    }
+
+    function updateTrajectoryVisuals() {
+        // 先隐藏所有轨迹
+        if (historyVisualNode) historyVisualNode.s('3d.visible', false);
+        if (projectedVisualNode) projectedVisualNode.s('3d.visible', false);
+
+        trajectoryLines.forEach(trail => {
+            if (trail.historyNode) trail.historyNode.s('3d.visible', false);
+            if (trail.projectedNode) trail.projectedNode.s('3d.visible', false);
+        });
+
+        if (trajectoryDisplayMode === 'none') return;
+
+        const shouldShow = (ship) => {
+            if (isStoryMode && !ship.gameData.isActive) return false;
+            return true;
+        };
+
+        if (trajectoryDisplayMode === 'selected' && selectedShip) {
+            if (!shouldShow(selectedShip)) return;
+
+            const data = selectedShip.gameData;
+            const currentPos = selectedShip.p3();
+
+            // 历史轨迹：固定灰色
+            let historyHtPoints = [];
+            if (data.historyPoints && data.historyPoints.length > 0) {
+                const visibleHistory = data.historyPoints.filter(p => p.t <= currentRenderTime);
+                visibleHistory.sort((a, b) => a.t - b.t);
+
+                // ✅ 修复：对水面舰艇，重新计算所有历史点的Y坐标
+                historyHtPoints = visibleHistory.map(p => {
+                    let adjustedY = p.y;
+                    if (selectedShip.gameData.category === 'surface') {
+                        adjustedY = selectedShip.gameData.baseHeight * globalModelScale;
+                    }
+                    return { x: p.x, y: p.z, e: adjustedY };
+                });
+
+                historyHtPoints.push({ x: currentPos[0], y: currentPos[2], e: currentPos[1] });
+                historyVisualNode.setPoints(historyHtPoints);
+                historyVisualNode.s({
+                    'shape.border.color': HISTORY_TRAIL_COLOR,
+                    'shape.border.width': 4
+                });
+                historyVisualNode.s('3d.visible', true);
+            }
+
+            // 预测轨迹：保持创建时的自身颜色（不动态改）
+            let projectedHtPoints = [{ x: currentPos[0], y: currentPos[2], e: currentPos[1] }];
+
+            if (isStoryMode && data.storyKeyframes && data.storyKeyframes.length > 1) {
+                const currentAbs = globalStartTime + currentRenderTime;
+                const futureKfs = data.storyKeyframes.filter(kf => kf.t >= currentAbs);
+                if (futureKfs.length > 1) {
+                    // ✅ 修复：对水面舰艇，重新计算未来关键帧的Y坐标
+                    const adjustedFutureKfs = futureKfs.map(kf => {
+                        let adjustedY = kf.y;
+                        if (selectedShip.gameData.category === 'surface') {
+                            adjustedY = selectedShip.gameData.baseHeight * globalModelScale;
+                        }
+                        return { x: kf.x, y: kf.z, e: adjustedY };
+                    });
+                    projectedHtPoints.push(...adjustedFutureKfs);
+                } else if (futureKfs.length === 1) {
+                    let adjustedY = futureKfs[0].y;
+                    if (selectedShip.gameData.category === 'surface') {
+                        adjustedY = selectedShip.gameData.baseHeight * globalModelScale;
+                    }
+                    projectedHtPoints.push({ x: futureKfs[0].x, y: futureKfs[0].z, e: adjustedY });
+                }
+            } else {
+                let targetToShow = data.displayTarget || data.target;
+                if (targetToShow) {
+                    // ✅ 修复：目标点Y坐标也要调整
+                    let targetY = targetToShow.y;
+                    if (selectedShip.gameData.category === 'surface') {
+                        targetY = selectedShip.gameData.baseHeight * globalModelScale;
+                    }
+                    projectedHtPoints.push({ x: targetToShow.x, y: targetToShow.z, e: targetY });
+                }
+            }
+
+            if (projectedHtPoints.length > 1) {
+                projectedVisualNode.setPoints(projectedHtPoints);
+                projectedVisualNode.s({
+                    'shape.border.color': selectedShip.gameData.fleetColor + 'AA',
+                    'shape.border.width': 3,
+                    'shape.border.pattern': [10, 10]
+                });
+                projectedVisualNode.s('3d.visible', true);
+            }
+        }
+        else if (trajectoryDisplayMode === 'all') {
+            ships.forEach(ship => {
+                if (!shouldShow(ship)) return;
+
+                const data = ship.gameData;
+                const trail = trajectoryLines.get(ship.getId());
+                if (!trail) return;
+
+                const currentPos = ship.p3();
+
+                // 历史轨迹：固定灰色
+                let historyHtPoints = [];
+                if (data.historyPoints && data.historyPoints.length > 0) {
+                    const visibleHistory = data.historyPoints.filter(p => p.t <= currentRenderTime);
+                    visibleHistory.sort((a, b) => a.t - b.t);
+
+                    // ✅ 修复：对水面舰艇，重新计算所有历史点的Y坐标
+                    // 🔴 关键修正：使用 ship 而不是 selectedShip
+                    historyHtPoints = visibleHistory.map(p => {
+                        let adjustedY = p.y;
+                        if (ship.gameData.category === 'surface') {  // ← 修正：改为 ship
+                            adjustedY = ship.gameData.baseHeight * globalModelScale;  // ← 修正：改为 ship
+                        }
+                        return { x: p.x, y: p.z, e: adjustedY };
+                    });
+
+                    historyHtPoints.push({ x: currentPos[0], y: currentPos[2], e: currentPos[1] });
+                    trail.historyNode.setPoints(historyHtPoints);
+                    trail.historyNode.s({
+                        'shape.border.color': HISTORY_TRAIL_COLOR,
+                        'shape.border.width': 2
+                    });
+                    trail.historyNode.s('3d.visible', true);
+                }
+
+                // 预测轨迹：保持创建时的自身颜色（不动态改）
+                let projectedHtPoints = [{ x: currentPos[0], y: currentPos[2], e: currentPos[1] }];
+
+                if (isStoryMode && data.storyKeyframes && data.storyKeyframes.length > 1) {
+                    const currentAbs = globalStartTime + currentRenderTime;
+                    const futureKfs = data.storyKeyframes.filter(kf => kf.t >= currentAbs);
+                    if (futureKfs.length > 1) {
+                        // ✅ 修复：对水面舰艇，重新计算未来关键帧的Y坐标
+                        // 🔴 关键修正：使用 ship 而不是 selectedShip
+                        const adjustedFutureKfs = futureKfs.map(kf => {
+                            let adjustedY = kf.y;
+                            if (ship.gameData.category === 'surface') {  // ← 修正：改为 ship
+                                adjustedY = ship.gameData.baseHeight * globalModelScale;  // ← 修正：改为 ship
+                            }
+                            return { x: kf.x, y: kf.z, e: adjustedY };
+                        });
+                        projectedHtPoints.push(...adjustedFutureKfs);
+                    } else if (futureKfs.length === 1) {
+                        // ✅ 修复：单个关键帧也要调整Y坐标
+                        // 🔴 关键修正：使用 ship 而不是 selectedShip
+                        let adjustedY = futureKfs[0].y;
+                        if (ship.gameData.category === 'surface') {  // ← 修正：改为 ship
+                            adjustedY = ship.gameData.baseHeight * globalModelScale;  // ← 修正：改为 ship
+                        }
+                        projectedHtPoints.push({ x: futureKfs[0].x, y: futureKfs[0].z, e: adjustedY });
+                    }
+                } else {
+                    let targetToShow = data.displayTarget || data.target;
+                    if (targetToShow) {
+                        // ✅ 修复：目标点Y坐标也要调整
+                        // 🔴 关键修正：使用 ship 而不是 selectedShip
+                        let targetY = targetToShow.y;
+                        if (ship.gameData.category === 'surface') {  // ← 修正：改为 ship
+                            targetY = ship.gameData.baseHeight * globalModelScale;  // ← 修正：改为 ship
+                        }
+                        projectedHtPoints.push({ x: targetToShow.x, y: targetToShow.z, e: targetY });
+                    }
+                }
+
+                if (projectedHtPoints.length > 1) {
+                    trail.projectedNode.setPoints(projectedHtPoints);
+                    trail.projectedNode.s('3d.visible', true);
+                }
+            });
+        }
+    }
+
+    function initSelectionListener() {
+        const sm = dataModel.getSelectionModel();
+        sm.addSelectionChangeListener((e) => {
+            const datas = sm.getSelection();
+            if (datas.size() > 0) {
+                const node = datas.get(0);
+                if (ships.includes(node)) {
+                    selectedShip = node;
+                    updateCombinedPanel(node);
+                    if (isTargetMarkEnabled) { updateTargetMarkings(node); }
+                    if (sonarRangeNode) {
+                        sonarRangeNode.s('3d.visible', isSonarVisualEnabled);
+                        lastUpdateParams = { id: null };
+                        checkAndUpdateSonarModel(node);
+                    }
+                    updateTrajectoryVisuals();
+                    if (isCommVisualEnabled) {
+                        CommSystem.update();
+                    }
+                } else {
+                    selectedShip = null;
+                    updateCombinedPanel(null);
+                    if (sonarRangeNode) sonarRangeNode.s('3d.visible', false);
+                    if (isTargetMarkEnabled) {
+                        ships.forEach(ship => {
+                            ship.s('shape3d.blend', null);
+                        });
+                    }
+                    if (isCommVisualEnabled) {
+                        CommSystem.update();
+                    }
+                }
+            } else {
+                selectedShip = null;
+                updateCombinedPanel(null);
+                if (sonarRangeNode) sonarRangeNode.s('3d.visible', false);
+                if (isTargetMarkEnabled) {
+                    ships.forEach(ship => {
+                        ship.s('shape3d.blend', null);
+                    });
+                }
+                if (isCommVisualEnabled) {
+                    CommSystem.update();
+                }
+            }
+        });
+    }
+
+    function createEnvironment() {
+        seaSurface = new ht.Node();
+        seaSurface.setName('Infinite Sea');
+        seaSurface.s3(WORLD_SIZE, 1, WORLD_SIZE);
+        seaSurface.p3(0, WATER_LEVEL, 0);
+        seaSurface.s({
+            'shape3d': 'plane', 'shape3d.image': 'waterTexture',
+            'shape3d.uv.scale': [5000, 5000],
+            'shape3d.transparent': true, 'shape3d.opacity': 0.6, 'shape3d.reverse.cull': true,
+            'shape3d.light': true, '3d.movable': false, '3d.selectable': false
+        });
+        dataModel.add(seaSurface);
+        seaBed = new ht.Node();
+        seaBed.setName('Deep Sea Bed');
+        
+        // 修正：缩小海底尺寸以避免大坐标抖动，并配合相机跟随
+        const BED_SIZE = 250000 * UNIT_SCALE;
+        seaBed.s3(BED_SIZE, 1, BED_SIZE);
+        seaBed.p3(0, SEA_BED_LEVEL, 0);
+        
+        // 保持纹理密度一致：原密度 = WORLD_SIZE / 2000 = 500 * UNIT_SCALE
+        // 新 UV = BED_SIZE / (500 * UNIT_SCALE) = 100
+        const bedUvScale = BED_SIZE / (500 * UNIT_SCALE);
+
+        seaBed.s({
+            'shape3d': 'plane', 'shape3d.image': 'sandTexture',
+            'shape3d.uv.scale': [bedUvScale, bedUvScale],
+            'shape3d.reverse.cull': true, 'all.light': false, '3d.movable': false, '3d.selectable': false
+        });
+        dataModel.add(seaBed);
+    }
+
+    // --- 核心重构：时间轴与游戏循环逻辑 ---
+    function handleTimelineHover(e) {
+        // --- 修改点：计算基准 ---
+        const baseTime = isStoryMode ? storyDuration : maxSimulationTime;
+
+        if (baseTime <= 0) return;
+
+        const box = document.getElementById('timelineTrackBox').getBoundingClientRect();
+        const offsetX = e.clientX - box.left;
+        const percent = Math.max(0, Math.min(1, offsetX / box.width));
+
+        const hoverTime = percent * baseTime;
+
+        const tooltip = document.getElementById('timelineTooltip');
+        tooltip.style.display = 'block';
+        tooltip.style.left = offsetX + 'px';
+        tooltip.innerText = formatSimTime(hoverTime);
+    }
+
+    function hideTimelineTooltip() {
+        document.getElementById('timelineTooltip').style.display = 'none';
+    }
+
+    // 新增：彻底删除指定时间之后的日志（用于回跳时清理）
+    function removeFutureLogs(time) {
+        const logContent = document.getElementById('logContent');
+        const entries = Array.from(logContent.getElementsByClassName('log-entry'));
+
+        // 从后往前遍历，删除所有时间戳大于目标时间的日志
+        for (let i = entries.length - 1; i >= 0; i--) {
+            const entry = entries[i];
+            const timestamp = parseFloat(entry.getAttribute('data-timestamp'));
+            if (!isNaN(timestamp) && timestamp > time) {
+                entry.remove();
+            }
+        }
+    }
+
+    // 新增：重置所有探测器的内部状态（避免回跳时触发错误的 Lost/Found）
+    function resetDetectionState() {
+        ships.forEach(ship => {
+            if (ship.gameData && ship.gameData.lastFrameDetected) {
+                ship.gameData.lastFrameDetected.clear();
+            }
+        });
+    }
+
+    // 新增：快速模拟时间段内的探测事件 (步进 1000ms)
+    function simulateIntermediateEvents(fromTime, toTime) {
+        const step = 1000;
+        let simTime = fromTime + step;
+
+        while (simTime <= toTime) {
+            currentRenderTime = simTime;
+            ships.forEach(ship => {
+                updateShipStoryPosition(ship, simTime, true);  // ✅ 强制 true，确保模拟不添加点
+            });
+            updateDetectionSystem(false);
+            simTime += step;
+        }
+        // ✅ 新增：模拟结束后，重置所有 lastHistoryPos 到最终位置
+        ships.forEach(ship => {
+            const pos = ship.p3();
+            ship.gameData.lastHistoryPos = { x: pos[0], y: pos[1], z: pos[2] };
+        });
+    }
+
+    function handleTimelineClick(e) {
+        const baseTime = isStoryMode ? storyDuration : maxSimulationTime;
+        if (baseTime <= 0) return;
+
+        const box = document.getElementById('timelineTrackBox').getBoundingClientRect();
+        const offsetX = e.clientX - box.left;
+        let percent = Math.max(0, Math.min(1, offsetX / box.width));
+
+        const targetTime = percent * baseTime;
+
+        if (isStoryMode) {
+            if (targetTime < currentRenderTime) {
+                removeFutureLogs(targetTime);
+                resetDetectionState();
+                skipHistoryAdd = true;  // ✅ 全局标志
+                ships.forEach(ship => updateShipStoryPosition(ship, targetTime));  // 无参数
+                skipHistoryAdd = false;
+
+                // ✅ 强制重置 lastHistoryPos
+                ships.forEach(ship => {
+                    const pos = ship.p3();
+                    ship.gameData.lastHistoryPos = { x: pos[0], y: pos[1], z: pos[2] };
+                });
+
+                updateDetectionSystem(true);
+            } else {
+                // Forward Jump
+                simulateIntermediateEvents(currentRenderTime, targetTime);
+            }
+            currentRenderTime = targetTime;
+            filterLogsByTime(currentRenderTime);
+            updateVehiclePanelData();
+            updateTrajectoryVisuals();
+            // 新增：更新VHF面板
+            updateVHFPanel(currentRenderTime);
+        } else {
+            // 非故事模式（不变）
+            currentRenderTime = targetTime;
+            if (percent > 0.99) {
+                isReplayMode = false;
+                currentRenderTime = maxSimulationTime;
+                restoreLiveState();
+                filterLogsByTime(currentRenderTime);
+            } else {
+                isReplayMode = true;
+                filterLogsByTime(currentRenderTime);
+                updateShipPositionsForReplay(currentRenderTime);
+            }
+        }
+
+        updateTimelineUI();
+    }
+
+    // 新增：恢复直播状态的函数
+    function restoreLiveState() {
+        ships.forEach(ship => {
+            const data = ship.gameData;
+            // 恢复位置
+            if (data.livePos) {
+                ship.p3(data.livePos.x, data.livePos.y, data.livePos.z);
+                // 恢复朝向 (如果有目标)
+                if (data.target) {
+                    ship.lookAt([data.target.x, data.target.y, data.target.z], data.lookDirection);//！！！！！！！lookAt可能有覆盖关系
+                }
+            }
+            // 清除回放时的临时目标
+            data.displayTarget = null;
+        });
+
+        // 强制刷新所有面板数据以显示最新状态
+        updateVehiclePanelData();
+        updateDetectionSystem(false); // 允许记录日志
+        updateTrajectoryVisuals();
+    }
+
+    function updateTimelineUI() {
+        const thumb = document.getElementById('timelineThumb');
+        const progress = document.getElementById('timelineProgress');
+        const liveBadge = document.getElementById('liveBadge');
+
+        let percent = 0;
+
+        // --- 修改点：区分故事模式与普通模式的进度计算 ---
+        if (isStoryMode) {
+            // 故事模式：基于总时长计算百分比
+            if (storyDuration > 0) {
+                percent = (currentRenderTime / storyDuration) * 100;
+            }
+            // 强制隐藏 LIVE 标签
+            liveBadge.style.opacity = 0;
+            liveBadge.classList.remove('active');
+        } else {
+            // 随机/编队模式：基于当前最大仿真时间
+            if (maxSimulationTime > 0) {
+                percent = (currentRenderTime / maxSimulationTime) * 100;
+            }
+            // 只有在追上最新时间时才显示 LIVE
+            if (!isReplayMode) {
+                liveBadge.style.opacity = 1;
+                liveBadge.classList.add('active');
+            } else {
+                liveBadge.style.opacity = 0;
+                liveBadge.classList.remove('active');
+            }
+        }
+
+        // 边界限制
+        if (percent > 100) percent = 100;
+        if (percent < 0) percent = 0;
+
+        thumb.style.left = percent + '%';
+        progress.style.width = percent + '%';
+
+        document.getElementById('simTimeDisplay').innerText = formatSimTime(currentRenderTime);
+    }
+
+    // 回放模式下的位置插值计算
+    function updateShipPositionsForReplay(time) {
+        ships.forEach(ship => {
+            const hist = ship.gameData.historyPoints;
+            const targetHist = ship.gameData.targetHistory;
+
+            if (!hist || hist.length === 0) return;
+
+            // 1. 还原位置 (Position Interpolation)
+            let idx = -1;
+            for (let i = 0; i < hist.length; i++) {
+                if (hist[i].t > time) {
+                    idx = i;
+                    break;
+                }
+            }
+
+            if (idx === -1) {
+                const last = hist[hist.length - 1];
+                let y = last.y;
+                if (ship.gameData.category === 'surface') {
+                    y = ship.gameData.baseHeight * globalModelScale;
+                }
+                ship.p3(last.x, y, last.z);
+            } else if (idx === 0) {
+                const first = hist[0];
+                let y = first.y;
+                if (ship.gameData.category === 'surface') {
+                    y = ship.gameData.baseHeight * globalModelScale;
+                }
+                ship.p3(first.x, y, first.z);
+            } else {
+                const pA = hist[idx - 1];
+                const pB = hist[idx];
+                const timeSpan = pB.t - pA.t;
+                if (timeSpan <= 0) {
+                    ship.p3(pA.x, pA.y, pA.z);
+                } else {
+                    const ratio = (time - pA.t) / timeSpan;
+                    const x = pA.x + (pB.x - pA.x) * ratio;
+                    let y = pA.y + (pB.y - pA.y) * ratio;
+                    const z = pA.z + (pB.z - pA.z) * ratio;
+
+                    // ✅ 修复：水面舰艇的Y坐标根据当前缩放重新计算
+                    if (ship.gameData.category === 'surface') {
+                        y = ship.gameData.baseHeight * globalModelScale;
+                    }
+
+                    ship.p3(x, y, z);
+                }
+            }
+
+            // 2. 还原目标点 (Restore Target)
+            // 查找在当前时间点生效的目标（即最后一个开始时间 <= 当前时间的目标）
+            let activeTarget = null;
+            if (targetHist && targetHist.length > 0) {
+                for (let i = targetHist.length - 1; i >= 0; i--) {
+                    if (targetHist[i].t <= time) {
+                        activeTarget = targetHist[i].target;
+                        break;
+                    }
+                }
+            }
+            // 将还原的历史目标临时存储，供面板和轨迹使用
+            ship.gameData.displayTarget = activeTarget;
+
+            // 3. 还原朝向 (Restore Orientation)
+            if (activeTarget) {
+                ship.lookAt([activeTarget.x, activeTarget.y, activeTarget.z], ship.gameData.lookDirection);
+            }
+        });
+
+        // 关键修复：在回放设置完所有船位置后，强制刷新面板数据和检测系统
+        updateVehiclePanelData();
+        updateDetectionSystem(true); // true 表示是回放模式，不写新日志
+    }
+
+    function startGameLoop() {
+        lastFrameTimestamp = performance.now();
+        document.getElementById('simTimeDisplay').innerText = formatSimTime(0);
+
+        function update(timestamp) {
+            if (!lastFrameTimestamp) lastFrameTimestamp = timestamp;
+            const deltaTime = timestamp - lastFrameTimestamp;
+            lastFrameTimestamp = timestamp;
+
+            if (!isPaused) {
+                const scaledDelta = deltaTime * globalTimeScale;
+
+                // --- 修改点：完全分离故事模式与普通模式的循环逻辑 ---
+                if (isStoryMode) {
+                    // 1. 时间推进
+                    currentRenderTime += scaledDelta;
+
+                    // 2. 结束检查 (播放完成后停留在最后)
+                    if (currentRenderTime >= storyDuration) {
+                        currentRenderTime = storyDuration;
+                        // 可以选择自动暂停: isPaused = true; document.getElementById('mainPlayBtn').innerText = "▶";
+                    }
+
+                    // 3. 物理与逻辑更新
+                    ships.forEach(ship => {
+                        updateShipStoryPosition(ship, currentRenderTime,false);
+                    });
+
+                    // 4. 实时刷新系统 (允许生成日志)
+                    updateDetectionSystem(false);
+                    updateVehiclePanelData();
+
+                    // 5. 更新VHF面板
+                    updateVHFPanel(currentRenderTime);
+
+                    // 6. 确保日志面板跟随时间滚动/过滤
+                    filterLogsByTime(currentRenderTime);
+
+                } else {
+                    // --- 原有的随机/编队模式逻辑 (保持不变) ---
+                    if (!isReplayMode) {
+                        maxSimulationTime += scaledDelta;
+                        currentRenderTime = maxSimulationTime;
+                        ships.forEach(ship => { moveShip(ship, maxSimulationTime); });
+                        updateDetectionSystem(false);
+                        updateVehiclePanelData();
+                    } else {
+                        currentRenderTime += scaledDelta;
+                        filterLogsByTime(currentRenderTime);
+                        if (currentRenderTime >= maxSimulationTime) {
+                            currentRenderTime = maxSimulationTime;
+                            isReplayMode = false;
+                            restoreLiveState();
+                            filterLogsByTime(currentRenderTime);
+                        } else {
+                            updateShipPositionsForReplay(currentRenderTime);
+                        }
+                    }
+                }
+
+                updateTimelineUI();
+            }
+
+            // 视觉相关更新 (每帧都执行，与暂停无关)
+            if (selectedShip && sonarRangeNode && isSonarVisualEnabled) {
+                checkAndUpdateSonarModel(selectedShip);
+            }
+            CommSystem.update();
+            updateTrajectoryVisuals();
+            updateCamera();
+
+            requestAnimationFrame(update);
+        }
+        requestAnimationFrame(update);
+    }
+
+    // 修改 moveShip：增加时间戳记录
+    function moveShip(ship, currentTime) {
+        // --- 模式判断 ---
+        if (isStoryMode) {
+            updateShipStoryPosition(ship, currentTime,false);
+            return;
+        }
+
+        // --- 以下为原有的随机/Formation模式逻辑，保持不变 ---
+        const data = ship.gameData;
+        if (data.baseSpeed === 0) return;
+
+        const currentPos = ship.p3();
+        const target = data.target;
+
+        const distFromLastHist = Math.sqrt(
+            (currentPos[0] - data.lastHistoryPos.x)**2 +
+            (currentPos[1] - data.lastHistoryPos.y)**2 +
+            (currentPos[2] - data.lastHistoryPos.z)**2
+        );
+        if (distFromLastHist > 20 * UNIT_SCALE) {
+            data.historyPoints.push({ x: currentPos[0], y: currentPos[1], z: currentPos[2], t: currentTime });
+            data.lastHistoryPos = { x: currentPos[0], y: currentPos[1], z: currentPos[2] };
+        }
+
+        const dx = target.x - currentPos[0];
+        const dy = target.y - currentPos[1];
+        const dz = target.z - currentPos[2];
+        const dist = Math.sqrt(dx * dx + dy * dy + dz * dz);
+
+        if (dist < 10 * UNIT_SCALE) {
+            if (simulationMode === 'random') {
+                const newTarget = getRandomPosition(currentPos[1], data.minY, data.maxY);
+                data.target = newTarget;
+                if (!data.targetHistory) data.targetHistory = [];
+                data.targetHistory.push({ t: currentTime, target: {x: newTarget.x, y: newTarget.y, z: newTarget.z} });
+            }
+            data.livePos = { x: currentPos[0], y: currentPos[1], z: currentPos[2] };
+            return;
+        }
+
+        const nx = dx / dist; const ny = dy / dist; const nz = dz / dist;
+        const nextX = currentPos[0] + nx * data.speed;
+        const nextY = currentPos[1] + ny * data.speed;
+        const nextZ = currentPos[2] + nz * data.speed;
+
+        let collision = false;
+        let collisionSource = null;
+
+        for (let otherShip of ships) {
+            if (otherShip === ship) continue;
+            if (Math.abs(otherShip.p3()[1] - currentPos[1]) > 50 * UNIT_SCALE) continue;
+            const ox = otherShip.p3()[0]; const oz = otherShip.p3()[2];
+            const distToOther = Math.sqrt((nextX - ox)**2 + (nextZ - oz)**2);
+            const myRadius = data.radius * globalModelScale;
+            const otherRadius = otherShip.gameData.radius * globalModelScale;
+            if (distToOther < (myRadius + otherRadius + 50 * UNIT_SCALE * globalModelScale)) {
+                collision = true;
+                collisionSource = otherShip;
+                break;
+            }
+        }
+
+        if (collision && collisionSource) {
+            const cx = currentPos[0]; const cz = currentPos[2];
+            const ox = collisionSource.p3()[0]; const oz = collisionSource.p3()[2];
+            let avoidDx = cx - ox; let avoidDz = cz - oz;
+            let len = Math.sqrt(avoidDx * avoidDx + avoidDz * avoidDz);
+            if (len === 0) { avoidDx = 1; avoidDz = 0; len = 1; }
+            const repelSpeed = data.speed;
+            const repelX = cx + (avoidDx / len) * repelSpeed;
+            const repelZ = cz + (avoidDz / len) * repelSpeed;
+            ship.p3(repelX, currentPos[1], repelZ);
+
+            data.livePos = { x: repelX, y: currentPos[1], z: repelZ };
+
+            if (simulationMode === 'random') {
+                const newTarget = getRandomPosition(currentPos[1], data.minY, data.maxY);
+                data.target = newTarget;
+                if (!data.targetHistory) data.targetHistory = [];
+                data.targetHistory.push({ t: currentTime, target: {x: newTarget.x, y: newTarget.y, z: newTarget.z} });
+            }
+            if (ship.gameData.fleetId === currentObserverFleetId) {
+                document.getElementById('fleetStatus').innerText = `${ship.getName()} 正在避让...`;
+                setTimeout(() => { if (currentObserverFleetId === ship.gameData.fleetId) document.getElementById('fleetStatus').innerText = '正常巡航'; }, 1000);
+            }
+        } else {
+            ship.p3(nextX, nextY, nextZ);
+            //ship.lookAt([target.x, target.y, target.z], data.lookDirection);
+            if (data.type !== 'sonar') {
+                ship.lookAt([target.x, target.y, target.z], data.lookDirection);
+            }
+            data.livePos = { x: nextX, y: nextY, z: nextZ };
+        }
+    }
+
+    // 新增：故事模式位置更新逻辑
+    function updateShipStoryPosition(ship, relativeTime, skipAddHistory = false) {
+        const data = ship.gameData;
+        const kfs = data.storyKeyframes;
+        if (!kfs || kfs.length === 0) return;
+
+        const currentAbs = globalStartTime + relativeTime;
+
+        // 生命周期检查
+        if (currentAbs < data.startTime || currentAbs > data.endTime) {
+            if (data.isActive) {
+                data.isActive = false;
+                ship.s('3d.visible', false);
+                if (selectedShip === ship) {
+                    dataModel.getSelectionModel().clearSelection();
+                }
+            }
+            return;
+        }
+
+        if (!data.isActive) {
+            data.isActive = true;
+            ship.s('3d.visible', true);
+        }
+
+        // 终点处理
+        if (currentAbs >= kfs[kfs.length - 1].t) {
+            const last = kfs[kfs.length - 1];
+
+            // ✅ 新增：根据缩放调整水面舰艇高度
+            let adjustedY = last.y;
+            if (data.category === 'surface') {
+                adjustedY = data.baseHeight * globalModelScale;
+            }
+
+            ship.p3(last.x, adjustedY, last.z);
+            data.livePos = {x: last.x, y: adjustedY, z: last.z};
+            data.speedLabel = "0 kt";
+            data.target = { x: last.x, y: adjustedY, z: last.z };
+            return;
+        }
+
+        // 插值计算
+        let startKF = kfs[0];
+        let endKF = kfs[1];
+
+        if (kfs.length === 1) {
+            // ✅ 新增：根据缩放调整水面舰艇高度
+            let adjustedY = startKF.y;
+            if (data.category === 'surface') {
+                adjustedY = data.baseHeight * globalModelScale;
+            }
+
+            ship.p3(startKF.x, adjustedY, startKF.z);
+            data.target = { x: startKF.x, y: adjustedY, z: startKF.z };
+            return;
+        }
+
+        for (let i = 0; i < kfs.length - 1; i++) {
+            if (currentAbs >= kfs[i].t && currentAbs < kfs[i+1].t) {
+                startKF = kfs[i];
+                endKF = kfs[i+1];
+                break;
+            }
+        }
+
+        const timeSpan = endKF.t - startKF.t;
+        const ratio = timeSpan > 0 ? (currentAbs - startKF.t) / timeSpan : 0;
+
+        const currX = startKF.x + (endKF.x - startKF.x) * ratio;
+        const currY = startKF.y + (endKF.y - startKF.y) * ratio;
+        const currZ = startKF.z + (endKF.z - startKF.z) * ratio;
+
+        // ✅ 新增：根据缩放调整水面舰艇高度
+        let adjustedY = currY;
+        if (data.category === 'surface') {
+            adjustedY = data.baseHeight * globalModelScale;
+        }
+
+        ship.p3(currX, adjustedY, currZ);
+        data.livePos = {x: currX, y: adjustedY, z: currZ};
+
+        // ✅ 修复：先计算并设置调整后的目标点（在 lookAt 之前）
+        let targetY = endKF.y;
+        if (data.category === 'surface') {
+            targetY = data.baseHeight * globalModelScale;
+        }
+        data.target = { x: endKF.x, y: targetY, z: endKF.z };
+
+        if (data.type === 'sonar') {
+            // 声呐浮标特殊处理
+        } else {
+            // ✅ 修复：使用调整后的目标点进行朝向
+            ship.lookAt([data.target.x, data.target.y, data.target.z], data.lookDirection);
+        }
+
+        // 速度计算
+        const dx = (endKF.x - startKF.x) / UNIT_SCALE;
+        const dy = (endKF.y - startKF.y) / UNIT_SCALE;
+        const dz = (endKF.z - startKF.z) / UNIT_SCALE;
+        const distM = Math.sqrt(dx*dx + dy*dy + dz*dz);
+        const timeS = timeSpan / 1000;
+
+        if (timeS > 0) {
+            const speedMs = distM / timeS;
+            // 判断类型，反潜机显示 km/h
+            if (data.type === 'aircraft') {
+                const speedKmh = (speedMs * 3.6).toFixed(1);
+                data.speedLabel = `${speedKmh} km/h`;
+            } else {
+                const speedKt = (speedMs * 1.94384).toFixed(1);
+                data.speedLabel = `${speedKt} kt`;
+            }
+        } else {
+            // 静止状态也区分一下单位
+            data.speedLabel = data.type === 'aircraft' ? "0 km/h" : "0 kt";
+        }
+
+        // 历史轨迹记录
+        const lastHist = data.lastHistoryPos;
+        const distFromLast = Math.sqrt((currX - lastHist.x)**2 + (adjustedY - lastHist.y)**2 + (currZ - lastHist.z)**2);
+
+        if (skipHistoryAdd) {
+            data.lastHistoryPos = { x: currX, y: adjustedY, z: currZ };
+        } else if (distFromLast > 20 * UNIT_SCALE) {
+            data.historyPoints.push({ x: currX, y: adjustedY, z: currZ, t: relativeTime });
+            data.lastHistoryPos = { x: currX, y: adjustedY, z: currZ };
+        }
+    }
+
+    const keys = { w: false, s: false, a: false, d: false, q: false, e: false, shift: false };
+    function initKeyboardControl() {
+        const controlKeys = ['w', 'a', 's', 'd', 'q', 'e', 'shift'];
+        window.addEventListener('keydown', (e) => {
+            const key = e.key.toLowerCase();
+            if (isFollowing && controlKeys.includes(key)) stopFollowing();
+            if (controlKeys.includes(key) || e.key === 'Shift') e.stopPropagation();
+            if (keys.hasOwnProperty(key)) keys[key] = true;
+            if (e.key === 'Shift') keys.shift = true;
+        }, true);
+        window.addEventListener('keyup', (e) => {
+            const key = e.key.toLowerCase();
+            if (controlKeys.includes(key) || e.key === 'Shift') e.stopPropagation();
+            if (keys.hasOwnProperty(key)) keys[key] = false;
+            if (e.key === 'Shift') keys.shift = false;
+        }, true);
+    }
+
+    function updateCamera() {
+        if (isFollowing && followedShip) {
+            updateFollowCamera();
+        } else {
+            updateFreeCamera();
+        }
+
+        // 修复：让网格跟随相机中心移动，解决大坐标下的抖动问题
+        if (worldGridNode && worldGridNode.s('3d.visible')) {
+            const eye = graph3d.getEye();
+            const gridSize = 50 * UNIT_SCALE; // 对应 createGridTexture 的映射比例
+            const snapX = Math.floor(eye[0] / gridSize) * gridSize;
+            const snapZ = Math.floor(eye[2] / gridSize) * gridSize;
+            const currentY = worldGridNode.p3()[1];
+            
+            // 避免每帧设置，只有变化时才设置
+            const currentPos = worldGridNode.p3();
+            if (Math.abs(currentPos[0] - snapX) > 0.1 || Math.abs(currentPos[2] - snapZ) > 0.1) {
+                worldGridNode.p3(snapX, currentY, snapZ);
+            }
+        }
+
+        // 修复：让海底跟随相机移动，解决抖动问题
+        if (seaBed) {
+            const eye = graph3d.getEye();
+            // 纹理单元大小 = 500 * UNIT_SCALE (基于 createEnvironment 中的计算)
+            const texSize = 500 * UNIT_SCALE; 
+            const snapX = Math.floor(eye[0] / texSize) * texSize;
+            const snapZ = Math.floor(eye[2] / texSize) * texSize;
+            const currentY = seaBed.p3()[1];
+
+            const currentPos = seaBed.p3();
+            if (Math.abs(currentPos[0] - snapX) > 0.1 || Math.abs(currentPos[2] - snapZ) > 0.1) {
+                seaBed.p3(snapX, currentY, snapZ);
+            }
+        }
+    }
+
+    function updateFreeCamera() {
+        const eye = graph3d.getEye();
+        const center = graph3d.getCenter();
+        let speed = 5 * UNIT_SCALE;
+        if (keys.shift) speed *= 5;
+
+        let dx = center[0] - eye[0]; let dz = center[2] - eye[2];
+        const len = Math.sqrt(dx * dx + dz * dz);
+        if (len > 0.001) { dx /= len; dz /= len; } else { dx = 0; dz = -1; }
+        const rx = -dz; const rz = dx;
+
+        let moveX = 0, moveZ = 0, moveY = 0;
+        if (keys.w) { moveX += dx * speed; moveZ += dz * speed; }
+        if (keys.s) { moveX -= dx * speed; moveZ -= dz * speed; }
+        if (keys.d) { moveX += rx * speed; moveZ += rz * speed; }
+        if (keys.a) { moveX -= rx * speed; moveZ -= rz * speed; }
+        if (keys.q) { moveY += speed; }
+        if (keys.e) { moveY -= speed; }
+
+        if (moveX !== 0 || moveZ !== 0 || moveY !== 0) {
+            let nextEyeX = eye[0] + moveX;
+            let nextEyeY = eye[1] + moveY;
+            let nextEyeZ = eye[2] + moveZ;
+            let nextCenterX = center[0] + moveX;
+            let nextCenterY = center[1] + moveY;
+            let nextCenterZ = center[2] + moveZ;
+
+            if (nextEyeY < BASE_CAM_MIN_Y) { const diff = BASE_CAM_MIN_Y - nextEyeY; nextEyeY = BASE_CAM_MIN_Y; nextCenterY += diff; }
+            if (nextEyeY > BASE_CAM_MAX_Y) { const diff = BASE_CAM_MAX_Y - nextEyeY; nextEyeY = BASE_CAM_MAX_Y; nextCenterY += diff; }
+
+            graph3d.setEye([nextEyeX, nextEyeY, nextEyeZ]);
+            graph3d.setCenter([nextCenterX, nextCenterY, nextCenterZ]);
+        }
+    }
+
+    function updateFollowCamera() {
+        if (!followedShip) return;
+        const node = followedShip;
+        const pos = node.p3();
+
+        // 🌟 修复：初始值为当前平滑角度，防止停船(无法计算方向)时角度归零导致视角跳变
+        let shipYaw = currentSmoothedShipYaw;
+
+        // 🎯 修复：根据模式选择正确的目标点计算 yaw
+        // 回放模式下，原始 target 可能指向最终目的地（导致跟随朝向错误），
+        // 此时应使用 displayTarget（历史时刻的瞬时目标）
+        let targetToUse = null;
+        if (isReplayMode) {
+            if (node.gameData && node.gameData.displayTarget) {
+                targetToUse = node.gameData.displayTarget;
+            }
+        } else {
+            if (node.gameData && node.gameData.target) {
+                targetToUse = node.gameData.target;
+            }
+        }
+
+        if (targetToUse) {
+            const dx = targetToUse.x - pos[0];
+            const dz = targetToUse.z - pos[2];
+            // 只有位移足够大时才更新方向
+            if (Math.abs(dx) > 0.1 || Math.abs(dz) > 0.1) {
+                shipYaw = Math.atan2(dx, dz);
+            }
+            // 如果距离太近(停船)，不更新 shipYaw，保持 currentSmoothedShipYaw 不变
+        } else if (typeof node.getRotation === 'function') {
+            shipYaw = node.getRotation();
+        }
+
+        let diff = shipYaw - currentSmoothedShipYaw;
+        while (diff > Math.PI) diff -= 2 * Math.PI;
+        while (diff < -Math.PI) diff += 2 * Math.PI;
+        currentSmoothedShipYaw += diff * 0.02; // 0.02 为平滑系数，越小越慢
+
+        const currentAzimuth = followAzimuth + currentSmoothedShipYaw;
+        const cosEl = Math.cos(followElevation);
+        const camX = pos[0] + followDistance * Math.sin(currentAzimuth) * cosEl;
+        const camY = pos[1] + followDistance * Math.sin(followElevation);
+        const camZ = pos[2] + followDistance * Math.cos(currentAzimuth) * cosEl;
+        graph3d.setEye([camX, camY, camZ]);
+        graph3d.setCenter(pos);
+    }
+
+    function updateVehiclePanelData() {
+        let activeCount = 0;
+        let firstActiveShip = null; // 仅用于故事模式
+
+        ships.forEach(ship => {
+            if (ship.gameData.fleetId === currentObserverFleetId) {
+                const item = document.getElementById(`v-item-${ship.getId()}`);
+                if (item) {
+                    if (isStoryMode) {
+                        const isActive = ship.gameData.isActive;
+                        item.style.display = isActive ? 'flex' : 'none';
+                        if (isActive) {
+                            activeCount++;
+                            if (!firstActiveShip) firstActiveShip = ship; // ✅ 只在故事模式记录
+                        }
+                    } else {
+                        item.style.display = 'flex';
+                        activeCount++;
+                        // ✅ 删除这行: if (!firstActiveShip) firstActiveShip = ship;
+                    }
+                }
+
+                // 更新数据
+                if ((!isStoryMode || ship.gameData.isActive)) {
+                    // 更新坐标 (原逻辑)
+                    if (ship.heightDOM) {
+                        const pos = ship.p3();
+                        const label = `(${ (pos[0]/UNIT_SCALE).toFixed(0) }, ${ (pos[1]/UNIT_SCALE).toFixed(0) }, ${ (pos[2]/UNIT_SCALE).toFixed(0) })`;
+                        ship.heightDOM.innerText = label;
+                    }
+
+                    // --- 修改点：实时更新速度 ---
+                    if (ship.speedDOM) {
+                        ship.speedDOM.innerText = ship.gameData.speedLabel;
+                    }
+                }
+            }
+        });
+
+        const emptyMsg = document.getElementById('vehicleListEmptyMsg');
+        if (emptyMsg) {
+            emptyMsg.style.display = (activeCount === 0) ? 'block' : 'none';
+        }
+
+        // ✅ 智能聚焦逻辑完全包裹在 isStoryMode 内
+        if (isStoryMode && !storyCameraConfig) {
+            // 情况1: 当前没有选中任何单位,但有活跃单位出现了
+            if (!selectedShip && firstActiveShip) {
+                focusOnShipInstant(firstActiveShip);
+                dataModel.getSelectionModel().setSelection(firstActiveShip);
+            }
+            // 情况2: 当前选中的单位已经消失(不活跃),且有其他活跃单位
+            else if (selectedShip && !selectedShip.gameData.isActive && firstActiveShip) {
+                focusOnShipInstant(firstActiveShip);
+                dataModel.getSelectionModel().setSelection(firstActiveShip);
+            }
+        }
+
+        if (selectedShip) { updateCombinedPanel(selectedShip); }
+    }
+
+    function toggleFollow(ship, btn) {
+        if (isFollowing && followedShip === ship) { stopFollowing(); return; }
+        stopFollowing();
+        isFollowing = true;
+        followedShip = ship;
+
+        try {
+            const pos = ship.p3();
+            let vx, vz;
+            if (ship.gameData.target) {
+                let target = ship.gameData.target;
+                let dx = target.x - pos[0]; let dz = target.z - pos[2];
+                const dist = Math.sqrt(dx * dx + dz * dz);
+                vx = dist > 0 ? dx / dist : 0; vz = dist > 0 ? dz / dist : 1;
+            } else { vx = 0; vz = 1; }
+            const rx = vz; const rz = -vx;
+            let forwardMultiplier = 2.0; let rightOffsetVal = 200 * UNIT_SCALE;
+            if (ship.getName().includes('反潜机')) { forwardMultiplier = 4.0; rightOffsetVal = -200 * UNIT_SCALE; }
+            if (ship.gameData.type === 'sonar') { forwardMultiplier = 10.0; rightOffsetVal = 20 * UNIT_SCALE; }
+            const shipLength = ship.s3()[2];
+            const forwardOffset = Math.max(50 * UNIT_SCALE, shipLength * forwardMultiplier);
+            const heightOffset = 100 * UNIT_SCALE;
+            const camX = pos[0] + (vx * forwardOffset) + (rx * rightOffsetVal);
+            const camZ = pos[2] + (vz * forwardOffset) + (rz * rightOffsetVal);
+            const camY = pos[1] + heightOffset;
+
+            const ex = camX - pos[0]; const ey = camY - pos[1]; const ez = camZ - pos[2];
+            followDistance = Math.sqrt(ex * ex + ey * ey + ez * ez) || (300 * UNIT_SCALE);
+            const shipYaw = Math.atan2(vx, vz);
+            currentSmoothedShipYaw = shipYaw;
+            followAzimuth = Math.atan2(ex, ez) - shipYaw;
+            followElevation = Math.asin(Math.max(-1, Math.min(1, ey / followDistance)));
+            graph3d.moveCamera([camX, camY, camZ], pos, { duration: 1000 });
+        } catch (e) {
+            currentSmoothedShipYaw = 0;
+            followAzimuth = 0; followElevation = 20 * Math.PI / 180; followDistance = 800 * UNIT_SCALE;
+        }
+        if (btn) { btn.classList.add('active'); btn.innerText = '🔴 停止'; }
+    }
+
+    function stopFollowing() {
+        isFollowing = false; followedShip = null;
+        const btns = document.querySelectorAll('.btn-follow');
+        btns.forEach(b => { b.classList.remove('active'); b.innerText = '🚀 跟随'; });
+    }
+
+    function moveToTacticalView(node) {
+        const pos = node.p3();
+        let vx, vz;
+        if (node.gameData.target) {
+            let target = node.gameData.target;
+            let dx = target.x - pos[0]; let dz = target.z - pos[2];
+            const dist = Math.sqrt(dx * dx + dz * dz);
+            vx = dist > 0 ? dx / dist : 0; vz = dist > 0 ? dz / dist : 1;
+        } else { vx = 0; vz = 1; }
+        const rx = vz; const rz = -vx;
+        let forwardMultiplier = 2.0; let rightOffsetVal = 200 * UNIT_SCALE;
+        if (node.getName().includes('反潜机')) { forwardMultiplier = 4.0; rightOffsetVal = -200 * UNIT_SCALE; }
+        if (node.gameData.type === 'sonar') { forwardMultiplier = 10.0; rightOffsetVal = 20 * UNIT_SCALE; }
+        const shipLength = node.s3()[2];
+        const forwardOffset = Math.max(50 * UNIT_SCALE, shipLength * forwardMultiplier);
+        const heightOffset = 100 * UNIT_SCALE;
+        const camX = pos[0] + (vx * forwardOffset) + (rx * rightOffsetVal);
+        const camZ = pos[2] + (vz * forwardOffset) + (rz * rightOffsetVal);
+        const camY = pos[1] + heightOffset;
+        graph3d.moveCamera([camX, camY, camZ], pos, { duration: 1000 });
+    }
+
+    function setupInteraction() {
+        // 内部函数，用于监听并更新相机位置和观察中心
+        function updateCameraStats() {
+            // 1. 更新相机位置 Eye
+            const eye = graph3d.getEye();
+            if (eye) {
+                const ex = (eye[0] / UNIT_SCALE).toFixed(0);
+                const ey = (eye[1] / UNIT_SCALE).toFixed(0);
+                const ez = (eye[2] / UNIT_SCALE).toFixed(0);
+                document.getElementById('camPos').innerText = `(${ex}, ${ey}, ${ez})`;
+                updateEnvironmentMode(eye[1] > WATER_LEVEL);
+            }
+
+            // 2. 更新观察中心 Center
+            const center = graph3d.getCenter();
+            if (center) {
+                const cx = (center[0] / UNIT_SCALE).toFixed(0);
+                const cy = (center[1] / UNIT_SCALE).toFixed(0);
+                const cz = (center[2] / UNIT_SCALE).toFixed(0);
+                document.getElementById('camCenter').innerText = `(${cx}, ${cy}, ${cz})`;
+            }
+        }
+
+        updateEnvironmentMode(true);
+        // 监听相机坐标和观察中心属性变化
+        graph3d.mp((e) => {
+            // 监听 'eye' (位置移动) 和 'center' (旋转/平移视野)
+            if (e.property === 'eye' || e.property === 'center') {
+                updateCameraStats();
+            }
+        });
+
+        const initialEye = graph3d.getEye();
+        if(initialEye) {
+            // 初始化时也设置坐标
+            const x = (initialEye[0] / UNIT_SCALE).toFixed(0);
+            const y = (initialEye[1] / UNIT_SCALE).toFixed(0);
+            const z = (initialEye[2] / UNIT_SCALE).toFixed(0);
+            document.getElementById('camPos').innerText = `(${x}, ${y}, ${z})`;
+            updateEnvironmentMode(initialEye[1] > WATER_LEVEL);
+        }
+        // graph3d.mi((e) => {
+        //     if (e.kind === 'doubleClickData') { const node = e.data; stopFollowing(); moveToTacticalView(node); }
+        // });
+        // 在 setupInteraction 函数中修改 graph3d.mi 事件处理
+        graph3d.mi((e) => {
+            if (e.kind === 'doubleClickData') {
+                const node = e.data;
+                stopFollowing();
+                moveToTacticalView(node);
+            } else if (e.kind === 'doubleClickBackground') {
+                // 故事线模式双击空白处，返回初始视角
+                if (isStoryMode && storyCameraConfig) {
+                    stopFollowing(); // 停止跟随
+                    selectedShip = null; // 清除选中
+                    dataModel.getSelectionModel().clearSelection(); // 清除选择模型
+                    updateCombinedPanel(null); // 更新面板
+                    if (sonarRangeNode) sonarRangeNode.s('3d.visible', false); // 隐藏声呐范围
+
+                    // 平滑移动相机到初始位置
+                    graph3d.moveCamera([
+                        storyCameraConfig.position[0] * UNIT_SCALE,
+                        storyCameraConfig.position[1] * UNIT_SCALE,
+                        storyCameraConfig.position[2] * UNIT_SCALE
+                    ], [
+                        storyCameraConfig.lookAt[0] * UNIT_SCALE,
+                        storyCameraConfig.lookAt[1] * UNIT_SCALE,
+                        storyCameraConfig.lookAt[2] * UNIT_SCALE
+                    ], { duration: 1000 });
+                }
+            }
+        });
+
+        const graphDom = document.getElementById('graph3d');
+        graphDom.addEventListener('pointerdown', (ev) => {
+            if (!isFollowing) return;
+            isPointerDown = true;
+            lastPointerX = ev.clientX; lastPointerY = ev.clientY;
+            try { graphDom.setPointerCapture(ev.pointerId); } catch(e){}
+        });
+        graphDom.addEventListener('pointermove', (ev) => {
+            if (!isPointerDown || !isFollowing) return;
+            const dx = ev.clientX - lastPointerX;
+            const dy = ev.clientY - lastPointerY;
+            lastPointerX = ev.clientX; lastPointerY = ev.clientY;
+            followAzimuth -= dx * 0.005;
+            followElevation += dy * 0.005;
+            const limit = 0.05;
+            followElevation = Math.max(-Math.PI/2 + limit, Math.min(Math.PI/2 - limit, followElevation));
+        });
+        graphDom.addEventListener('pointerup', (ev) => {
+            if (!isPointerDown) return;
+            isPointerDown = false;
+            try { graphDom.releasePointerCapture(ev.pointerId); } catch(e){}
+        });
+        graphDom.addEventListener('pointerleave', () => { isPointerDown = false; });
+        graphDom.addEventListener('wheel', (ev) => {
+            ev.preventDefault();
+            const factor = 1 + ev.deltaY * 0.001;
+            // fixed mode max distance adjusted to 4000
+            const minD = 50 * UNIT_SCALE;
+            const maxD = 4000 * UNIT_SCALE;
+
+            if (isFollowing) {
+                followDistance *= factor;
+                followDistance = Math.max(minD, Math.min(maxD, followDistance));
+            } else {
+                // Fixed mode zoom
+                const eye = graph3d.getEye();
+                const center = graph3d.getCenter();
+                let vec = [eye[0] - center[0], eye[1] - center[1], eye[2] - center[2]];
+                let dist = Math.sqrt(vec[0] * vec[0] + vec[1] * vec[1] + vec[2] * vec[2]);
+
+                dist *= factor;
+                dist = Math.max(minD, Math.min(maxD, dist));
+
+                const curLen = Math.sqrt(vec[0] * vec[0] + vec[1] * vec[1] + vec[2] * vec[2]);
+                if (curLen > 0.0001) {
+                    const newVec = vec.map(v => v / curLen * dist);
+                    graph3d.setEye([center[0] + newVec[0], center[1] + newVec[1], center[2] + newVec[2]]);
+                }
+            }
+        }, { passive: false });
+    }
+
+    let currentMode = null;
+    function updateEnvironmentMode(isAboveWater) {
+        if (currentMode === isAboveWater) return;
+        currentMode = isAboveWater;
+        const domEnv = document.getElementById('envMode');
+        const viewStyle = graph3d.getView().style;
+
+        // 控制海面网格
+        if (worldGridNode) {
+            if (isAboveWater) {
+                worldGridNode.s('shape3d.opacity', 1.0);
+            } else {
+                worldGridNode.s('shape3d.opacity', 0.03);
+            }
+        }
+
+        if (isAboveWater) {
+            domEnv.innerText = "水面航行"; domEnv.style.color = "#00e5ff"; viewStyle.background = '#d4e1fa';
+            graph3d.setFogColor('#d4e1fa'); graph3d.setFogNear(3000 * UNIT_SCALE); graph3d.setFogFar(50000 * UNIT_SCALE); graph3d.setFogDisabled(false);
+        } else {
+            domEnv.innerText = "深海潜航"; domEnv.style.color = "#ff4081"; viewStyle.background = '#0A2D46';
+            graph3d.setFogColor('#0A2D46'); graph3d.setFogNear(100 * UNIT_SCALE); graph3d.setFogFar(6000 * UNIT_SCALE); graph3d.setFogDisabled(false);
+        }
+    }
+</script>
+</body>
+</html>

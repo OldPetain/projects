@@ -1,0 +1,26 @@
+{
+  "modelType": "obj",
+  "obj": "assets/模型库/生物/人/rescuers_1002_02.obj",
+  "mtl": "assets/模型库/生物/人/rescuers_1002_02.mtl",
+  "reverseFlipMtls": "*",
+  "center": true,
+  "ignoreImage": false,
+  "ignoreColor": false,
+  "t3": [
+    0,
+    0,
+    0
+  ],
+  "s3": [
+    0.1,
+    0.1,
+    0.1
+  ],
+  "r3": [
+    0,
+    0,
+    0
+  ],
+  "image2d.url": "",
+  "image2d.borderWidth": "0"
+}

@@ -1,0 +1,17 @@
+{
+  "diffuse": [
+    0.4,
+    0.4,
+    0.4
+  ],
+  "map": "assets/场景案例/材质场景/ground_c_01.jpg",
+  "aoMap": "assets/场景案例/材质场景/ground_r_02.jpg",
+  "normalMap": "assets/场景案例/材质场景/ground_n_03.jpg",
+  "normalScale": [
+    0.675,
+    -0.675
+  ],
+  "envMapIntensity": 0.875,
+  "roughnessMap": "assets/场景案例/材质场景/ground_r_02.jpg",
+  "type": "pbr"
+}

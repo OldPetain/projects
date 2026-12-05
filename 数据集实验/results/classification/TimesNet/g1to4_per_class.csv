@@ -1,0 +1,4 @@
+model,class_id,class_name,accuracy,precision,recall,f1,support
+TimesNet,0,00mm,0.0,0.0,0.0,0.0,50
+TimesNet,1,02mm,1.0,0.3333333333333333,1.0,0.5,50
+TimesNet,2,20mm,0.0,0.0,0.0,0.0,50

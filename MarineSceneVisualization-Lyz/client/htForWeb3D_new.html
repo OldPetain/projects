@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>shape3d</title>
+    <meta charset="UTF-8">
+    <style>
+        html, body {
+            padding: 0px;
+            margin: 0px;
+        }
+        .main {
+            margin: 0px;
+            padding: 0px;
+            position: absolute;
+            top: 0px;
+            bottom: 0px;
+            left: 0px;
+            right: 0px;
+        }
+    </style>
+    <script>
+        htconfig = {
+            Default:{
+                toolTipDelay: 100,
+                toolTipContinual: true
+            }
+        };
+    </script>
+    <!--<script src='libs/core/ht.js'></script>
+    -->
+
+    <!-- ht core -->
+    <script src='libs/core/ht.js'></script>
+    <script src="libs/plugin/ht-animation.js"></script>
+    <!-- ht config -->
+    <script src='custom/configs/htconfig.js'></script>
+
+    <!-- configuration for editor -->
+    <script src='custom/configs/3d/config.js'></script>
+
+
+    <!--<script src="libs/texture.js"></script>-->
+    <!-- ht plugins -->
+    <!--<script src="libs/plugin/ht-cssanimation.js"></script>-->
+    <script src='libs/plugin/ht-contextmenu.js'></script>
+    <script src='libs/plugin/ht-dialog.js'></script>
+    <script src='libs/plugin/ht-edgetype.js'></script>
+    <script src='libs/plugin/ht-form.js'></script>
+    <script src='libs/plugin/ht-overview.js'></script>
+    <script src="libs/plugin/ht-autolayout.js"></script>
+    <script src="libs/plugin/ht-obj.js"></script>
+    <script src="libs/plugin/ht-modeling.js"></script>
+    <script src="libs/plugin/ht-historymanager.js"></script>
+    <script src="libs/plugin/ht-textureLoader.js"></script>
+    <script src="libs/plugin/ht-fbx.js"></script>
+    <script src="libs/plugin/ht-gltf.js"></script>
+    <script src="libs/plugin/ht-drawing-editor.js"></script>
+    <script src="libs/pathkit/pathkit.js"></script>
+
+    <!-- socket.io -->
+    <script src="/socket.io/socket.io.js"></script>
+
+
+</head>
+<body>
+
+</body>
+</html>
+<script>
+
+    var json="";
+
+    //var dm =  new ht.DataModel();
+    //var entryG3d = new ht.graph3d.Graph3dView(dm);
+
+    let dm = this.dm = new ht.DataModel();
+    let entryG3d = this.entryG3d = new ht.graph3d.Graph3dView(dm);
+    entryG3d.addToDOM(); // 将场景添加到页面中
+
+    addToDOM = function(){
+        var self = this,
+            view = self.getView(), // 获取组件 div
+            style = view.style;
+        document.body.appendChild(view); // 将组件添加到文档对象中
+        style.left = '0';
+        style.right = '0';
+        style.top = '0';
+        style.bottom = '0';
+        window.addEventListener('resize', function () { self.iv(); }, false); // 监听窗口变化，刷新组件
+    }
+
+    ht.Default.xhrLoad('scenes/模拟公园.json', (text) => {
+        var json = ht.Default.parse(text); // 还原 json 字符串
+        var scene = json.scene; // 获取 json 中设置的投影参数
+        entryG3d.setEye(scene.eye); // 设置视角
+        entryG3d.setCenter(scene.center); // 设置目标中心点
+        entryG3d.setFar(scene.far); // 设置远端截面位置
+        entryG3d.setNear(scene.near); // 设置近端截面位置
+        dm.deserialize(text); // 场景反序列化
+        //this.setSkyBox(entryG3d); // 设置天空球
+        //this.initentryG3dEvent(); // 添加场景监听事件
+        //this.startAnimate(); // 启动城市动画
+        setTimeout(() => {
+            this.startCarAnimate_chuzu(['guandao01'], dm.getDataByTag('chuzuche01')); // 启动出租车1
+        }, 3000);
+        setTimeout(() => {
+            this.startCarAnimate_chuzu(['guandao02'], dm.getDataByTag('chuzuche02')); // 启动出租车2
+        }, 2000);
+
+        //this.startCarAnimate(['car2Line'], dm.getDataByTag('car2')); // 启动消防小车2动画
+    });
+
+
+
+    var g3d = new ht.graph3d.Graph3dView(dm);
+    var view = g3d.getView();
+    view.className = 'main';
+    document.body.appendChild(view);
+
+
+    /*ht.Default.startAnim({
+        frames: 12, // 动画帧数
+        interval: 10, // 动画帧间隔毫秒数
+        easing: function(t){ return t * t; }, // 动画缓动函数，默认采用 ht.Default.animEasing
+        finishFunc: function(){ console.log('Done!') }, // 动画结束后调用的函数。
+        action: function(v,t){ // action函数必须提供，实现动画过程中的属性变化。
+            alert(t);
+            /!*node.setPosition( // 此例子展示将节点`node`从位置`p1`动画到位置`p2`。
+                p1.x + (p2.x - p1.x) * v,
+                p1.y + (p2.y - p1.y) * v
+            );*!/
+        }
+    });*/
+
+    /*g3d.enablePostProcessing('Bloom', true); // 开启辉光
+    module = g3d.getPostProcessingModule('Bloom');
+    module.strength = 0.18; // 强度
+    module.threshold = 0.62; // 阈值
+    module.radius = 0.4; //范围
+    g3d.iv(); // 刷新拓扑*/
+
+
+    function startCarAnimate_chuzu(polylineTagArr, airNode) { // 传入消防车行驶路线 tag(唯一标签)组和车模型节点
+        let dm = this.dm;
+        let entryG3d = this.entryG3d;
+        var curIndex = 0;
+        var polyline = dm.getDataByTag(polylineTagArr[curIndex]); // 获取消防路线 ht.PolyLine（http://www.hightopo.com/guide/guide/core/shape/ht-shape-guide.html#ref_different）
+
+        let prePos = airNode.p3(); // 获取节点初始位置
+        let preRotate = airNode.r3(); // 获取节点初始旋转角度
+        let lineLength = entryG3d.getLineLength(polyline); // 获取管道长度
+        //alert(lineLength);
+        let params = { // 设置消防车行驶动画参数
+            duration: 20000,
+            /*easing: function(t){
+                return t * t;
+            },*/
+            action: function(v, t){
+
+                let offset = entryG3d.getLineOffset(polyline, lineLength * v), // 获取管道指定比例的偏移信息
+                    point = offset.point,
+                    px = point.x,
+                    py = point.y,
+                    pz = point.z,
+                    tangent = offset.tangent,
+                    tx = tangent.x,
+                    ty = tangent.y,
+                    tz = tangent.z;
+                airNode.p3(px, py, pz); // 移动消防车到下一位置
+                console.log(px + tx,py + ty,pz + tz);
+                airNode.lookAt([px + tx, py + ty, pz + tz], 'right'); // 消防车沿着管道方向转向,节点某一面，值可为 ‘front | back | left | right | top | bottom’
+            },
+            finishFunc: function(){
+                if(curIndex < polylineTagArr.length - 1) { // 进入下一段路线
+                    curIndex++;
+                }
+                else {
+                    curIndex = 0; // 返回第一段路线
+                }
+                if(curIndex === 0) { // 消防车返回原点
+                    airNode.p3(prePos);
+                    airNode.r3(preRotate);
+                }
+                polyline = dm.getDataByTag(polylineTagArr[curIndex]);
+                lineLength = entryG3d.getLineLength(polyline);
+
+                this.carAni = ht.Default.startAnim(params); // 执行下一段行驶动画
+            }
+        };
+        /*ht.Default.startAnim({
+            frames: 12, // 动画帧数
+            interval: 10, // 动画帧间隔毫秒数
+            easing: function(t){ return t * t; }, // 动画缓动函数，默认采用 ht.Default.animEasing
+            finishFunc: function(){ console.log('Done!') }, // 动画结束后调用的函数。
+            action: function(v,t){ // action函数必须提供，实现动画过程中的属性变化。
+                alert(t);
+                /!*node.setPosition( // 此例子展示将节点`node`从位置`p1`动画到位置`p2`。
+                    p1.x + (p2.x - p1.x) * v,
+                    p1.y + (p2.y - p1.y) * v
+                );*!/
+            }
+        });*/
+        this.carAni = ht.Default.startAnim(params);
+    }
+
+
+
+</script>
+

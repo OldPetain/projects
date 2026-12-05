@@ -1,0 +1,21 @@
+{
+  "modelType": "obj",
+  "obj": "assets/模型库/植被/花草/flower_garden_02.obj",
+  "mtl": "assets/模型库/植被/花草/flower_garden_02.mtl",
+  "image": "",
+  "prefix": "",
+  "center": true,
+  "reverseFlipMtls": "*",
+  "ignoreImage": false,
+  "ignoreColor": false,
+  "s3": [
+    5,
+    5,
+    5
+  ],
+  "r3": [
+    0,
+    0,
+    0
+  ]
+}

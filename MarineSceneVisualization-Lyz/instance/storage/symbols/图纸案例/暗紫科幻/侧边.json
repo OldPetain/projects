@@ -1,0 +1,56 @@
+{
+  "modified": "Tue Jan 04 2022 14:15:42 GMT+0800 (GMT+08:00)",
+  "background": "rgb(0,0,0)",
+  "width": 16,
+  "height": 508,
+  "comps": [
+    {
+      "type": "shape",
+      "borderWidth": 0.94641,
+      "borderGradientPack": [
+        "linear",
+        0.5,
+        1,
+        0.5,
+        0,
+        0,
+        "rgba(0, 28, 65, 0)",
+        1,
+        "#9db9ff"
+      ],
+      "pixelPerfect": true,
+      "points": [
+        1.33065,
+        13.90773,
+        14.58039,
+        45.13924,
+        14.58039,
+        276.06317
+      ]
+    },
+    {
+      "type": "shape",
+      "borderWidth": 0.94641,
+      "borderGradientPack": [
+        "linear",
+        0.5,
+        0,
+        0.5,
+        1,
+        0,
+        "rgba(0, 28, 65, 0)",
+        1,
+        "#9db9ff"
+      ],
+      "pixelPerfect": true,
+      "points": [
+        1.33065,
+        493.73737,
+        14.58039,
+        462.50586,
+        14.58039,
+        231.58192
+      ]
+    }
+  ]
+}

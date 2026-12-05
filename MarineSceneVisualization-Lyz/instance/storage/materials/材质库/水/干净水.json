@@ -1,0 +1,23 @@
+{
+  "diffuse": [
+    0,
+    0.20784,
+    0.38039
+  ],
+  "opacity": 0.657,
+  "alphaTest": 0,
+  "aoMapIntensity": 0,
+  "normalMap": "assets/材质库/other-其它/水/water_n_01.jpg",
+  "envMap": "assets/模型库/通用/材质贴图/环境-HDR/Default.hdr",
+  "roughness": 0.1,
+  "metalness": 0.5,
+  "rimColor": [
+    0.3098,
+    0.58431,
+    1
+  ],
+  "rimPower": 3.13,
+  "cullFace": true,
+  "transparent": true,
+  "type": "pbr"
+}

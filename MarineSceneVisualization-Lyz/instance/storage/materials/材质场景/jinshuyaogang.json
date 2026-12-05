@@ -1,0 +1,11 @@
+{
+  "diffuse": [
+    0.43137,
+    0.43137,
+    0.43137
+  ],
+  "envMapIntensity": 0.63,
+  "roughness": 0.125,
+  "metalness": 1,
+  "type": "pbr"
+}

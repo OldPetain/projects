@@ -1,0 +1,13 @@
+newmtl lambert36
+	Ns 0.0000
+	Ni 1.5000
+	d 1.0000
+	Tr 0.0000
+	Tf 1.0000 1.0000 1.0000 
+	illum 2
+	Ka 0.0000 0.0000 0.0000
+	Kd 0.8000 0.8000 0.8000
+	Ks 0.0000 0.0000 0.0000
+	Ke 0.0000 0.0000 0.0000
+	map_Ka assets/场景案例/战地机房/机柜/cabinet_42u_low_01.jpg
+	map_Kd assets/场景案例/战地机房/机柜/cabinet_42u_low_01.jpg

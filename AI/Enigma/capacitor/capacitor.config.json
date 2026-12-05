@@ -1,0 +1,6 @@
+{
+  "appId": "com.example.enigma",
+  "appName": "Enigma",
+  "webDir": "www",
+  "bundledWebRuntime": false
+}

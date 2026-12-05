@@ -1,0 +1,28 @@
+{
+  "modified": "Thu May 08 2025 16:04:37 GMT+0800 (中国标准时间)",
+  "background": "rgba(8, 8, 8, 1)",
+  "dataBindings": [],
+  "width": 60,
+  "height": 60,
+  "boundExtend": 16,
+  "fitSize": true,
+  "comps": [
+    {
+      "type": "ht.drawing.commonAnimation",
+      "layoutH": "leftright",
+      "layoutV": "topbottom",
+      "displayName": "commonAnimation",
+      "rect": [
+        2,
+        2,
+        56,
+        56
+      ],
+      "image": "symbols/Drawing/图表/旋转5.json",
+      "padding": [
+        0
+      ],
+      "rotateStep": 0.08727
+    }
+  ]
+}

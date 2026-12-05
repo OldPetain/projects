@@ -1,0 +1,430 @@
+"""BF1 服务器查询服务"""
+
+from __future__ import annotations
+
+import re
+from typing import Any
+
+from sqlalchemy.ext.asyncio import AsyncSession
+
+from app.api.errors import EAApiError, NotFoundError
+from app.domain.games.bf1.maps import (
+    OPERATION_SECTORS,
+    MapData,
+    normalize_emblem_url,
+    normalize_map_image_url,
+    operation_maps,
+    translate_map_name,
+    translate_mode_name,
+    translate_region,
+)
+from app.domain.games.bf1.server_settings import localize_settings
+from app.schemas.bf1.server import (
+    MapRotationItem,
+    OperationMap,
+    PlatoonBrief,
+    ServerDetail,
+    ServerExtras,
+    ServerLifecycle,
+    ServerListResponse,
+    ServerMember,
+    ServerOwner,
+    ServerPlayer,
+    ServerSummary,
+)
+from app.services.bf1.gateway_factory import get_bf1_client
+from app.services.bf1.server_filters import build_search_filter, filter_summaries
+from app.services.bf1.server_snapshot_cache import read_server_snapshot
+
+
+def _to_summary(raw: dict[str, Any]) -> ServerSummary:
+    server_info = raw.get("serverInfo") or raw
+    map_name = server_info.get("mapName") or raw.get("mapName")
+    # 国家代码：官服返回空字符串，统一降为 None，便于前端「有值才渲染国旗」
+    country = server_info.get("country") or raw.get("country") or None
+    tick_rate_raw = server_info.get("tickRate")
+    if tick_rate_raw is None:
+        tick_rate_raw = raw.get("tickRate")
+    try:
+        tick_rate = int(tick_rate_raw) if tick_rate_raw is not None else None
+    except (TypeError, ValueError):
+        tick_rate = None
+    # ping 节点代号：EA 接口不返回 ping 数值，只能透传节点代号供前端映射为数据中心标签
+    ping_site = server_info.get("pingSiteAlias") or raw.get("pingSiteAlias") or None
+    # searchServers 与 getFullServerDetails 均把模式代号放在 mapMode（实测形态：
+    # mapName=MP_River / mapMode=Possession），不存在 mode / gameMode 字段，取法与
+    # map_name 对称，再交 translate_mode_name 经 ModeDict 译为中文。
+    game_mode = server_info.get("mapMode") or raw.get("mapMode")
+    region = server_info.get("region") or raw.get("region")
+    # 官服判定取 serverType == "OFFICIAL"：EA 用 serverType 标记服务器类型（OFFICIAL /
+    # RANKED / UNRANKED / PRIVATE），返回项不含 official 字段，此前误读 official 导致
+    # 官服恒为 False，与 mapMode 同属字段名假设错误。
+    server_type = server_info.get("serverType") or raw.get("serverType")
+    map_image_url = (
+        server_info.get("mapImageUrl")
+        or raw.get("mapImageUrl")
+        or server_info.get("mapImage")
+        or raw.get("mapImage")
+    )
+    return ServerSummary(
+        server_id=int(server_info.get("serverId") or raw.get("serverId") or 0),
+        game_id=int(server_info.get("gameId")) if server_info.get("gameId") else None,
+        persisted_game_id=server_info.get("persistedGameId") or raw.get("persistedGameId"),
+        name=server_info.get("name") or raw.get("name") or "",
+        map_name=map_name,
+        map_display_name=translate_map_name(map_name),
+        map_image_url=normalize_map_image_url(map_image_url),
+        game_mode=game_mode,
+        mode_display_name=translate_mode_name(game_mode),
+        player_count=int(
+            server_info.get("slots", {}).get("Soldier", {}).get("current")
+            or raw.get("slots", {}).get("Soldier", {}).get("current")
+            or 0
+        ),
+        max_player_count=int(
+            server_info.get("slots", {}).get("Soldier", {}).get("max")
+            or raw.get("slots", {}).get("Soldier", {}).get("max")
+            or 0
+        ),
+        queue_count=int(
+            server_info.get("slots", {}).get("Queue", {}).get("current")
+            or raw.get("slots", {}).get("Queue", {}).get("current")
+            or 0
+        ),
+        spectator_count=int(
+            server_info.get("slots", {}).get("Spectator", {}).get("current")
+            or raw.get("slots", {}).get("Spectator", {}).get("current")
+            or 0
+        ),
+        region=region,
+        region_display_name=translate_region(region),
+        country=country,
+        tick_rate=tick_rate,
+        ping_site=ping_site,
+        is_official=server_type == "OFFICIAL",
+        is_ranked=bool(server_info.get("ranked") or raw.get("ranked") or False),
+        has_password=bool(server_info.get("hasPassword") or raw.get("hasPassword") or False),
+        description=server_info.get("description") or raw.get("description"),
+    )
+
+
+# 轮换条目只有繁体 prettyName，没有模式代号；按 gamedata.zh-TW.json 的 gameModes 反查
+_TW_MODE_CODES = {
+    "突襲": "Rush",
+    "征服": "Conquest",
+    "團隊死鬥": "TeamDeathMatch",
+    "閃擊行動": "Breakthrough",
+    "搶攻": "Domination",
+    "戰爭信鴿": "Possession",
+    "行動模式": "BreakthroughLarge",
+    "前線": "TugOfWar",
+    "空降補給": "ZoneControl",
+    "空中突擊": "AirAssault",
+}
+# 轮换条目没有 mapName，地图代号只能从封面文件名里取，如 .../MP_Amiens_LandscapeLarge-xxx.jpg
+_MAP_CODE_IN_IMAGE = re.compile(r"/(MP_[A-Za-z0-9]+)_Landscape")
+# 封面文件名的大小写与代号不总一致（MP_Shoveltown vs MP_ShovelTown），按小写归一
+_MAP_CODES_BY_LOWER = {code.lower(): code for code in MapData.MapTeamDict}
+
+
+def operation_map_list(map_code: str) -> list[OperationMap]:
+    """地图所属行动的全部地图（按进行顺序），附中文名、封面与区域数"""
+    return [
+        OperationMap(
+            map_name=m,
+            name=translate_map_name(m) or m,
+            image_url=normalize_map_image_url(MapData.MapImageDict.get(m)),
+            sectors=OPERATION_SECTORS.get(m),
+        )
+        for m in operation_maps(map_code)
+    ]
+
+
+def _to_rotation(raw: dict[str, Any]) -> list[MapRotationItem]:
+    """从详情接口 raw 字典里拼装地图轮换列表。
+
+    实测轮换条目只有 mapPrettyName / modePrettyName（繁体）和 mapImage，地图代号从封面文件名
+    里取、模式代号按繁体名反查，再统一译成简体。is_current 比较代号（serverInfo.mapName /
+    mapMode），不比较 prettyName；当前代号为空时跳过判定。
+    """
+    rotation_raw = raw.get("rotation") or raw.get("serverInfo", {}).get("rotation") or []
+    server_info = raw.get("serverInfo") or {}
+    current_map_code = server_info.get("mapName") or raw.get("mapName")
+    current_mode_code = server_info.get("mapMode") or raw.get("mapMode")
+    rotation: list[MapRotationItem] = []
+    for item in rotation_raw:
+        match = _MAP_CODE_IN_IMAGE.search(item.get("mapImage") or "")
+        image_code = match.group(1) if match else None
+        map_code = item.get("mapName") or (
+            _MAP_CODES_BY_LOWER.get(image_code.lower(), image_code) if image_code else None
+        )
+        mode_code = item.get("modeName") or _TW_MODE_CODES.get(item.get("modePrettyName") or "")
+        is_current = bool(current_map_code) and map_code == current_map_code
+        if is_current and current_mode_code and mode_code:
+            is_current = mode_code == current_mode_code
+        rotation.append(
+            MapRotationItem(
+                map_name=map_code or item.get("mapPrettyName"),
+                map_display_name=translate_map_name(map_code) or item.get("mapPrettyName"),
+                game_mode=mode_code or item.get("modePrettyName"),
+                mode_display_name=translate_mode_name(mode_code) or item.get("modePrettyName"),
+                map_image_url=normalize_map_image_url(item.get("mapImage")),
+                is_current=is_current,
+                operation=operation_map_list(map_code)
+                if map_code and mode_code == "BreakthroughLarge"
+                else None,
+            )
+        )
+    return rotation
+
+
+def _to_member(item: dict[str, Any]) -> ServerMember | None:
+    """rspInfo.adminList / vipList / bannedList 中单项 → ServerMember
+
+    EA 字段名为 personaId（字符串）。无法解析 persona_id 时返回 None，由调用方过滤。
+    """
+    raw_pid = item.get("personaId") or item.get("personaID")
+    try:
+        persona_id = int(raw_pid) if raw_pid is not None else 0
+    except (TypeError, ValueError):
+        return None
+    if persona_id == 0:
+        return None
+    return ServerMember(
+        persona_id=persona_id,
+        display_name=item.get("displayName") or item.get("name"),
+        avatar_url=item.get("avatar"),
+        platform=item.get("platform"),
+        platform_id=item.get("platformId"),
+        nucleus_id=item.get("nucleusId"),
+    )
+
+
+def _to_extras(raw: dict[str, Any]) -> ServerExtras:
+    """从 getFullServerDetails.result 拼装扩展信息。
+
+    rspInfo 缺失时只回填 serverInfo 已有的 game_id / persisted_game_id / 收藏数；
+    时间戳由 ServerLifecycle 的 field_validator 统一转换，非法值降为 None。
+    """
+    server_info = raw.get("serverInfo") or {}
+    rsp_info = raw.get("rspInfo") or {}
+    platoon_info = raw.get("platoonInfo") or None
+
+    rsp_server = rsp_info.get("server") or {}
+    owner_raw = rsp_info.get("owner") or None
+
+    game_id_raw = server_info.get("gameId") or raw.get("gameId")
+    try:
+        game_id = int(game_id_raw) if game_id_raw is not None else None
+    except (TypeError, ValueError):
+        game_id = None
+    server_id_raw = rsp_server.get("serverId") or server_info.get("serverId")
+    try:
+        server_id = int(server_id_raw) if server_id_raw is not None else None
+    except (TypeError, ValueError):
+        server_id = None
+    persisted_game_id = (
+        server_info.get("persistedGameId") or raw.get("persistedGameId") or server_info.get("guid")
+    )
+
+    bookmark_count_raw = server_info.get("serverBookmarkCount")
+    try:
+        bookmark_count = int(bookmark_count_raw) if bookmark_count_raw is not None else None
+    except (TypeError, ValueError):
+        bookmark_count = None
+
+    owner: ServerOwner | None = None
+    if owner_raw:
+        owner_pid_raw = owner_raw.get("personaId")
+        try:
+            owner_pid = int(owner_pid_raw) if owner_pid_raw is not None else None
+        except (TypeError, ValueError):
+            owner_pid = None
+        owner = ServerOwner(
+            persona_id=owner_pid,
+            display_name=owner_raw.get("displayName"),
+            avatar_url=owner_raw.get("avatar"),
+            platform=owner_raw.get("platform"),
+            platform_id=owner_raw.get("platformId"),
+            nucleus_id=owner_raw.get("nucleusId"),
+        )
+
+    lifecycle = ServerLifecycle(
+        created_at=rsp_server.get("createdDate"),
+        expires_at=rsp_server.get("expirationDate"),
+        updated_at=rsp_server.get("updatedDate"),
+    )
+
+    admins = [m for m in (_to_member(a) for a in rsp_info.get("adminList") or []) if m]
+    vips = [m for m in (_to_member(v) for v in rsp_info.get("vipList") or []) if m]
+    banned = [m for m in (_to_member(b) for b in rsp_info.get("bannedList") or []) if m]
+
+    platoon: PlatoonBrief | None = None
+    if platoon_info:
+        size_raw = platoon_info.get("size")
+        try:
+            size = int(size_raw) if size_raw is not None else None
+        except (TypeError, ValueError):
+            size = None
+        platoon = PlatoonBrief(
+            guid=platoon_info.get("guid"),
+            tag=platoon_info.get("tag"),
+            name=platoon_info.get("name"),
+            size=size,
+            description=platoon_info.get("description"),
+            emblem_url=normalize_emblem_url(platoon_info.get("emblem")),
+        )
+
+    return ServerExtras(
+        game_id=game_id,
+        server_id=server_id,
+        persisted_game_id=persisted_game_id,
+        bookmark_count=bookmark_count,
+        owner=owner,
+        lifecycle=lifecycle,
+        admins=admins,
+        vips=vips,
+        banned=banned,
+        platoon=platoon,
+    )
+
+
+class BF1ServerService:
+    def __init__(self, db: AsyncSession) -> None:
+        self.db = db
+
+    async def search(
+        self,
+        keyword: str | None = None,
+        *,
+        maps: list[str] | None = None,
+        modes: list[str] | None = None,
+        regions: list[str] | None = None,
+        sizes: list[int] | None = None,
+        limit: int = 50,
+        include_empty: bool = False,
+    ) -> ServerListResponse:
+        # 构造 filter_dict 同时校验各维度取值，快照与 EA 两条路径共用。
+        # 空位（emptySlots）不在此处理：EA 不按实时空位过滤，交前端二次过滤。
+        filter_dict = build_search_filter(
+            name=keyword,
+            maps=maps,
+            modes=modes,
+            regions=regions,
+            sizes=sizes,
+        )
+        # 浏览（无关键词）时在全服摘要缓存上本地筛选：结果完整且不请求 EA。快照只含有人的服，
+        # 所以按名称搜索（常见于找自己的空服）、要空服或缓存缺失 / 过期时回退 EA searchServers。
+        use_cache = not include_empty and not (keyword or "").strip()
+        cached = await read_server_snapshot() if use_cache else None
+        if cached is not None:
+            matched = filter_summaries(
+                cached, name=keyword, maps=maps, modes=modes, regions=regions, sizes=sizes
+            )
+            matched.sort(key=lambda s: s.player_count, reverse=True)
+            return ServerListResponse(total=len(matched), items=matched[:limit])
+        async with get_bf1_client(self.db) as client:
+            res = await client.searchServers(
+                server_name=keyword or "",
+                limit=limit,
+                filter_dict=filter_dict,
+            )
+            if not isinstance(res, dict):
+                raise EAApiError(
+                    code="EA_SERVER_SEARCH_FAILED",
+                    message=f"EA Gateway 服务器搜索失败: {res}",
+                )
+            raw = res.get("result", {})
+            game_servers = raw.get("gameservers") or []
+            items = [_to_summary(s) for s in game_servers]
+            return ServerListResponse(total=len(items), items=items)
+
+    async def get_admin_identity(
+        self, game_id: int
+    ) -> tuple[int | None, list[int], int | None, str | None] | None:
+        """轻量取该服的 (owner_pid, admin_pids, server_id, name)，供鉴权按 EA 名单识别服主/管理员。
+
+        只拉一次 getFullServerDetails 并复用 _to_extras 解析，不构造完整 ServerDetail。
+        EA 不可用 / 无 rspInfo 时返回 None，调用方据此判定无法识别（降级为无权限）。
+        """
+        async with get_bf1_client(self.db) as client:
+            res = await client.getFullServerDetails(game_id)
+            if not isinstance(res, dict):
+                return None
+            raw = res.get("result") or {}
+            if not raw:
+                return None
+            extras = _to_extras(raw)
+            owner_pid = extras.owner.persona_id if extras.owner else None
+            admin_pids = [m.persona_id for m in extras.admins]
+            server_info = raw.get("serverInfo") or {}
+            name = server_info.get("name") or raw.get("name")
+            return owner_pid, admin_pids, extras.server_id, name
+
+    async def get_detail(self, game_id: int) -> ServerDetail:
+        async with get_bf1_client(self.db) as client:
+            res = await client.getFullServerDetails(game_id)
+            if not isinstance(res, dict):
+                # 退化到 getServerDetails
+                res = await client.getServerDetails(game_id)
+            if not isinstance(res, dict):
+                raise EAApiError(
+                    code="EA_SERVER_DETAIL_FAILED",
+                    message=f"EA Gateway 服务器详情失败: {res}",
+                )
+            raw = res.get("result") or {}
+            if not raw:
+                raise NotFoundError(resource=f"服务器 gameId={game_id}")
+
+            summary = _to_summary(raw)
+            rotation = _to_rotation(raw)
+
+            # 玩家列表（从 servers detail 的 teams 拼出）
+            teams = raw.get("teams") or []
+            players: list[ServerPlayer] = []
+            for team_idx, team in enumerate(teams, start=1):
+                for p in team.get("players") or []:
+                    persona_id = int(p.get("personaId") or p.get("personaID") or 0)
+                    if persona_id == 0:
+                        continue
+                    players.append(
+                        ServerPlayer(
+                            persona_id=persona_id,
+                            display_name=p.get("name") or p.get("displayName") or "",
+                            team_id=p.get("team") or team_idx,
+                            rank=p.get("rank"),
+                            is_spectator=False,
+                        )
+                    )
+            # 旁观者
+            for spec in raw.get("spectators") or []:
+                persona_id = int(spec.get("personaId") or spec.get("personaID") or 0)
+                if persona_id == 0:
+                    continue
+                players.append(
+                    ServerPlayer(
+                        persona_id=persona_id,
+                        display_name=spec.get("name") or spec.get("displayName") or "",
+                        team_id=None,
+                        rank=spec.get("rank"),
+                        is_spectator=True,
+                    )
+                )
+
+            settings, setting_descriptions = localize_settings(
+                raw.get("settings")
+                or raw.get("serverSettings")
+                or raw.get("serverInfo", {}).get("settings")
+                or {}
+            )
+            extras = _to_extras(raw)
+            return ServerDetail(
+                summary=summary,
+                description=summary.description,
+                settings=settings,
+                setting_descriptions=setting_descriptions,
+                map_rotation=rotation,
+                players=players,
+                extras=extras,
+                raw=raw,
+            )

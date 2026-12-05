@@ -1,0 +1,30 @@
+{
+  "modified": "Mon Feb 07 2022 13:49:09 GMT+0800 (GMT+08:00)",
+  "dataBindings": [
+    {
+      "attr": "文字信息",
+      "valueType": "String"
+    }
+  ],
+  "width": 50,
+  "height": 10,
+  "comps": [
+    {
+      "type": "text",
+      "text": {
+        "func": "attr@文字信息",
+        "value": "M4101-01"
+      },
+      "align": "center",
+      "color": "#3e3a31",
+      "font": "12px D-DINExp, \"D-DIN Exp\"",
+      "pixelPerfect": true,
+      "rect": [
+        25,
+        4.999,
+        0.001,
+        0.001
+      ]
+    }
+  ]
+}

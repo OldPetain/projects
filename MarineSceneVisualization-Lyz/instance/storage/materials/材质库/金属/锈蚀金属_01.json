@@ -1,0 +1,8 @@
+{
+  "map": "assets/材质库/metal-金属/metal_rusty_tkwmea1o/tkwmea1o_1K_d.jpg",
+  "alphaTest": 0.4,
+  "normalMap": "assets/材质库/metal-金属/metal_rusty_tkwmea1o/tkwmea1o_1K_n.jpg",
+  "envMap": "assets/模型库/通用/材质贴图/环境-HDR/Default.hdr",
+  "roughnessMap": "assets/材质库/metal-金属/metal_rusty_tkwmea1o/tkwmea1o_1K_r.jpg",
+  "type": "pbr"
+}

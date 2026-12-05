@@ -1,0 +1,11 @@
+{
+  "diffuse": [
+    0.64706,
+    0.64706,
+    0.64706
+  ],
+  "aoMap": "assets/场景案例/材质场景/gcc_ao_02.jpg",
+  "roughness": 0.125,
+  "metalness": 1,
+  "type": "pbr"
+}

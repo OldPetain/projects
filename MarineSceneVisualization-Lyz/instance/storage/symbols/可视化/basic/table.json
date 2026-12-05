@@ -1,0 +1,117 @@
+{
+  "modified": "Mon Aug 22 2022 17:18:27 GMT+0800 (中国标准时间)",
+  "dataBindings": [
+    {
+      "attr": "table.columns",
+      "valueType": "Object",
+      "name": "TableColumnDef"
+    },
+    {
+      "attr": "table.dataSource",
+      "valueType": "Object",
+      "name": "TableDataSource"
+    },
+    {
+      "attr": "table.head.background",
+      "valueType": "Color",
+      "name": "TableHeadBackground"
+    },
+    {
+      "attr": "table.body.background",
+      "valueType": "Color",
+      "name": "TableBodyBackground"
+    },
+    {
+      "attr": "table.border.width",
+      "valueType": "PositiveNumber",
+      "name": "TableBorderWidth"
+    },
+    {
+      "attr": "table.border.color",
+      "valueType": "Color",
+      "name": "TableBorderColor"
+    },
+    {
+      "attr": "table.column.line.color",
+      "valueType": "Color",
+      "name": "TableColumnLineColor"
+    },
+    {
+      "attr": "table.column.line.width",
+      "valueType": "PositiveNumber",
+      "name": "TableColumnLineWidth"
+    },
+    {
+      "attr": "table.row.line.color",
+      "valueType": "Color",
+      "name": "TableRowLineColor"
+    },
+    {
+      "attr": "table.row.line.width",
+      "valueType": "PositiveNumber",
+      "name": "TableRowLineWidth"
+    },
+    {
+      "attr": "table.head.font.size",
+      "valueType": "PositiveNumber",
+      "name": "TableHeadFontSize"
+    },
+    {
+      "attr": "table.body.font.size",
+      "valueType": "PositiveNumber",
+      "name": "TableBodyFontSize"
+    },
+    {
+      "attr": "table.head.height",
+      "valueType": "PositiveNumber",
+      "name": "TableHeadHeight"
+    },
+    {
+      "attr": "table.body.height",
+      "valueType": "PositiveNumber",
+      "name": "TableBodyHeight"
+    },
+    {
+      "attr": "table.head.color",
+      "valueType": "Color",
+      "name": "TableHeadColor"
+    },
+    {
+      "attr": "table.body.color",
+      "valueType": "Color",
+      "name": "TableBodyColor"
+    },
+    {
+      "attr": "table.cell.padding",
+      "valueType": "PositiveNumber",
+      "name": "TableCellPadding"
+    },
+    {
+      "attr": "table.head.font.family",
+      "valueType": "String",
+      "name": "TableHeadFontFamily"
+    },
+    {
+      "attr": "table.body.font.family",
+      "valueType": "String",
+      "name": "TableBodyFontFamily"
+    }
+  ],
+  "width": 500,
+  "height": 360,
+  "fitSize": true,
+  "clip": true,
+  "comps": [
+    {
+      "type": "components/basic/table/table.json",
+      "displayName": "tableComp",
+      "rotation": 6.28319,
+      "rect": [
+        0.00084,
+        -0.26419,
+        499.61877,
+        359.73516
+      ]
+    }
+  ]
+}

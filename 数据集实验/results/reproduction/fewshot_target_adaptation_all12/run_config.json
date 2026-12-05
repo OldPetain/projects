@@ -1,0 +1,50 @@
+{
+  "dataset_dir": "/home/dhys/数据集实验/dataset/processed",
+  "output_dir": "/home/dhys/数据集实验/results/reproduction/fewshot_target_adaptation_all12",
+  "experiments": [
+    "g1to2",
+    "g1to3",
+    "g1to4",
+    "g2to1",
+    "g2to3",
+    "g2to4",
+    "g3to1",
+    "g3to2",
+    "g3to4",
+    "g4to1",
+    "g4to2",
+    "g4to3"
+  ],
+  "calibration_sizes": [
+    5,
+    10,
+    20,
+    50,
+    100
+  ],
+  "n_repeats": 5,
+  "alpha": 0.00135,
+  "shrinkage_c": 20.0,
+  "calibration_pool_fraction": 0.2,
+  "stride": 15,
+  "model_seed": 42,
+  "max_epochs": 100,
+  "patience": 10,
+  "batch_size": 32,
+  "force_recompute": false,
+  "adapt_epochs": 20,
+  "adapt_lr": 0.0001,
+  "source_replay_weight": 0.5,
+  "freeze_batchnorm": true,
+  "threshold_formula": "calibration mean + 3 * calibration std",
+  "sigma_k": 3.0,
+  "threshold_methods": {
+    "source_model_target_3sigma": "source model + target support mean+3std",
+    "fewshot_adapted_target_3sigma": "adapted model + target support mean+3std",
+    "fewshot_adapted_weighted_mixed_3sigma": "adapted model + equal-domain-weight source-validation and target-support error mean+3std"
+  },
+  "support_reuse_note": "Target support is used for adaptation and contributes to the target-only and mixed-domain thresholds. All support windows are excluded from final evaluation.",
+  "source_domain_weight": 0.5,
+  "target_domain_weight": 0.5,
+  "mixed_threshold_weighting": "Equal 50/50 domain weights."
+}

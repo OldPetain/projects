@@ -1,0 +1,3 @@
+model,class_id,class_name,accuracy,precision,recall,f1,support
+Transformer_Autoencoder,0,healthy,0.07411835026897788,1.0,0.07411835026897788,0.13800779076238176,3346
+Transformer_Autoencoder,1,fault,1.0,0.6835546475995914,1.0,0.8120373741050844,6692

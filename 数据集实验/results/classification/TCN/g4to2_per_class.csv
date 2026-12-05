@@ -1,0 +1,4 @@
+model,class_id,class_name,accuracy,precision,recall,f1,support
+TCN,0,00mm,0.36,1.0,0.36,0.5294117647058824,50
+TCN,1,02mm,1.0,1.0,1.0,1.0,50
+TCN,2,20mm,1.0,0.6097560975609756,1.0,0.7575757575757576,50

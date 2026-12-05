@@ -1,0 +1,34 @@
+{
+  "modified": "Mon May 12 2025 14:23:21 GMT+0800 (中国标准时间)",
+  "background": "rgb(0,0,0)",
+  "dataBindings": [],
+  "width": 12,
+  "height": 6,
+  "comps": [
+    {
+      "type": "shape",
+      "background": "rgb(133,202,255)",
+      "borderColor": "rgba(138, 237, 255, 1)",
+      "pixelPerfect": true,
+      "layoutH": "center",
+      "layoutV": "top",
+      "points": [
+        5.99996,
+        6,
+        0,
+        0,
+        12,
+        0.00003,
+        5.99996,
+        6
+      ],
+      "segments": [
+        1,
+        2,
+        2,
+        2,
+        5
+      ]
+    }
+  ]
+}

@@ -1,0 +1,120 @@
+{
+  "modified": "Tue Apr 01 2025 14:05:07 GMT+0800 (中国标准时间)",
+  "background": "rgb(0,0,0)",
+  "width": 200,
+  "height": 200,
+  "comps": [
+    {
+      "type": "shape",
+      "background": "#D8D8D8",
+      "borderWidth": 0.5,
+      "borderColor": "rgb(255,255,255)",
+      "gradientPack": [
+        "linear",
+        0,
+        0.5,
+        1,
+        0.5,
+        0,
+        "rgb(255,255,255)",
+        1,
+        "rgba(222,222,222,1.00)"
+      ],
+      "pixelPerfect": true,
+      "closePath": true,
+      "points": [
+        192,
+        92,
+        200,
+        94,
+        200,
+        106,
+        192,
+        108,
+        192,
+        92,
+        192,
+        92
+      ]
+    },
+    {
+      "type": "shape",
+      "background": "#D8D8D8",
+      "borderWidth": 0.5,
+      "borderColor": "rgb(255,255,255)",
+      "gradientPack": [
+        "linear",
+        0,
+        0.5,
+        0.91821,
+        0.5,
+        0,
+        "rgb(255,255,255)",
+        1,
+        "rgb(153,153,153)"
+      ],
+      "pixelPerfect": true,
+      "closePath": true,
+      "points": [
+        192,
+        92,
+        188,
+        94,
+        188,
+        106,
+        192,
+        108,
+        192,
+        92,
+        192,
+        92
+      ]
+    },
+    {
+      "type": "shape",
+      "borderWidth": 1,
+      "borderColor": "#979797",
+      "borderGradientPack": [
+        "linear",
+        0,
+        0.5,
+        0.5,
+        0.5,
+        0,
+        "rgba(255,255,255,0)",
+        1,
+        "white"
+      ],
+      "points": [
+        188,
+        100,
+        156,
+        100
+      ]
+    },
+    {
+      "type": "arc",
+      "borderWidth": 1,
+      "borderColor": "#979797",
+      "borderGradientPack": [
+        "linear",
+        0.5,
+        0.5,
+        1,
+        0.5,
+        0,
+        "rgba(255,255,255,0)",
+        1,
+        "white"
+      ],
+      "arcClose": false,
+      "opacity": 0.4,
+      "rect": [
+        47,
+        47,
+        106,
+        106
+      ]
+    }
+  ]
+}

@@ -1,0 +1,2985 @@
+{
+  "v": "8.0.5-dev7",
+  "p": {
+    "background": "rgb(0,0,0)",
+    "layers": [
+      {
+        "name": "0",
+        "visible": true,
+        "selectable": true,
+        "movable": true,
+        "editable": true
+      }
+    ],
+    "autoAdjustIndex": true,
+    "hierarchicalRendering": true
+  },
+  "a": {
+    "width": 1920,
+    "height": 1464,
+    "zoomable": false,
+    "pannable": false
+  },
+  "d": [
+    {
+      "c": "ht.Node",
+      "i": 57,
+      "p": {
+        "displayName": "sl_0210121_40570_43",
+        "image": "assets/2D/背景.png",
+        "position": {
+          "x": 960,
+          "y": 0
+        },
+        "anchor": {
+          "x": 0.5,
+          "y": 0
+        },
+        "width": 1920,
+        "height": 1464,
+        "tall": 20
+      },
+      "s": {
+        "2d.editable": false,
+        "2d.movable": false,
+        "opacity": 1,
+        "layout.h": "leftright",
+        "layout.v": "topbottom",
+        "select.width": 0,
+        "2d.selectable": false
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 195,
+      "p": {
+        "displayName": "vBox",
+        "tag": "vBox",
+        "image": "ht.drawing.vBox",
+        "position": {
+          "x": 960,
+          "y": 160
+        },
+        "anchor": {
+          "x": 0.5,
+          "y": 0
+        },
+        "width": 1600,
+        "height": 776,
+        "tall": 20
+      },
+      "s": {
+        "vector.layoutable": true,
+        "visibleCascade": true,
+        "select.width": 0,
+        "2d.selectable": false,
+        "2d.editable": false,
+        "2d.movable": false
+      },
+      "a": {
+        "layoutTranslateY": 0,
+        "scrollbarColor": "rgba(61,171,255,0.2)",
+        "scrollbarWidth": 8,
+        "layoutTranslateX": 0,
+        "autoHideScrollbar": false,
+        "scrollbarInteractiveSize": 16
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 3,
+      "p": {
+        "displayName": "背景1",
+        "image": "symbols/Drawing/背景1.json",
+        "position": {
+          "x": 416,
+          "y": 340
+        },
+        "width": 512,
+        "height": 360,
+        "tall": 20
+      },
+      "s": {
+        "opacity": 1,
+        "select.width": 0,
+        "clip.host": true,
+        "2d.editable": false,
+        "2d.movable": false
+      },
+      "a": {
+        "showTitle": 1,
+        "title": "横向布局",
+        "seriesModel": {
+          "__dm": "{\"v\":\"8.0.5-dev7\",\"p\":{\"autoAdjustIndex\":true,\"hierarchicalRendering\":false},\"d\":[{\"c\":\"ht.Data\",\"i\":4655921,\"p\":{\"name\":\"value\",\"displayName\":\"监视负荷\"},\"s\":{\"lineStyle\":{\"width\":1.5,\"pattern\":[0],\"dashOffset\":0,\"cap\":\"butt\",\"join\":\"round\",\"shadowBlur\":6,\"shadowOffsetX\":3,\"shadowOffsetY\":3},\"smooth\":0.4,\"areaStyle\":{\"color\":[\"linear\",0.5,1,0.5,0,0,\"rgba(66,169,237,0)\",1,\"rgba(99,245,255,0.3)\"],\"origin\":\"auto\"},\"type\":\"bar\",\"barStyle\":{\"image\":\"symbols/Drawing/柱图/柱形图.json\",\"containerVisible\":false,\"containerOpacity\":0.15,\"areaImage\":\"symbols/Drawing/柱图/柱形图_01.json\",\"shadowBlur\":6,\"shadowOffsetX\":3,\"shadowOffsetY\":3},\"labelStyle\":{\"visible\":true,\"useStack\":true,\"position\":\"top\",\"font\":\"18px fx-led\",\"color\":[\"linear\",0.5,0,0.5,1,0,\"rgb(255,255,255)\",1,\"rgba(255,255,255,0.6)\"],\"offsetX\":0,\"offsetY\":0,\"shadowBlur\":6,\"shadowOffsetX\":3,\"shadowOffsetY\":3}}}]}"
+        },
+        "radius": 8
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 76,
+      "p": {
+        "displayName": "hBox",
+        "image": "ht.drawing.hBox",
+        "host": {
+          "__i": 3
+        },
+        "position": {
+          "x": 416,
+          "y": 356
+        },
+        "width": 448,
+        "height": 264
+      },
+      "s": {
+        "vector.layoutable": true,
+        "opacity": 1,
+        "2d.editable": false,
+        "2d.movable": false,
+        "select.width": 0
+      },
+      "a": {
+        "scrollWidth": 1532,
+        "scrollHeight": 144,
+        "scrollable": true,
+        "layoutTranslateX": 0,
+        "scrollbarColor": "rgba(61,171,255,0.2)",
+        "scrollbarWidth": 4,
+        "pannable": false,
+        "layoutTranslateY": 0,
+        "layoutVAlign": "middle",
+        "layoutHeightFull": true
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 82,
+      "p": {
+        "image": "symbols/Drawing/容器/容器1.json",
+        "host": {
+          "__i": 76
+        },
+        "position": {
+          "x": 296,
+          "y": 356
+        },
+        "width": 208,
+        "height": 264,
+        "tall": 20
+      },
+      "s": {
+        "clip.host": true,
+        "opacity": 1,
+        "2d.editable": false,
+        "2d.movable": false,
+        "select.width": 0
+      },
+      "a": {
+        "dataModel": {
+          "__dm": "{\"v\":\"8.0.5-dev7\",\"p\":{\"autoAdjustIndex\":true,\"hierarchicalRendering\":false},\"d\":[{\"c\":\"ht.Data\",\"i\":4655922,\"p\":{\"name\":\"item1\",\"displayName\":\"used\"},\"s\":{\"height\":8},\"a\":{\"value\":64}},{\"c\":\"ht.Data\",\"i\":4655923,\"p\":{\"name\":\"item2\",\"displayName\":\"free\"},\"s\":{\"height\":12},\"a\":{\"value\":30}},{\"c\":\"ht.Data\",\"i\":4655924,\"p\":{\"name\":\"item3\",\"displayName\":\"fault\"},\"s\":{\"height\":16},\"a\":{\"value\":6}}]}"
+        },
+        "name": "Device 1"
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 81,
+      "p": {
+        "image": "symbols/Drawing/容器/容器1.json",
+        "host": {
+          "__i": 76
+        },
+        "position": {
+          "x": 512,
+          "y": 356
+        },
+        "width": 208,
+        "height": 264,
+        "tall": 20
+      },
+      "s": {
+        "clip.host": true,
+        "opacity": 1,
+        "2d.editable": false,
+        "2d.movable": false,
+        "select.width": 0
+      },
+      "a": {
+        "layoutMargin": [
+          0,
+          0,
+          0,
+          8
+        ],
+        "name": "Device 2",
+        "dataModel": {
+          "__dm": "{\"v\":\"8.0.5-dev7\",\"p\":{\"autoAdjustIndex\":true,\"hierarchicalRendering\":false},\"d\":[{\"c\":\"ht.Data\",\"i\":4655925,\"p\":{\"name\":\"item1\",\"displayName\":\"used\"},\"s\":{\"height\":8},\"a\":{\"value\":40}},{\"c\":\"ht.Data\",\"i\":4655926,\"p\":{\"name\":\"item2\",\"displayName\":\"free\"},\"s\":{\"height\":12},\"a\":{\"value\":52}},{\"c\":\"ht.Data\",\"i\":4655927,\"p\":{\"name\":\"item3\",\"displayName\":\"fault\"},\"s\":{\"height\":16},\"a\":{\"value\":4}}]}"
+        }
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 80,
+      "p": {
+        "image": "symbols/Drawing/容器/容器1.json",
+        "host": {
+          "__i": 76
+        },
+        "position": {
+          "x": 728,
+          "y": 356
+        },
+        "width": 208,
+        "height": 264
+      },
+      "s": {
+        "clip.host": true,
+        "opacity": 1,
+        "2d.editable": false,
+        "2d.movable": false,
+        "select.width": 0
+      },
+      "a": {
+        "layoutMargin": [
+          0,
+          0,
+          0,
+          8
+        ],
+        "name": "Device 3",
+        "dataModel": {
+          "__dm": "{\"v\":\"8.0.5-dev7\",\"p\":{\"autoAdjustIndex\":true,\"hierarchicalRendering\":false},\"d\":[{\"c\":\"ht.Data\",\"i\":4655928,\"p\":{\"name\":\"item1\",\"displayName\":\"used\"},\"s\":{\"height\":8},\"a\":{\"value\":72}},{\"c\":\"ht.Data\",\"i\":4655929,\"p\":{\"name\":\"item2\",\"displayName\":\"free\"},\"s\":{\"height\":12},\"a\":{\"value\":18}},{\"c\":\"ht.Data\",\"i\":4655930,\"p\":{\"name\":\"item3\",\"displayName\":\"fault\"},\"s\":{\"height\":16},\"a\":{\"value\":10}}]}"
+        }
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 85,
+      "p": {
+        "image": "symbols/Drawing/容器/容器1.json",
+        "host": {
+          "__i": 76
+        },
+        "position": {
+          "x": 944,
+          "y": 356
+        },
+        "width": 208,
+        "height": 264,
+        "tall": 20
+      },
+      "s": {
+        "clip.host": true,
+        "opacity": 1,
+        "2d.editable": false,
+        "2d.movable": false,
+        "select.width": 0
+      },
+      "a": {
+        "layoutMargin": [
+          0,
+          0,
+          0,
+          8
+        ],
+        "name": "Device 4",
+        "dataModel": {
+          "__dm": "{\"v\":\"8.0.5-dev7\",\"p\":{\"autoAdjustIndex\":true,\"hierarchicalRendering\":false},\"d\":[{\"c\":\"ht.Data\",\"i\":4655931,\"p\":{\"name\":\"item1\",\"displayName\":\"used\"},\"s\":{\"height\":8},\"a\":{\"value\":69}},{\"c\":\"ht.Data\",\"i\":4655932,\"p\":{\"name\":\"item2\",\"displayName\":\"free\"},\"s\":{\"height\":12},\"a\":{\"value\":22}},{\"c\":\"ht.Data\",\"i\":4655933,\"p\":{\"name\":\"item3\",\"displayName\":\"fault\"},\"s\":{\"height\":16},\"a\":{\"value\":9}}]}"
+        }
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 84,
+      "p": {
+        "image": "symbols/Drawing/容器/容器1.json",
+        "host": {
+          "__i": 76
+        },
+        "position": {
+          "x": 1160,
+          "y": 356
+        },
+        "width": 208,
+        "height": 264,
+        "tall": 20
+      },
+      "s": {
+        "clip.host": true,
+        "opacity": 1,
+        "2d.editable": false,
+        "2d.movable": false,
+        "select.width": 0
+      },
+      "a": {
+        "layoutMargin": [
+          0,
+          0,
+          0,
+          8
+        ],
+        "name": "Device 5",
+        "dataModel": {
+          "__dm": "{\"v\":\"8.0.5-dev7\",\"p\":{\"autoAdjustIndex\":true,\"hierarchicalRendering\":false},\"d\":[{\"c\":\"ht.Data\",\"i\":4655934,\"p\":{\"name\":\"item1\",\"displayName\":\"used\"},\"s\":{\"height\":8},\"a\":{\"value\":67}},{\"c\":\"ht.Data\",\"i\":4655935,\"p\":{\"name\":\"item2\",\"displayName\":\"free\"},\"s\":{\"height\":12},\"a\":{\"value\":21}},{\"c\":\"ht.Data\",\"i\":4655936,\"p\":{\"name\":\"item3\",\"displayName\":\"fault\"},\"s\":{\"height\":16},\"a\":{\"value\":12}}]}"
+        }
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 74,
+      "p": {
+        "displayName": "背景1",
+        "image": "symbols/Drawing/背景1.json",
+        "position": {
+          "x": 960,
+          "y": 340
+        },
+        "width": 512,
+        "height": 360,
+        "tall": 20
+      },
+      "s": {
+        "opacity": 1,
+        "select.width": 0,
+        "clip.host": true,
+        "2d.editable": false,
+        "2d.movable": false
+      },
+      "a": {
+        "showTitle": 1,
+        "title": "纵向布局",
+        "radius": 8
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 86,
+      "p": {
+        "displayName": "vBox",
+        "image": "ht.drawing.vBox",
+        "host": {
+          "__i": 74
+        },
+        "position": {
+          "x": 960,
+          "y": 356
+        },
+        "width": 448,
+        "height": 264,
+        "tall": 20
+      },
+      "s": {
+        "vector.layoutable": true,
+        "visibleCascade": true,
+        "opacity": 1,
+        "2d.editable": false,
+        "2d.movable": false,
+        "select.width": 0
+      },
+      "a": {
+        "scrollWidth": 176,
+        "scrollHeight": 1040,
+        "scrollable": true,
+        "scrollbarColor": "rgba(61,171,255,0.2)",
+        "scrollbarWidth": 4,
+        "pannable": false,
+        "layoutTranslateY": 0,
+        "layoutAlign": "center",
+        "layoutTranslateX": 0,
+        "layoutWidthFull": true
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 87,
+      "p": {
+        "displayName": "猫1",
+        "image": "symbols/Drawing/容器/容器2_01.json",
+        "host": {
+          "__i": 86
+        },
+        "position": {
+          "x": 960,
+          "y": 292
+        },
+        "width": 448,
+        "height": 136
+      },
+      "s": {
+        "clip.host": true,
+        "opacity": 1,
+        "2d.editable": false,
+        "2d.movable": false,
+        "select.width": 0
+      },
+      "a": {
+        "layoutMargin": [
+          0,
+          0,
+          4,
+          0
+        ],
+        "iconGroup.scrollWidth": 428,
+        "iconGroup.scrollHeight": 204,
+        "iconGroup.scrollable": false,
+        "iconGroup.pannable": false,
+        "iconGroup.scrollbarColor": "rgba(23,139,255,0.60)",
+        "iconGroup.scrollbarGap": 0,
+        "iconGroup.scrollbarWidth": 6,
+        "iconGroup.scrollbarWidthAbsolute": false,
+        "iconGroup.autoHideScrollbar": false,
+        "iconGroup.scrollSpeed": 1,
+        "iconGroup.momentumScroll": true,
+        "dataModel": {
+          "__dm": "{\"v\":\"8.0.5-dev7\",\"p\":{\"autoAdjustIndex\":true,\"hierarchicalRendering\":false},\"d\":[{\"c\":\"ht.Data\",\"i\":4655937,\"p\":{\"displayName\":\"icon1\"},\"s\":{\"state\":\"available\"},\"a\":{\"name\":\"A1-01\"}},{\"c\":\"ht.Data\",\"i\":4655938,\"p\":{\"displayName\":\"icon2\"},\"s\":{\"state\":\"inUse\"},\"a\":{\"name\":\"A1-02\"}},{\"c\":\"ht.Data\",\"i\":4655939,\"p\":{\"displayName\":\"icon3\"},\"s\":{\"state\":\"inUse\"},\"a\":{\"name\":\"A1-03\"}},{\"c\":\"ht.Data\",\"i\":4655940,\"p\":{\"displayName\":\"icon4\"},\"s\":{\"state\":\"inUse\"},\"a\":{\"name\":\"A1-04\"}},{\"c\":\"ht.Data\",\"i\":4655941,\"p\":{\"displayName\":\"icon5\"},\"s\":{\"state\":\"inUse\"},\"a\":{\"name\":\"A1-05\"}},{\"c\":\"ht.Data\",\"i\":4655942,\"p\":{\"displayName\":\"icon6\"},\"s\":{\"state\":\"inUse\"},\"a\":{\"name\":\"A1-06\"}},{\"c\":\"ht.Data\",\"i\":4655943,\"p\":{\"displayName\":\"icon6_6\"},\"s\":{\"state\":\"inUse\"},\"a\":{\"name\":\"A1-07\"}},{\"c\":\"ht.Data\",\"i\":4655944,\"p\":{\"displayName\":\"icon6_7\"},\"s\":{\"state\":\"available\"},\"a\":{\"name\":\"A1-08\"}},{\"c\":\"ht.Data\",\"i\":4655945,\"p\":{\"displayName\":\"icon6_8\"},\"s\":{\"state\":\"available\"},\"a\":{\"name\":\"A1-09\"}},{\"c\":\"ht.Data\",\"i\":4655946,\"p\":{\"displayName\":\"icon6_9\"},\"s\":{\"state\":\"fault\"},\"a\":{\"name\":\"A1-10\"}},{\"c\":\"ht.Data\",\"i\":4655947,\"p\":{\"displayName\":\"icon6_10\"},\"s\":{\"state\":\"available\"},\"a\":{\"name\":\"A2-11\"}},{\"c\":\"ht.Data\",\"i\":4655948,\"p\":{\"displayName\":\"icon6_11\"},\"s\":{\"state\":\"inUse\"},\"a\":{\"name\":\"A2-12\"}},{\"c\":\"ht.Data\",\"i\":4655949,\"p\":{\"displayName\":\"icon6_12\"},\"s\":{\"state\":\"inUse\"},\"a\":{\"name\":\"A2-13\"}},{\"c\":\"ht.Data\",\"i\":4655950,\"p\":{\"displayName\":\"icon6_13\"},\"s\":{\"state\":\"inUse\"},\"a\":{\"name\":\"A2-14\"}},{\"c\":\"ht.Data\",\"i\":4655951,\"p\":{\"displayName\":\"icon6_14\"},\"s\":{\"state\":\"inUse\"},\"a\":{\"name\":\"A2-15\"}},{\"c\":\"ht.Data\",\"i\":4655952,\"p\":{\"displayName\":\"icon6_15\"},\"s\":{\"state\":\"available\"},\"a\":{\"name\":\"A2-16\"}},{\"c\":\"ht.Data\",\"i\":4655953,\"p\":{\"displayName\":\"icon6_16\"},\"s\":{\"state\":\"available\"},\"a\":{\"name\":\"A2-17\"}},{\"c\":\"ht.Data\",\"i\":4655954,\"p\":{\"displayName\":\"icon6_17\"},\"s\":{\"state\":\"available\"},\"a\":{\"name\":\"A2-18\"}},{\"c\":\"ht.Data\",\"i\":4655955,\"p\":{\"displayName\":\"icon6_18\"},\"s\":{\"state\":\"inUse\"},\"a\":{\"name\":\"A2-19\"}},{\"c\":\"ht.Data\",\"i\":4655956,\"p\":{\"displayName\":\"icon6_19\"},\"s\":{\"state\":\"available\"},\"a\":{\"name\":\"A2-20\"}}]}"
+        },
+        "iconGroup.translateX": 0,
+        "name": "Device 1"
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 91,
+      "p": {
+        "displayName": "猫1",
+        "image": "symbols/Drawing/容器/容器2_01.json",
+        "host": {
+          "__i": 86
+        },
+        "position": {
+          "x": 960,
+          "y": 432
+        },
+        "width": 448,
+        "height": 136,
+        "tall": 20
+      },
+      "s": {
+        "clip.host": true,
+        "opacity": 1,
+        "2d.editable": false,
+        "2d.movable": false,
+        "select.width": 0
+      },
+      "a": {
+        "layoutMargin": [
+          0,
+          0,
+          4,
+          0
+        ],
+        "iconGroup.scrollWidth": 428,
+        "iconGroup.scrollHeight": 204,
+        "iconGroup.scrollable": false,
+        "iconGroup.pannable": false,
+        "iconGroup.scrollbarColor": "rgba(23,139,255,0.60)",
+        "iconGroup.scrollbarGap": 0,
+        "iconGroup.scrollbarWidth": 6,
+        "iconGroup.scrollbarWidthAbsolute": false,
+        "iconGroup.autoHideScrollbar": false,
+        "iconGroup.scrollSpeed": 1,
+        "iconGroup.momentumScroll": true,
+        "iconGroup.translateX": 0,
+        "dataModel": {
+          "__dm": "{\"v\":\"8.0.5-dev7\",\"p\":{\"autoAdjustIndex\":true,\"hierarchicalRendering\":false},\"d\":[{\"c\":\"ht.Data\",\"i\":4655957,\"p\":{\"displayName\":\"icon1\"},\"s\":{\"state\":\"available\"},\"a\":{\"name\":\"A1-01\"}},{\"c\":\"ht.Data\",\"i\":4655958,\"p\":{\"displayName\":\"icon2\"},\"s\":{\"state\":\"inUse\"},\"a\":{\"name\":\"A1-02\"}},{\"c\":\"ht.Data\",\"i\":4655959,\"p\":{\"displayName\":\"icon3\"},\"s\":{\"state\":\"inUse\"},\"a\":{\"name\":\"A1-03\"}},{\"c\":\"ht.Data\",\"i\":4655960,\"p\":{\"displayName\":\"icon4\"},\"s\":{\"state\":\"inUse\"},\"a\":{\"name\":\"A1-04\"}},{\"c\":\"ht.Data\",\"i\":4655961,\"p\":{\"displayName\":\"icon5\"},\"s\":{\"state\":\"inUse\"},\"a\":{\"name\":\"A1-05\"}},{\"c\":\"ht.Data\",\"i\":4655962,\"p\":{\"displayName\":\"icon6\"},\"s\":{\"state\":\"inUse\"},\"a\":{\"name\":\"A1-06\"}},{\"c\":\"ht.Data\",\"i\":4655963,\"p\":{\"displayName\":\"icon6_6\"},\"s\":{\"state\":\"inUse\"},\"a\":{\"name\":\"A1-07\"}},{\"c\":\"ht.Data\",\"i\":4655964,\"p\":{\"displayName\":\"icon6_7\"},\"s\":{\"state\":\"available\"},\"a\":{\"name\":\"A1-08\"}},{\"c\":\"ht.Data\",\"i\":4655965,\"p\":{\"displayName\":\"icon6_8\"},\"s\":{\"state\":\"available\"},\"a\":{\"name\":\"A1-09\"}},{\"c\":\"ht.Data\",\"i\":4655966,\"p\":{\"displayName\":\"icon6_9\"},\"s\":{\"state\":\"fault\"},\"a\":{\"name\":\"A1-10\"}},{\"c\":\"ht.Data\",\"i\":4655967,\"p\":{\"displayName\":\"icon6_10\"},\"s\":{\"state\":\"available\"},\"a\":{\"name\":\"A2-11\"}},{\"c\":\"ht.Data\",\"i\":4655968,\"p\":{\"displayName\":\"icon6_11\"},\"s\":{\"state\":\"inUse\"},\"a\":{\"name\":\"A2-12\"}},{\"c\":\"ht.Data\",\"i\":4655969,\"p\":{\"displayName\":\"icon6_12\"},\"s\":{\"state\":\"inUse\"},\"a\":{\"name\":\"A2-13\"}},{\"c\":\"ht.Data\",\"i\":4655970,\"p\":{\"displayName\":\"icon6_13\"},\"s\":{\"state\":\"inUse\"},\"a\":{\"name\":\"A2-14\"}},{\"c\":\"ht.Data\",\"i\":4655971,\"p\":{\"displayName\":\"icon6_14\"},\"s\":{\"state\":\"inUse\"},\"a\":{\"name\":\"A2-15\"}},{\"c\":\"ht.Data\",\"i\":4655972,\"p\":{\"displayName\":\"icon6_15\"},\"s\":{\"state\":\"available\"},\"a\":{\"name\":\"A2-16\"}},{\"c\":\"ht.Data\",\"i\":4655973,\"p\":{\"displayName\":\"icon6_16\"},\"s\":{\"state\":\"available\"},\"a\":{\"name\":\"A2-17\"}},{\"c\":\"ht.Data\",\"i\":4655974,\"p\":{\"displayName\":\"icon6_17\"},\"s\":{\"state\":\"available\"},\"a\":{\"name\":\"A2-18\"}},{\"c\":\"ht.Data\",\"i\":4655975,\"p\":{\"displayName\":\"icon6_18\"},\"s\":{\"state\":\"inUse\"},\"a\":{\"name\":\"A2-19\"}},{\"c\":\"ht.Data\",\"i\":4655976,\"p\":{\"displayName\":\"icon6_19\"},\"s\":{\"state\":\"available\"},\"a\":{\"name\":\"A2-20\"}}]}"
+        },
+        "name": "Device 2"
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 90,
+      "p": {
+        "displayName": "猫1",
+        "image": "symbols/Drawing/容器/容器2_01.json",
+        "host": {
+          "__i": 86
+        },
+        "position": {
+          "x": 960,
+          "y": 572
+        },
+        "width": 448,
+        "height": 136,
+        "tall": 20
+      },
+      "s": {
+        "clip.host": true,
+        "opacity": 1,
+        "2d.editable": false,
+        "2d.movable": false,
+        "select.width": 0
+      },
+      "a": {
+        "layoutMargin": [
+          0,
+          0,
+          4,
+          0
+        ],
+        "iconGroup.scrollWidth": 428,
+        "iconGroup.scrollHeight": 204,
+        "iconGroup.scrollable": false,
+        "iconGroup.pannable": false,
+        "iconGroup.scrollbarColor": "rgba(23,139,255,0.60)",
+        "iconGroup.scrollbarGap": 0,
+        "iconGroup.scrollbarWidth": 6,
+        "iconGroup.scrollbarWidthAbsolute": false,
+        "iconGroup.autoHideScrollbar": false,
+        "iconGroup.scrollSpeed": 1,
+        "iconGroup.momentumScroll": true,
+        "iconGroup.translateX": 0,
+        "dataModel": {
+          "__dm": "{\"v\":\"8.0.5-dev7\",\"p\":{\"autoAdjustIndex\":true,\"hierarchicalRendering\":false},\"d\":[{\"c\":\"ht.Data\",\"i\":4655977,\"p\":{\"displayName\":\"icon1\"},\"s\":{\"state\":\"available\"},\"a\":{\"name\":\"A1-01\"}},{\"c\":\"ht.Data\",\"i\":4655978,\"p\":{\"displayName\":\"icon2\"},\"s\":{\"state\":\"inUse\"},\"a\":{\"name\":\"A1-02\"}},{\"c\":\"ht.Data\",\"i\":4655979,\"p\":{\"displayName\":\"icon3\"},\"s\":{\"state\":\"inUse\"},\"a\":{\"name\":\"A1-03\"}},{\"c\":\"ht.Data\",\"i\":4655980,\"p\":{\"displayName\":\"icon4\"},\"s\":{\"state\":\"inUse\"},\"a\":{\"name\":\"A1-04\"}},{\"c\":\"ht.Data\",\"i\":4655981,\"p\":{\"displayName\":\"icon5\"},\"s\":{\"state\":\"inUse\"},\"a\":{\"name\":\"A1-05\"}},{\"c\":\"ht.Data\",\"i\":4655982,\"p\":{\"displayName\":\"icon6\"},\"s\":{\"state\":\"inUse\"},\"a\":{\"name\":\"A1-06\"}},{\"c\":\"ht.Data\",\"i\":4655983,\"p\":{\"displayName\":\"icon6_6\"},\"s\":{\"state\":\"inUse\"},\"a\":{\"name\":\"A1-07\"}},{\"c\":\"ht.Data\",\"i\":4655984,\"p\":{\"displayName\":\"icon6_7\"},\"s\":{\"state\":\"available\"},\"a\":{\"name\":\"A1-08\"}},{\"c\":\"ht.Data\",\"i\":4655985,\"p\":{\"displayName\":\"icon6_8\"},\"s\":{\"state\":\"available\"},\"a\":{\"name\":\"A1-09\"}},{\"c\":\"ht.Data\",\"i\":4655986,\"p\":{\"displayName\":\"icon6_9\"},\"s\":{\"state\":\"fault\"},\"a\":{\"name\":\"A1-10\"}},{\"c\":\"ht.Data\",\"i\":4655987,\"p\":{\"displayName\":\"icon6_10\"},\"s\":{\"state\":\"available\"},\"a\":{\"name\":\"A2-11\"}},{\"c\":\"ht.Data\",\"i\":4655988,\"p\":{\"displayName\":\"icon6_11\"},\"s\":{\"state\":\"inUse\"},\"a\":{\"name\":\"A2-12\"}},{\"c\":\"ht.Data\",\"i\":4655989,\"p\":{\"displayName\":\"icon6_12\"},\"s\":{\"state\":\"inUse\"},\"a\":{\"name\":\"A2-13\"}},{\"c\":\"ht.Data\",\"i\":4655990,\"p\":{\"displayName\":\"icon6_13\"},\"s\":{\"state\":\"inUse\"},\"a\":{\"name\":\"A2-14\"}},{\"c\":\"ht.Data\",\"i\":4655991,\"p\":{\"displayName\":\"icon6_14\"},\"s\":{\"state\":\"inUse\"},\"a\":{\"name\":\"A2-15\"}},{\"c\":\"ht.Data\",\"i\":4655992,\"p\":{\"displayName\":\"icon6_15\"},\"s\":{\"state\":\"available\"},\"a\":{\"name\":\"A2-16\"}},{\"c\":\"ht.Data\",\"i\":4655993,\"p\":{\"displayName\":\"icon6_16\"},\"s\":{\"state\":\"available\"},\"a\":{\"name\":\"A2-17\"}},{\"c\":\"ht.Data\",\"i\":4655994,\"p\":{\"displayName\":\"icon6_17\"},\"s\":{\"state\":\"available\"},\"a\":{\"name\":\"A2-18\"}},{\"c\":\"ht.Data\",\"i\":4655995,\"p\":{\"displayName\":\"icon6_18\"},\"s\":{\"state\":\"inUse\"},\"a\":{\"name\":\"A2-19\"}},{\"c\":\"ht.Data\",\"i\":4655996,\"p\":{\"displayName\":\"icon6_19\"},\"s\":{\"state\":\"available\"},\"a\":{\"name\":\"A2-20\"}}]}"
+        },
+        "name": "Device 3"
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 89,
+      "p": {
+        "displayName": "猫1",
+        "image": "symbols/Drawing/容器/容器2_01.json",
+        "host": {
+          "__i": 86
+        },
+        "position": {
+          "x": 960,
+          "y": 712
+        },
+        "width": 448,
+        "height": 136,
+        "tall": 20
+      },
+      "s": {
+        "clip.host": true,
+        "opacity": 1,
+        "2d.editable": false,
+        "2d.movable": false,
+        "select.width": 0
+      },
+      "a": {
+        "layoutMargin": [
+          0,
+          0,
+          4,
+          0
+        ],
+        "iconGroup.scrollWidth": 428,
+        "iconGroup.scrollHeight": 204,
+        "iconGroup.scrollable": false,
+        "iconGroup.pannable": false,
+        "iconGroup.scrollbarColor": "rgba(23,139,255,0.60)",
+        "iconGroup.scrollbarGap": 0,
+        "iconGroup.scrollbarWidth": 6,
+        "iconGroup.scrollbarWidthAbsolute": false,
+        "iconGroup.autoHideScrollbar": false,
+        "iconGroup.scrollSpeed": 1,
+        "iconGroup.momentumScroll": true,
+        "iconGroup.translateX": 0,
+        "dataModel": {
+          "__dm": "{\"v\":\"8.0.5-dev7\",\"p\":{\"autoAdjustIndex\":true,\"hierarchicalRendering\":false},\"d\":[{\"c\":\"ht.Data\",\"i\":4655997,\"p\":{\"displayName\":\"icon1\"},\"s\":{\"state\":\"available\"},\"a\":{\"name\":\"A1-01\"}},{\"c\":\"ht.Data\",\"i\":4655998,\"p\":{\"displayName\":\"icon2\"},\"s\":{\"state\":\"inUse\"},\"a\":{\"name\":\"A1-02\"}},{\"c\":\"ht.Data\",\"i\":4655999,\"p\":{\"displayName\":\"icon3\"},\"s\":{\"state\":\"inUse\"},\"a\":{\"name\":\"A1-03\"}},{\"c\":\"ht.Data\",\"i\":4656000,\"p\":{\"displayName\":\"icon4\"},\"s\":{\"state\":\"inUse\"},\"a\":{\"name\":\"A1-04\"}},{\"c\":\"ht.Data\",\"i\":4656001,\"p\":{\"displayName\":\"icon5\"},\"s\":{\"state\":\"inUse\"},\"a\":{\"name\":\"A1-05\"}},{\"c\":\"ht.Data\",\"i\":4656002,\"p\":{\"displayName\":\"icon6\"},\"s\":{\"state\":\"inUse\"},\"a\":{\"name\":\"A1-06\"}},{\"c\":\"ht.Data\",\"i\":4656003,\"p\":{\"displayName\":\"icon6_6\"},\"s\":{\"state\":\"inUse\"},\"a\":{\"name\":\"A1-07\"}},{\"c\":\"ht.Data\",\"i\":4656004,\"p\":{\"displayName\":\"icon6_7\"},\"s\":{\"state\":\"available\"},\"a\":{\"name\":\"A1-08\"}},{\"c\":\"ht.Data\",\"i\":4656005,\"p\":{\"displayName\":\"icon6_8\"},\"s\":{\"state\":\"available\"},\"a\":{\"name\":\"A1-09\"}},{\"c\":\"ht.Data\",\"i\":4656006,\"p\":{\"displayName\":\"icon6_9\"},\"s\":{\"state\":\"fault\"},\"a\":{\"name\":\"A1-10\"}},{\"c\":\"ht.Data\",\"i\":4656007,\"p\":{\"displayName\":\"icon6_10\"},\"s\":{\"state\":\"available\"},\"a\":{\"name\":\"A2-11\"}},{\"c\":\"ht.Data\",\"i\":4656008,\"p\":{\"displayName\":\"icon6_11\"},\"s\":{\"state\":\"inUse\"},\"a\":{\"name\":\"A2-12\"}},{\"c\":\"ht.Data\",\"i\":4656009,\"p\":{\"displayName\":\"icon6_12\"},\"s\":{\"state\":\"inUse\"},\"a\":{\"name\":\"A2-13\"}},{\"c\":\"ht.Data\",\"i\":4656010,\"p\":{\"displayName\":\"icon6_13\"},\"s\":{\"state\":\"inUse\"},\"a\":{\"name\":\"A2-14\"}},{\"c\":\"ht.Data\",\"i\":4656011,\"p\":{\"displayName\":\"icon6_14\"},\"s\":{\"state\":\"inUse\"},\"a\":{\"name\":\"A2-15\"}},{\"c\":\"ht.Data\",\"i\":4656012,\"p\":{\"displayName\":\"icon6_15\"},\"s\":{\"state\":\"available\"},\"a\":{\"name\":\"A2-16\"}},{\"c\":\"ht.Data\",\"i\":4656013,\"p\":{\"displayName\":\"icon6_16\"},\"s\":{\"state\":\"available\"},\"a\":{\"name\":\"A2-17\"}},{\"c\":\"ht.Data\",\"i\":4656014,\"p\":{\"displayName\":\"icon6_17\"},\"s\":{\"state\":\"available\"},\"a\":{\"name\":\"A2-18\"}},{\"c\":\"ht.Data\",\"i\":4656015,\"p\":{\"displayName\":\"icon6_18\"},\"s\":{\"state\":\"inUse\"},\"a\":{\"name\":\"A2-19\"}},{\"c\":\"ht.Data\",\"i\":4656016,\"p\":{\"displayName\":\"icon6_19\"},\"s\":{\"state\":\"available\"},\"a\":{\"name\":\"A2-20\"}}]}"
+        },
+        "name": "Device 4"
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 88,
+      "p": {
+        "displayName": "猫1",
+        "image": "symbols/Drawing/容器/容器2_01.json",
+        "host": {
+          "__i": 86
+        },
+        "position": {
+          "x": 960,
+          "y": 852
+        },
+        "width": 448,
+        "height": 136,
+        "tall": 20
+      },
+      "s": {
+        "clip.host": true,
+        "opacity": 1,
+        "2d.editable": false,
+        "2d.movable": false,
+        "select.width": 0
+      },
+      "a": {
+        "layoutMargin": [
+          0,
+          0,
+          4,
+          0
+        ],
+        "dataModel": {
+          "__dm": "{\"v\":\"8.0.5-dev7\",\"p\":{\"autoAdjustIndex\":true,\"hierarchicalRendering\":false},\"d\":[{\"c\":\"ht.Data\",\"i\":4656017,\"p\":{\"displayName\":\"icon1\"},\"s\":{\"state\":\"available\"},\"a\":{\"name\":\"A1-01\"}},{\"c\":\"ht.Data\",\"i\":4656018,\"p\":{\"displayName\":\"icon2\"},\"s\":{\"state\":\"inUse\"},\"a\":{\"name\":\"A1-02\"}},{\"c\":\"ht.Data\",\"i\":4656019,\"p\":{\"displayName\":\"icon3\"},\"s\":{\"state\":\"inUse\"},\"a\":{\"name\":\"A1-03\"}},{\"c\":\"ht.Data\",\"i\":4656020,\"p\":{\"displayName\":\"icon4\"},\"s\":{\"state\":\"inUse\"},\"a\":{\"name\":\"A1-04\"}},{\"c\":\"ht.Data\",\"i\":4656021,\"p\":{\"displayName\":\"icon5\"},\"s\":{\"state\":\"inUse\"},\"a\":{\"name\":\"A1-05\"}},{\"c\":\"ht.Data\",\"i\":4656022,\"p\":{\"displayName\":\"icon6\"},\"s\":{\"state\":\"inUse\"},\"a\":{\"name\":\"A1-06\"}},{\"c\":\"ht.Data\",\"i\":4656023,\"p\":{\"displayName\":\"icon6_6\"},\"s\":{\"state\":\"inUse\"},\"a\":{\"name\":\"A1-07\"}},{\"c\":\"ht.Data\",\"i\":4656024,\"p\":{\"displayName\":\"icon6_7\"},\"s\":{\"state\":\"available\"},\"a\":{\"name\":\"A1-08\"}},{\"c\":\"ht.Data\",\"i\":4656025,\"p\":{\"displayName\":\"icon6_8\"},\"s\":{\"state\":\"available\"},\"a\":{\"name\":\"A1-09\"}},{\"c\":\"ht.Data\",\"i\":4656026,\"p\":{\"displayName\":\"icon6_9\"},\"s\":{\"state\":\"fault\"},\"a\":{\"name\":\"A1-10\"}},{\"c\":\"ht.Data\",\"i\":4656027,\"p\":{\"displayName\":\"icon6_10\"},\"s\":{\"state\":\"available\"},\"a\":{\"name\":\"A2-11\"}},{\"c\":\"ht.Data\",\"i\":4656028,\"p\":{\"displayName\":\"icon6_11\"},\"s\":{\"state\":\"inUse\"},\"a\":{\"name\":\"A2-12\"}},{\"c\":\"ht.Data\",\"i\":4656029,\"p\":{\"displayName\":\"icon6_12\"},\"s\":{\"state\":\"inUse\"},\"a\":{\"name\":\"A2-13\"}},{\"c\":\"ht.Data\",\"i\":4656030,\"p\":{\"displayName\":\"icon6_13\"},\"s\":{\"state\":\"inUse\"},\"a\":{\"name\":\"A2-14\"}},{\"c\":\"ht.Data\",\"i\":4656031,\"p\":{\"displayName\":\"icon6_14\"},\"s\":{\"state\":\"inUse\"},\"a\":{\"name\":\"A2-15\"}},{\"c\":\"ht.Data\",\"i\":4656032,\"p\":{\"displayName\":\"icon6_15\"},\"s\":{\"state\":\"available\"},\"a\":{\"name\":\"A2-16\"}},{\"c\":\"ht.Data\",\"i\":4656033,\"p\":{\"displayName\":\"icon6_16\"},\"s\":{\"state\":\"available\"},\"a\":{\"name\":\"A2-17\"}},{\"c\":\"ht.Data\",\"i\":4656034,\"p\":{\"displayName\":\"icon6_17\"},\"s\":{\"state\":\"available\"},\"a\":{\"name\":\"A2-18\"}},{\"c\":\"ht.Data\",\"i\":4656035,\"p\":{\"displayName\":\"icon6_18\"},\"s\":{\"state\":\"inUse\"},\"a\":{\"name\":\"A2-19\"}},{\"c\":\"ht.Data\",\"i\":4656036,\"p\":{\"displayName\":\"icon6_19\"},\"s\":{\"state\":\"available\"},\"a\":{\"name\":\"A2-20\"}},{\"c\":\"ht.Data\",\"i\":4656037,\"p\":{\"displayName\":\"icon6_20\"},\"s\":{\"state\":\"available\"},\"a\":{\"name\":\"A3-21\"}},{\"c\":\"ht.Data\",\"i\":4656038,\"p\":{\"displayName\":\"icon6_21\"},\"s\":{\"state\":\"available\"},\"a\":{\"name\":\"A3-22\"}},{\"c\":\"ht.Data\",\"i\":4656039,\"p\":{\"displayName\":\"icon6_22\"},\"s\":{\"state\":\"available\"},\"a\":{\"name\":\"A3-23\"}},{\"c\":\"ht.Data\",\"i\":4656040,\"p\":{\"displayName\":\"icon6_23\"},\"s\":{\"state\":\"available\"},\"a\":{\"name\":\"A3-24\"}},{\"c\":\"ht.Data\",\"i\":4656041,\"p\":{\"displayName\":\"icon6_24\"},\"s\":{\"state\":\"available\"},\"a\":{\"name\":\"A3-25\"}},{\"c\":\"ht.Data\",\"i\":4656042,\"p\":{\"displayName\":\"icon6_25\"},\"s\":{\"state\":\"available\"},\"a\":{\"name\":\"A3-26\"}}]}"
+        },
+        "iconGroup.scrollWidth": 428,
+        "iconGroup.scrollHeight": 244,
+        "iconGroup.scrollable": false,
+        "iconGroup.pannable": false,
+        "iconGroup.scrollbarColor": "rgba(23,139,255,0.60)",
+        "iconGroup.scrollbarGap": 0,
+        "iconGroup.scrollbarWidth": 6,
+        "iconGroup.scrollbarWidthAbsolute": false,
+        "iconGroup.autoHideScrollbar": false,
+        "iconGroup.scrollSpeed": 1,
+        "iconGroup.momentumScroll": true,
+        "iconGroup.translateX": 0,
+        "name": "Device 5"
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 5,
+      "p": {
+        "displayName": "背景1",
+        "image": "symbols/Drawing/背景1.json",
+        "position": {
+          "x": 1504,
+          "y": 340
+        },
+        "width": 512,
+        "height": 360,
+        "tall": 20
+      },
+      "s": {
+        "opacity": 1,
+        "select.width": 0,
+        "clip.host": true,
+        "2d.editable": false,
+        "2d.movable": false
+      },
+      "a": {
+        "showTitle": 1,
+        "title": "流动布局",
+        "radius": 8
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 102,
+      "p": {
+        "displayName": "flow",
+        "image": "ht.drawing.flow",
+        "host": {
+          "__i": 5
+        },
+        "position": {
+          "x": 1504,
+          "y": 356
+        },
+        "width": 448,
+        "height": 264,
+        "tall": 20
+      },
+      "s": {
+        "vector.layoutable": true,
+        "visibleCascade": true,
+        "opacity": 1,
+        "2d.editable": false,
+        "2d.movable": false,
+        "select.width": 0
+      },
+      "a": {
+        "scrollWidth": 232,
+        "scrollHeight": 1468,
+        "scrollable": true,
+        "scrollbarColor": "rgba(61,171,255,0.2)",
+        "scrollbarWidth": 4,
+        "pannable": false,
+        "layoutTranslateY": 0,
+        "layoutAlign": "center",
+        "background": null,
+        "layoutFlowDirection": "left-top",
+        "layoutFlowAlign": "left",
+        "layoutFlowVAlign": "top",
+        "layoutFlowHGap": 4,
+        "layoutFlowVGap": 4,
+        "layoutFlowInlineAlign": "left",
+        "layoutFlowInlineVAlign": "top",
+        "layoutTranslateX": 0,
+        "layoutPadding": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 103,
+      "p": {
+        "displayName": "卡片",
+        "image": "symbols/Drawing/容器/容器2.json",
+        "host": {
+          "__i": 102
+        },
+        "position": {
+          "x": 1352,
+          "y": 308
+        },
+        "width": 144,
+        "height": 168
+      },
+      "s": {
+        "clip.host": true,
+        "opacity": 1,
+        "2d.editable": false,
+        "2d.movable": false,
+        "select.width": 0
+      },
+      "a": {
+        "columnWidth": 120,
+        "dataSource": [
+          {
+            "name": "Beijing"
+          },
+          {
+            "name": "Shanghai"
+          },
+          {
+            "name": "Tianjin"
+          }
+        ],
+        "rowHeight": 32,
+        "icon": "symbols/Drawing/容器/数据2.json",
+        "name": "List"
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 105,
+      "p": {
+        "displayName": "卡片",
+        "image": "symbols/Drawing/容器/容器2.json",
+        "host": {
+          "__i": 102
+        },
+        "position": {
+          "x": 1500,
+          "y": 290
+        },
+        "width": 144,
+        "height": 132,
+        "tall": 20
+      },
+      "s": {
+        "clip.host": true,
+        "opacity": 1,
+        "2d.editable": false,
+        "2d.movable": false,
+        "select.width": 0
+      },
+      "a": {
+        "columnWidth": 120,
+        "rowHeight": 32,
+        "dataSource": [
+          {
+            "name": "Tianjin"
+          },
+          {
+            "name": "Wuhan"
+          }
+        ],
+        "icon": "symbols/Drawing/容器/数据2.json",
+        "name": "List"
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 106,
+      "p": {
+        "displayName": "卡片",
+        "image": "symbols/Drawing/容器/容器2.json",
+        "host": {
+          "__i": 102
+        },
+        "position": {
+          "x": 1648,
+          "y": 272
+        },
+        "width": 144,
+        "height": 96,
+        "tall": 20
+      },
+      "s": {
+        "clip.host": true,
+        "opacity": 1,
+        "2d.editable": false,
+        "2d.movable": false,
+        "select.width": 0
+      },
+      "a": {
+        "columnWidth": 120,
+        "rowHeight": 32,
+        "dataSource": [
+          {
+            "name": "Qingdao"
+          }
+        ],
+        "icon": "symbols/Drawing/容器/数据2.json",
+        "name": "List"
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 108,
+      "p": {
+        "displayName": "卡片",
+        "image": "symbols/Drawing/容器/容器2.json",
+        "host": {
+          "__i": 102
+        },
+        "position": {
+          "x": 1352,
+          "y": 498
+        },
+        "width": 144,
+        "height": 204,
+        "tall": 20
+      },
+      "s": {
+        "clip.host": true,
+        "opacity": 1,
+        "2d.editable": false,
+        "2d.movable": false,
+        "select.width": 0
+      },
+      "a": {
+        "columnWidth": 120,
+        "rowHeight": 32,
+        "dataSource": [
+          {
+            "name": "Chnagchun"
+          },
+          {
+            "name": "Shijiazhuang"
+          },
+          {
+            "name": "Nanchang"
+          },
+          {
+            "name": "Urumqi"
+          }
+        ],
+        "icon": "symbols/Drawing/容器/数据2.json",
+        "name": "List"
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 155,
+      "p": {
+        "displayName": "卡片",
+        "image": "symbols/Drawing/容器/容器2.json",
+        "host": {
+          "__i": 102
+        },
+        "position": {
+          "x": 1500,
+          "y": 444
+        },
+        "width": 144,
+        "height": 96,
+        "tall": 20
+      },
+      "s": {
+        "clip.host": true,
+        "opacity": 1,
+        "2d.editable": false,
+        "2d.movable": false,
+        "select.width": 0
+      },
+      "a": {
+        "columnWidth": 120,
+        "rowHeight": 32,
+        "dataSource": [
+          {
+            "name": "Chongqing"
+          }
+        ],
+        "icon": "symbols/Drawing/容器/数据2.json",
+        "name": "List"
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 109,
+      "p": {
+        "displayName": "卡片",
+        "image": "symbols/Drawing/容器/容器2.json",
+        "host": {
+          "__i": 102
+        },
+        "position": {
+          "x": 1648,
+          "y": 480
+        },
+        "width": 144,
+        "height": 168,
+        "tall": 20
+      },
+      "s": {
+        "clip.host": true,
+        "opacity": 1,
+        "2d.editable": false,
+        "2d.movable": false,
+        "select.width": 0
+      },
+      "a": {
+        "columnWidth": 120,
+        "rowHeight": 32,
+        "dataSource": [
+          {
+            "name": "Fuzhou"
+          },
+          {
+            "name": "Xiamen"
+          },
+          {
+            "name": "Guilin"
+          }
+        ],
+        "icon": "symbols/Drawing/容器/数据2.json",
+        "name": "List"
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 107,
+      "p": {
+        "displayName": "卡片",
+        "image": "symbols/Drawing/容器/容器2.json",
+        "host": {
+          "__i": 102
+        },
+        "position": {
+          "x": 1352,
+          "y": 670
+        },
+        "width": 144,
+        "height": 132,
+        "tall": 20
+      },
+      "s": {
+        "clip.host": true,
+        "opacity": 1,
+        "2d.editable": false,
+        "2d.movable": false,
+        "select.width": 0
+      },
+      "a": {
+        "columnWidth": 120,
+        "rowHeight": 32,
+        "dataSource": [
+          {
+            "name": "Changsha"
+          },
+          {
+            "name": "Taiyuan"
+          }
+        ],
+        "icon": "symbols/Drawing/容器/数据2.json",
+        "name": "List"
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 83,
+      "p": {
+        "displayName": "背景1",
+        "image": "symbols/Drawing/背景1.json",
+        "position": {
+          "x": 160,
+          "y": 732
+        },
+        "anchor": {
+          "x": 0,
+          "y": 0.5
+        },
+        "width": 784,
+        "height": 360,
+        "tall": 20
+      },
+      "s": {
+        "opacity": 1,
+        "select.width": 0,
+        "2d.editable": false,
+        "2d.movable": false
+      },
+      "a": {
+        "showTitle": 1,
+        "title": "网格布局",
+        "radius": 8
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 92,
+      "p": {
+        "displayName": "grid",
+        "image": "ht.drawing.grid",
+        "position": {
+          "x": 552,
+          "y": 748
+        },
+        "width": 720,
+        "height": 264,
+        "tall": 20
+      },
+      "s": {
+        "vector.layoutable": true,
+        "visibleCascade": true,
+        "opacity": 1,
+        "2d.editable": false,
+        "2d.movable": false,
+        "select.width": 0
+      },
+      "a": {
+        "scrollWidth": 300,
+        "scrollHeight": 1000,
+        "scrollable": false,
+        "scrollbarColor": "rgba(61,171,255,0.2)",
+        "scrollbarWidth": 4,
+        "pannable": false,
+        "layoutTranslateY": 0,
+        "layoutAlign": "center",
+        "layoutColumnNum": 7,
+        "layoutRowNum": 4,
+        "layoutHGap": 8,
+        "layoutVGap": 8,
+        "gridCornerRadius": [
+          2
+        ],
+        "gridBackground": "rgba(67,139,240,0.06)",
+        "matchBackground": "rgba(148,187,255,0.10)",
+        "isGridVisibleOnPreview": false,
+        "overlay": false
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 156,
+      "p": {
+        "displayName": "工厂",
+        "image": "symbols/Drawing/容器/工厂.json",
+        "host": {
+          "__i": 92
+        },
+        "position": {
+          "x": 344,
+          "y": 680
+        },
+        "width": 304,
+        "height": 128
+      },
+      "s": {
+        "opacity": 1,
+        "2d.editable": false,
+        "2d.movable": false,
+        "select.width": 0
+      },
+      "a": {
+        "layoutStartRow": 1,
+        "layoutEndRow": 2,
+        "layoutStartColumn": 1,
+        "layoutEndColumn": 3,
+        "name": "Ironmaking"
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 161,
+      "p": {
+        "displayName": "工厂",
+        "image": "symbols/Drawing/容器/工厂.json",
+        "host": {
+          "__i": 92
+        },
+        "position": {
+          "x": 344,
+          "y": 816
+        },
+        "width": 304,
+        "height": 128,
+        "tall": 20
+      },
+      "s": {
+        "opacity": 1,
+        "2d.editable": false,
+        "2d.movable": false,
+        "select.width": 0
+      },
+      "a": {
+        "layoutStartRow": 3,
+        "layoutEndRow": 4,
+        "layoutStartColumn": 1,
+        "layoutEndColumn": 3,
+        "name": "Steelmaking"
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 162,
+      "p": {
+        "displayName": "工厂",
+        "image": "symbols/Drawing/容器/工厂.json",
+        "host": {
+          "__i": 92
+        },
+        "position": {
+          "x": 812,
+          "y": 816
+        },
+        "width": 200,
+        "height": 128,
+        "tall": 20
+      },
+      "s": {
+        "opacity": 1,
+        "2d.editable": false,
+        "2d.movable": false,
+        "select.width": 0
+      },
+      "a": {
+        "layoutStartRow": 3,
+        "layoutEndRow": 4,
+        "layoutStartColumn": 6,
+        "layoutEndColumn": 7,
+        "name": "Warehouse"
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 157,
+      "p": {
+        "displayName": "工厂",
+        "image": "symbols/Drawing/容器/工厂.json",
+        "host": {
+          "__i": 92
+        },
+        "position": {
+          "x": 604,
+          "y": 646
+        },
+        "width": 200,
+        "height": 60,
+        "tall": 20
+      },
+      "s": {
+        "opacity": 1,
+        "2d.editable": false,
+        "2d.movable": false,
+        "select.width": 0
+      },
+      "a": {
+        "layoutStartRow": 1,
+        "layoutEndRow": 1,
+        "layoutStartColumn": 4,
+        "layoutEndColumn": 5,
+        "name": "Continuous Casting"
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 158,
+      "p": {
+        "displayName": "工厂",
+        "image": "symbols/Drawing/容器/工厂.json",
+        "host": {
+          "__i": 92
+        },
+        "position": {
+          "x": 604,
+          "y": 714
+        },
+        "width": 200,
+        "height": 60,
+        "tall": 20
+      },
+      "s": {
+        "opacity": 1,
+        "2d.editable": false,
+        "2d.movable": false,
+        "select.width": 0
+      },
+      "a": {
+        "layoutStartRow": 2,
+        "layoutEndRow": 2,
+        "layoutStartColumn": 4,
+        "layoutEndColumn": 5,
+        "name": "Hot Rolling Mill"
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 163,
+      "p": {
+        "displayName": "工厂",
+        "image": "symbols/Drawing/容器/工厂.json",
+        "host": {
+          "__i": 92
+        },
+        "position": {
+          "x": 604,
+          "y": 782
+        },
+        "width": 200,
+        "height": 60,
+        "tall": 20
+      },
+      "s": {
+        "opacity": 1,
+        "2d.editable": false,
+        "2d.movable": false,
+        "select.width": 0
+      },
+      "a": {
+        "layoutStartRow": 3,
+        "layoutEndRow": 3,
+        "layoutStartColumn": 4,
+        "layoutEndColumn": 5,
+        "name": "Steel Tube Mill"
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 164,
+      "p": {
+        "displayName": "工厂",
+        "image": "symbols/Drawing/容器/工厂.json",
+        "host": {
+          "__i": 92
+        },
+        "position": {
+          "x": 604,
+          "y": 850
+        },
+        "width": 200,
+        "height": 60,
+        "tall": 20
+      },
+      "s": {
+        "opacity": 1,
+        "2d.editable": false,
+        "2d.movable": false,
+        "select.width": 0
+      },
+      "a": {
+        "layoutStartRow": 4,
+        "layoutEndRow": 4,
+        "layoutStartColumn": 4,
+        "layoutEndColumn": 5,
+        "name": "Wire Rod Mill"
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 159,
+      "p": {
+        "displayName": "工厂",
+        "image": "symbols/Drawing/容器/工厂.json",
+        "host": {
+          "__i": 92
+        },
+        "position": {
+          "x": 812,
+          "y": 646
+        },
+        "width": 200,
+        "height": 60,
+        "tall": 20
+      },
+      "s": {
+        "opacity": 1,
+        "2d.editable": false,
+        "2d.movable": false,
+        "select.width": 0
+      },
+      "a": {
+        "layoutStartRow": 1,
+        "layoutEndRow": 1,
+        "layoutStartColumn": 6,
+        "layoutEndColumn": 7,
+        "name": "Cold Rolling Mill"
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 160,
+      "p": {
+        "displayName": "工厂",
+        "image": "symbols/Drawing/容器/工厂.json",
+        "host": {
+          "__i": 92
+        },
+        "position": {
+          "x": 812,
+          "y": 714
+        },
+        "width": 200,
+        "height": 60,
+        "tall": 20
+      },
+      "s": {
+        "opacity": 1,
+        "2d.editable": false,
+        "2d.movable": false,
+        "select.width": 0
+      },
+      "a": {
+        "layoutStartRow": 2,
+        "layoutEndRow": 2,
+        "layoutStartColumn": 6,
+        "layoutEndColumn": 7,
+        "name": "Bar Mill"
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 141,
+      "p": {
+        "displayName": "背景1",
+        "image": "symbols/Drawing/背景1.json",
+        "position": {
+          "x": 1760,
+          "y": 732
+        },
+        "anchor": {
+          "x": 1,
+          "y": 0.5
+        },
+        "width": 784,
+        "height": 360,
+        "tall": 20
+      },
+      "s": {
+        "opacity": 1,
+        "select.width": 0,
+        "2d.editable": false,
+        "2d.movable": false
+      },
+      "a": {
+        "showTitle": 1,
+        "title": "选项卡布局",
+        "radius": 8
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 144,
+      "p": {
+        "displayName": "tabBox",
+        "tag": "tab",
+        "image": "ht.drawing.tabBox",
+        "position": {
+          "x": 1368,
+          "y": 720
+        },
+        "width": 720,
+        "height": 208
+      },
+      "s": {
+        "vector.layoutable": true,
+        "visibleCascade": true,
+        "opacity": 1,
+        "2d.editable": false,
+        "2d.movable": false,
+        "select.width": 0
+      },
+      "a": {
+        "dataModel": {
+          "__dm": "{\"v\":\"8.0.5-dev7\",\"p\":{\"envmapType\":\"legacy\",\"autoAdjustIndex\":true,\"hierarchicalRendering\":false},\"d\":[{\"c\":\"ht.Data\",\"i\":4656043,\"p\":{\"displayName\":\"A Series\",\"tag\":\"aSeries\"},\"a\":{\"__dt__\":{\"selected\":true}}},{\"c\":\"ht.Data\",\"i\":4656044,\"p\":{\"displayName\":\"B Series\",\"tag\":\"bSeries\"},\"a\":{\"__dt__\":{}}},{\"c\":\"ht.Data\",\"i\":4656045,\"p\":{\"displayName\":\"C Series\",\"tag\":\"cSeries\"},\"a\":{\"__dt__\":{}}}]}"
+        },
+        "tabBackgrounds": [
+          [
+            "linear",
+            0.5,
+            0,
+            0.5,
+            1,
+            0,
+            "rgba(13,146,255,0.3)",
+            0.1,
+            "rgba(0,81,255,0.05)",
+            0.9,
+            "rgba(0,80,255,0.05)",
+            1,
+            "rgba(13,146,255,0.15)"
+          ]
+        ],
+        "tabBackgroundCornerRadius": [
+          4
+        ],
+        "splitLineStyle": {
+          "width": 0,
+          "height": 0,
+          "color": "rgb(133,202,255)"
+        },
+        "bottomLineStyle": {
+          "width": 1,
+          "color": [
+            "linear",
+            0,
+            0.5,
+            1,
+            0.5,
+            0,
+            "rgba(133,202,255,0.5)",
+            0.1,
+            "rgba(133,202,255,0.2)",
+            0.9,
+            "rgba(134,202,255,0.2)",
+            1,
+            "rgba(133,202,255,0.5)"
+          ]
+        },
+        "layoutItemStyle": {
+          "width": 96,
+          "height": 32,
+          "leftGap": 0,
+          "rightGap": 0,
+          "cornerRadius": [
+            0
+          ]
+        },
+        "tab.scrollWidth": 32,
+        "tab.scrollHeight": 288,
+        "tab.pannable": false,
+        "tab.scrollable": true,
+        "tab.scrollbarColor": "rgba(23,139,255,0.60)",
+        "tab.scrollbarGap": 0,
+        "tab.scrollbarWidth": 4,
+        "tab.scrollbarWidthAbsolute": false,
+        "tab.autoHideScrollbar": true,
+        "tab.scrollSpeed": 1,
+        "tab.momentumScroll": true,
+        "headAndTailOccupyGap": false,
+        "gap": 0,
+        "closeIconStyle": {
+          "visible": false,
+          "onHoverShow": true,
+          "topGap": 3,
+          "rightGap": 3,
+          "width": 16,
+          "height": 16,
+          "icon": "symbols/Drawing/删除按钮.json"
+        },
+        "hoverStyle": {
+          "labelColor": "rgb(255,255,255)",
+          "itemBackground": [
+            "linear",
+            0.5,
+            0,
+            0.5,
+            1,
+            0,
+            "rgba(13,146,255,0.1)",
+            1,
+            "rgba(0,81,255,0.1)"
+          ],
+          "cursor": "pointer"
+        },
+        "selectStyle": {
+          "labelColor": "rgb(255,255,255)",
+          "itemBackground": [
+            "linear",
+            0.5,
+            0,
+            0.5,
+            1,
+            0,
+            "rgba(13,146,255,0.3)",
+            1,
+            "rgba(0,81,255,0.2)"
+          ]
+        },
+        "widthAutoDivide": false,
+        "autoClose": true,
+        "dragLineWidth": 2,
+        "draggable": true,
+        "dragLineColor": "rgba(150,208,255,0.60)",
+        "labelStyle": {
+          "visible": true,
+          "font": "16px D-DIN-PRO-Bold",
+          "color": "rgb(133,202,255)"
+        },
+        "position": "top",
+        "iconLabelGap": 4,
+        "badgeLabelGap": 4,
+        "skewAutoFill": false,
+        "isContentSkew": false,
+        "hSkewAngle": 0,
+        "layoutPosition": "top"
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 147,
+      "p": {
+        "displayName": "iconGroup",
+        "parent": {
+          "__i": 144
+        },
+        "tag": "aSeries",
+        "image": "ht.drawing.iconGroup",
+        "host": {
+          "__i": 144
+        },
+        "position": {
+          "x": 1368,
+          "y": 736
+        },
+        "width": 704,
+        "height": 160
+      },
+      "s": {
+        "opacity": 1,
+        "2d.editable": false,
+        "2d.movable": false,
+        "select.width": 0
+      },
+      "a": {
+        "iconGroup.scrollWidth": 672,
+        "iconGroup.scrollHeight": 152,
+        "iconGroup.scrollable": true,
+        "iconGroup.pannable": true,
+        "iconGroup.scrollbarColor": "rgba(23,139,255,0.60)",
+        "iconGroup.scrollbarGap": 0,
+        "iconGroup.scrollbarWidth": 6,
+        "iconGroup.scrollbarWidthAbsolute": false,
+        "iconGroup.autoHideScrollbar": false,
+        "iconGroup.scrollSpeed": 1,
+        "iconGroup.momentumScroll": true,
+        "dataModel": {
+          "__dm": "{\"v\":\"8.0.5-dev7\",\"p\":{\"autoAdjustIndex\":true,\"hierarchicalRendering\":false},\"d\":[{\"c\":\"ht.Data\",\"i\":4656046,\"p\":{\"displayName\":\"icon1\"},\"a\":{\"name\":\"A1\",\"value\":270}},{\"c\":\"ht.Data\",\"i\":4656047,\"p\":{\"displayName\":\"icon1_1\"},\"a\":{\"name\":\"A2\",\"value\":161}},{\"c\":\"ht.Data\",\"i\":4656048,\"p\":{\"displayName\":\"icon1_2\"},\"a\":{\"name\":\"A3\",\"value\":225}},{\"c\":\"ht.Data\",\"i\":4656049,\"p\":{\"displayName\":\"icon1_3\"},\"a\":{\"name\":\"A4\",\"value\":248}},{\"c\":\"ht.Data\",\"i\":4656050,\"p\":{\"displayName\":\"icon1_4\"},\"a\":{\"name\":\"A5\",\"value\":179}},{\"c\":\"ht.Data\",\"i\":4656051,\"p\":{\"displayName\":\"icon1_5\"},\"a\":{\"name\":\"A6\",\"value\":154}},{\"c\":\"ht.Data\",\"i\":4656052,\"p\":{\"displayName\":\"icon1_6\"},\"a\":{\"name\":\"A7\",\"value\":291}},{\"c\":\"ht.Data\",\"i\":4656053,\"p\":{\"displayName\":\"icon1_7\"},\"a\":{\"name\":\"A8\",\"value\":137}},{\"c\":\"ht.Data\",\"i\":4656054,\"p\":{\"displayName\":\"icon1_8\"},\"a\":{\"name\":\"A9\",\"value\":138}},{\"c\":\"ht.Data\",\"i\":4656055,\"p\":{\"displayName\":\"icon1_9\"},\"a\":{\"name\":\"A10\",\"value\":185}},{\"c\":\"ht.Data\",\"i\":4656056,\"p\":{\"displayName\":\"icon1_10\"},\"a\":{\"name\":\"A11\",\"value\":259}},{\"c\":\"ht.Data\",\"i\":4656057,\"p\":{\"displayName\":\"icon1_11\"},\"a\":{\"name\":\"A12\",\"value\":122}},{\"c\":\"ht.Data\",\"i\":4656058,\"p\":{\"displayName\":\"icon1_12\"},\"a\":{\"name\":\"A13\",\"value\":233}},{\"c\":\"ht.Data\",\"i\":4656059,\"p\":{\"displayName\":\"icon1_13\"},\"a\":{\"name\":\"A14\",\"value\":154}},{\"c\":\"ht.Data\",\"i\":4656060,\"p\":{\"displayName\":\"icon1_14\"},\"a\":{\"name\":\"A15\",\"value\":109}},{\"c\":\"ht.Data\",\"i\":4656061,\"p\":{\"displayName\":\"icon1_15\"},\"a\":{\"name\":\"A16\",\"value\":181}}]}"
+        },
+        "layoutMargin": [
+          8,
+          8,
+          8,
+          8
+        ],
+        "iconStyle": {
+          "icon": "symbols/Drawing/容器/数据.json",
+          "blendMode": "multiply",
+          "width": 128,
+          "height": 32
+        },
+        "hGap": 8,
+        "vGap": 8,
+        "iconGroup.translateX": 0,
+        "iconGroup.translateY": 0,
+        "padding": [
+          0
+        ],
+        "toolTipEnabled": false
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 148,
+      "p": {
+        "displayName": "iconGroup",
+        "parent": {
+          "__i": 144
+        },
+        "tag": "bSeries",
+        "image": "ht.drawing.iconGroup",
+        "host": {
+          "__i": 144
+        },
+        "position": {
+          "x": 1368,
+          "y": 736
+        },
+        "width": 704,
+        "height": 160,
+        "tall": 20
+      },
+      "s": {
+        "2d.visible": false,
+        "opacity": 1,
+        "2d.editable": false,
+        "2d.movable": false,
+        "select.width": 0
+      },
+      "a": {
+        "iconGroup.scrollWidth": 672,
+        "iconGroup.scrollHeight": 152,
+        "iconGroup.scrollable": true,
+        "iconGroup.pannable": true,
+        "iconGroup.scrollbarColor": "rgba(23,139,255,0.60)",
+        "iconGroup.scrollbarGap": 0,
+        "iconGroup.scrollbarWidth": 6,
+        "iconGroup.scrollbarWidthAbsolute": false,
+        "iconGroup.autoHideScrollbar": false,
+        "iconGroup.scrollSpeed": 1,
+        "iconGroup.momentumScroll": true,
+        "dataModel": {
+          "__dm": "{\"v\":\"8.0.5-dev7\",\"p\":{\"autoAdjustIndex\":true,\"hierarchicalRendering\":false},\"d\":[{\"c\":\"ht.Data\",\"i\":4656062,\"p\":{\"displayName\":\"icon1\"},\"a\":{\"name\":\"B1\",\"value\":244}},{\"c\":\"ht.Data\",\"i\":4656063,\"p\":{\"displayName\":\"icon1_1\"},\"a\":{\"name\":\"B2\",\"value\":222}},{\"c\":\"ht.Data\",\"i\":4656064,\"p\":{\"displayName\":\"icon1_2\"},\"a\":{\"name\":\"B3\",\"value\":227}},{\"c\":\"ht.Data\",\"i\":4656065,\"p\":{\"displayName\":\"icon1_3\"},\"a\":{\"name\":\"B4\",\"value\":118}},{\"c\":\"ht.Data\",\"i\":4656066,\"p\":{\"displayName\":\"icon1_4\"},\"a\":{\"name\":\"B5\",\"value\":220}},{\"c\":\"ht.Data\",\"i\":4656067,\"p\":{\"displayName\":\"icon1_5\"},\"a\":{\"name\":\"B6\",\"value\":215}},{\"c\":\"ht.Data\",\"i\":4656068,\"p\":{\"displayName\":\"icon1_6\"},\"a\":{\"name\":\"B7\",\"value\":287}},{\"c\":\"ht.Data\",\"i\":4656069,\"p\":{\"displayName\":\"icon1_7\"},\"a\":{\"name\":\"B8\",\"value\":181}},{\"c\":\"ht.Data\",\"i\":4656070,\"p\":{\"displayName\":\"icon1_8\"},\"a\":{\"name\":\"B9\",\"value\":171}},{\"c\":\"ht.Data\",\"i\":4656071,\"p\":{\"displayName\":\"icon1_9\"},\"a\":{\"name\":\"B10\",\"value\":260}},{\"c\":\"ht.Data\",\"i\":4656072,\"p\":{\"displayName\":\"icon1_10\"},\"a\":{\"name\":\"B11\",\"value\":230}},{\"c\":\"ht.Data\",\"i\":4656073,\"p\":{\"displayName\":\"icon1_11\"},\"a\":{\"name\":\"B12\",\"value\":118}},{\"c\":\"ht.Data\",\"i\":4656074,\"p\":{\"displayName\":\"icon1_12\"},\"a\":{\"name\":\"B13\",\"value\":292}},{\"c\":\"ht.Data\",\"i\":4656075,\"p\":{\"displayName\":\"icon1_13\"},\"a\":{\"name\":\"B14\",\"value\":265}},{\"c\":\"ht.Data\",\"i\":4656076,\"p\":{\"displayName\":\"icon1_14\"},\"a\":{\"name\":\"B15\",\"value\":291}},{\"c\":\"ht.Data\",\"i\":4656077,\"p\":{\"displayName\":\"icon1_15\"},\"a\":{\"name\":\"B16\",\"value\":284}}]}"
+        },
+        "layoutMargin": [
+          8,
+          8,
+          8,
+          8
+        ],
+        "iconStyle": {
+          "icon": "symbols/Drawing/容器/数据.json",
+          "blendMode": "multiply",
+          "width": 128,
+          "height": 32
+        },
+        "hGap": 8,
+        "vGap": 8,
+        "iconGroup.translateX": 0,
+        "iconGroup.translateY": 0,
+        "padding": [
+          0
+        ],
+        "toolTipEnabled": false
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 149,
+      "p": {
+        "displayName": "iconGroup",
+        "parent": {
+          "__i": 144
+        },
+        "tag": "cSeries",
+        "image": "ht.drawing.iconGroup",
+        "host": {
+          "__i": 144
+        },
+        "position": {
+          "x": 1368,
+          "y": 736
+        },
+        "width": 704,
+        "height": 160,
+        "tall": 20
+      },
+      "s": {
+        "2d.visible": false,
+        "opacity": 1,
+        "2d.editable": false,
+        "2d.movable": false,
+        "select.width": 0
+      },
+      "a": {
+        "iconGroup.scrollWidth": 672,
+        "iconGroup.scrollHeight": 152,
+        "iconGroup.scrollable": true,
+        "iconGroup.pannable": true,
+        "iconGroup.scrollbarColor": "rgba(23,139,255,0.60)",
+        "iconGroup.scrollbarGap": 0,
+        "iconGroup.scrollbarWidth": 6,
+        "iconGroup.scrollbarWidthAbsolute": false,
+        "iconGroup.autoHideScrollbar": false,
+        "iconGroup.scrollSpeed": 1,
+        "iconGroup.momentumScroll": true,
+        "dataModel": {
+          "__dm": "{\"v\":\"8.0.5-dev7\",\"p\":{\"autoAdjustIndex\":true,\"hierarchicalRendering\":false},\"d\":[{\"c\":\"ht.Data\",\"i\":4656078,\"p\":{\"displayName\":\"icon1\"},\"a\":{\"name\":\"C1\",\"value\":219}},{\"c\":\"ht.Data\",\"i\":4656079,\"p\":{\"displayName\":\"icon1_1\"},\"a\":{\"name\":\"C2\",\"value\":184}},{\"c\":\"ht.Data\",\"i\":4656080,\"p\":{\"displayName\":\"icon1_2\"},\"a\":{\"name\":\"C3\",\"value\":113}},{\"c\":\"ht.Data\",\"i\":4656081,\"p\":{\"displayName\":\"icon1_3\"},\"a\":{\"name\":\"C4\",\"value\":150}},{\"c\":\"ht.Data\",\"i\":4656082,\"p\":{\"displayName\":\"icon1_4\"},\"a\":{\"name\":\"C5\",\"value\":269}},{\"c\":\"ht.Data\",\"i\":4656083,\"p\":{\"displayName\":\"icon1_5\"},\"a\":{\"name\":\"C6\",\"value\":146}},{\"c\":\"ht.Data\",\"i\":4656084,\"p\":{\"displayName\":\"icon1_6\"},\"a\":{\"name\":\"C7\",\"value\":205}},{\"c\":\"ht.Data\",\"i\":4656085,\"p\":{\"displayName\":\"icon1_7\"},\"a\":{\"name\":\"C8\",\"value\":194}},{\"c\":\"ht.Data\",\"i\":4656086,\"p\":{\"displayName\":\"icon1_8\"},\"a\":{\"name\":\"C9\",\"value\":272}},{\"c\":\"ht.Data\",\"i\":4656087,\"p\":{\"displayName\":\"icon1_9\"},\"a\":{\"name\":\"C10\",\"value\":142}},{\"c\":\"ht.Data\",\"i\":4656088,\"p\":{\"displayName\":\"icon1_10\"},\"a\":{\"name\":\"C11\",\"value\":128}},{\"c\":\"ht.Data\",\"i\":4656089,\"p\":{\"displayName\":\"icon1_11\"},\"a\":{\"name\":\"C12\",\"value\":164}},{\"c\":\"ht.Data\",\"i\":4656090,\"p\":{\"displayName\":\"icon1_12\"},\"a\":{\"name\":\"C13\",\"value\":266}},{\"c\":\"ht.Data\",\"i\":4656091,\"p\":{\"displayName\":\"icon1_13\"},\"a\":{\"name\":\"C14\",\"value\":111}},{\"c\":\"ht.Data\",\"i\":4656092,\"p\":{\"displayName\":\"icon1_14\"},\"a\":{\"name\":\"C15\",\"value\":275}},{\"c\":\"ht.Data\",\"i\":4656093,\"p\":{\"displayName\":\"icon1_15\"},\"a\":{\"name\":\"C16\",\"value\":255}}]}"
+        },
+        "layoutMargin": [
+          8,
+          8,
+          8,
+          8
+        ],
+        "iconStyle": {
+          "icon": "symbols/Drawing/容器/数据.json",
+          "blendMode": "multiply",
+          "width": 128,
+          "height": 32
+        },
+        "hGap": 8,
+        "vGap": 8,
+        "iconGroup.translateX": 0,
+        "iconGroup.translateY": 0,
+        "padding": [
+          0
+        ],
+        "toolTipEnabled": false
+      }
+    },
+    {
+      "c": "ht.Text",
+      "i": 150,
+      "p": {
+        "host": {
+          "__i": 141
+        },
+        "position": {
+          "x": 1030,
+          "y": 859.9936
+        },
+        "width": 44,
+        "height": 40,
+        "tall": 20
+      },
+      "s": {
+        "text": "斜切",
+        "type": "text",
+        "text.color": "rgb(157,205,250)",
+        "text.font": "14px SourceHanSansCN-Regular",
+        "pixelPerfect": false,
+        "opacity": 1,
+        "select.width": 0,
+        "2d.editable": false,
+        "2d.movable": false
+      }
+    },
+    {
+      "c": "ht.Text",
+      "i": 152,
+      "p": {
+        "host": {
+          "__i": 141
+        },
+        "position": {
+          "x": 1390,
+          "y": 859.9936
+        },
+        "width": 44,
+        "height": 40,
+        "tall": 20
+      },
+      "s": {
+        "text": "位置",
+        "type": "text",
+        "text.color": "rgb(157,205,250)",
+        "text.font": "14px SourceHanSansCN-Regular",
+        "pixelPerfect": false,
+        "opacity": 1,
+        "select.width": 0,
+        "2d.editable": false,
+        "2d.movable": false
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 151,
+      "p": {
+        "displayName": "switchButton",
+        "image": "ht.drawing.switchButton",
+        "host": {
+          "__i": 141
+        },
+        "position": {
+          "x": 1104,
+          "y": 859.9936
+        },
+        "width": 64,
+        "height": 40,
+        "tall": 20
+      },
+      "s": {
+        "opacity": 1,
+        "select.width": 0,
+        "2d.editable": false,
+        "2d.movable": false
+      },
+      "a": {
+        "backBlockStyle": {
+          "width": 56,
+          "height": 24,
+          "cornerRadius": 15,
+          "borderWidth": 1,
+          "shadowBlur": 6,
+          "shadowOffsetX": 3,
+          "shadowOffsetY": 3,
+          "activeColor": [
+            "linear",
+            0.5,
+            0,
+            0.5,
+            1,
+            0,
+            "rgba(10,77,194,0.6)",
+            1,
+            "rgb(92,173,255)"
+          ],
+          "activeBorderColor": [
+            "linear",
+            0.5,
+            0,
+            0.5,
+            1,
+            0,
+            "rgba(99,164,255,0.6)",
+            1,
+            "rgba(42,107,199,0.06)"
+          ],
+          "inActiveColor": [
+            "linear",
+            0.5,
+            0,
+            0.5,
+            1,
+            0,
+            "rgba(42,107,199,0.06)",
+            1,
+            "rgba(99,164,255,0.40)"
+          ],
+          "inActiveBorderColor": [
+            "linear",
+            0.5,
+            0,
+            0.5,
+            1,
+            0,
+            "rgba(99,164,255,0.6)",
+            1,
+            "rgba(42,107,199,0.06)"
+          ]
+        },
+        "slideBlockStyle": {
+          "padding": -3,
+          "width": 28,
+          "height": 28,
+          "cornerRadius": 14,
+          "borderWidth": 1,
+          "shadowBlur": 24,
+          "shadowOffsetX": 0,
+          "shadowOffsetY": 1,
+          "activeColor": [
+            "radial",
+            0,
+            0,
+            1.29126,
+            0,
+            "rgba(120,194,255,0.70)",
+            0.69565,
+            "rgba(67,119,191,0.8)",
+            1,
+            "rgba(51,173,255,0.50)"
+          ],
+          "activeIcon": "symbols/Drawing/动画/滑块.json",
+          "activeBorderColor": [
+            "linear",
+            0.5,
+            0,
+            0.5,
+            1,
+            0,
+            "rgb(227,241,255)",
+            1,
+            "rgba(0,128,255,0.00)"
+          ],
+          "activeShadowColor": "rgba(0,22,43,0.50)",
+          "inActiveColor": [
+            "radial",
+            1,
+            1,
+            1.29126,
+            0,
+            "rgba(120,194,255,0.70)",
+            0.69565,
+            "rgba(67,119,191,0.8)",
+            1,
+            "rgba(51,173,255,0.50)"
+          ],
+          "inActiveIcon": "symbols/Drawing/动画/滑块.json",
+          "inActiveBorderColor": [
+            "linear",
+            0.5,
+            0,
+            0.5,
+            1,
+            0,
+            "rgb(227,241,255)",
+            1,
+            "rgba(0,128,255,0.00)"
+          ],
+          "inActiveShadowColor": "rgba(0,22,43,0.50)"
+        },
+        "active": false,
+        "transition": {
+          "enabled": true,
+          "duration": 300
+        },
+        "handleEvent": "__ht__function(event, data, view) {if (event.kind === \"change\"){\n    if (event.newValue){\n    data.dm().getDataByTag('tab').a(\"skewAutoFill\",true)\n    data.dm().getDataByTag('tab').a(\"hSkewAngle\",20)\n    }\n    else{\n    data.dm().getDataByTag('tab').a(\"skewAutoFill\",false)\n    data.dm().getDataByTag('tab').a(\"hSkewAngle\",0)\n    }\n}}"
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 153,
+      "p": {
+        "displayName": "select",
+        "image": "ht.drawing.select",
+        "host": {
+          "__i": 141
+        },
+        "position": {
+          "x": 1576,
+          "y": 860
+        },
+        "width": 304,
+        "height": 40,
+        "tall": 20
+      },
+      "s": {
+        "opacity": 1,
+        "select.width": 0,
+        "2d.editable": false,
+        "2d.movable": false
+      },
+      "a": {
+        "dropdownIconStyle": {
+          "icon": "drawing.singleArrow",
+          "color": "rgb(133,202,255)",
+          "width": 14,
+          "height": 14,
+          "rightGap": 8,
+          "cursor": "pointer"
+        },
+        "background": [
+          "linear",
+          0.5,
+          0.5,
+          0.5,
+          1,
+          0,
+          "rgba(0,41,99,0.15)",
+          1,
+          "rgba(0,145,255,0.15)"
+        ],
+        "labelStyle": {
+          "color": "rgb(255,255,255)",
+          "font": "14px SourceHanSansCN-Regular",
+          "align": "left"
+        },
+        "placeholderLabelColor": "rgba(255,255,255,0.6)",
+        "padding": [
+          0,
+          0,
+          0,
+          8
+        ],
+        "dropdownProperties": {
+          "box.align": "left",
+          "box.borderWidth": 1,
+          "box.borderColor": "rgba(92,176,255,0.20)",
+          "box.cornerRadius": 4,
+          "box.background": [
+            "linear",
+            0.5,
+            0,
+            0.5,
+            1,
+            0,
+            "rgb(21,38,61)",
+            1,
+            "rgb(13,22,46)"
+          ],
+          "box.shadow": true,
+          "box.shadowColor": "rgba(9,18,41,0.80)",
+          "box.shadowBlur": 12,
+          "box.shadowOffsetX": 0,
+          "box.shadowOffsetY": 4,
+          "image": "ht.drawing.list",
+          "rowHeight": 36,
+          "rowBackgroundPattern": [],
+          "rowPadding": [
+            0,
+            20
+          ],
+          "transition": {
+            "enabled": false,
+            "duration": 500
+          },
+          "checkMode": false,
+          "checkIconStyle": {
+            "checkIcon": "drawing.check",
+            "uncheckIcon": "drawing.uncheck",
+            "width": 15,
+            "height": 15,
+            "rightGap": 6,
+            "offsetX": 0,
+            "offsetY": 0
+          },
+          "labelStyle": {
+            "color": "rgb(133,202,255)",
+            "font": "14px SourceHanSansCN-Regular",
+            "align": "left",
+            "overflow": "clip"
+          },
+          "hoverStyle": {
+            "labelColor": "rgb(255,255,255)",
+            "background": [
+              "linear",
+              0.5,
+              0,
+              0.5,
+              1,
+              0,
+              "rgba(64,159,255,0.4)",
+              1,
+              "rgba(10,77,194,0.2)"
+            ]
+          },
+          "selectStyle": {
+            "labelColor": "rgb(255,255,255)",
+            "background": [
+              "linear",
+              0.5,
+              0,
+              0.5,
+              1,
+              0,
+              "rgba(64,159,255,0.8)",
+              1,
+              "rgba(10,77,194,0.4)"
+            ]
+          },
+          "disabledStyle": {
+            "labelColor": "rgba(181,204,255,0.40)",
+            "background": "rgba(209,230,255,0.04)",
+            "cursor": "not-allowed"
+          },
+          "iconStyle": {
+            "width": 12,
+            "height": 12,
+            "rightGap": 6,
+            "offsetX": 0,
+            "offsetY": 0
+          },
+          "badgeStyle": {
+            "width": 16,
+            "height": 16,
+            "gap": 6,
+            "rightGap": 10
+          },
+          "rowDragStyle": {
+            "cursor": "move",
+            "draggingRowOpacity": "0.5",
+            "dropLineColor": "rgb(63,131,255)"
+          },
+          "separatorStyle": {
+            "width": 0.8,
+            "color": "rgba(145,175,255,0.30)",
+            "cap": "round",
+            "padding": [
+              8,
+              20
+            ]
+          },
+          "titleStyle": {
+            "color": "rgb(164,190,222)",
+            "indent": 0,
+            "rowHeight": 40,
+            "background": [
+              "linear",
+              0.5,
+              0,
+              0.5,
+              1,
+              0,
+              "rgba(191,233,255,0.20)",
+              0.08261,
+              "rgba(178,219,255,0.12)",
+              0.9,
+              "rgba(168,200,255,0.10)",
+              1,
+              "rgba(56,64,105,0.20)"
+            ]
+          },
+          "emptyStyle": {
+            "image": "drawing.emptyList",
+            "width": 130,
+            "height": 135
+          },
+          "scrollbarStyle": {
+            "scrollbarColor": "rgba(133,202,255,0.2)",
+            "scrollbarGap": 0,
+            "scrollbarWidth": 4,
+            "scrollbarWidthAbsolute": false,
+            "scrollbarInteractiveSize": 6,
+            "scrollSpeed": 1,
+            "scrollable": true,
+            "pannable": true,
+            "autoHideScrollbar": false,
+            "momentumScroll": true,
+            "stopPropagation": false,
+            "resetWhenClear": true
+          }
+        },
+        "borderStyle": {
+          "color": "rgba(133,202,255,0.2)",
+          "width": 1,
+          "dashOffset": 0,
+          "cap": "butt",
+          "join": "round",
+          "cornerRadius": [
+            3
+          ]
+        },
+        "hoverStyle": {
+          "borderColor": "rgba(133,202,255,0.6)",
+          "cursor": "pointer"
+        },
+        "selectStyle": {
+          "borderColor": "rgb(133,202,255)",
+          "cursor": "text"
+        },
+        "disabled": false,
+        "disabledStyle": {
+          "borderColor": "rgba(201,231,255,0.10)",
+          "background": [
+            "linear",
+            0.5,
+            0,
+            0.5,
+            1,
+            0,
+            "rgba(157,178,194,0.15)",
+            1,
+            "rgba(123,147,166,0.10)"
+          ],
+          "labelColor": "rgba(161,184,199,0.3)",
+          "dropdownIconColor": "rgba(145,177,201,0.5)",
+          "cursor": "not-allowed"
+        },
+        "dropdownData": [
+          {
+            "value": "top",
+            "label": "顶部"
+          },
+          {
+            "value": "bottom",
+            "label": "底部"
+          },
+          {
+            "value": "left",
+            "label": "左侧"
+          },
+          {
+            "value": "right",
+            "label": "右侧"
+          },
+          {
+            "value": "left-vertical",
+            "label": "左-纵向"
+          },
+          {
+            "value": "right-vertical",
+            "label": "右-纵向"
+          }
+        ],
+        "clearButtonStyle": {
+          "icon": "symbols/Drawing/删除按钮.json",
+          "width": 0,
+          "height": 16,
+          "rightGap": 0
+        },
+        "value": "top",
+        "handleEvent": "__ht__function(event, data, view) {if (event.kind === \"change\") {\n    data.dm().getDataByTag('tab').a(\"layoutPosition\", event.newValue)\n}}"
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 165,
+      "p": {
+        "displayName": "背景1",
+        "image": "symbols/Drawing/背景1.json",
+        "position": {
+          "x": 160,
+          "y": 1124
+        },
+        "anchor": {
+          "x": 0,
+          "y": 0.5
+        },
+        "width": 512,
+        "height": 360,
+        "tall": 20
+      },
+      "s": {
+        "opacity": 1,
+        "select.width": 0,
+        "clip.host": true,
+        "2d.editable": false,
+        "2d.movable": false
+      },
+      "a": {
+        "showTitle": 1,
+        "title": "边框布局",
+        "radius": 8
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 166,
+      "p": {
+        "displayName": "背景1",
+        "image": "symbols/Drawing/背景1.json",
+        "position": {
+          "x": 1760,
+          "y": 1124
+        },
+        "anchor": {
+          "x": 1,
+          "y": 0.5
+        },
+        "width": 512,
+        "height": 360,
+        "tall": 20
+      },
+      "s": {
+        "opacity": 1,
+        "select.width": 0,
+        "clip.host": true,
+        "2d.editable": false,
+        "2d.movable": false
+      },
+      "a": {
+        "showTitle": 1,
+        "title": "分隔布局",
+        "radius": 8
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 167,
+      "p": {
+        "displayName": "背景1",
+        "image": "symbols/Drawing/背景1.json",
+        "position": {
+          "x": 1216,
+          "y": 1124
+        },
+        "anchor": {
+          "x": 1,
+          "y": 0.5
+        },
+        "width": 512,
+        "height": 360,
+        "tall": 20
+      },
+      "s": {
+        "opacity": 1,
+        "select.width": 0,
+        "clip.host": true,
+        "2d.editable": false,
+        "2d.movable": false
+      },
+      "a": {
+        "showTitle": 1,
+        "title": "盒布局",
+        "radius": 8
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 168,
+      "p": {
+        "displayName": "border",
+        "image": "ht.drawing.border",
+        "position": {
+          "x": 416,
+          "y": 1140
+        },
+        "width": 448,
+        "height": 264
+      },
+      "s": {
+        "vector.layoutable": true,
+        "visibleCascade": true,
+        "clip.host": true,
+        "2d.editable": false,
+        "2d.movable": false
+      },
+      "a": {
+        "background": "rgba(0,80,255,0.05)",
+        "layoutSplitterVisible": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "layoutPosition": [
+          0.15152,
+          0.75,
+          0.84848,
+          0.25
+        ],
+        "splitterColor": [
+          "rgba(0,0,0,0)",
+          "rgba(0,0,0,0)",
+          "rgba(0,0,0,0)",
+          "rgba(0,0,0,0)"
+        ],
+        "icon": "symbols/Drawing/容器/箭头.json",
+        "layoutSplitterSize": [
+          8,
+          8,
+          8,
+          8
+        ],
+        "iconHeight": [
+          16,
+          16,
+          16,
+          16
+        ],
+        "iconWidth": [
+          16,
+          16,
+          16,
+          16
+        ]
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 175,
+      "p": {
+        "displayName": "工厂",
+        "image": "symbols/Drawing/容器/工厂.json",
+        "host": {
+          "__i": 168
+        },
+        "position": {
+          "x": 416,
+          "y": 1026.00064
+        },
+        "width": 448,
+        "height": 36.00128,
+        "tall": 20
+      },
+      "s": {
+        "opacity": 1,
+        "select.width": 0,
+        "clip.host": true,
+        "2d.editable": false,
+        "2d.movable": false
+      },
+      "a": {
+        "layoutStartRow": 3,
+        "layoutEndRow": 4,
+        "layoutStartColumn": 1,
+        "layoutEndColumn": 3,
+        "name": "Head",
+        "layoutRegion": "top"
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 176,
+      "p": {
+        "displayName": "工厂",
+        "image": "symbols/Drawing/容器/工厂.json",
+        "host": {
+          "__i": 168
+        },
+        "position": {
+          "x": 246,
+          "y": 1140
+        },
+        "width": 108,
+        "height": 175.99744,
+        "tall": 20
+      },
+      "s": {
+        "opacity": 1,
+        "select.width": 0,
+        "clip.host": true,
+        "2d.editable": false,
+        "2d.movable": false
+      },
+      "a": {
+        "layoutStartRow": 3,
+        "layoutEndRow": 4,
+        "layoutStartColumn": 1,
+        "layoutEndColumn": 3,
+        "name": "Left",
+        "layoutRegion": "left"
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 177,
+      "p": {
+        "displayName": "工厂",
+        "image": "symbols/Drawing/容器/工厂.json",
+        "host": {
+          "__i": 168
+        },
+        "position": {
+          "x": 416,
+          "y": 1140
+        },
+        "width": 216,
+        "height": 175.99744,
+        "tall": 20
+      },
+      "s": {
+        "opacity": 1,
+        "select.width": 0,
+        "clip.host": true,
+        "2d.editable": false,
+        "2d.movable": false
+      },
+      "a": {
+        "layoutStartRow": 3,
+        "layoutEndRow": 4,
+        "layoutStartColumn": 1,
+        "layoutEndColumn": 3,
+        "name": "Center",
+        "layoutRegion": "center"
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 178,
+      "p": {
+        "displayName": "工厂",
+        "image": "symbols/Drawing/容器/工厂.json",
+        "host": {
+          "__i": 168
+        },
+        "position": {
+          "x": 586,
+          "y": 1140
+        },
+        "width": 108,
+        "height": 175.99744,
+        "tall": 20
+      },
+      "s": {
+        "opacity": 1,
+        "select.width": 0,
+        "clip.host": true,
+        "2d.editable": false,
+        "2d.movable": false
+      },
+      "a": {
+        "layoutStartRow": 3,
+        "layoutEndRow": 4,
+        "layoutStartColumn": 1,
+        "layoutEndColumn": 3,
+        "name": "Right",
+        "layoutRegion": "right"
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 179,
+      "p": {
+        "displayName": "工厂",
+        "image": "symbols/Drawing/容器/工厂.json",
+        "host": {
+          "__i": 168
+        },
+        "position": {
+          "x": 416,
+          "y": 1253.99936
+        },
+        "width": 448,
+        "height": 36.00128,
+        "tall": 20
+      },
+      "s": {
+        "opacity": 1,
+        "select.width": 0,
+        "clip.host": true,
+        "2d.editable": false,
+        "2d.movable": false
+      },
+      "a": {
+        "layoutStartRow": 3,
+        "layoutEndRow": 4,
+        "layoutStartColumn": 1,
+        "layoutEndColumn": 3,
+        "name": "Bottom",
+        "layoutRegion": "bottom"
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 169,
+      "p": {
+        "displayName": "box",
+        "image": "ht.drawing.box",
+        "position": {
+          "x": 960,
+          "y": 1140
+        },
+        "width": 448,
+        "height": 264
+      },
+      "s": {
+        "vector.layoutable": true,
+        "visibleCascade": true,
+        "clip.host": true,
+        "2d.editable": false,
+        "2d.movable": false
+      },
+      "a": {
+        "background": "rgba(67,139,240,0.06)",
+        "layoutSplitterVisible": false
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 182,
+      "p": {
+        "displayName": "九宫格选择器",
+        "image": "symbols/Drawing/容器/九宫格选择器.json",
+        "host": {
+          "__i": 169
+        },
+        "position": {
+          "x": 776,
+          "y": 1048
+        },
+        "width": 80,
+        "height": 80
+      },
+      "s": {
+        "clip.host": true,
+        "2d.editable": false,
+        "2d.movable": false
+      },
+      "a": {
+        "top": 1,
+        "left": 1,
+        "blur": 0,
+        "name1": "Left",
+        "name2": "Top"
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 184,
+      "p": {
+        "displayName": "九宫格选择器",
+        "image": "symbols/Drawing/容器/九宫格选择器.json",
+        "host": {
+          "__i": 169
+        },
+        "position": {
+          "x": 960,
+          "y": 1048
+        },
+        "width": 80,
+        "height": 80,
+        "tall": 20
+      },
+      "s": {
+        "clip.host": true,
+        "2d.editable": false,
+        "2d.movable": false
+      },
+      "a": {
+        "layoutAlign": "center",
+        "top": 1,
+        "vCenter": 1,
+        "blur": 0,
+        "name1": "Center",
+        "name2": "Top"
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 185,
+      "p": {
+        "displayName": "九宫格选择器",
+        "image": "symbols/Drawing/容器/九宫格选择器.json",
+        "host": {
+          "__i": 169
+        },
+        "position": {
+          "x": 1144,
+          "y": 1048
+        },
+        "width": 80,
+        "height": 80,
+        "tall": 20
+      },
+      "s": {
+        "clip.host": true,
+        "2d.editable": false,
+        "2d.movable": false
+      },
+      "a": {
+        "layoutAlign": "right",
+        "top": 1,
+        "right": 1,
+        "blur": 0,
+        "name1": "Right",
+        "name2": "Top"
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 186,
+      "p": {
+        "displayName": "九宫格选择器",
+        "image": "symbols/Drawing/容器/九宫格选择器.json",
+        "host": {
+          "__i": 169
+        },
+        "position": {
+          "x": 776,
+          "y": 1140
+        },
+        "width": 80,
+        "height": 80,
+        "tall": 20
+      },
+      "s": {
+        "clip.host": true,
+        "2d.editable": false,
+        "2d.movable": false
+      },
+      "a": {
+        "layoutAlign": "left",
+        "layoutVAlign": "middle",
+        "hCenter": 1,
+        "left": 1,
+        "blur": 0,
+        "name1": "Left",
+        "name2": "Middle"
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 187,
+      "p": {
+        "displayName": "九宫格选择器",
+        "image": "symbols/Drawing/容器/九宫格选择器.json",
+        "host": {
+          "__i": 169
+        },
+        "position": {
+          "x": 960,
+          "y": 1140
+        },
+        "width": 80,
+        "height": 80,
+        "tall": 20
+      },
+      "s": {
+        "clip.host": true,
+        "2d.editable": false,
+        "2d.movable": false
+      },
+      "a": {
+        "layoutAlign": "center",
+        "layoutVAlign": "middle",
+        "hCenter": 1,
+        "vCenter": 1,
+        "blur": 0,
+        "name1": "Center",
+        "name2": "Middle"
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 188,
+      "p": {
+        "displayName": "九宫格选择器",
+        "image": "symbols/Drawing/容器/九宫格选择器.json",
+        "host": {
+          "__i": 169
+        },
+        "position": {
+          "x": 1144,
+          "y": 1140
+        },
+        "width": 80,
+        "height": 80,
+        "tall": 20
+      },
+      "s": {
+        "clip.host": true,
+        "2d.editable": false,
+        "2d.movable": false
+      },
+      "a": {
+        "layoutAlign": "right",
+        "layoutVAlign": "middle",
+        "hCenter": 1,
+        "right": 1,
+        "blur": 0,
+        "name1": "Right",
+        "name2": "Middle"
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 189,
+      "p": {
+        "displayName": "九宫格选择器",
+        "image": "symbols/Drawing/容器/九宫格选择器.json",
+        "host": {
+          "__i": 169
+        },
+        "position": {
+          "x": 776,
+          "y": 1232
+        },
+        "width": 80,
+        "height": 80,
+        "tall": 20
+      },
+      "s": {
+        "clip.host": true,
+        "2d.editable": false,
+        "2d.movable": false
+      },
+      "a": {
+        "layoutAlign": "left",
+        "layoutVAlign": "bottom",
+        "bottom": 1,
+        "left": 1,
+        "blur": 0,
+        "name1": "Left",
+        "name2": "Bottom"
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 190,
+      "p": {
+        "displayName": "九宫格选择器",
+        "image": "symbols/Drawing/容器/九宫格选择器.json",
+        "host": {
+          "__i": 169
+        },
+        "position": {
+          "x": 960,
+          "y": 1232
+        },
+        "width": 80,
+        "height": 80,
+        "tall": 20
+      },
+      "s": {
+        "clip.host": true,
+        "2d.editable": false,
+        "2d.movable": false
+      },
+      "a": {
+        "layoutAlign": "center",
+        "layoutVAlign": "bottom",
+        "bottom": 1,
+        "vCenter": 1,
+        "blur": 0,
+        "name1": "Center",
+        "name2": "Bottom"
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 191,
+      "p": {
+        "displayName": "九宫格选择器",
+        "image": "symbols/Drawing/容器/九宫格选择器.json",
+        "host": {
+          "__i": 169
+        },
+        "position": {
+          "x": 1144,
+          "y": 1232
+        },
+        "width": 80,
+        "height": 80,
+        "tall": 20
+      },
+      "s": {
+        "clip.host": true,
+        "2d.editable": false,
+        "2d.movable": false
+      },
+      "a": {
+        "layoutAlign": "right",
+        "layoutVAlign": "bottom",
+        "bottom": 1,
+        "right": 1,
+        "blur": 0,
+        "name1": "Right",
+        "name2": "Bottom"
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 170,
+      "p": {
+        "displayName": "split",
+        "image": "ht.drawing.split",
+        "position": {
+          "x": 1504,
+          "y": 1140
+        },
+        "width": 448,
+        "height": 264
+      },
+      "s": {
+        "vector.layoutable": true,
+        "visibleCascade": true,
+        "clip.host": true,
+        "2d.editable": false,
+        "2d.movable": false
+      },
+      "a": {
+        "layoutPosition": 0.5,
+        "background": "rgba(67,139,240,0.06)",
+        "layoutSplitterVisible": true,
+        "splitterColor": "rgba(0,0,0,0)",
+        "layoutVertical": 0,
+        "icon": "symbols/Drawing/容器/箭头.json",
+        "iconWidth": 16,
+        "iconHeight": 16
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 194,
+      "p": {
+        "displayName": "工厂",
+        "image": "symbols/Drawing/容器/工厂.json",
+        "host": {
+          "__i": 170
+        },
+        "position": {
+          "x": 1618,
+          "y": 1140
+        },
+        "width": 220,
+        "height": 264,
+        "tall": 20
+      },
+      "s": {
+        "opacity": 1,
+        "select.width": 0,
+        "clip.host": true,
+        "2d.editable": false,
+        "2d.movable": false
+      },
+      "a": {
+        "layoutStartRow": 3,
+        "layoutEndRow": 4,
+        "layoutStartColumn": 1,
+        "layoutEndColumn": 3,
+        "name": "Right",
+        "layoutRegion": "second"
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 193,
+      "p": {
+        "displayName": "工厂",
+        "image": "symbols/Drawing/容器/工厂.json",
+        "host": {
+          "__i": 170
+        },
+        "position": {
+          "x": 1390,
+          "y": 1140
+        },
+        "width": 220,
+        "height": 264,
+        "tall": 20
+      },
+      "s": {
+        "opacity": 1,
+        "select.width": 0,
+        "clip.host": true,
+        "2d.editable": false,
+        "2d.movable": false
+      },
+      "a": {
+        "layoutStartRow": 3,
+        "layoutEndRow": 4,
+        "layoutStartColumn": 1,
+        "layoutEndColumn": 3,
+        "name": "Left",
+        "layoutRegion": "first"
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 55,
+      "p": {
+        "displayName": "title",
+        "image": "symbols/Drawing/title.json",
+        "host": {
+          "__i": 57
+        },
+        "position": {
+          "x": 240,
+          "y": 112
+        },
+        "width": 160,
+        "height": 64,
+        "tall": 20
+      },
+      "s": {
+        "select.width": 0,
+        "2d.editable": false,
+        "2d.movable": false
+      },
+      "a": {
+        "name1Opacity": 1,
+        "name2Opacity": 1,
+        "name2": "器",
+        "nameEngOpacity": 1,
+        "nameEng": "Box",
+        "name1": "容"
+      }
+    },
+    {
+      "c": "ht.Text",
+      "i": 199,
+      "p": {
+        "position": {
+          "x": 1704,
+          "y": 130
+        },
+        "anchor": {
+          "x": 0,
+          "y": 0.5
+        },
+        "width": 56,
+        "height": 28,
+        "tall": 20
+      },
+      "s": {
+        "text": "点击右上角的 “预览” 按钮试试吧",
+        "type": "text",
+        "text.align": "right",
+        "text.color": "rgb(156,219,255)",
+        "text.font": "16px arial",
+        "pixelPerfect": false,
+        "opacity": 1,
+        "layout.h": "center",
+        "layout.v": "center",
+        "2d.editable": false,
+        "2d.movable": false
+      },
+      "a": {
+        "text": "attr@name"
+      }
+    }
+  ],
+  "modified": "Fri May 16 2025 16:21:15 GMT+0800 (中国标准时间)",
+  "contentRect": {
+    "x": 0,
+    "y": 0,
+    "width": 1920,
+    "height": 1464
+  }
+}

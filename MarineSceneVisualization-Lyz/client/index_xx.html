@@ -1,0 +1,1958 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>智慧小区3D监控系统</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+        }
+        body {
+            font-family: 'Microsoft YaHei', sans-serif;
+            background: #1a1a2e;
+            color: #fff;
+            overflow: hidden;
+        }
+
+        #graph3d {
+            width: 100%;
+            height: 100vh;
+        }
+
+        /* 控制面板样式 */
+        .control-panel {
+            position: absolute;
+            top: 20px;
+            left: 20px;
+            width: 300px;
+            background: rgba(0, 0, 0, 0.85);
+            border-radius: 10px;
+            padding: 20px;
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.5);
+            z-index: 1000;
+            backdrop-filter: blur(10px);
+        }
+
+        .panel-header {
+            margin-bottom: 20px;
+            padding-bottom: 10px;
+            border-bottom: 2px solid #00b4d8;
+        }
+
+        .panel-header h2 {
+            color: #00b4d8;
+            font-size: 20px;
+        }
+
+        .metric-item {
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 5px;
+            padding: 10px;
+            margin-bottom: 10px;
+        }
+
+        .metric-label {
+            font-size: 12px;
+            color: #aaa;
+            margin-bottom: 5px;
+        }
+
+        .metric-value {
+            font-size: 20px;
+            font-weight: bold;
+            color: #4cc9f0;
+        }
+
+        .warning-value {
+            color: #f72585;
+        }
+
+        .button-group {
+            display: flex;
+            gap: 10px;
+            margin: 10px 0;
+        }
+
+        .btn {
+            flex: 1;
+            padding: 10px;
+            background: linear-gradient(135deg, #00b4d8, #0077b6);
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 14px;
+            transition: all 0.3s;
+        }
+
+        .btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(0, 180, 216, 0.4);
+        }
+
+        .btn-stop {
+            background: linear-gradient(135deg, #f72585, #b5179e);
+        }
+
+        /* 预警日志面板 */
+        .log-panel {
+            position: absolute;
+            bottom: 20px;
+            right: 20px;
+            width: 400px;
+            height: 300px;
+            background: rgba(0, 0, 0, 0.85);
+            border-radius: 10px;
+            padding: 20px;
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.5);
+            z-index: 1000;
+            backdrop-filter: blur(10px);
+        }
+
+        .log-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 15px;
+            padding-bottom: 10px;
+            border-bottom: 2px solid #f72585;
+        }
+
+        .log-list {
+            height: 220px;
+            overflow-y: auto;
+        }
+
+        .log-item {
+            background: rgba(255, 255, 255, 0.05);
+            border-left: 3px solid #f72585;
+            padding: 8px 12px;
+            margin-bottom: 5px;
+            border-radius: 3px;
+        }
+
+        .log-time {
+            font-size: 11px;
+            color: #aaa;
+        }
+
+        .log-message {
+            font-size: 12px;
+            margin-top: 3px;
+        }
+
+        /* 加载遮罩 */
+        .loading-mask {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.9);
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            z-index: 2000;
+        }
+
+        .loading-spinner {
+            width: 50px;
+            height: 50px;
+            border: 5px solid rgba(255, 255, 255, 0.1);
+            border-radius: 50%;
+            border-top-color: #00b4d8;
+            animation: spin 1s linear infinite;
+            margin-bottom: 20px;
+        }
+
+        @keyframes spin {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+    </style>
+</head>
+<body>
+<!-- 3D容器 -->
+<div id="graph3d"></div>
+
+<!-- 加载遮罩 -->
+<div id="loadingMask" class="loading-mask">
+    <div class="loading-spinner"></div>
+    <div id="loadingText">正在加载智慧小区系统...</div>
+</div>
+
+<!-- 主控制面板 -->
+<div class="control-panel">
+    <div class="panel-header">
+        <h2>🏘️ 智慧小区监控系统</h2>
+    </div>
+    <div class="scene-header">
+        <h3>👁️ 3D监控视图</h3>
+        <div class="scene-controls">
+            <button id="btn-front-view" class="btn small">👀 前视图</button>
+            <button id="btn-free-view" class="btn small active">🎮 自由视角</button>
+        </div>
+    </div>
+    <!-- 系统状态 -->
+    <div class="metric-item">
+        <div class="metric-label">当前居民数</div>
+        <div id="residentCount" class="metric-value">0</div>
+    </div>
+
+    <div class="metric-item">
+        <div class="metric-label">移动中</div>
+        <div id="movingCount" class="metric-value">0</div>
+    </div>
+
+    <div class="metric-item">
+        <div class="metric-label">预警数量</div>
+        <div id="warningCount" class="warning-value">0</div>
+    </div>
+
+    <!-- 控制按钮 -->
+    <div class="button-group">
+        <button id="btnAddResident" class="btn">➕ 添加居民</button>
+        <button id="btnRemoveResident" class="btn btn-stop">🗑️ 移除居民</button>
+    </div>
+
+    <div class="button-group">
+        <button id="btnStartAll" class="btn">▶️ 全部移动</button>
+        <button id="btnStopAll" class="btn btn-stop">⏸️ 全部停止</button>
+    </div>
+
+    <!-- 居民数量控制 -->
+    <div class="metric-item">
+        <div class="metric-label">设置居民数量</div>
+        <input type="range" id="residentSlider" min="1" max="200" value="50" style="width: 100%;">
+        <div style="text-align: center; margin-top: 5px;">
+            <span id="residentValue">50</span> 人
+        </div>
+    </div>
+
+    <!-- 移动速度 -->
+    <div class="metric-item">
+        <div class="metric-label">移动速度</div>
+        <input type="range" id="speedSlider" min="0.1" max="3" step="0.1" value="1" style="width: 100%;">
+        <div style="text-align: center; margin-top: 5px;">
+            <span id="speedValue">1.0x</span>
+        </div>
+    </div>
+
+    <!-- 预警 -->
+    <div class="metric-item">
+        <div class="metric-label">预警灵敏度</div>
+        <input type="range" id="warningSlider" min="0" max="100" step="1" value="20" style="width: 100%;">
+        <div style="text-align: center; margin-top: 5px;">
+            <span id="warningValue">20.0米</span>
+        </div>
+    </div>
+
+    <button id="btnReset" class="btn" style="margin-top: 10px; background: linear-gradient(135deg, #4361ee, #3a0ca3);">🔄 重置系统</button>
+</div>
+
+<!-- 预警日志面板 -->
+<div class="log-panel">
+    <div class="log-header">
+        <h3>🚨 预警日志</h3>
+        <button id="btnClearLogs" class="btn" style="font-size: 12px; padding: 5px 10px;">清空日志</button>
+    </div>
+    <div id="logList" class="log-list">
+        <!-- 日志项会动态添加到这里 -->
+    </div>
+</div>
+
+<!-- 引入HT SDK -->
+<script src='custom/configs/htconfig.js'></script>
+<script src='libs/core/ht.js'></script>
+<script src='libs/plugin/ht-modeling.js'></script>
+<script src='libs/plugin/ht-obj.js'></script>
+<script src='libs/plugin/ht-edgetype.js'></script>
+<script src="libs/plugin/ht-textureLoader.js"></script>
+<script src="libs/plugin/ht-fbx.js"></script>
+<script src="libs/plugin/ht-gltf.js"></script>
+<script src="libs/plugin/ht-drawing.js"></script>
+<script>
+
+    // 全局变量
+    var dataModel = this.dataModel = new ht.DataModel();
+    var graph3d = null;
+    var communitySystem = null;
+    var tags = [];
+    // 主应用代码
+    (function() {
+
+        // 等待DOM加载完成后初始化
+        window.addEventListener('DOMContentLoaded', function() {
+            console.log('🚀 初始化智慧小区系统...');
+            initSystem();
+        });
+
+        // 初始化系统
+        function initSystem() {
+            // 1. 创建数据模型
+            dataModel = new ht.DataModel();
+
+            // 2. 创建3D视图
+            graph3d = new ht.graph3d.Graph3dView(dataModel);
+            graph3d.addToDOM(document.getElementById('graph3d'));
+
+            // 3. 启用交互
+            graph3d.enableToolTip();
+            graph3d.deserialize('scenes/小区模拟.json', (json, dm, view) =>{
+                var datas = dm.getDatas();
+                datas.forEach(function(data, index) {
+                    const tag = getDataTag(data);
+                    if (tag&&tag.indexOf("_pzjc")>-1) {
+                        tags.push(tag);
+                        console.log(`元素 ${index} 标签: ${tag}`);
+                    }
+                    // 设置2D不可移动
+                    if (data.s && typeof data.s === 'function') {
+                        data.s('2d.movable', false);
+                    } else if (data.a && typeof data.a === 'function') {
+                        data.a('2d.movable', false);
+                    } else if (data.setAttr) {
+                        data.setAttr('2d.movable', false);
+                    }
+
+                    // 设置3D不可移动
+                    if (data.s && typeof data.s === 'function') {
+                        data.s('3d.movable', false);
+                    } else if (data.a && typeof data.a === 'function') {
+                        data.a('3d.movable', false);
+                    } else if (data.setAttr) {
+                        data.setAttr('3d.movable', false);
+                    }
+
+                    // 可选：同时禁用编辑和选择
+                    if (data.s && typeof data.s === 'function') {
+                        data.s('2d.editable', false);
+                        data.s('3d.editable', false);
+                        data.s('2d.selectable', false);
+                        data.s('3d.selectable', false);
+                    }
+                });
+
+                // 4. 初始化智慧小区系统
+                communitySystem = new SmartCommunitySystem(graph3d, dataModel);
+
+                // 5. 隐藏加载界面
+                setTimeout(function() {
+                    document.getElementById('loadingMask').style.display = 'none';
+                }, 1000);
+            });
+
+        }
+        // 统一获取标签的函数
+        function getDataTag(data) {
+            if (!data) return null;
+
+            // 尝试所有可能的方法
+            const methods = [
+                // 1. 标准 getTag 方法
+                () => data.getTag && typeof data.getTag === 'function' ? data.getTag() : null,
+
+                // 2. 从样式获取
+                () => data.s && typeof data.s === 'function' ? data.s('tag') : null,
+
+                // 3. 从属性获取
+                () => data.a && typeof data.a === 'function' ? data.a('tag') : null,
+
+                // 4. 内部 _tag 属性
+                () => data._tag || null,
+
+                // 5. 标签数组
+                () => (data._tags && data._tags.length > 0) ? data._tags[0] : null,
+
+                // 6. 从显示名称推断
+                () => {
+                    const name = data.getDisplayName ? data.getDisplayName() : '';
+                    if (name && name.includes('门头')) return 'door';
+                    if (name && name.includes('基础')) return 'base';
+                    if (name && name.includes('楼')) return 'building';
+                    return null;
+                }
+            ];
+
+            for (let method of methods) {
+                const tag = method();
+                if (tag !== null && tag !== undefined && tag !== '') {
+                    return tag;
+                }
+            }
+
+            return null;
+        }
+
+        // 智慧小区系统类
+        function SmartCommunitySystem(graph3d, dataModel) {
+            this.graph3d = graph3d;
+            this.dataModel = dataModel;
+            // 系统状态
+            this.systemState = {
+                totalResidents: 0,
+                movingResidents: 0,
+                totalWarnings: 0,
+                moveSpeed: 1.0,
+                warningDistance: 20.0,
+                isRunning: true
+            };
+
+            // 存储居民
+            this.residents = [];
+
+            // 存储建筑
+            this.buildings = [];
+
+            // 存储水域
+            this.waterAreas = [];
+
+            // 存储日志
+            this.warningLogs = [];
+
+            // 存储围墙
+            this.fences = [];
+
+            //xinzeng
+            this.waterBJ = 50;
+
+            this.safeArea =600;
+            var weiqiang = this.dataModel.getDataByTag("weiqiang");
+            if(weiqiang){
+
+                var xs = weiqiang.getScaleX();
+                var xz = weiqiang.getScaleY();
+                var weiqiang_s_x = weiqiang.s3()[0]-weiqiang.p3()[0] -10;
+                var weiqiang_s_z = weiqiang.s3()[2]+weiqiang.p3()[2]- 10;
+                weiqiang_s_x = weiqiang_s_x*xs;
+                weiqiang_s_z = weiqiang_s_z*xz;
+                if(weiqiang_s_x>=weiqiang_s_z){
+                    this.safeArea = weiqiang_s_z/2;
+                }else{
+                    this.safeArea = weiqiang_s_x/2;
+                }
+            }
+
+            this.maxAttempts = 1600;
+
+            // 初始化
+            this.init();
+
+            //轨迹
+            setTimeout(() => {
+                startCarAnimate_qiche01(['guandao01'], dataModel.getDataByTag('qiche01_pzjc')); // 启动汽车1
+            }, 1000);
+            setTimeout(() => {
+                startCarAnimate_qiche02(['guandao02'], dataModel.getDataByTag('qiche02_pzjc')); // 启动汽车2
+            }, 1000);
+            setTimeout(() => {
+                startCarAnimate_qiche03(['guandao03'], dataModel.getDataByTag('qiche03_pzjc')); // 启动汽车2
+            }, 4000);
+            setTimeout(() => {
+                startCarAnimate_qiche01(['guandao04'], dataModel.getDataByTag('qiche04_pzjc')); // 启动汽车2
+            }, 4000);
+            setTimeout(() => {
+                startCarAnimate_qiche03(['guandao05'], dataModel.getDataByTag('qiche05_pzjc')); // 启动汽车2
+            }, 7000);
+        }
+
+        // 初始化方法
+        SmartCommunitySystem.prototype.init = function() {
+            console.log('🏘️ 初始化智慧小区...');
+
+            // 1. 设置3D视图
+            this.setup3DView();
+
+            // 2. 创建小区场景
+            this.createCommunityScene();
+
+            // 3. 创建居民
+            this.createResidents(50);
+
+            // 4. 设置定时检测
+            this.setupMonitoring();
+
+            // 5. 绑定事件
+            this.bindEvents();
+
+            // 6. 更新界面
+            this.updateUI();
+
+            console.log('✅ 智慧小区系统初始化完成');
+        };
+
+        // 设置3D视图
+        SmartCommunitySystem.prototype.setup3DView = function() {
+            // 设置网格
+            this.graph3d.setGridVisible(true);
+            this.graph3d.setGridSize(30);
+            this.graph3d.setGridColor('#666');
+
+            // 设置背景
+            // this.graph3d.setBackground('#1a1a2e');
+
+            // 设置相机
+            this.graph3d.setEye([-500, 400, 600]);
+            this.graph3d.setCenter([0, 0, 0]);
+            this.graph3d.setUp([0, 1, 0]);
+
+            // 设置远平面
+            this.graph3d.setFar(10000);
+        };
+
+        // 创建小区场景
+        SmartCommunitySystem.prototype.createCommunityScene = function() {
+            console.log('🏗️ 创建小区场景...');
+
+            // 创建地面
+            this.createGround();
+
+            // 创建楼房
+            this.createBuildings();
+
+            // 创建水域
+            this.createWaterArea();
+
+            // 创建围墙
+            this.createFence();
+
+            // 创建道路
+            this.createRoads();
+
+            // 创建绿化
+            this.createGreenery();
+        };
+
+        // 创建地面
+        SmartCommunitySystem.prototype.createGround = function() {
+            // var ground = new ht.Node();
+            // ground.s3(1600, 0.2, 1600);
+            // ground.p3(0, 0, 0);
+            //
+            // ground.s({
+            //     'shape3d': "/models/场景案例/物流园区/园区/地形_02.json",  // 使用现成模型
+            //     'shape3d.image': "/models/场景案例/物流园区/园区/地形_02.png",  // 使用现成贴图
+            //     "shape3d.visible": true,                // 确保可见
+            //     "3d.visible": true,                     // 确保3D可见
+            //     "shape3d.scale": 1,                     // 合理缩放
+            //     'shape3d.color': '#2a6f3b',
+            //     'label': '小区地面',
+            //     'tag': 'ground',
+            //     '3d.selectable': true,
+            //     '3d.movable': false
+            // });
+            // this.dataModel.add(ground);
+        };
+
+        // 创建楼房
+        SmartCommunitySystem.prototype.createBuildings = function() {
+            console.log('🏢 创建楼房...');
+
+            // 定义楼房位置
+            // var buildingPositions = [
+            //     { x: 550, z: -550, floors: 1 },
+            //     //{ x: 240, z: -550, floors: 1 },
+            //     //{ x: -240, z: -550, floors: 1 },
+            //     { x: -550, z: -550, floors: 1 },
+            //     { x: 550, z: -300, floors: 2 },
+            //     //{ x: 240, z: -300, floors: 2 },
+            //     //{ x: -240, z: -300, floors: 2 },
+            // { x: -550, z: -300, floors: 2 },
+            //     { x: 550, z: 0, floors: 0 },
+            //     { x: -550, z: 0, floors: 0 },
+            //     { x: 550, z: 300, floors: 0 },
+            //     { x: -550, z: 300, floors: 0 },
+            //     { x: 550, z: 550, floors: 3 },
+            //     //{ x: 240, z: 550, floors: 3 },
+            //     //{ x: -240, z: 550, floors: 3 },
+            //     { x: -550, z: 550, floors: 3 }
+            // ];
+            //
+            // // 创建每栋楼房
+            // buildingPositions.forEach((pos, index) => {
+            //     var building = this.createBuilding(pos.x, pos.z, pos.floors, index);
+            //     this.buildings.push(building);
+            // });
+
+            console.log(`✅ 创建了 ${this.buildings.length} 栋楼房`);
+        };
+
+        // 创建单栋楼房
+        SmartCommunitySystem.prototype.createBuilding = function(x, z, floors, id) {
+            var width = 250.3409;
+            var depth = 130.1918;
+            var floorHeight = 200.4922;
+
+            var building = new ht.Node();
+            building.s3(width, floorHeight, depth);
+            building.p3(x, floorHeight/2, z);
+            const jianzhuModels = [
+                '小区建筑_01',
+                '小区建筑_02',
+                '小区建筑_03',
+                '小区建筑_04'
+            ];
+            //Math.floor(Math.random() * jianzhuModels.length)
+            const randomModel = jianzhuModels[floors];
+            const modelPath = `/models/模型库/建筑/居民楼/${randomModel}.json`;
+            const texturePath = `/models/模型库/建筑/居民楼/${randomModel}.png`;
+            building.s({
+                'shape3d': modelPath,  // 使用现成模型
+                'shape3d.image': texturePath,  // 使用现成贴图
+                "shape3d.visible": true,                // 确保可见
+                "3d.visible": true,                     // 确保3D可见
+                "shape3d.scale": 10,                     // 合理缩放
+                'shape3d.color': '#ee0c0c',
+                'label': `${floors}号楼`,
+                'tag': 'building',
+                'building.id': id,
+                'building.floors': floors,
+                '3d.selectable': true,
+                '3d.movable': false
+            });
+
+            this.dataModel.add(building);
+
+            // 计算边界（用于碰撞检测）
+            var bounds = {
+                minX: x - width/2,
+                maxX: x + width/2,
+                minZ: z - depth/2,
+                maxZ: z + depth/2,
+                minY: 0,
+                maxY: floorHeight
+            };
+
+            building.bounds = bounds;
+
+            return building;
+        };
+
+        // 创建水域
+        SmartCommunitySystem.prototype.createWaterArea = function() {
+            console.log('💧 创建水域...');
+
+            var penquan = this.dataModel.getDataByTag("penquan");
+
+            var penquan_s3x=penquan.getScaleX();
+            var penquan_s3z=penquan.getScaleY();
+            var penquan_s3y=penquan.getScaleTall();
+            var penquan_p3=penquan.p3();
+            var penquan_s3=penquan.s3();
+
+            // 计算边界
+            var bounds = {
+                minX: (penquan_p3[0]-(penquan_s3[0]*penquan_s3x)/2)+60,
+                maxX: (penquan_p3[0]+(penquan_s3[0]*penquan_s3x)/2)-60,
+                minZ: (penquan_p3[2]-(penquan_s3[2]*penquan_s3z)/2)+60,
+                maxZ: (penquan_p3[2]+(penquan_s3[2]*penquan_s3z)/2)-60,
+                minY: 0,
+                maxY: penquan_s3[1]*penquan_s3y
+            };
+            water = bounds;
+            this.waterAreas.push(water);
+
+            // 创建安全警示牌
+            // this.createWarningSigns(bounds);
+        };
+
+        // 创建安全警示牌
+        SmartCommunitySystem.prototype.createWarningSigns = function(bounds) {
+            var signPositions = [
+                { x: -85, z: 0, text: '水深危险' },
+                { x: 55, z: 0, text: '禁止游泳' },
+                { x: 0, z: -55, text: '儿童需陪同' },
+                { x: 0, z: 55, text: '请勿靠近' }
+            ];
+
+            signPositions.forEach((pos, index) => {
+                var sign = new ht.Node();
+                sign.s3(2, 5, 0.2);
+                sign.p3(pos.x, 20, pos.z);
+
+                sign.s({
+                    'shape3d': 'cube',
+                    'shape3d.color': '#ff6d00',
+                    'label': pos.text,
+                    'label.position': 13,
+                    'label.font': '5px Arial',
+                    'label.background': 'rgba(255, 255, 255, 0.9)',
+                    'tag': 'warning-sign',
+                    '3d.selectable': true
+                });
+
+                this.dataModel.add(sign);
+            });
+        };
+
+        // 创建围墙
+        SmartCommunitySystem.prototype.createFence = function() {
+            console.log('🧱 创建围墙...');
+
+            var fenceSize = 500;
+            var fenceHeight = 2.5;
+
+            // 创建四面的围墙
+            var fencePositions = [
+                { x: 0, z: -fenceSize, width: fenceSize*2, depth: 1 }, // 北
+                { x: 0, z: fenceSize, width: fenceSize*2, depth: 1 },  // 南
+                { x: -fenceSize, z: 0, width: 1, depth: fenceSize*2 }, // 西
+                { x: fenceSize, z: 0, width: 1, depth: fenceSize*2 }   // 东
+            ];
+
+            fencePositions.forEach((pos, index) => {
+                var fence = new ht.Node();
+                fence.s3(pos.width, fenceHeight, pos.depth);
+                fence.p3(pos.x, fenceHeight/2, pos.z);
+
+                fence.s({
+                    'shape3d': 'cube',
+                    'shape3d.color': '#6a994e',
+                    'label': '小区围墙',
+                    'tag': 'fence',
+                    'fence.id': index,
+                    '3d.selectable': true,
+                    '3d.movable': false
+                });
+
+                this.dataModel.add(fence);
+                this.fences.push(fence);
+            });
+
+            console.log(`✅ 创建了 ${this.fences.length} 面围墙`);
+        };
+
+        // 创建道路
+        SmartCommunitySystem.prototype.createRoads = function() {
+            // 创建主道路
+            var mainRoad = new ht.Node();
+            mainRoad.s3(20, 0.2, 400);
+            mainRoad.p3(0, 0.1, 0);
+
+            mainRoad.s({
+                'shape3d': 'cube',
+                'shape3d.color': '#495057',
+                'tag': 'road',
+                '3d.selectable': false
+            });
+
+            this.dataModel.add(mainRoad);
+
+            // 创建横向道路
+            var crossRoad = new ht.Node();
+            crossRoad.s3(400, 0.2, 20);
+            crossRoad.p3(0, 0.1, 0);
+
+            crossRoad.s({
+                'shape3d': 'cube',
+                'shape3d.color': '#495057',
+                'tag': 'road',
+                '3d.selectable': false
+            });
+
+            this.dataModel.add(crossRoad);
+        };
+
+        // 创建绿化
+        SmartCommunitySystem.prototype.createGreenery = function() {
+            // 创建一些绿化区域
+            var greeneryPositions = [
+                { x: -100, z: 100, size: 40 },
+                { x: 100, z: 100, size: 40 },
+                { x: -100, z: -100, size: 40 },
+                { x: 100, z: -100, size: 40 }
+            ];
+
+            greeneryPositions.forEach((pos, index) => {
+                var greenery = new ht.Node();
+                greenery.s3(pos.size, 0.2, pos.size);
+                greenery.p3(pos.x, 0.1, pos.z);
+
+                greenery.s({
+                    'shape3d': 'cube',
+                    'shape3d.color': '#2a6f3b',
+                    'tag': 'greenery',
+                    '3d.selectable': false
+                });
+
+                this.dataModel.add(greenery);
+            });
+
+            // 创建居民
+            SmartCommunitySystem.prototype.createResidents = function(count) {
+                console.log(`👥 创建 ${count} 个居民...`);
+
+                // 居民名称列表
+                var names = ['张', '王', '李', '赵', '刘', '陈', '杨', '黄', '周', '吴'];
+
+                // 年龄组
+                var ageGroups = [
+                    { name: '女人1', color: '#4cc9f0', speed: 0.8, waterSafety: 0.8,person:"女人_04" },
+                    { name: '青年4', color: '#4361ee', speed: 1.2, waterSafety: 0.9 ,person:"女人_04"},
+                    { name: '乘务员', color: '#3a0ca3', speed: 1.0, waterSafety: 0.95 ,person:"女人_04"},
+                    { name: '工人', color: '#7209b7', speed: 0.7, waterSafety: 0.99 ,person:"女人_04"}
+                ];
+
+                for (var i = 0; i < count; i++) {
+                    try {
+                        // 随机选择姓名和年龄组
+                        var nameIndex = i % names.length;
+                        var ageGroupIndex = Math.floor(Math.random() * ageGroups.length);
+                        var ageGroup = ageGroups[ageGroupIndex];
+
+                        // 生成随机位置（避开建筑和水域）
+                        var position = this.getRandomSafePosition();
+
+                        // 创建居民节点
+                        var resident = new ht.Node();
+                        resident.s3(5.10264, 18.77608, 5.02906);
+                        resident.p3(position.x, 9, position.z);
+
+                        // 随机朝向
+                        var rotation = Math.random() * Math.PI * 2;
+
+                        // 设置属性
+                        resident.s({
+                            'shape3d': `/models/模型库/生物/人/${ageGroup.person}.json`,
+                            'shape3d.image': `/models/模型库/生物/人/${ageGroup.person}.png`,
+                            'shape3d.color': ageGroup.color,
+                            'shape3d.transparent': true,
+                            'shape3d.opacity': 0.9,
+                            'label': names[nameIndex] + (i+1) + ' - ' + ageGroup.name,
+                            'label.position': 13,
+                            'label.background': 'rgba(255, 255, 255, 0.9)',
+                            'label.font': '5px Arial',
+                            '3d.movable': false,
+                            '3d.selectable': true,
+                            'resident.id': i,
+                            'resident.name': names[nameIndex] + (i+1),
+                            'resident.ageGroup': ageGroup.name,
+                            'resident.color': ageGroup.color,
+                            'resident.speed': ageGroup.speed + Math.random() * 0.4 - 0.2, // 随机变化
+                            'resident.waterSafety': ageGroup.waterSafety,
+                            'resident.rotation': rotation,
+                            'resident.moving': true,
+                            'resident.state': 'walking',
+                            'resident.isInWater': false,
+                            'resident.isWarning': false,
+                            'tag': 'resident'
+                        });
+
+                        this.dataModel.add(resident);
+
+                        // 存储居民信息
+                        this.residents.push({
+                            node: resident,
+                            id: i,
+                            name: resident.s('resident.name'),
+                            ageGroup: ageGroup.name,
+                            color: ageGroup.color,
+                            speed: resident.s('resident.speed'),
+                            state: 'walking',
+                            isMoving: true,
+                            isInWater: false,
+                            isWarning: false,
+                            animation: null,
+                            lastUpdateTime: Date.now(),
+                            targetPosition: null,
+                            path: [],
+                            currentTargetIndex: 0
+                        });
+
+                    } catch (error) {
+                        console.error(`❌ 创建居民 ${i} 失败:`, error);
+                    }
+                }
+
+                this.systemState.totalResidents = this.residents.length;
+                this.systemState.movingResidents = this.residents.length;
+
+                console.log(`✅ 成功创建 ${this.residents.length} 个居民`);
+
+                // 启动居民移动
+                this.startAllResidentsMovement();
+            };
+
+            // 获取随机安全位置
+            SmartCommunitySystem.prototype.getRandomSafePosition = function() {
+
+                //检测代码内创建的。
+                for (var i = 0; i < this.maxAttempts; i++) {
+                    // 随机位置
+                    var x = (Math.random() - 0.5) * 2 * this.safeArea;
+                    var z = (Math.random() - 0.5) * 2 * this.safeArea;
+
+                    // 避开中心水域
+                    var waterDistance = Math.sqrt(x*x + z*z);
+                    if (waterDistance < this.waterBJ) { // 水域半径约
+                        continue;
+                    }
+                    // 水域边界
+                    var waterBounds = this.waterAreas[0];
+                    // 检查是否在水域内
+                    if (waterBounds!=null&&x >= waterBounds.minX && x <= waterBounds.maxX &&
+                        z >= waterBounds.minZ && z <= waterBounds.maxZ) {
+                        continue;
+                    }
+
+                    // 检查是否在建筑内
+                    var inBuilding = false;
+                    // for (var j = 0; j < this.buildings.length; j++) {
+                    //     var building = this.buildings[j];
+                    //     if (building.bounds) {
+                    //         if (x >= building.bounds.minX && x <= building.bounds.maxX &&
+                    //             z >= building.bounds.minZ && z <= building.bounds.maxZ) {
+                    //             inBuilding = true;
+                    //             break;
+                    //         }
+                    //     }
+                    // }
+                    if(!inBuilding){
+                        //新增，从导入的模型中，获取建筑物。用于人员生成随机位置的时候，检查是否在建筑内。
+                        for(var m=0;m<tags.length;m++){
+                            const tag = this.dataModel.getDataByTag(tags[m]);
+                            if(tag){
+                                const tag_p_xs = tag.getScaleX();
+                                const tag_p_zs = tag.getScaleY();
+                                const tag_p_x = tag.p3()[0];
+                                const tag_p_z = tag.p3()[2];
+                                const tag_s_x = tag.s3()[0]*tag_p_xs;
+                                const tag_s_z = tag.s3()[2]*tag_p_zs;
+                                const tag_minx = tag_p_x-tag_s_x/2;
+                                const tag_maxx = tag_p_x+tag_s_x/2;
+                                const tag_minz = tag_p_z-tag_s_z/2;
+                                const tag_maxz = tag_p_z+tag_s_z/2;
+                                if (x >= tag_minx && x <= tag_maxx &&
+                                    z >= tag_minz && z <= tag_maxz) {
+                                    inBuilding = true;
+                                    break;
+                                }
+                            }
+                        }
+                    }
+
+
+                    if (!inBuilding) {
+                        return { x: x, y: 0, z: z };
+                    }
+                }
+
+                // 如果找不到安全位置，返回一个默认位置
+                return { x: 100, y: 0, z: 100 };
+            };
+
+            // 启动所有居民移动
+            SmartCommunitySystem.prototype.startAllResidentsMovement = function() {
+                console.log('🚶 启动所有居民移动...');
+
+                for (var i = 0; i < this.residents.length; i++) {
+                    this.startResidentMovement(i);
+                }
+
+                this.systemState.movingResidents = this.residents.length;
+            };
+
+            // 启动单个居民移动
+            SmartCommunitySystem.prototype.startResidentMovement = function(residentId) {
+                var resident = this.residents[residentId];
+                if (!resident || !resident.isMoving) return;
+
+                // 如果已经有动画，先停止
+                if (resident.animation) {
+                    cancelAnimationFrame(resident.animation);
+                }
+
+                resident.lastUpdateTime = Date.now();
+
+                var self = this;
+                var move = function() {
+                    if (!resident.isMoving) {
+                        resident.animation = null;
+                        return;
+                    }
+
+                    var now = Date.now();
+                    var deltaTime = (now - resident.lastUpdateTime) / 1000;
+                    resident.lastUpdateTime = now;
+
+                    self.updateResidentPosition(residentId, deltaTime);
+
+                    resident.animation = requestAnimationFrame(move);
+                };
+
+                resident.animation = requestAnimationFrame(move);
+            };
+
+            // 更新居民位置
+            SmartCommunitySystem.prototype.updateResidentPosition = function(residentId, deltaTime) {
+                var resident = this.residents[residentId];
+                if (!resident || !resident.isMoving) return;
+
+                var node = resident.node;
+                var currentPos = node.p3();
+
+                // 如果没有目标位置，生成一个
+                if (!resident.targetPosition) {
+                    resident.targetPosition = this.getRandomTargetPosition(residentId);
+                }
+
+                // 计算到目标的距离
+                var dx = resident.targetPosition.x - currentPos[0];
+                var dz = resident.targetPosition.z - currentPos[2];
+                var distance = Math.sqrt(dx * dx + dz * dz);
+
+                // 计算移动速度
+                var moveSpeed = resident.speed * this.systemState.moveSpeed * deltaTime * 20;
+
+                if (distance < 3) {
+                    // 到达目标，生成新目标
+                    resident.targetPosition = this.getRandomTargetPosition(residentId);
+
+                    // 小概率暂停
+                    // if (Math.random() < 0.1) {
+                    //     this.pauseResident(residentId);
+                    // }
+                } else {
+                    // 向目标移动
+                    var moveX = (dx / distance) * moveSpeed;
+                    var moveZ = (dz / distance) * moveSpeed;
+
+                    var newX = currentPos[0] + moveX;
+                    var newZ = currentPos[2] + moveZ;
+
+                    // 边界检查
+                    var bounds = this.getCommunityBounds();
+                    newX = Math.max(bounds.minX, Math.min(bounds.maxX, newX));
+                    newZ = Math.max(bounds.minZ, Math.min(bounds.maxZ, newZ));
+
+                    // 建筑碰撞检测
+                    var canMove = this.checkBuildingCollision(newX, newZ, 1);
+                    if (!canMove) {
+                        // 如果碰撞，改变目标方向
+                        resident.targetPosition = this.getRandomTargetPosition(residentId);
+                        return;
+                    }
+
+                    // 更新位置
+                    node.p3(newX, currentPos[1], newZ);
+
+                    // 更新朝向
+                    if (distance > 0.1) {
+                        var targetRotation = Math.atan2(dz, dx);
+                        var currentRotation = node.s('resident.rotation') || 0;
+
+                        // 平滑转向
+                        var rotationDiff = targetRotation - currentRotation;
+                        while (rotationDiff > Math.PI) rotationDiff -= Math.PI * 2;
+                        while (rotationDiff < -Math.PI) rotationDiff += Math.PI * 2;
+
+                        var newRotation = currentRotation + rotationDiff * 0.1;
+                        node.s('resident.rotation', newRotation);
+
+                        // 应用旋转
+                        node.setRotation3d(0, newRotation, 0);
+                    }
+
+                    // 检查水域安全
+                    this.checkWaterSafety(residentId, newX, newZ);
+
+                    // 【新添加】检查人车碰撞
+                    this.checkVehicleCollision(residentId, newX, newZ);
+                }
+            };
+
+            // 获取随机目标位置
+            SmartCommunitySystem.prototype.getRandomTargetPosition = function(residentId) {
+                var bounds = this.getCommunityBounds();
+
+
+                // 尝试几次找到可达位置
+                for (var i = 0; i < this.maxAttempts; i++) {
+                    var x = (Math.random() - 0.5) * 2 * this.safeArea;
+                    var z = (Math.random() - 0.5) * 2 * this.safeArea;
+
+                    // 检查是否可达（不在建筑内）
+                    if (this.checkBuildingCollision(x, z, 1)) {
+                        return { x: x, z: z };
+                    }
+                }
+
+                // 默认返回当前位置附近
+                var resident = this.residents[residentId];
+                if (resident) {
+                    var pos = resident.node.p3();
+                    return {
+                        x: pos[0] + (Math.random() - 0.5) * 20,
+                        z: pos[2] + (Math.random() - 0.5) * 20
+                    };
+                }
+
+                return { x: 0, z: 0 };
+            };
+
+            // 检查建筑碰撞
+            SmartCommunitySystem.prototype.checkBuildingCollision = function(x, z, radius) {
+                // for (var i = 0; i < this.buildings.length; i++) {
+                //     var building = this.buildings[i];
+                //     if (building.bounds) {
+                //         // 扩大检测范围
+                //         var expandedBounds = {
+                //             minX: building.bounds.minX - radius,
+                //             maxX: building.bounds.maxX + radius,
+                //             minZ: building.bounds.minZ - radius,
+                //             maxZ: building.bounds.maxZ + radius
+                //         };
+                //
+                //         if (x >= expandedBounds.minX && x <= expandedBounds.maxX &&
+                //             z >= expandedBounds.minZ && z <= expandedBounds.maxZ) {
+                //             return false; // 碰撞
+                //         }
+                //     }
+                // }
+                //新增，从导入的模型中，获取建筑物。用于人员生成随机位置的时候，检查是否在建筑内。
+                for(var m=0;m<tags.length;m++){
+                    const tag = this.dataModel.getDataByTag(tags[m]);
+                    if(tag){
+                        const tag_p_xs = tag.getScaleX();
+                        const tag_p_zs = tag.getScaleY();
+                        const tag_p_x = tag.p3()[0];
+                        const tag_p_z = tag.p3()[2];
+                        const tag_s_x = tag.s3()[0]*tag_p_xs;
+                        const tag_s_z = tag.s3()[2]*tag_p_zs;
+                        const tag_minx = tag_p_x-tag_s_x/2;
+                        const tag_maxx = tag_p_x+tag_s_x/2;
+                        const tag_minz = tag_p_z-tag_s_z/2;
+                        const tag_maxz = tag_p_z+tag_s_z/2;
+                        if (x >= tag_minx- radius && x <= tag_maxx+radius &&
+                            z >= tag_minz- radius && z <= tag_maxz+ radius) {
+                            return false; // 碰撞
+                        }
+                    }
+                }
+
+                return true; // 无碰撞
+            };
+
+            // 获取小区边界
+            SmartCommunitySystem.prototype.getCommunityBounds = function() {
+                return {
+                    minX: -(this.safeArea),
+                    maxX: (this.safeArea),
+                    minZ: -(this.safeArea),
+                    maxZ: (this.safeArea)
+                };
+            };
+
+            // 暂停居民
+            SmartCommunitySystem.prototype.pauseResident = function(residentId) {
+                var resident = this.residents[residentId];
+                if (!resident) return;
+
+                resident.isMoving = false;
+                resident.state = 'paused';
+                resident.node.s('resident.state', 'paused');
+
+                this.systemState.movingResidents = this.residents.filter(r => r.isMoving).length;
+                this.updateUI();
+
+                // 3-8秒后恢复
+                var self = this;
+                setTimeout(function() {
+                    if (resident) {
+                        resident.isMoving = true;
+                        resident.state = 'walking';
+                        resident.node.s('resident.state', 'walking');
+
+                        if (!resident.animation) {
+                            self.startResidentMovement(residentId);
+                        }
+
+                        self.systemState.movingResidents = self.residents.filter(r => r.isMoving).length;
+                        self.updateUI();
+                    }
+                }, 1000);
+            };
+
+            // 检查水域安全
+            SmartCommunitySystem.prototype.checkWaterSafety = function(residentId, x, z) {
+                var resident = this.residents[residentId];
+                if (!resident) return;
+
+                var node = resident.node;
+                var currentPos = node.p3();
+
+                // 水域边界
+                var waterBounds = this.waterAreas[0];
+                if (!waterBounds) return;
+
+                // 计算到水域中心的距离
+                var dx = x;
+                var dz = z;
+                var distance = Math.sqrt(dx * dx + dz * dz);
+                // 检查是否在水域内
+                if (x >= waterBounds.minX && x <= waterBounds.maxX &&
+                    z >= waterBounds.minZ && z <= waterBounds.maxZ) {
+
+                    // 在水中
+                    if (!resident.isInWater) {
+                        node.p3(currentPos[0],0,currentPos[2]);
+                        resident.isInWater = true;
+                        this.triggerWaterWarning(resident, 'in_water');
+                    }
+                }
+                // 检查是否接近水域
+                else if (distance < this.systemState.warningDistance + 50) {
+                    node.p3(currentPos[0],10,currentPos[2]);
+                    if (!resident.isWarning) {
+                        resident.isWarning = true;
+                        this.triggerWaterWarning(resident, 'near_water');
+                    }
+                }
+                // 安全距离
+                else {
+                    node.p3(currentPos[0],10,currentPos[2]);
+                    if (resident.isWarning) {
+                        resident.isWarning = false;
+                    }
+                    if (resident.isInWater) {
+                        resident.isInWater = false;
+                    }
+                    if (node) {
+                        node.s('shape3d.color', resident.color);
+                        node.s('label.background', 'rgba(255, 255, 255, 0.9)');
+                        node.s('label', resident.name);
+                    }
+                    this.clearWarning(resident);
+
+                }
+            };
+
+            // 触发水域预警
+            SmartCommunitySystem.prototype.triggerWaterWarning = function(resident, type) {
+                // 视觉反馈
+                var node = resident.node;
+                if (type === 'in_water') {
+                    // 在水中 - 红色警报
+                    node.s('shape3d.color', '#f72585');
+                    node.s('label.background', 'rgba(247, 37, 133, 0.9)');
+                    node.s('label', resident.name + ' 🚨 落水！');
+                } else {
+                    // 接近水域 - 黄色预警
+                    node.s('shape3d.color', '#ff9e00');
+                    node.s('label.background', 'rgba(255, 158, 0, 0.9)');
+                    node.s('label', resident.name + ' ⚠️ 近水');
+                }
+                // 避免重复预警
+                if (resident.lastWarningTime && Date.now() - resident.lastWarningTime < 2000) {
+                    return;
+                }
+                resident.lastWarningTime = Date.now();
+                this.systemState.totalWarnings++;
+                if (type === 'in_water') {
+                    // 记录日志
+                    this.addWarningLog('🚨 落水警报', resident.name + ' 跌落水池中！');
+                } else {
+                    // 记录日志
+                    this.addWarningLog('⚠️ 近水预警', resident.name + ' 接近危险水域');
+                }
+
+                // 5秒后恢复
+                // var self = this;
+                // setTimeout(function() {
+                //     if (node) {
+                //         node.s('shape3d.color', resident.color);
+                //         node.s('label.background', 'rgba(255, 255, 255, 0.9)');
+                //         node.s('label', resident.name);
+                //     }
+                // }, 1000);
+
+                this.updateUI();
+            };
+
+            // 清除预警
+            SmartCommunitySystem.prototype.clearWarning = function(resident) {
+                var node = resident.node;
+                if (node) {
+                    node.s('shape3d.color', resident.color);
+                    node.s('label.background', 'rgba(255, 255, 255, 0.9)');
+                    node.s('label', resident.name);
+                }
+            };
+
+            // 添加预警日志
+            SmartCommunitySystem.prototype.addWarningLog = function(type, message) {
+                var time = new Date().toLocaleTimeString();
+                var logEntry = {
+                    id: this.warningLogs.length,
+                    time: time,
+                    type: type,
+                    message: message
+                };
+
+                this.warningLogs.push(logEntry);
+
+                // 保持最近50条
+                if (this.warningLogs.length > 50) {
+                    this.warningLogs.shift();
+                }
+
+                // 更新日志显示
+                this.updateLogDisplay(logEntry);
+            };
+
+            // 更新日志显示
+            SmartCommunitySystem.prototype.updateLogDisplay = function(logEntry) {
+                var logList = document.getElementById('logList');
+                if (!logList) return;
+
+                var logItem = document.createElement('div');
+                logItem.className = 'log-item';
+                logItem.innerHTML = `
+                <div class="log-time">${logEntry.time}</div>
+                <div class="log-message">${logEntry.type}: ${logEntry.message}</div>
+            `;
+
+                logList.appendChild(logItem);
+
+                // 保持显示最近20条
+                var items = logList.querySelectorAll('.log-item');
+                if (items.length > 20) {
+                    items[0].remove();
+                }
+
+                // 滚动到底部
+                logList.scrollTop = logList.scrollHeight;
+            };
+
+            // 设置监控
+            SmartCommunitySystem.prototype.setupMonitoring = function() {
+                var self = this;
+
+                // 每秒更新统计数据
+                setInterval(function() {
+                    self.updateUI();
+                }, 1000);
+            };
+
+            // 更新UI
+            SmartCommunitySystem.prototype.updateUI = function() {
+                // 更新居民数量
+                document.getElementById('residentCount').textContent = this.residents.length;
+
+                // 更新移动中数量
+                var movingCount = this.residents.filter(r => r.isMoving).length;
+                document.getElementById('movingCount').textContent = movingCount;
+                this.systemState.movingResidents = movingCount;
+
+                // 更新预警数量
+                document.getElementById('warningCount').textContent = this.systemState.totalWarnings;
+
+                // 更新居民数量滑块
+                document.getElementById('residentValue').textContent = this.residents.length;
+                document.getElementById('residentSlider').value = this.residents.length;
+            };
+
+            // 绑定事件
+            SmartCommunitySystem.prototype.bindEvents = function() {
+                var self = this;
+                // 视图控制按钮
+                document.getElementById('btn-front-view').addEventListener('click', () => {
+                    this.graph3d.setEye([0, 300, 600]);
+                    this.graph3d.setCenter([0, 0, 0]);
+                    updateViewButtons('front');
+                });
+                document.getElementById('btn-free-view').addEventListener('click', () => {
+                    this.graph3d.setEye([-500, 400, 600]);
+                    this.graph3d.setCenter([0, 0, 0]);
+                    updateViewButtons('free');
+                });
+                // 添加居民按钮
+                document.getElementById('btnAddResident').addEventListener('click', function() {
+                    self.addResident();
+                });
+
+                // 移除居民按钮
+                document.getElementById('btnRemoveResident').addEventListener('click', function() {
+                    self.removeResident();
+                });
+
+                // 开始所有移动
+                document.getElementById('btnStartAll').addEventListener('click', function() {
+                    self.startAllMovement();
+                });
+
+                // 停止所有移动
+                document.getElementById('btnStopAll').addEventListener('click', function() {
+                    self.stopAllMovement();
+                });
+
+                // 居民数量滑块
+                var residentSlider = document.getElementById('residentSlider');
+                var residentValue = document.getElementById('residentValue');
+
+                residentSlider.addEventListener('input', function(e) {
+                    var value = parseInt(e.target.value);
+                    residentValue.textContent = value;
+                });
+
+                residentSlider.addEventListener('change', function(e) {
+                    var targetCount = parseInt(e.target.value);
+                    var currentCount = self.residents.length;
+
+                    if (targetCount > currentCount) {
+                        // 添加居民
+                        var toAdd = targetCount - currentCount;
+                        for (var i = 0; i < toAdd; i++) {
+                            self.addResident();
+                        }
+                    } else if (targetCount < currentCount) {
+                        // 移除居民
+                        var toRemove = currentCount - targetCount;
+                        for (var i = 0; i < toRemove; i++) {
+                            self.removeResident();
+                        }
+                    }
+                });
+
+                // 速度滑块
+                var speedSlider = document.getElementById('speedSlider');
+                var speedValue = document.getElementById('speedValue');
+
+                speedSlider.addEventListener('input', function(e) {
+                    var value = parseFloat(e.target.value);
+                    speedValue.textContent = value.toFixed(1) + 'x';
+                    self.systemState.moveSpeed = value;
+                });
+
+                // 预警距离滑块
+                var warningSlider = document.getElementById('warningSlider');
+                var warningValue = document.getElementById('warningValue');
+
+                warningSlider.addEventListener('input', function(e) {
+                    var value = parseFloat(e.target.value);
+                    warningValue.textContent = value.toFixed(1) + '米';
+                    self.systemState.warningDistance = value;
+                });
+
+                // 重置按钮
+                document.getElementById('btnReset').addEventListener('click', function() {
+                    if (confirm('确定要重置系统吗？所有居民将被移除，重新创建。')) {
+                        self.resetSystem();
+                    }
+                });
+
+                // 清空日志按钮
+                document.getElementById('btnClearLogs').addEventListener('click', function() {
+                    var logList = document.getElementById('logList');
+                    if (logList) {
+                        logList.innerHTML = '';
+                    }
+                    self.warningLogs = [];
+                });
+            };
+
+            // 添加居民
+            SmartCommunitySystem.prototype.addResident = function() {
+                var newIndex = this.residents.length;
+                this.createResidents(1);
+                this.startResidentMovement(newIndex);
+
+                console.log('添加新居民，总数:', this.residents.length);
+            };
+
+            // 移除居民
+            SmartCommunitySystem.prototype.removeResident = function() {
+                if (this.residents.length <= 1) {
+                    alert('至少需要保留1个居民');
+                    return;
+                }
+
+                // 移除最后一个居民
+                var resident = this.residents.pop();
+
+                // 停止动画
+                if (resident.animation) {
+                    cancelAnimationFrame(resident.animation);
+                }
+
+                // 从数据模型中移除
+                this.dataModel.remove(resident.node);
+
+                this.systemState.totalResidents = this.residents.length;
+                this.updateUI();
+
+                console.log('移除居民，剩余:', this.residents.length);
+            };
+
+            // 开始所有移动
+            SmartCommunitySystem.prototype.startAllMovement = function() {
+                for (var i = 0; i < this.residents.length; i++) {
+                    this.residents[i].isMoving = true;
+                    this.residents[i].state = 'walking';
+                    this.residents[i].node.s('resident.state', 'walking');
+
+                    if (!this.residents[i].animation) {
+                        this.startResidentMovement(i);
+                    }
+                }
+
+                this.systemState.movingResidents = this.residents.length;
+                this.updateUI();
+
+                console.log('所有居民开始移动');
+            };
+
+            // 停止所有移动
+            SmartCommunitySystem.prototype.stopAllMovement = function() {
+                for (var i = 0; i < this.residents.length; i++) {
+                    this.residents[i].isMoving = false;
+                    this.residents[i].state = 'stopped';
+                    this.residents[i].node.s('resident.state', 'stopped');
+
+                    if (this.residents[i].animation) {
+                        cancelAnimationFrame(this.residents[i].animation);
+                        this.residents[i].animation = null;
+                    }
+                }
+
+                this.systemState.movingResidents = 0;
+                this.updateUI();
+
+                console.log('所有居民停止移动');
+            };
+
+            // 重置系统
+            SmartCommunitySystem.prototype.resetSystem = function() {
+                console.log('🔄 重置系统...');
+
+                // 停止所有动画
+                for (var i = 0; i < this.residents.length; i++) {
+                    if (this.residents[i].animation) {
+                        cancelAnimationFrame(this.residents[i].animation);
+                    }
+                }
+
+                // 移除所有居民
+                for (var i = 0; i < this.residents.length; i++) {
+                    this.dataModel.remove(this.residents[i].node);
+                }
+
+                // 清空数组
+                this.residents = [];
+
+                // 重置统计
+                this.systemState.totalResidents = 0;
+                this.systemState.movingResidents = 0;
+                this.systemState.totalWarnings = 0;
+
+                // 清空日志
+                this.warningLogs = [];
+                var logList = document.getElementById('logList');
+                if (logList) {
+                    logList.innerHTML = '';
+                }
+
+                // 重新创建居民
+                this.createResidents(50);
+
+                console.log('✅ 系统重置完成');
+            };
+            // 检查人车碰撞
+            SmartCommunitySystem.prototype.checkVehicleCollision = function(residentId, x, z) {
+                var resident = this.residents[residentId];
+                if (!resident) return;
+
+                // 获取车的位置
+                var car1 = this.dataModel.getDataByTag('qiche01_pzjc');
+                var car2 = this.dataModel.getDataByTag('qiche02_pzjc');
+                var car3 = this.dataModel.getDataByTag('qiche03_pzjc');
+                var car4 = this.dataModel.getDataByTag('qiche04_pzjc');
+                var car5 = this.dataModel.getDataByTag('qiche05_pzjc');
+
+                // 设置危险距离(单位:米)
+                var dangerDistance = 30; // 30米以内算危险
+
+                // 检查与车1的距离
+                if (car1) {
+                    var car1Pos = car1.p3(); // 获取车1的位置
+                    var dx1 = x - car1Pos[0];
+                    var dz1 = z - car1Pos[2];
+                    var distance1 = Math.sqrt(dx1 * dx1 + dz1 * dz1); // 计算距离
+
+                    // 如果距离太近,发出警告
+                    if (distance1 < dangerDistance) {
+                        this.triggerVehicleWarning(resident, '车辆1', distance1);
+                        // return; // 发现一次警告就够了
+                    }
+                }
+
+                // 检查与车2的距离
+                if (car2) {
+                    var car2Pos = car2.p3();
+                    var dx2 = x - car2Pos[0];
+                    var dz2 = z - car2Pos[2];
+                    var distance2 = Math.sqrt(dx2 * dx2 + dz2 * dz2);
+
+                    if (distance2 < dangerDistance) {
+                        this.triggerVehicleWarning(resident, '车辆2', distance2);
+                        // return;
+                    }
+                }
+
+                // 检查与车3的距离
+                if (car3) {
+                    var car3Pos = car3.p3();
+                    var dx3 = x - car3Pos[0];
+                    var dz3 = z - car3Pos[2];
+                    var distance3 = Math.sqrt(dx3 * dx3 + dz3 * dz3);
+
+                    if (distance3 < dangerDistance) {
+                        this.triggerVehicleWarning(resident, '车辆3', distance3);
+                        // return;
+                    }
+                }
+
+                // 检查与车4的距离
+                if (car4) {
+                    var car4Pos = car4.p3();
+                    var dx4 = x - car4Pos[0];
+                    var dz4 = z - car4Pos[2];
+                    var distance4 = Math.sqrt(dx4 * dx4 + dz4 * dz4);
+
+                    if (distance4 < dangerDistance) {
+                        this.triggerVehicleWarning(resident, '车辆4', distance4);
+                        // return;
+                    }
+                }
+
+                // 检查与车5的距离
+                if (car5) {
+                    var car5Pos = car5.p3();
+                    var dx5 = x - car5Pos[0];
+                    var dz5 = z - car5Pos[2];
+                    var distance5 = Math.sqrt(dx5 * dx5 + dz5 * dz5);
+
+                    if (distance5 < dangerDistance) {
+                        this.triggerVehicleWarning(resident, '车辆5', distance5);
+                        // return;
+                    }
+                }
+
+                // 如果之前有警告,现在安全了,清除警告
+                if (resident.hasVehicleWarning) {
+                    resident.hasVehicleWarning = false;
+                    this.clearWarning(resident);
+                }
+            };
+
+            // 触发车辆碰撞警告
+            SmartCommunitySystem.prototype.triggerVehicleWarning = function(resident, vehicleName, distance) {
+                var node = resident.node;
+
+                // 视觉效果:把人变成橙色
+                node.s('shape3d.color', '#ff6b00');
+                node.s('label.background', 'rgba(255, 107, 0, 0.9)');
+                node.s('label', resident.name + ' 🚗 靠近' + vehicleName);
+
+                // 避免频繁发送警告(10秒内只警告一次)
+                if (resident.lastVehicleWarningTime &&
+                    Date.now() - resident.lastVehicleWarningTime < 10000) {
+                    return;
+                }
+
+                resident.lastVehicleWarningTime = Date.now();
+                resident.hasVehicleWarning = true;
+
+                // 记录日志
+                this.addWarningLog(
+                    '🚗 车辆预警',
+                    resident.name + ' 距离' + vehicleName + '仅' + distance.toFixed(1) + '米'
+                );
+
+                this.systemState.totalWarnings++;
+                this.updateUI();
+
+                // 5秒后恢复原色
+                var self = this;
+                setTimeout(function() {
+                    if (node && !resident.hasVehicleWarning) {
+                        node.s('shape3d.color', resident.color);
+                        node.s('label.background', 'rgba(255, 255, 255, 0.9)');
+                        node.s('label', resident.name);
+                    }
+                }, 5000);
+            };
+            return this;
+        }
+
+        function updateViewButtons(activeView) {
+            const buttons = ['top', 'front', 'free'];
+            buttons.forEach(view => {
+                const btn = document.getElementById(`btn-${view}-view`);
+                if (view === activeView) {
+                    btn.classList.add('active');
+                } else {
+                    btn.classList.remove('active');
+                }
+            });
+        }
+
+    })();
+
+    function startCarAnimate_qiche01(polylineTagArr, airNode) { //
+        let dataModel = this.dataModel;
+        let graph3d = this.graph3d;
+        var curIndex = 0;
+        var polyline = dataModel.getDataByTag(polylineTagArr[curIndex]); //
+
+        let prePos = airNode.p3(); // 获取节点初始位置
+        let preRotate = airNode.r3(); // 获取节点初始旋转角度
+        let lineLength = graph3d.getLineLength(polyline); // 获取管道长度
+        //alert(lineLength);
+        let params = { //
+            duration: 20000,
+            /*easing: function(t){
+                return t * t;
+            },*/
+            action: function(v, t){
+
+                let offset = graph3d.getLineOffset(polyline, lineLength * v), // 获取管道指定比例的偏移信息
+                    point = offset.point,
+                    px = point.x,
+                    py = point.y,
+                    pz = point.z,
+                    tangent = offset.tangent,
+                    tx = tangent.x,
+                    ty = tangent.y,
+                    tz = tangent.z;
+                airNode.p3(px, py, pz); // 移动消防车到下一位置
+                //console.log(px + tx,py + ty,pz + tz);
+                airNode.lookAt([px + tx, py + ty, pz + tz], 'front'); //
+            },
+            finishFunc: function(){
+                if(curIndex < polylineTagArr.length - 1) { //
+                    curIndex++;
+                }
+                else {
+                    curIndex = 0; // 返回第一段路线
+                }
+                if(curIndex === 0) { // 消防车返回原点
+                    airNode.p3(prePos);
+                    airNode.r3(preRotate);
+                }
+                polyline = dataModel.getDataByTag(polylineTagArr[curIndex]);
+                lineLength = graph3d.getLineLength(polyline);
+
+                this.carAni = ht.Default.startAnim(params); // 执行下一段行驶动画
+            }
+        };
+        /*ht.Default.startAnim({
+            frames: 12, // 动画帧数
+            interval: 10, // 动画帧间隔毫秒数
+            easing: function(t){ return t * t; }, // 动画缓动函数，默认采用 ht.Default.animEasing
+            finishFunc: function(){ console.log('Done!') }, // 动画结束后调用的函数。
+            action: function(v,t){ // action函数必须提供，实现动画过程中的属性变化。
+                alert(t);
+                /!*node.setPosition( // 此例子展示将节点`node`从位置`p1`动画到位置`p2`。
+                    p1.x + (p2.x - p1.x) * v,
+                    p1.y + (p2.y - p1.y) * v
+                );*!/
+            }
+        });*/
+        this.carAni = ht.Default.startAnim(params);
+    }
+
+    function startCarAnimate_qiche02(polylineTagArr, airNode) { // 传入消防车行驶路线 tag(唯一标签)组和车模型节点
+        let dataModel = this.dataModel;
+        let graph3d = this.graph3d;
+        var curIndex = 0;
+        var polyline = dataModel.getDataByTag(polylineTagArr[curIndex]); // 获取消防路线 ht.PolyLine
+
+        let prePos = airNode.p3(); // 获取节点初始位置
+        let preRotate = airNode.r3(); // 获取节点初始旋转角度
+        let lineLength = graph3d.getLineLength(polyline); // 获取管道长度
+        //alert(lineLength);
+        let params = { // 设置消防车行驶动画参数
+            duration: 20000,
+            /*easing: function(t){
+                return t * t;
+            },*/
+            action: function(v, t){
+
+                let offset = graph3d.getLineOffset(polyline, lineLength * v), // 获取管道指定比例的偏移信息
+                    point = offset.point,
+                    px = point.x,
+                    py = point.y,
+                    pz = point.z,
+                    tangent = offset.tangent,
+                    tx = tangent.x,
+                    ty = tangent.y,
+                    tz = tangent.z;
+                airNode.p3(px, py, pz); // 移动消防车到下一位置
+                //console.log(px + tx,py + ty,pz + tz);
+                airNode.lookAt([px + tx, py + ty, pz + tz], 'right'); // 消防车沿着管道方向转向,节点某一面，值可为 ‘front | back | left | right | top | bottom’
+            },
+            finishFunc: function(){
+                if(curIndex < polylineTagArr.length - 1) { // 进入下一段路线
+                    curIndex++;
+                }
+                else {
+                    curIndex = 0; // 返回第一段路线
+                }
+                if(curIndex === 0) { // 消防车返回原点
+                    airNode.p3(prePos);
+                    airNode.r3(preRotate);
+                }
+                polyline = dataModel.getDataByTag(polylineTagArr[curIndex]);
+                lineLength = graph3d.getLineLength(polyline);
+
+                this.carAni = ht.Default.startAnim(params); // 执行下一段行驶动画
+            }
+        };
+        /*ht.Default.startAnim({
+            frames: 12, // 动画帧数
+            interval: 10, // 动画帧间隔毫秒数
+            easing: function(t){ return t * t; }, // 动画缓动函数，默认采用 ht.Default.animEasing
+            finishFunc: function(){ console.log('Done!') }, // 动画结束后调用的函数。
+            action: function(v,t){ // action函数必须提供，实现动画过程中的属性变化。
+                alert(t);
+                /!*node.setPosition( // 此例子展示将节点`node`从位置`p1`动画到位置`p2`。
+                    p1.x + (p2.x - p1.x) * v,
+                    p1.y + (p2.y - p1.y) * v
+                );*!/
+            }
+        });*/
+        this.carAni = ht.Default.startAnim(params);
+    }
+
+    function startCarAnimate_qiche04(polylineTagArr, airNode) { //
+        let dataModel = this.dataModel;
+        let graph3d = this.graph3d;
+        var curIndex = 0;
+        var polyline = dataModel.getDataByTag(polylineTagArr[curIndex]); //
+
+        let prePos = airNode.p3(); // 获取节点初始位置
+        let preRotate = airNode.r3(); // 获取节点初始旋转角度
+        let lineLength = graph3d.getLineLength(polyline); // 获取管道长度
+        //alert(lineLength);
+        let params = { //
+            duration: 20000,
+            /*easing: function(t){
+                return t * t;
+            },*/
+            action: function(v, t){
+
+                let offset = graph3d.getLineOffset(polyline, lineLength * v), // 获取管道指定比例的偏移信息
+                    point = offset.point,
+                    px = point.x,
+                    py = point.y,
+                    pz = point.z,
+                    tangent = offset.tangent,
+                    tx = tangent.x,
+                    ty = tangent.y,
+                    tz = tangent.z;
+                airNode.p3(px, py, pz); // 移动消防车到下一位置
+                //console.log(px + tx,py + ty,pz + tz);
+                airNode.lookAt([px + tx, py + ty, pz + tz], 'front'); //
+            },
+            finishFunc: function(){
+                if(curIndex < polylineTagArr.length - 1) { //
+                    curIndex++;
+                }
+                else {
+                    curIndex = 0; // 返回第一段路线
+                }
+                if(curIndex === 0) { // 消防车返回原点
+                    airNode.p3(prePos);
+                    airNode.r3(preRotate);
+                }
+                polyline = dataModel.getDataByTag(polylineTagArr[curIndex]);
+                lineLength = graph3d.getLineLength(polyline);
+
+                this.carAni = ht.Default.startAnim(params); // 执行下一段行驶动画
+            }
+        };
+        /*ht.Default.startAnim({
+            frames: 12, // 动画帧数
+            interval: 10, // 动画帧间隔毫秒数
+            easing: function(t){ return t * t; }, // 动画缓动函数，默认采用 ht.Default.animEasing
+            finishFunc: function(){ console.log('Done!') }, // 动画结束后调用的函数。
+            action: function(v,t){ // action函数必须提供，实现动画过程中的属性变化。
+                alert(t);
+                /!*node.setPosition( // 此例子展示将节点`node`从位置`p1`动画到位置`p2`。
+                    p1.x + (p2.x - p1.x) * v,
+                    p1.y + (p2.y - p1.y) * v
+                );*!/
+            }
+        });*/
+        this.carAni = ht.Default.startAnim(params);
+    }
+    function startCarAnimate_qiche03(polylineTagArr, airNode) { // 传入消防车行驶路线 tag(唯一标签)组和车模型节点
+        let dataModel = this.dataModel;
+        let graph3d = this.graph3d;
+        var curIndex = 0;
+        var polyline = dataModel.getDataByTag(polylineTagArr[curIndex]); // 获取消防路线 ht.PolyLine（http://www.hightopo.com/guide/guide/core/shape/ht-shape-guide.html#ref_different）
+
+        let prePos = airNode.p3(); // 获取节点初始位置
+        let preRotate = airNode.r3(); // 获取节点初始旋转角度
+        let lineLength = graph3d.getLineLength(polyline); // 获取管道长度
+        //alert(lineLength);
+        let params = { // 设置消防车行驶动画参数
+            duration: 40000,
+            /*easing: function(t){
+                return t * t;
+            },*/
+            action: function(v, t){
+
+                let offset = graph3d.getLineOffset(polyline, lineLength * v), // 获取管道指定比例的偏移信息
+                    point = offset.point,
+                    px = point.x,
+                    py = point.y,
+                    pz = point.z,
+                    tangent = offset.tangent,
+                    tx = tangent.x,
+                    ty = tangent.y,
+                    tz = tangent.z;
+                airNode.p3(px, py, pz); // 移动消防车到下一位置
+                //console.log(px + tx,py + ty,pz + tz);
+                airNode.lookAt([px + tx, py + ty, pz + tz], 'back'); // 消防车沿着管道方向转向,节点某一面，值可为 ‘front | back | left | right | top | bottom’
+            },
+            finishFunc: function(){
+                if(curIndex < polylineTagArr.length - 1) { // 进入下一段路线
+                    curIndex++;
+                }
+                else {
+                    curIndex = 0; // 返回第一段路线
+                }
+                if(curIndex === 0) { // 消防车返回原点
+                    airNode.p3(prePos);
+                    airNode.r3(preRotate);
+                }
+                polyline = dataModel.getDataByTag(polylineTagArr[curIndex]);
+                lineLength = graph3d.getLineLength(polyline);
+
+                this.carAni = ht.Default.startAnim(params); // 执行下一段行驶动画
+            }
+        };
+        /*ht.Default.startAnim({
+            frames: 12, // 动画帧数
+            interval: 10, // 动画帧间隔毫秒数
+            easing: function(t){ return t * t; }, // 动画缓动函数，默认采用 ht.Default.animEasing
+            finishFunc: function(){ console.log('Done!') }, // 动画结束后调用的函数。
+            action: function(v,t){ // action函数必须提供，实现动画过程中的属性变化。
+                alert(t);
+                /!*node.setPosition( // 此例子展示将节点`node`从位置`p1`动画到位置`p2`。
+                    p1.x + (p2.x - p1.x) * v,
+                    p1.y + (p2.y - p1.y) * v
+                );*!/
+            }
+        });*/
+        this.carAni = ht.Default.startAnim(params);
+    }
+
+
+</script>
+</body>
+</html>

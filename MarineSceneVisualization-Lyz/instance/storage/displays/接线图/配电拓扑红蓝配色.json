@@ -1,0 +1,8116 @@
+{
+  "v": "7.3.0-dev5",
+  "p": {
+    "background": "rgb(0,0,0)",
+    "layers": [
+      {
+        "name": "0",
+        "visible": true,
+        "selectable": true,
+        "movable": true,
+        "editable": true
+      }
+    ],
+    "autoAdjustIndex": true,
+    "hierarchicalRendering": true
+  },
+  "a": {
+    "rotateAsClock": false
+  },
+  "d": [
+    {
+      "c": "ht.Node",
+      "i": 93551,
+      "p": {
+        "position": {
+          "x": 774.38564,
+          "y": 283.41687
+        },
+        "width": 1297.23012,
+        "height": 150.22805
+      },
+      "s": {
+        "shape": "rect",
+        "shape.background": "rgb(4,9,33)",
+        "shape.border.color": "rgb(20,57,120)",
+        "shape.dash": true,
+        "shape.dash.color": "rgb(0,0,0)",
+        "shape.dash.pattern": [
+          6,
+          12
+        ],
+        "2d.selectable": false
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 93552,
+      "p": {
+        "position": {
+          "x": 774.38564,
+          "y": 425.86029
+        },
+        "width": 1297.23012,
+        "height": 125.35206
+      },
+      "s": {
+        "shape": "rect",
+        "shape.background": "rgb(4,9,33)",
+        "shape.border.color": "rgb(20,57,120)",
+        "shape.dash": true,
+        "shape.dash.color": "rgb(0,0,0)",
+        "shape.dash.pattern": [
+          6,
+          12
+        ],
+        "2d.selectable": false
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 93553,
+      "p": {
+        "position": {
+          "x": 428.08226,
+          "y": 728.99522
+        },
+        "width": 604.62335,
+        "height": 468.57417
+      },
+      "s": {
+        "shape": "rect",
+        "shape.background": "rgb(4,9,33)",
+        "shape.border.color": "rgb(20,57,120)",
+        "shape.dash": true,
+        "shape.dash.color": "rgb(0,0,0)",
+        "shape.dash.pattern": [
+          6,
+          12
+        ],
+        "2d.selectable": false
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 93554,
+      "p": {
+        "position": {
+          "x": 1078.87614,
+          "y": 728.99522
+        },
+        "width": 688.24912,
+        "height": 468.57417
+      },
+      "s": {
+        "shape": "rect",
+        "shape.background": "rgb(4,9,33)",
+        "shape.border.color": "rgb(20,57,120)",
+        "shape.dash": true,
+        "shape.dash.color": "rgb(0,0,0)",
+        "shape.dash.pattern": [
+          6,
+          12
+        ],
+        "2d.selectable": false
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 93555,
+      "p": {
+        "position": {
+          "x": 774.38564,
+          "y": 283.41687
+        },
+        "width": 1297.23012,
+        "height": 150.22805
+      },
+      "s": {
+        "shape": "rect",
+        "shape.background": "rgb(8,14,41)",
+        "shape.border.color": "rgb(20,57,120)",
+        "shape.dash": true,
+        "shape.dash.color": "rgb(0,0,0)",
+        "shape.dash.pattern": [
+          6,
+          12
+        ],
+        "2d.selectable": false,
+        "shape.repeat.image": "symbols/图纸案例/电力图/slash.json",
+        "opacity": 0.1
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 93556,
+      "p": {
+        "position": {
+          "x": 774.38564,
+          "y": 425.86029
+        },
+        "width": 1297.23012,
+        "height": 125.35206
+      },
+      "s": {
+        "shape": "rect",
+        "shape.background": "rgb(8,14,41)",
+        "shape.border.color": "rgb(20,57,120)",
+        "shape.dash": true,
+        "shape.dash.color": "rgb(0,0,0)",
+        "shape.dash.pattern": [
+          6,
+          12
+        ],
+        "2d.selectable": false,
+        "shape.repeat.image": "symbols/图纸案例/电力图/slash.json",
+        "opacity": 0.1
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 93557,
+      "p": {
+        "position": {
+          "x": 428.08226,
+          "y": 728.99522
+        },
+        "width": 604.62335,
+        "height": 468.57417
+      },
+      "s": {
+        "shape": "rect",
+        "shape.background": "rgb(8,14,41)",
+        "shape.border.color": "rgb(20,57,120)",
+        "shape.dash": true,
+        "shape.dash.color": "rgb(0,0,0)",
+        "shape.dash.pattern": [
+          6,
+          12
+        ],
+        "2d.selectable": false,
+        "shape.repeat.image": "symbols/图纸案例/电力图/slash.json",
+        "opacity": 0.1
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 93558,
+      "p": {
+        "position": {
+          "x": 1078.87614,
+          "y": 728.99522
+        },
+        "width": 688.24912,
+        "height": 468.57417
+      },
+      "s": {
+        "shape": "rect",
+        "shape.background": "rgb(8,14,41)",
+        "shape.border.color": "rgb(20,57,120)",
+        "shape.dash": true,
+        "shape.dash.color": "rgb(0,0,0)",
+        "shape.dash.pattern": [
+          6,
+          12
+        ],
+        "2d.selectable": false,
+        "shape.repeat.image": "symbols/图纸案例/电力图/slash.json",
+        "opacity": 0.1
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 93560,
+      "p": {
+        "displayName": "手车式断路器",
+        "image": "symbols/图纸案例/电力图/手车式断路器.json",
+        "position": {
+          "x": 214.58135,
+          "y": 318.66239
+        }
+      },
+      "s": {
+        "text.color": "#60ACFC"
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 93561,
+      "p": {
+        "displayName": "交流发电机",
+        "image": "symbols/图纸案例/电力图/交流发电机.json",
+        "position": {
+          "x": 397.23192,
+          "y": 263.61829
+        },
+        "width": 46.07492,
+        "height": 46.07492
+      },
+      "s": {
+        "text.color": "#60ACFC"
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 93562,
+      "p": {
+        "displayName": "手车式断路器",
+        "image": "symbols/图纸案例/电力图/手车式断路器.json",
+        "position": {
+          "x": 397.23192,
+          "y": 318.66239
+        }
+      },
+      "s": {
+        "text.color": "#60ACFC"
+      }
+    },
+    {
+      "c": "ht.Shape",
+      "i": 93563,
+      "p": {
+        "position": {
+          "x": 237.2883,
+          "y": 241.97898
+        },
+        "width": 13.21025,
+        "height": 14.06012,
+        "tall": 20,
+        "segments": {
+          "__a": [
+            1,
+            2,
+            1,
+            2,
+            1,
+            2
+          ]
+        },
+        "points": {
+          "__a": [
+            {
+              "x": 237.14625,
+              "y": 239.35233
+            },
+            {
+              "x": 237.14625,
+              "y": 249.00904
+            },
+            {
+              "x": 230.68317,
+              "y": 239.35233
+            },
+            {
+              "x": 243.89342,
+              "y": 239.35233
+            },
+            {
+              "x": 233.52409,
+              "y": 234.94892
+            },
+            {
+              "x": 240.76842,
+              "y": 234.94892
+            }
+          ]
+        }
+      },
+      "s": {
+        "shape.background": null,
+        "shape.border.color": "rgb(212,0,0)",
+        "shape.border.width": 1,
+        "text.color": "#60ACFC"
+      }
+    },
+    {
+      "c": "ht.Text",
+      "i": 93564,
+      "p": {
+        "position": {
+          "x": 187.16661,
+          "y": 348.26612
+        }
+      },
+      "s": {
+        "text": "柴发模块",
+        "text.color": "#60ACFC"
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 93565,
+      "p": {
+        "displayName": "按钮-选中",
+        "image": "symbols/图纸案例/电力图/按钮-选中.json",
+        "position": {
+          "x": 311.89998,
+          "y": 256.48335
+        },
+        "width": 70.14549,
+        "height": 20.67446
+      },
+      "s": {
+        "layout.v": "bottom",
+        "layout.h": "center",
+        "text.color": "#60ACFC"
+      },
+      "a": {
+        "name": "配电拓扑",
+        "text": "1-1GH1"
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 93566,
+      "p": {
+        "displayName": "按钮-选中",
+        "image": "symbols/图纸案例/电力图/按钮-选中.json",
+        "position": {
+          "x": 470.11809,
+          "y": 256.48335
+        },
+        "width": 70.14549,
+        "height": 20.67446
+      },
+      "s": {
+        "layout.v": "bottom",
+        "layout.h": "center",
+        "text.color": "#60ACFC"
+      },
+      "a": {
+        "name": "配电拓扑",
+        "text": "1-1GH4"
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 93567,
+      "p": {
+        "displayName": "按钮-选中",
+        "image": "symbols/图纸案例/电力图/按钮-选中.json",
+        "position": {
+          "x": 611.56811,
+          "y": 256.48335
+        },
+        "width": 70.14549,
+        "height": 20.67446
+      },
+      "s": {
+        "layout.v": "bottom",
+        "layout.h": "center",
+        "text.color": "#60ACFC"
+      },
+      "a": {
+        "name": "配电拓扑",
+        "text": "1-1GH5"
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 93568,
+      "p": {
+        "displayName": "按钮默认",
+        "image": "symbols/图纸案例/电力图/按钮默认.json",
+        "position": {
+          "x": 309.47603,
+          "y": 286.65575
+        },
+        "width": 60.08186,
+        "height": 18.90216
+      },
+      "s": {
+        "layout.v": "bottom",
+        "layout.h": "center",
+        "text.color": "#60ACFC"
+      },
+      "a": {
+        "text": "N/A"
+      }
+    },
+    {
+      "c": "ht.Text",
+      "i": 93569,
+      "p": {
+        "position": {
+          "x": 266.63401,
+          "y": 286.66239
+        },
+        "width": 20.39325,
+        "height": 45.16631
+      },
+      "s": {
+        "text": "I:",
+        "text.align": "right",
+        "text.color": "#60ACFC"
+      }
+    },
+    {
+      "c": "ht.Text",
+      "i": 93570,
+      "p": {
+        "position": {
+          "x": 266.63401,
+          "y": 306.00002
+        },
+        "width": 20.39325,
+        "height": 45.16631
+      },
+      "s": {
+        "text": "P:",
+        "text.align": "right",
+        "text.color": "#60ACFC"
+      }
+    },
+    {
+      "c": "ht.Text",
+      "i": 93571,
+      "p": {
+        "position": {
+          "x": 266.63401,
+          "y": 325.68297
+        },
+        "width": 20.39325,
+        "height": 45.16631
+      },
+      "s": {
+        "text": "Q:",
+        "text.align": "right",
+        "text.color": "#60ACFC"
+      }
+    },
+    {
+      "c": "ht.Text",
+      "i": 93572,
+      "p": {
+        "position": {
+          "x": 232.52569,
+          "y": 568.72602
+        },
+        "width": 20.39325,
+        "height": 45.16631
+      },
+      "s": {
+        "text": "10kV Ⅰ段PT",
+        "text.align": "right",
+        "text.color": "#60ACFC"
+      }
+    },
+    {
+      "c": "ht.Text",
+      "i": 93573,
+      "p": {
+        "position": {
+          "x": 264.20666,
+          "y": 343.66239
+        },
+        "width": 20.39325,
+        "height": 45.16631
+      },
+      "s": {
+        "text": "cosφ:",
+        "text.align": "right",
+        "text.color": "#60ACFC"
+      }
+    },
+    {
+      "c": "ht.Text",
+      "i": 93574,
+      "p": {
+        "position": {
+          "x": 349.71358,
+          "y": 286.66239
+        },
+        "width": 20.39325,
+        "height": 45.16631
+      },
+      "s": {
+        "text": "A",
+        "text.color": "#60ACFC"
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 93575,
+      "p": {
+        "displayName": "按钮默认",
+        "image": "symbols/图纸案例/电力图/按钮默认.json",
+        "position": {
+          "x": 309.47603,
+          "y": 306.46136
+        },
+        "width": 60.08186,
+        "height": 18.90216
+      },
+      "s": {
+        "layout.v": "bottom",
+        "layout.h": "center",
+        "text.color": "#60ACFC"
+      },
+      "a": {
+        "text": "N/A"
+      }
+    },
+    {
+      "c": "ht.Text",
+      "i": 93576,
+      "p": {
+        "position": {
+          "x": 349.71358,
+          "y": 306.00002
+        },
+        "width": 20.39325,
+        "height": 45.16631
+      },
+      "s": {
+        "text": "kW",
+        "text.color": "#60ACFC"
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 93577,
+      "p": {
+        "displayName": "按钮默认",
+        "image": "symbols/图纸案例/电力图/按钮默认.json",
+        "position": {
+          "x": 309.47603,
+          "y": 326.26698
+        },
+        "width": 60.08186,
+        "height": 18.90216
+      },
+      "s": {
+        "layout.v": "bottom",
+        "layout.h": "center",
+        "text.color": "#60ACFC"
+      },
+      "a": {
+        "text": "N/A"
+      }
+    },
+    {
+      "c": "ht.Text",
+      "i": 93578,
+      "p": {
+        "position": {
+          "x": 349.71358,
+          "y": 325.68297
+        },
+        "width": 20.39325,
+        "height": 45.16631
+      },
+      "s": {
+        "text": "kVar",
+        "text.color": "#60ACFC"
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 93579,
+      "p": {
+        "displayName": "按钮默认",
+        "image": "symbols/图纸案例/电力图/按钮默认.json",
+        "position": {
+          "x": 309.47603,
+          "y": 346.07259
+        },
+        "width": 60.08186,
+        "height": 18.90216
+      },
+      "s": {
+        "layout.v": "bottom",
+        "layout.h": "center",
+        "text.color": "#60ACFC"
+      },
+      "a": {
+        "text": "N/A"
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 93580,
+      "p": {
+        "displayName": "按钮默认",
+        "image": "symbols/图纸案例/电力图/按钮默认.json",
+        "position": {
+          "x": 468.00593,
+          "y": 286.65575
+        },
+        "width": 60.08186,
+        "height": 18.90216
+      },
+      "s": {
+        "layout.v": "bottom",
+        "layout.h": "center",
+        "text.color": "#60ACFC"
+      },
+      "a": {
+        "text": "N/A"
+      }
+    },
+    {
+      "c": "ht.Text",
+      "i": 93581,
+      "p": {
+        "position": {
+          "x": 508.24349,
+          "y": 286.66239
+        },
+        "width": 20.39325,
+        "height": 45.16631
+      },
+      "s": {
+        "text": "A",
+        "text.color": "#60ACFC"
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 93582,
+      "p": {
+        "displayName": "按钮默认",
+        "image": "symbols/图纸案例/电力图/按钮默认.json",
+        "position": {
+          "x": 468.00593,
+          "y": 306.45472
+        },
+        "width": 60.08186,
+        "height": 18.90216
+      },
+      "s": {
+        "layout.v": "bottom",
+        "layout.h": "center",
+        "text.color": "#60ACFC"
+      },
+      "a": {
+        "text": "N/A"
+      }
+    },
+    {
+      "c": "ht.Text",
+      "i": 93583,
+      "p": {
+        "position": {
+          "x": 508.24349,
+          "y": 306.46136
+        },
+        "width": 20.39325,
+        "height": 45.16631
+      },
+      "s": {
+        "text": "A",
+        "text.color": "#60ACFC"
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 93584,
+      "p": {
+        "displayName": "按钮默认",
+        "image": "symbols/图纸案例/电力图/按钮默认.json",
+        "position": {
+          "x": 468.00593,
+          "y": 326.26033
+        },
+        "width": 60.08186,
+        "height": 18.90216
+      },
+      "s": {
+        "layout.v": "bottom",
+        "layout.h": "center",
+        "text.color": "#60ACFC"
+      },
+      "a": {
+        "text": "N/A"
+      }
+    },
+    {
+      "c": "ht.Text",
+      "i": 93585,
+      "p": {
+        "position": {
+          "x": 508.24349,
+          "y": 326.26698
+        },
+        "width": 20.39325,
+        "height": 45.16631
+      },
+      "s": {
+        "text": "A",
+        "text.color": "#60ACFC"
+      }
+    },
+    {
+      "c": "ht.Text",
+      "i": 93586,
+      "p": {
+        "position": {
+          "x": 214.08135,
+          "y": 224.00904
+        }
+      },
+      "s": {
+        "text": "测试文本",
+        "text.align": "center",
+        "text.color": "#60ACFC"
+      }
+    },
+    {
+      "c": "ht.Text",
+      "i": 93587,
+      "p": {
+        "position": {
+          "x": 397.73192,
+          "y": 227.97492
+        }
+      },
+      "s": {
+        "text": "测试文本",
+        "text.align": "center",
+        "text.color": "#60ACFC"
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 93588,
+      "p": {
+        "displayName": "交流发电机",
+        "image": "symbols/图纸案例/电力图/交流发电机.json",
+        "position": {
+          "x": 544.61935,
+          "y": 263.61829
+        },
+        "width": 46.07492,
+        "height": 46.07492
+      },
+      "s": {
+        "text.color": "#60ACFC"
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 93589,
+      "p": {
+        "displayName": "手车式断路器",
+        "image": "symbols/图纸案例/电力图/手车式断路器.json",
+        "position": {
+          "x": 544.61935,
+          "y": 318.66239
+        }
+      },
+      "s": {
+        "text.color": "#60ACFC"
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 93590,
+      "p": {
+        "displayName": "按钮-选中",
+        "image": "symbols/图纸案例/电力图/按钮-选中.json",
+        "position": {
+          "x": 617.50552,
+          "y": 256.48335
+        },
+        "width": 70.14549,
+        "height": 20.67446
+      },
+      "s": {
+        "layout.v": "bottom",
+        "layout.h": "center",
+        "text.color": "#60ACFC"
+      },
+      "a": {
+        "name": "配电拓扑",
+        "text": "1-1GH5"
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 93591,
+      "p": {
+        "displayName": "按钮默认",
+        "image": "symbols/图纸案例/电力图/按钮默认.json",
+        "position": {
+          "x": 609.74281,
+          "y": 286.65575
+        },
+        "width": 60.08186,
+        "height": 18.90216
+      },
+      "s": {
+        "layout.v": "bottom",
+        "layout.h": "center",
+        "text.color": "#60ACFC"
+      },
+      "a": {
+        "text": "N/A"
+      }
+    },
+    {
+      "c": "ht.Text",
+      "i": 93592,
+      "p": {
+        "position": {
+          "x": 649.98036,
+          "y": 286.66239
+        },
+        "width": 20.39325,
+        "height": 45.16631
+      },
+      "s": {
+        "text": "A",
+        "text.color": "#60ACFC"
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 93593,
+      "p": {
+        "displayName": "按钮默认",
+        "image": "symbols/图纸案例/电力图/按钮默认.json",
+        "position": {
+          "x": 609.74281,
+          "y": 306.45472
+        },
+        "width": 60.08186,
+        "height": 18.90216
+      },
+      "s": {
+        "layout.v": "bottom",
+        "layout.h": "center",
+        "text.color": "#60ACFC"
+      },
+      "a": {
+        "text": "N/A"
+      }
+    },
+    {
+      "c": "ht.Text",
+      "i": 93594,
+      "p": {
+        "position": {
+          "x": 649.98036,
+          "y": 306.46136
+        },
+        "width": 20.39325,
+        "height": 45.16631
+      },
+      "s": {
+        "text": "A",
+        "text.color": "#60ACFC"
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 93595,
+      "p": {
+        "displayName": "按钮默认",
+        "image": "symbols/图纸案例/电力图/按钮默认.json",
+        "position": {
+          "x": 609.74281,
+          "y": 326.26033
+        },
+        "width": 60.08186,
+        "height": 18.90216
+      },
+      "s": {
+        "layout.v": "bottom",
+        "layout.h": "center",
+        "text.color": "#60ACFC"
+      },
+      "a": {
+        "text": "N/A"
+      }
+    },
+    {
+      "c": "ht.Text",
+      "i": 93596,
+      "p": {
+        "position": {
+          "x": 649.98036,
+          "y": 326.26698
+        },
+        "width": 20.39325,
+        "height": 45.16631
+      },
+      "s": {
+        "text": "A",
+        "text.color": "#60ACFC"
+      }
+    },
+    {
+      "c": "ht.Text",
+      "i": 93597,
+      "p": {
+        "position": {
+          "x": 545.11935,
+          "y": 227.97492
+        }
+      },
+      "s": {
+        "text": "测试文本",
+        "text.align": "center",
+        "text.color": "#60ACFC"
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 93598,
+      "p": {
+        "displayName": "交流发电机",
+        "image": "symbols/图纸案例/电力图/交流发电机.json",
+        "position": {
+          "x": 683.21444,
+          "y": 263.61829
+        },
+        "width": 46.07492,
+        "height": 46.07492
+      },
+      "s": {
+        "text.color": "#60ACFC"
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 93599,
+      "p": {
+        "displayName": "手车式断路器",
+        "image": "symbols/图纸案例/电力图/手车式断路器.json",
+        "position": {
+          "x": 683.21444,
+          "y": 318.66239
+        }
+      },
+      "s": {
+        "text.color": "#60ACFC"
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 93600,
+      "p": {
+        "displayName": "按钮-选中",
+        "image": "symbols/图纸案例/电力图/按钮-选中.json",
+        "position": {
+          "x": 756.10061,
+          "y": 256.48335
+        },
+        "width": 70.14549,
+        "height": 20.67446
+      },
+      "s": {
+        "layout.v": "bottom",
+        "layout.h": "center",
+        "text.color": "#60ACFC"
+      },
+      "a": {
+        "name": "配电拓扑",
+        "text": "1-1GH6"
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 93601,
+      "p": {
+        "displayName": "按钮默认",
+        "image": "symbols/图纸案例/电力图/按钮默认.json",
+        "position": {
+          "x": 753.41483,
+          "y": 286.65575
+        },
+        "width": 60.08186,
+        "height": 18.90216
+      },
+      "s": {
+        "layout.v": "bottom",
+        "layout.h": "center",
+        "text.color": "#60ACFC"
+      },
+      "a": {
+        "text": "N/A"
+      }
+    },
+    {
+      "c": "ht.Text",
+      "i": 93602,
+      "p": {
+        "position": {
+          "x": 793.65238,
+          "y": 286.66239
+        },
+        "width": 20.39325,
+        "height": 45.16631
+      },
+      "s": {
+        "text": "A",
+        "text.color": "#60ACFC"
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 93603,
+      "p": {
+        "displayName": "按钮默认",
+        "image": "symbols/图纸案例/电力图/按钮默认.json",
+        "position": {
+          "x": 753.41483,
+          "y": 306.45472
+        },
+        "width": 60.08186,
+        "height": 18.90216
+      },
+      "s": {
+        "layout.v": "bottom",
+        "layout.h": "center",
+        "text.color": "#60ACFC"
+      },
+      "a": {
+        "text": "N/A"
+      }
+    },
+    {
+      "c": "ht.Text",
+      "i": 93604,
+      "p": {
+        "position": {
+          "x": 793.65238,
+          "y": 306.46136
+        },
+        "width": 20.39325,
+        "height": 45.16631
+      },
+      "s": {
+        "text": "A",
+        "text.color": "#60ACFC"
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 93605,
+      "p": {
+        "displayName": "按钮默认",
+        "image": "symbols/图纸案例/电力图/按钮默认.json",
+        "position": {
+          "x": 753.41483,
+          "y": 326.26033
+        },
+        "width": 60.08186,
+        "height": 18.90216
+      },
+      "s": {
+        "layout.v": "bottom",
+        "layout.h": "center",
+        "text.color": "#60ACFC"
+      },
+      "a": {
+        "text": "N/A"
+      }
+    },
+    {
+      "c": "ht.Text",
+      "i": 93606,
+      "p": {
+        "position": {
+          "x": 793.65238,
+          "y": 326.26698
+        },
+        "width": 20.39325,
+        "height": 45.16631
+      },
+      "s": {
+        "text": "A",
+        "text.color": "#60ACFC"
+      }
+    },
+    {
+      "c": "ht.Text",
+      "i": 93607,
+      "p": {
+        "position": {
+          "x": 683.71444,
+          "y": 227.97492
+        }
+      },
+      "s": {
+        "text": "测试文本",
+        "text.align": "center",
+        "text.color": "#60ACFC"
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 93608,
+      "p": {
+        "displayName": "交流发电机",
+        "image": "symbols/图纸案例/电力图/交流发电机.json",
+        "position": {
+          "x": 822.50693,
+          "y": 263.61829
+        },
+        "width": 46.07492,
+        "height": 46.07492
+      },
+      "s": {
+        "text.color": "#60ACFC"
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 93609,
+      "p": {
+        "displayName": "手车式断路器",
+        "image": "symbols/图纸案例/电力图/手车式断路器.json",
+        "position": {
+          "x": 822.50693,
+          "y": 318.66239
+        }
+      },
+      "s": {
+        "text.color": "#60ACFC"
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 93610,
+      "p": {
+        "displayName": "按钮-选中",
+        "image": "symbols/图纸案例/电力图/按钮-选中.json",
+        "position": {
+          "x": 895.39309,
+          "y": 256.48335
+        },
+        "width": 70.14549,
+        "height": 20.67446
+      },
+      "s": {
+        "layout.v": "bottom",
+        "layout.h": "center",
+        "text.color": "#60ACFC"
+      },
+      "a": {
+        "name": "配电拓扑",
+        "text": "1-1GH7"
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 93611,
+      "p": {
+        "displayName": "按钮默认",
+        "image": "symbols/图纸案例/电力图/按钮默认.json",
+        "position": {
+          "x": 892.95134,
+          "y": 286.65575
+        },
+        "width": 60.08186,
+        "height": 18.90216
+      },
+      "s": {
+        "layout.v": "bottom",
+        "layout.h": "center",
+        "text.color": "#60ACFC"
+      },
+      "a": {
+        "text": "N/A"
+      }
+    },
+    {
+      "c": "ht.Text",
+      "i": 93612,
+      "p": {
+        "position": {
+          "x": 933.18889,
+          "y": 286.66239
+        },
+        "width": 20.39325,
+        "height": 45.16631
+      },
+      "s": {
+        "text": "A",
+        "text.color": "#60ACFC"
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 93613,
+      "p": {
+        "displayName": "按钮默认",
+        "image": "symbols/图纸案例/电力图/按钮默认.json",
+        "position": {
+          "x": 892.95134,
+          "y": 306.45472
+        },
+        "width": 60.08186,
+        "height": 18.90216
+      },
+      "s": {
+        "layout.v": "bottom",
+        "layout.h": "center",
+        "text.color": "#60ACFC"
+      },
+      "a": {
+        "text": "N/A"
+      }
+    },
+    {
+      "c": "ht.Text",
+      "i": 93614,
+      "p": {
+        "position": {
+          "x": 933.18889,
+          "y": 306.46136
+        },
+        "width": 20.39325,
+        "height": 45.16631
+      },
+      "s": {
+        "text": "A",
+        "text.color": "#60ACFC"
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 93615,
+      "p": {
+        "displayName": "按钮默认",
+        "image": "symbols/图纸案例/电力图/按钮默认.json",
+        "position": {
+          "x": 892.95134,
+          "y": 326.26033
+        },
+        "width": 60.08186,
+        "height": 18.90216
+      },
+      "s": {
+        "layout.v": "bottom",
+        "layout.h": "center",
+        "text.color": "#60ACFC"
+      },
+      "a": {
+        "text": "N/A"
+      }
+    },
+    {
+      "c": "ht.Text",
+      "i": 93616,
+      "p": {
+        "position": {
+          "x": 933.18889,
+          "y": 326.26698
+        },
+        "width": 20.39325,
+        "height": 45.16631
+      },
+      "s": {
+        "text": "A",
+        "text.color": "#60ACFC"
+      }
+    },
+    {
+      "c": "ht.Text",
+      "i": 93617,
+      "p": {
+        "position": {
+          "x": 823.00693,
+          "y": 227.97492
+        }
+      },
+      "s": {
+        "text": "测试文本",
+        "text.align": "center",
+        "text.color": "#60ACFC"
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 93618,
+      "p": {
+        "displayName": "交流发电机",
+        "image": "symbols/图纸案例/电力图/交流发电机.json",
+        "position": {
+          "x": 961.79615,
+          "y": 263.61829
+        },
+        "width": 46.07492,
+        "height": 46.07492
+      },
+      "s": {
+        "text.color": "#60ACFC"
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 93619,
+      "p": {
+        "displayName": "手车式断路器",
+        "image": "symbols/图纸案例/电力图/手车式断路器.json",
+        "position": {
+          "x": 961.79615,
+          "y": 318.66239
+        }
+      },
+      "s": {
+        "text.color": "#60ACFC"
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 93620,
+      "p": {
+        "displayName": "按钮-选中",
+        "image": "symbols/图纸案例/电力图/按钮-选中.json",
+        "position": {
+          "x": 1034.68232,
+          "y": 256.48335
+        },
+        "width": 70.14549,
+        "height": 20.67446
+      },
+      "s": {
+        "layout.v": "bottom",
+        "layout.h": "center",
+        "text.color": "#60ACFC"
+      },
+      "a": {
+        "name": "配电拓扑",
+        "text": "1-1GH8"
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 93621,
+      "p": {
+        "displayName": "按钮默认",
+        "image": "symbols/图纸案例/电力图/按钮默认.json",
+        "position": {
+          "x": 1031.99653,
+          "y": 286.65575
+        },
+        "width": 60.08186,
+        "height": 18.90216
+      },
+      "s": {
+        "layout.v": "bottom",
+        "layout.h": "center",
+        "text.color": "#60ACFC"
+      },
+      "a": {
+        "text": "N/A"
+      }
+    },
+    {
+      "c": "ht.Text",
+      "i": 93622,
+      "p": {
+        "position": {
+          "x": 1072.23409,
+          "y": 286.66239
+        },
+        "width": 20.39325,
+        "height": 45.16631
+      },
+      "s": {
+        "text": "A",
+        "text.color": "#60ACFC"
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 93623,
+      "p": {
+        "displayName": "按钮默认",
+        "image": "symbols/图纸案例/电力图/按钮默认.json",
+        "position": {
+          "x": 1031.99653,
+          "y": 306.45472
+        },
+        "width": 60.08186,
+        "height": 18.90216
+      },
+      "s": {
+        "layout.v": "bottom",
+        "layout.h": "center",
+        "text.color": "#60ACFC"
+      },
+      "a": {
+        "text": "N/A"
+      }
+    },
+    {
+      "c": "ht.Text",
+      "i": 93624,
+      "p": {
+        "position": {
+          "x": 1072.23409,
+          "y": 306.46136
+        },
+        "width": 20.39325,
+        "height": 45.16631
+      },
+      "s": {
+        "text": "A",
+        "text.color": "#60ACFC"
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 93625,
+      "p": {
+        "displayName": "按钮默认",
+        "image": "symbols/图纸案例/电力图/按钮默认.json",
+        "position": {
+          "x": 1031.99653,
+          "y": 326.26033
+        },
+        "width": 60.08186,
+        "height": 18.90216
+      },
+      "s": {
+        "layout.v": "bottom",
+        "layout.h": "center",
+        "text.color": "#60ACFC"
+      },
+      "a": {
+        "text": "N/A"
+      }
+    },
+    {
+      "c": "ht.Text",
+      "i": 93626,
+      "p": {
+        "position": {
+          "x": 1072.23409,
+          "y": 326.26698
+        },
+        "width": 20.39325,
+        "height": 45.16631
+      },
+      "s": {
+        "text": "A",
+        "text.color": "#60ACFC"
+      }
+    },
+    {
+      "c": "ht.Text",
+      "i": 93627,
+      "p": {
+        "position": {
+          "x": 962.29615,
+          "y": 227.97492
+        }
+      },
+      "s": {
+        "text": "测试文本",
+        "text.align": "center",
+        "text.color": "#60ACFC"
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 93628,
+      "p": {
+        "displayName": "交流发电机",
+        "image": "symbols/图纸案例/电力图/交流发电机.json",
+        "position": {
+          "x": 1101.77951,
+          "y": 263.61829
+        },
+        "width": 46.07492,
+        "height": 46.07492
+      },
+      "s": {
+        "text.color": "#60ACFC"
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 93629,
+      "p": {
+        "displayName": "手车式断路器",
+        "image": "symbols/图纸案例/电力图/手车式断路器.json",
+        "position": {
+          "x": 1101.77951,
+          "y": 318.66239
+        }
+      },
+      "s": {
+        "text.color": "#60ACFC"
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 93630,
+      "p": {
+        "displayName": "按钮-选中",
+        "image": "symbols/图纸案例/电力图/按钮-选中.json",
+        "position": {
+          "x": 1174.66568,
+          "y": 256.48335
+        },
+        "width": 70.14549,
+        "height": 20.67446
+      },
+      "s": {
+        "layout.v": "bottom",
+        "layout.h": "center",
+        "text.color": "#60ACFC"
+      },
+      "a": {
+        "name": "配电拓扑",
+        "text": "1-1GH9"
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 93631,
+      "p": {
+        "displayName": "按钮默认",
+        "image": "symbols/图纸案例/电力图/按钮默认.json",
+        "position": {
+          "x": 1172.78344,
+          "y": 286.65575
+        },
+        "width": 60.08186,
+        "height": 18.90216
+      },
+      "s": {
+        "layout.v": "bottom",
+        "layout.h": "center",
+        "text.color": "#60ACFC"
+      },
+      "a": {
+        "text": "N/A"
+      }
+    },
+    {
+      "c": "ht.Text",
+      "i": 93632,
+      "p": {
+        "position": {
+          "x": 1213.02099,
+          "y": 286.66239
+        },
+        "width": 20.39325,
+        "height": 45.16631
+      },
+      "s": {
+        "text": "A",
+        "text.color": "#60ACFC"
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 93633,
+      "p": {
+        "displayName": "按钮默认",
+        "image": "symbols/图纸案例/电力图/按钮默认.json",
+        "position": {
+          "x": 1172.78344,
+          "y": 306.45472
+        },
+        "width": 60.08186,
+        "height": 18.90216
+      },
+      "s": {
+        "layout.v": "bottom",
+        "layout.h": "center",
+        "text.color": "#60ACFC"
+      },
+      "a": {
+        "text": "N/A"
+      }
+    },
+    {
+      "c": "ht.Text",
+      "i": 93634,
+      "p": {
+        "position": {
+          "x": 1213.02099,
+          "y": 306.46136
+        },
+        "width": 20.39325,
+        "height": 45.16631
+      },
+      "s": {
+        "text": "A",
+        "text.color": "#60ACFC"
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 93635,
+      "p": {
+        "displayName": "按钮默认",
+        "image": "symbols/图纸案例/电力图/按钮默认.json",
+        "position": {
+          "x": 1172.78344,
+          "y": 326.26033
+        },
+        "width": 60.08186,
+        "height": 18.90216
+      },
+      "s": {
+        "layout.v": "bottom",
+        "layout.h": "center",
+        "text.color": "#60ACFC"
+      },
+      "a": {
+        "text": "N/A"
+      }
+    },
+    {
+      "c": "ht.Text",
+      "i": 93636,
+      "p": {
+        "position": {
+          "x": 1213.02099,
+          "y": 326.26698
+        },
+        "width": 20.39325,
+        "height": 45.16631
+      },
+      "s": {
+        "text": "A",
+        "text.color": "#60ACFC"
+      }
+    },
+    {
+      "c": "ht.Text",
+      "i": 93637,
+      "p": {
+        "position": {
+          "x": 1102.27951,
+          "y": 227.97492
+        }
+      },
+      "s": {
+        "text": "测试文本",
+        "text.align": "center",
+        "text.color": "#60ACFC"
+      }
+    },
+    {
+      "c": "ht.Shape",
+      "i": 93638,
+      "p": {
+        "position": {
+          "x": 1260.97927,
+          "y": 363.18426
+        },
+        "width": 1,
+        "height": 25.04374,
+        "segments": {
+          "__a": [
+            1,
+            2
+          ]
+        },
+        "points": {
+          "__a": [
+            {
+              "x": 1260.97927,
+              "y": 375.70613
+            },
+            {
+              "x": 1260.97927,
+              "y": 350.66239
+            }
+          ]
+        }
+      },
+      "s": {
+        "shape.background": null,
+        "shape.border.color": "rgb(212,0,0)",
+        "shape.border.width": 1,
+        "text.color": "#60ACFC"
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 93639,
+      "p": {
+        "displayName": "按钮默认",
+        "image": "symbols/图纸案例/电力图/按钮默认.json",
+        "position": {
+          "x": 1343.76374,
+          "y": 286.65575
+        },
+        "width": 60.08186,
+        "height": 18.90216
+      },
+      "s": {
+        "layout.v": "bottom",
+        "layout.h": "center",
+        "text.color": "#60ACFC"
+      },
+      "a": {
+        "text": "10.5"
+      }
+    },
+    {
+      "c": "ht.Text",
+      "i": 93640,
+      "p": {
+        "position": {
+          "x": 1384.0013,
+          "y": 286.66239
+        },
+        "width": 20.39325,
+        "height": 45.16631
+      },
+      "s": {
+        "text": "kW",
+        "text.color": "#60ACFC"
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 93641,
+      "p": {
+        "displayName": "按钮默认",
+        "image": "symbols/图纸案例/电力图/按钮默认.json",
+        "position": {
+          "x": 1343.76374,
+          "y": 306.45472
+        },
+        "width": 60.08186,
+        "height": 18.90216
+      },
+      "s": {
+        "layout.v": "bottom",
+        "layout.h": "center",
+        "text.color": "#60ACFC"
+      },
+      "a": {
+        "text": "10.5"
+      }
+    },
+    {
+      "c": "ht.Text",
+      "i": 93642,
+      "p": {
+        "position": {
+          "x": 1384.0013,
+          "y": 306.46136
+        },
+        "width": 20.39325,
+        "height": 45.16631
+      },
+      "s": {
+        "text": "kW",
+        "text.color": "#60ACFC"
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 93643,
+      "p": {
+        "displayName": "按钮默认",
+        "image": "symbols/图纸案例/电力图/按钮默认.json",
+        "position": {
+          "x": 1343.76374,
+          "y": 326.26033
+        },
+        "width": 60.08186,
+        "height": 18.90216
+      },
+      "s": {
+        "layout.v": "bottom",
+        "layout.h": "center",
+        "text.color": "#60ACFC"
+      },
+      "a": {
+        "text": "10.4"
+      }
+    },
+    {
+      "c": "ht.Text",
+      "i": 93644,
+      "p": {
+        "position": {
+          "x": 1384.0013,
+          "y": 326.26698
+        },
+        "width": 20.39325,
+        "height": 45.16631
+      },
+      "s": {
+        "text": "kW",
+        "text.color": "#60ACFC"
+      }
+    },
+    {
+      "c": "ht.Text",
+      "i": 93645,
+      "p": {
+        "position": {
+          "x": 1305.30853,
+          "y": 227.97492
+        }
+      },
+      "s": {
+        "text": "PT",
+        "text.align": "center",
+        "text.color": "#60ACFC"
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 93646,
+      "p": {
+        "displayName": "PT",
+        "image": "symbols/图纸案例/电力图/PT.json",
+        "position": {
+          "x": 1260.97927,
+          "y": 271.08318
+        }
+      },
+      "s": {
+        "text.color": "#60ACFC"
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 93647,
+      "p": {
+        "position": {
+          "x": 779.48013,
+          "y": 373.70613
+        },
+        "width": 1268.91037,
+        "height": 4
+      },
+      "s": {
+        "shape": "roundRect",
+        "shape.background": "rgb(124,145,155)",
+        "shape.border.color": "#979797",
+        "text.color": "#60ACFC"
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 93648,
+      "p": {
+        "displayName": "L",
+        "image": "symbols/图纸案例/电力图/L.json",
+        "position": {
+          "x": 232.52569,
+          "y": 293.26607
+        }
+      },
+      "s": {
+        "text.color": "#60ACFC"
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 93649,
+      "p": {
+        "displayName": "L",
+        "image": "symbols/图纸案例/电力图/L.json",
+        "position": {
+          "x": 416.12684,
+          "y": 293.26607
+        }
+      },
+      "s": {
+        "text.color": "#60ACFC"
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 93650,
+      "p": {
+        "displayName": "L",
+        "image": "symbols/图纸案例/电力图/L.json",
+        "position": {
+          "x": 564.2444,
+          "y": 293.26607
+        }
+      },
+      "s": {
+        "text.color": "#60ACFC"
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 93651,
+      "p": {
+        "displayName": "L",
+        "image": "symbols/图纸案例/电力图/L.json",
+        "position": {
+          "x": 704.20278,
+          "y": 293.26607
+        }
+      },
+      "s": {
+        "text.color": "#60ACFC"
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 93652,
+      "p": {
+        "displayName": "L",
+        "image": "symbols/图纸案例/电力图/L.json",
+        "position": {
+          "x": 841.09884,
+          "y": 293.26607
+        }
+      },
+      "s": {
+        "text.color": "#60ACFC"
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 93653,
+      "p": {
+        "displayName": "L",
+        "image": "symbols/图纸案例/电力图/L.json",
+        "position": {
+          "x": 979.79615,
+          "y": 293.26607
+        }
+      },
+      "s": {
+        "text.color": "#60ACFC"
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 93654,
+      "p": {
+        "displayName": "L",
+        "image": "symbols/图纸案例/电力图/L.json",
+        "position": {
+          "x": 1122.13209,
+          "y": 293.26607
+        }
+      },
+      "s": {
+        "text.color": "#60ACFC"
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 93655,
+      "p": {
+        "displayName": "手车式断路器",
+        "image": "symbols/图纸案例/电力图/手车式断路器.json",
+        "position": {
+          "x": 440.12684,
+          "y": 427.10914
+        }
+      },
+      "s": {
+        "text.color": "#60ACFC"
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 93656,
+      "p": {
+        "displayName": "L",
+        "image": "symbols/图纸案例/电力图/L.json",
+        "position": {
+          "x": 459.02176,
+          "y": 401.71282
+        }
+      },
+      "s": {
+        "text.color": "#60ACFC"
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 93657,
+      "p": {
+        "displayName": "手车式断路器",
+        "image": "symbols/图纸案例/电力图/手车式断路器.json",
+        "position": {
+          "x": 440.12684,
+          "y": 533.55755
+        }
+      },
+      "s": {
+        "text.color": "#60ACFC"
+      }
+    },
+    {
+      "c": "ht.Shape",
+      "i": 93658,
+      "p": {
+        "position": {
+          "x": 440.12684,
+          "y": 480.33334
+        },
+        "width": 1,
+        "height": 42.44841,
+        "segments": {
+          "__a": [
+            1,
+            2
+          ]
+        },
+        "points": {
+          "__a": [
+            {
+              "x": 440.12684,
+              "y": 501.55755
+            },
+            {
+              "x": 440.12684,
+              "y": 459.10914
+            }
+          ]
+        }
+      },
+      "s": {
+        "shape.background": null,
+        "shape.border.color": "rgb(212,0,0)",
+        "shape.border.width": 1,
+        "text.color": "#60ACFC"
+      }
+    },
+    {
+      "c": "ht.Shape",
+      "i": 93659,
+      "p": {
+        "position": {
+          "x": 440.12684,
+          "y": 599.5693
+        },
+        "width": 1,
+        "height": 68.02351,
+        "segments": {
+          "__a": [
+            1,
+            2
+          ]
+        },
+        "points": {
+          "__a": [
+            {
+              "x": 440.12684,
+              "y": 633.58106
+            },
+            {
+              "x": 440.12684,
+              "y": 565.55755
+            }
+          ]
+        }
+      },
+      "s": {
+        "shape.background": null,
+        "shape.border.color": "rgb(212,0,0)",
+        "shape.border.width": 1,
+        "text.color": "#60ACFC"
+      }
+    },
+    {
+      "c": "ht.Shape",
+      "i": 93660,
+      "p": {
+        "position": {
+          "x": 451.9878,
+          "y": 573.05063
+        },
+        "width": 23.14957,
+        "height": 1,
+        "segments": {
+          "__a": [
+            1,
+            2
+          ]
+        },
+        "points": {
+          "__a": [
+            {
+              "x": 463.56258,
+              "y": 573.05063
+            },
+            {
+              "x": 440.41302,
+              "y": 573.05063
+            }
+          ]
+        }
+      },
+      "s": {
+        "shape.background": null,
+        "shape.border.color": "rgb(212,0,0)",
+        "shape.border.width": 1,
+        "text.color": "#60ACFC"
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 93661,
+      "p": {
+        "displayName": "接地",
+        "image": "symbols/图纸案例/电力图/接地.json",
+        "rotation": 3.14159,
+        "position": {
+          "x": 463.56258,
+          "y": 604.81013
+        }
+      },
+      "s": {
+        "text.color": "#60ACFC"
+      }
+    },
+    {
+      "c": "ht.Text",
+      "i": 93662,
+      "p": {
+        "position": {
+          "x": 506.2444,
+          "y": 420.10914
+        }
+      },
+      "s": {
+        "text": "测试文本",
+        "text.align": "center",
+        "text.color": "#60ACFC"
+      }
+    },
+    {
+      "c": "ht.Text",
+      "i": 93663,
+      "p": {
+        "position": {
+          "x": 506.2444,
+          "y": 438.87912
+        }
+      },
+      "s": {
+        "text": "测试文本",
+        "text.align": "center",
+        "text.color": "#60ACFC"
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 93664,
+      "p": {
+        "displayName": "按钮-选中",
+        "image": "symbols/图纸案例/电力图/按钮-选中.json",
+        "position": {
+          "x": 588.65061,
+          "y": 394.52758
+        },
+        "width": 70.14549,
+        "height": 20.67446
+      },
+      "s": {
+        "layout.v": "bottom",
+        "layout.h": "center",
+        "text.color": "#60ACFC"
+      },
+      "a": {
+        "name": "配电拓扑",
+        "text": "1-1GH2"
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 93665,
+      "p": {
+        "displayName": "按钮默认",
+        "image": "symbols/图纸案例/电力图/按钮默认.json",
+        "position": {
+          "x": 586.22666,
+          "y": 424.69998
+        },
+        "width": 60.08186,
+        "height": 18.90216
+      },
+      "s": {
+        "layout.v": "bottom",
+        "layout.h": "center",
+        "text.color": "#60ACFC"
+      },
+      "a": {
+        "text": "N/A"
+      }
+    },
+    {
+      "c": "ht.Text",
+      "i": 93666,
+      "p": {
+        "position": {
+          "x": 626.46421,
+          "y": 424.70662
+        },
+        "width": 20.39325,
+        "height": 45.16631
+      },
+      "s": {
+        "text": "A",
+        "text.color": "#60ACFC"
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 93667,
+      "p": {
+        "displayName": "按钮默认",
+        "image": "symbols/图纸案例/电力图/按钮默认.json",
+        "position": {
+          "x": 586.22666,
+          "y": 444.50559
+        },
+        "width": 60.08186,
+        "height": 18.90216
+      },
+      "s": {
+        "layout.v": "bottom",
+        "layout.h": "center",
+        "text.color": "#60ACFC"
+      },
+      "a": {
+        "text": "N/A"
+      }
+    },
+    {
+      "c": "ht.Text",
+      "i": 93668,
+      "p": {
+        "position": {
+          "x": 626.46421,
+          "y": 444.04425
+        },
+        "width": 20.39325,
+        "height": 45.16631
+      },
+      "s": {
+        "text": "kW",
+        "text.color": "#60ACFC"
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 93669,
+      "p": {
+        "displayName": "按钮默认",
+        "image": "symbols/图纸案例/电力图/按钮默认.json",
+        "position": {
+          "x": 586.22666,
+          "y": 464.31121
+        },
+        "width": 60.08186,
+        "height": 18.90216
+      },
+      "s": {
+        "layout.v": "bottom",
+        "layout.h": "center",
+        "text.color": "#60ACFC"
+      },
+      "a": {
+        "text": "N/A"
+      }
+    },
+    {
+      "c": "ht.Text",
+      "i": 93670,
+      "p": {
+        "position": {
+          "x": 626.46421,
+          "y": 463.7272
+        },
+        "width": 20.39325,
+        "height": 45.16631
+      },
+      "s": {
+        "text": "kVar",
+        "text.color": "#60ACFC"
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 93671,
+      "p": {
+        "displayName": "按钮默认",
+        "image": "symbols/图纸案例/电力图/按钮默认.json",
+        "position": {
+          "x": 586.22666,
+          "y": 484.11682
+        },
+        "width": 60.08186,
+        "height": 18.90216
+      },
+      "s": {
+        "layout.v": "bottom",
+        "layout.h": "center",
+        "text.color": "#60ACFC"
+      },
+      "a": {
+        "text": "N/A"
+      }
+    },
+    {
+      "c": "ht.Text",
+      "i": 93672,
+      "p": {
+        "position": {
+          "x": 506.2444,
+          "y": 526.40998
+        }
+      },
+      "s": {
+        "text": "测试文本",
+        "text.align": "center",
+        "text.color": "#60ACFC"
+      }
+    },
+    {
+      "c": "ht.Text",
+      "i": 93673,
+      "p": {
+        "position": {
+          "x": 506.2444,
+          "y": 545.17997
+        }
+      },
+      "s": {
+        "text": "测试文本",
+        "text.align": "center",
+        "text.color": "#60ACFC"
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 93674,
+      "p": {
+        "displayName": "按钮-选中",
+        "image": "symbols/图纸案例/电力图/按钮-选中.json",
+        "position": {
+          "x": 588.65061,
+          "y": 528.19909
+        },
+        "width": 70.14549,
+        "height": 20.67446
+      },
+      "s": {
+        "layout.v": "bottom",
+        "layout.h": "center",
+        "text.color": "#60ACFC"
+      },
+      "a": {
+        "name": "配电拓扑",
+        "text": "1-1AH5"
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 93675,
+      "p": {
+        "displayName": "按钮默认",
+        "image": "symbols/图纸案例/电力图/按钮默认.json",
+        "position": {
+          "x": 586.22666,
+          "y": 558.37149
+        },
+        "width": 60.08186,
+        "height": 18.90216
+      },
+      "s": {
+        "layout.v": "bottom",
+        "layout.h": "center",
+        "text.color": "#60ACFC"
+      },
+      "a": {
+        "text": "N/A"
+      }
+    },
+    {
+      "c": "ht.Text",
+      "i": 93676,
+      "p": {
+        "position": {
+          "x": 626.46421,
+          "y": 558.37813
+        },
+        "width": 20.39325,
+        "height": 45.16631
+      },
+      "s": {
+        "text": "A",
+        "text.color": "#60ACFC"
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 93677,
+      "p": {
+        "displayName": "按钮默认",
+        "image": "symbols/图纸案例/电力图/按钮默认.json",
+        "position": {
+          "x": 586.22666,
+          "y": 578.1771
+        },
+        "width": 60.08186,
+        "height": 18.90216
+      },
+      "s": {
+        "layout.v": "bottom",
+        "layout.h": "center",
+        "text.color": "#60ACFC"
+      },
+      "a": {
+        "text": "N/A"
+      }
+    },
+    {
+      "c": "ht.Text",
+      "i": 93678,
+      "p": {
+        "position": {
+          "x": 626.46421,
+          "y": 577.71576
+        },
+        "width": 20.39325,
+        "height": 45.16631
+      },
+      "s": {
+        "text": "kW",
+        "text.color": "#60ACFC"
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 93679,
+      "p": {
+        "displayName": "按钮默认",
+        "image": "symbols/图纸案例/电力图/按钮默认.json",
+        "position": {
+          "x": 586.22666,
+          "y": 597.98272
+        },
+        "width": 60.08186,
+        "height": 18.90216
+      },
+      "s": {
+        "layout.v": "bottom",
+        "layout.h": "center",
+        "text.color": "#60ACFC"
+      },
+      "a": {
+        "text": "N/A"
+      }
+    },
+    {
+      "c": "ht.Text",
+      "i": 93680,
+      "p": {
+        "position": {
+          "x": 626.46421,
+          "y": 597.39871
+        },
+        "width": 20.39325,
+        "height": 45.16631
+      },
+      "s": {
+        "text": "kVar",
+        "text.color": "#60ACFC"
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 93681,
+      "p": {
+        "displayName": "按钮默认",
+        "image": "symbols/图纸案例/电力图/按钮默认.json",
+        "position": {
+          "x": 586.22666,
+          "y": 617.78833
+        },
+        "width": 60.08186,
+        "height": 18.90216
+      },
+      "s": {
+        "layout.v": "bottom",
+        "layout.h": "center",
+        "text.color": "#60ACFC"
+      },
+      "a": {
+        "text": "N/A"
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 93682,
+      "p": {
+        "displayName": "PT",
+        "image": "symbols/图纸案例/电力图/PT.json",
+        "position": {
+          "x": 254.01003,
+          "y": 551.40998
+        },
+        "width": 91.86837,
+        "height": 105.64862
+      },
+      "s": {
+        "text.color": "#60ACFC"
+      }
+    },
+    {
+      "c": "ht.Shape",
+      "i": 93683,
+      "p": {
+        "position": {
+          "x": 253.51003,
+          "y": 624.9168
+        },
+        "width": 1,
+        "height": 17.32851,
+        "segments": {
+          "__a": [
+            1,
+            2
+          ]
+        },
+        "points": {
+          "__a": [
+            {
+              "x": 253.51003,
+              "y": 633.58106
+            },
+            {
+              "x": 253.51003,
+              "y": 616.25255
+            }
+          ]
+        }
+      },
+      "s": {
+        "shape.background": null,
+        "shape.border.color": "rgb(212,0,0)",
+        "shape.border.width": 1,
+        "text.color": "#60ACFC"
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 93684,
+      "p": {
+        "position": {
+          "x": 425.63842,
+          "y": 633.58106
+        },
+        "width": 561.22695,
+        "height": 4
+      },
+      "s": {
+        "shape": "roundRect",
+        "shape.background": "rgb(212,0,0)",
+        "shape.border.color": "#979797",
+        "text.color": "#60ACFC"
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 93685,
+      "p": {
+        "displayName": "按钮-选中",
+        "image": "symbols/图纸案例/电力图/按钮-选中.json",
+        "position": {
+          "x": 335.01696,
+          "y": 528.19909
+        },
+        "width": 70.14549,
+        "height": 20.67446
+      },
+      "s": {
+        "layout.v": "bottom",
+        "layout.h": "center",
+        "text.color": "#60ACFC"
+      },
+      "a": {
+        "name": "配电拓扑",
+        "text": "1-1AH6"
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 93686,
+      "p": {
+        "displayName": "按钮默认",
+        "image": "symbols/图纸案例/电力图/按钮默认.json",
+        "position": {
+          "x": 332.59301,
+          "y": 558.37149
+        },
+        "width": 60.08186,
+        "height": 18.90216
+      },
+      "s": {
+        "layout.v": "bottom",
+        "layout.h": "center",
+        "text.color": "#60ACFC"
+      },
+      "a": {
+        "text": "N/A"
+      }
+    },
+    {
+      "c": "ht.Text",
+      "i": 93687,
+      "p": {
+        "position": {
+          "x": 372.83056,
+          "y": 558.37813
+        },
+        "width": 20.39325,
+        "height": 45.16631
+      },
+      "s": {
+        "text": "kV",
+        "text.color": "#60ACFC"
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 93688,
+      "p": {
+        "displayName": "按钮默认",
+        "image": "symbols/图纸案例/电力图/按钮默认.json",
+        "position": {
+          "x": 332.59301,
+          "y": 578.1771
+        },
+        "width": 60.08186,
+        "height": 18.90216
+      },
+      "s": {
+        "layout.v": "bottom",
+        "layout.h": "center",
+        "text.color": "#60ACFC"
+      },
+      "a": {
+        "text": "N/A"
+      }
+    },
+    {
+      "c": "ht.Text",
+      "i": 93689,
+      "p": {
+        "position": {
+          "x": 372.83056,
+          "y": 577.71576
+        },
+        "width": 20.39325,
+        "height": 45.16631
+      },
+      "s": {
+        "text": "kV",
+        "text.color": "#60ACFC"
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 93690,
+      "p": {
+        "displayName": "按钮默认",
+        "image": "symbols/图纸案例/电力图/按钮默认.json",
+        "position": {
+          "x": 332.59301,
+          "y": 597.98272
+        },
+        "width": 60.08186,
+        "height": 18.90216
+      },
+      "s": {
+        "layout.v": "bottom",
+        "layout.h": "center",
+        "text.color": "#60ACFC"
+      },
+      "a": {
+        "text": "N/A"
+      }
+    },
+    {
+      "c": "ht.Text",
+      "i": 93691,
+      "p": {
+        "position": {
+          "x": 372.83056,
+          "y": 597.39871
+        },
+        "width": 20.39325,
+        "height": 45.16631
+      },
+      "s": {
+        "text": "kV",
+        "text.color": "#60ACFC"
+      }
+    },
+    {
+      "c": "ht.Text",
+      "i": 93692,
+      "p": {
+        "position": {
+          "x": 187.16661,
+          "y": 473.58567
+        }
+      },
+      "s": {
+        "text": "并机模块",
+        "text.color": "#60ACFC"
+      }
+    },
+    {
+      "c": "ht.Text",
+      "i": 93693,
+      "p": {
+        "position": {
+          "x": 187.16661,
+          "y": 513.53632
+        }
+      },
+      "s": {
+        "text": "模块A",
+        "text.color": "#60ACFC"
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 93694,
+      "p": {
+        "displayName": "手车式断路器",
+        "image": "symbols/图纸案例/电力图/手车式断路器.json",
+        "position": {
+          "x": 203.16661,
+          "y": 683.93477
+        }
+      },
+      "s": {
+        "text.color": "#60ACFC",
+        "state": "合闸"
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 93695,
+      "p": {
+        "displayName": "接地",
+        "image": "symbols/图纸案例/电力图/接地.json",
+        "rotation": 3.14159,
+        "position": {
+          "x": 226.60235,
+          "y": 762.83289
+        }
+      },
+      "s": {
+        "text.color": "#60ACFC"
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 93696,
+      "p": {
+        "position": {
+          "x": 203.16661,
+          "y": 757.61185
+        },
+        "width": 20.2499,
+        "height": 20.2499
+      },
+      "s": {
+        "shape": "oval",
+        "opacity": 1,
+        "shape.background": null,
+        "shape.border.width": 1,
+        "shape.border.color": "#60ACFC",
+        "shape.dash.pattern": [
+          16,
+          16
+        ]
+      }
+    },
+    {
+      "c": "ht.Shape",
+      "i": 93697,
+      "p": {
+        "position": {
+          "x": 203.32178,
+          "y": 754.75129
+        },
+        "width": 9.18678,
+        "height": 10.50063,
+        "segments": {
+          "__a": [
+            1,
+            2,
+            1,
+            2,
+            2
+          ]
+        },
+        "points": {
+          "__a": [
+            {
+              "x": 203.47693,
+              "y": 749.50097
+            },
+            {
+              "x": 203.47693,
+              "y": 755.08785
+            },
+            {
+              "x": 198.72839,
+              "y": 760.0016
+            },
+            {
+              "x": 203.47693,
+              "y": 755.08785
+            },
+            {
+              "x": 207.91517,
+              "y": 760.0016
+            }
+          ]
+        }
+      },
+      "s": {
+        "type": "shape",
+        "opacity": 1,
+        "shape.background": null,
+        "shape.border.width": 1,
+        "shape.border.color": "rgb(212,0,0)",
+        "shape.dash.pattern": [
+          16,
+          16
+        ]
+      }
+    },
+    {
+      "c": "ht.Shape",
+      "i": 93698,
+      "p": {
+        "position": {
+          "x": 203.16661,
+          "y": 773.83289
+        },
+        "width": 9.18678,
+        "height": 7.41917,
+        "segments": {
+          "__a": [
+            1,
+            2,
+            2,
+            2
+          ]
+        },
+        "points": {
+          "__a": [
+            {
+              "x": 203.32176,
+              "y": 770.1233
+            },
+            {
+              "x": 207.76,
+              "y": 777.54247
+            },
+            {
+              "x": 198.57322,
+              "y": 777.54247
+            },
+            {
+              "x": 203.32176,
+              "y": 770.1233
+            }
+          ]
+        },
+        "closePath": true
+      },
+      "s": {
+        "type": "shape",
+        "opacity": 1,
+        "shape.background": null,
+        "shape.border.width": 1,
+        "shape.border.color": "rgb(212,0,0)",
+        "shape.dash.pattern": [
+          16,
+          16
+        ]
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 93699,
+      "p": {
+        "position": {
+          "x": 203.16661,
+          "y": 773.8968
+        },
+        "width": 20.2499,
+        "height": 20.2499
+      },
+      "s": {
+        "shape": "oval",
+        "opacity": 1,
+        "shape.background": null,
+        "shape.border.width": 1,
+        "shape.border.color": "#FEB64D",
+        "shape.dash.pattern": [
+          16,
+          16
+        ]
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 93700,
+      "p": {
+        "displayName": "L",
+        "image": "symbols/图纸案例/电力图/L.json",
+        "position": {
+          "x": 459.02176,
+          "y": 505.53632
+        }
+      },
+      "s": {
+        "text.color": "#60ACFC"
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 93701,
+      "p": {
+        "displayName": "L",
+        "image": "symbols/图纸案例/电力图/L.json",
+        "position": {
+          "x": 221.29156,
+          "y": 657.39281
+        }
+      },
+      "s": {
+        "text.color": "#60ACFC"
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 93702,
+      "p": {
+        "displayName": "按钮-选中",
+        "image": "symbols/图纸案例/电力图/按钮-选中.json",
+        "position": {
+          "x": 207.64957,
+          "y": 813.86793
+        },
+        "width": 70.14549,
+        "height": 20.67446
+      },
+      "s": {
+        "layout.v": "bottom",
+        "layout.h": "center",
+        "text.color": "#60ACFC"
+      },
+      "a": {
+        "name": "配电拓扑",
+        "text": "1-1AH1"
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 93703,
+      "p": {
+        "displayName": "按钮默认",
+        "image": "symbols/图纸案例/电力图/按钮默认.json",
+        "position": {
+          "x": 205.22562,
+          "y": 844.04033
+        },
+        "width": 60.08186,
+        "height": 18.90216
+      },
+      "s": {
+        "layout.v": "bottom",
+        "layout.h": "center",
+        "text.color": "#60ACFC"
+      },
+      "a": {
+        "text": "N/A"
+      }
+    },
+    {
+      "c": "ht.Text",
+      "i": 93704,
+      "p": {
+        "position": {
+          "x": 162.3836,
+          "y": 844.04697
+        },
+        "width": 20.39325,
+        "height": 45.16631
+      },
+      "s": {
+        "text": "I:",
+        "text.align": "right",
+        "text.color": "#60ACFC"
+      }
+    },
+    {
+      "c": "ht.Text",
+      "i": 93705,
+      "p": {
+        "position": {
+          "x": 162.3836,
+          "y": 863.3846
+        },
+        "width": 20.39325,
+        "height": 45.16631
+      },
+      "s": {
+        "text": "P:",
+        "text.align": "right",
+        "text.color": "#60ACFC"
+      }
+    },
+    {
+      "c": "ht.Text",
+      "i": 93706,
+      "p": {
+        "position": {
+          "x": 162.3836,
+          "y": 883.06755
+        },
+        "width": 20.39325,
+        "height": 45.16631
+      },
+      "s": {
+        "text": "Q:",
+        "text.align": "right",
+        "text.color": "#60ACFC"
+      }
+    },
+    {
+      "c": "ht.Text",
+      "i": 93707,
+      "p": {
+        "position": {
+          "x": 159.95625,
+          "y": 901.04697
+        },
+        "width": 20.39325,
+        "height": 45.16631
+      },
+      "s": {
+        "text": "cosφ:",
+        "text.align": "right",
+        "text.color": "#60ACFC"
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 93708,
+      "p": {
+        "displayName": "按钮默认",
+        "image": "symbols/图纸案例/电力图/按钮默认.json",
+        "position": {
+          "x": 205.22562,
+          "y": 863.84594
+        },
+        "width": 60.08186,
+        "height": 18.90216
+      },
+      "s": {
+        "layout.v": "bottom",
+        "layout.h": "center",
+        "text.color": "#60ACFC"
+      },
+      "a": {
+        "text": "N/A"
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 93709,
+      "p": {
+        "displayName": "按钮默认",
+        "image": "symbols/图纸案例/电力图/按钮默认.json",
+        "position": {
+          "x": 205.22562,
+          "y": 883.65156
+        },
+        "width": 60.08186,
+        "height": 18.90216
+      },
+      "s": {
+        "layout.v": "bottom",
+        "layout.h": "center",
+        "text.color": "#60ACFC"
+      },
+      "a": {
+        "text": "N/A"
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 93710,
+      "p": {
+        "displayName": "按钮默认",
+        "image": "symbols/图纸案例/电力图/按钮默认.json",
+        "position": {
+          "x": 205.22562,
+          "y": 903.45717
+        },
+        "width": 60.08186,
+        "height": 18.90216
+      },
+      "s": {
+        "layout.v": "bottom",
+        "layout.h": "center",
+        "text.color": "#60ACFC"
+      },
+      "a": {
+        "text": "N/A"
+      }
+    },
+    {
+      "c": "ht.Text",
+      "i": 93711,
+      "p": {
+        "position": {
+          "x": 203.66661,
+          "y": 930.65071
+        }
+      },
+      "s": {
+        "text": "测试文本",
+        "text.align": "center",
+        "text.color": "#60ACFC"
+      }
+    },
+    {
+      "c": "ht.Text",
+      "i": 93712,
+      "p": {
+        "position": {
+          "x": 203.66661,
+          "y": 949.4207
+        }
+      },
+      "s": {
+        "text": "测试文本",
+        "text.align": "center",
+        "text.color": "#60ACFC"
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 93713,
+      "p": {
+        "displayName": "按钮-选中",
+        "image": "symbols/图纸案例/电力图/按钮-选中.json",
+        "position": {
+          "x": 289.24951,
+          "y": 813.86793
+        },
+        "width": 70.14549,
+        "height": 20.67446
+      },
+      "s": {
+        "layout.v": "bottom",
+        "layout.h": "center",
+        "text.color": "#60ACFC"
+      },
+      "a": {
+        "name": "配电拓扑",
+        "text": "1-1AH2"
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 93714,
+      "p": {
+        "displayName": "按钮默认",
+        "image": "symbols/图纸案例/电力图/按钮默认.json",
+        "position": {
+          "x": 286.82556,
+          "y": 844.04033
+        },
+        "width": 60.08186,
+        "height": 18.90216
+      },
+      "s": {
+        "layout.v": "bottom",
+        "layout.h": "center",
+        "text.color": "#60ACFC"
+      },
+      "a": {
+        "text": "N/A"
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 93715,
+      "p": {
+        "displayName": "按钮默认",
+        "image": "symbols/图纸案例/电力图/按钮默认.json",
+        "position": {
+          "x": 286.82556,
+          "y": 863.84594
+        },
+        "width": 60.08186,
+        "height": 18.90216
+      },
+      "s": {
+        "layout.v": "bottom",
+        "layout.h": "center",
+        "text.color": "#60ACFC"
+      },
+      "a": {
+        "text": "N/A"
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 93716,
+      "p": {
+        "displayName": "按钮默认",
+        "image": "symbols/图纸案例/电力图/按钮默认.json",
+        "position": {
+          "x": 286.82556,
+          "y": 883.65156
+        },
+        "width": 60.08186,
+        "height": 18.90216
+      },
+      "s": {
+        "layout.v": "bottom",
+        "layout.h": "center",
+        "text.color": "#60ACFC"
+      },
+      "a": {
+        "text": "N/A"
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 93717,
+      "p": {
+        "displayName": "按钮默认",
+        "image": "symbols/图纸案例/电力图/按钮默认.json",
+        "position": {
+          "x": 286.82556,
+          "y": 903.45717
+        },
+        "width": 60.08186,
+        "height": 18.90216
+      },
+      "s": {
+        "layout.v": "bottom",
+        "layout.h": "center",
+        "text.color": "#60ACFC"
+      },
+      "a": {
+        "text": "N/A"
+      }
+    },
+    {
+      "c": "ht.Text",
+      "i": 93718,
+      "p": {
+        "position": {
+          "x": 285.26655,
+          "y": 930.65071
+        }
+      },
+      "s": {
+        "text": "测试文本",
+        "text.align": "center",
+        "text.color": "#60ACFC"
+      }
+    },
+    {
+      "c": "ht.Text",
+      "i": 93719,
+      "p": {
+        "position": {
+          "x": 285.26655,
+          "y": 949.4207
+        }
+      },
+      "s": {
+        "text": "测试文本",
+        "text.align": "center",
+        "text.color": "#60ACFC"
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 93720,
+      "p": {
+        "displayName": "按钮-选中",
+        "image": "symbols/图纸案例/电力图/按钮-选中.json",
+        "position": {
+          "x": 376.81352,
+          "y": 813.86793
+        },
+        "width": 70.14549,
+        "height": 20.67446
+      },
+      "s": {
+        "layout.v": "bottom",
+        "layout.h": "center",
+        "text.color": "#60ACFC"
+      },
+      "a": {
+        "name": "配电拓扑",
+        "text": "1-1AH3"
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 93721,
+      "p": {
+        "displayName": "按钮默认",
+        "image": "symbols/图纸案例/电力图/按钮默认.json",
+        "position": {
+          "x": 374.38957,
+          "y": 844.04033
+        },
+        "width": 60.08186,
+        "height": 18.90216
+      },
+      "s": {
+        "layout.v": "bottom",
+        "layout.h": "center",
+        "text.color": "#60ACFC"
+      },
+      "a": {
+        "text": "N/A"
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 93722,
+      "p": {
+        "displayName": "按钮默认",
+        "image": "symbols/图纸案例/电力图/按钮默认.json",
+        "position": {
+          "x": 374.38957,
+          "y": 863.84594
+        },
+        "width": 60.08186,
+        "height": 18.90216
+      },
+      "s": {
+        "layout.v": "bottom",
+        "layout.h": "center",
+        "text.color": "#60ACFC"
+      },
+      "a": {
+        "text": "N/A"
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 93723,
+      "p": {
+        "displayName": "按钮默认",
+        "image": "symbols/图纸案例/电力图/按钮默认.json",
+        "position": {
+          "x": 374.38957,
+          "y": 883.65156
+        },
+        "width": 60.08186,
+        "height": 18.90216
+      },
+      "s": {
+        "layout.v": "bottom",
+        "layout.h": "center",
+        "text.color": "#60ACFC"
+      },
+      "a": {
+        "text": "N/A"
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 93724,
+      "p": {
+        "displayName": "按钮默认",
+        "image": "symbols/图纸案例/电力图/按钮默认.json",
+        "position": {
+          "x": 374.38957,
+          "y": 903.45717
+        },
+        "width": 60.08186,
+        "height": 18.90216
+      },
+      "s": {
+        "layout.v": "bottom",
+        "layout.h": "center",
+        "text.color": "#60ACFC"
+      },
+      "a": {
+        "text": "N/A"
+      }
+    },
+    {
+      "c": "ht.Text",
+      "i": 93725,
+      "p": {
+        "position": {
+          "x": 372.83056,
+          "y": 930.65071
+        }
+      },
+      "s": {
+        "text": "测试文本",
+        "text.align": "center",
+        "text.color": "#60ACFC"
+      }
+    },
+    {
+      "c": "ht.Text",
+      "i": 93726,
+      "p": {
+        "position": {
+          "x": 372.83056,
+          "y": 949.4207
+        }
+      },
+      "s": {
+        "text": "测试文本",
+        "text.align": "center",
+        "text.color": "#60ACFC"
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 93727,
+      "p": {
+        "displayName": "按钮-选中",
+        "image": "symbols/图纸案例/电力图/按钮-选中.json",
+        "position": {
+          "x": 460.22736,
+          "y": 813.86793
+        },
+        "width": 70.14549,
+        "height": 20.67446
+      },
+      "s": {
+        "layout.v": "bottom",
+        "layout.h": "center",
+        "text.color": "#60ACFC"
+      },
+      "a": {
+        "name": "配电拓扑",
+        "text": "1-1AH4"
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 93728,
+      "p": {
+        "displayName": "按钮默认",
+        "image": "symbols/图纸案例/电力图/按钮默认.json",
+        "position": {
+          "x": 457.80341,
+          "y": 844.04033
+        },
+        "width": 60.08186,
+        "height": 18.90216
+      },
+      "s": {
+        "layout.v": "bottom",
+        "layout.h": "center",
+        "text.color": "#60ACFC"
+      },
+      "a": {
+        "text": "N/A"
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 93729,
+      "p": {
+        "displayName": "按钮默认",
+        "image": "symbols/图纸案例/电力图/按钮默认.json",
+        "position": {
+          "x": 457.80341,
+          "y": 863.84594
+        },
+        "width": 60.08186,
+        "height": 18.90216
+      },
+      "s": {
+        "layout.v": "bottom",
+        "layout.h": "center",
+        "text.color": "#60ACFC"
+      },
+      "a": {
+        "text": "N/A"
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 93730,
+      "p": {
+        "displayName": "按钮默认",
+        "image": "symbols/图纸案例/电力图/按钮默认.json",
+        "position": {
+          "x": 457.80341,
+          "y": 883.65156
+        },
+        "width": 60.08186,
+        "height": 18.90216
+      },
+      "s": {
+        "layout.v": "bottom",
+        "layout.h": "center",
+        "text.color": "#60ACFC"
+      },
+      "a": {
+        "text": "N/A"
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 93731,
+      "p": {
+        "displayName": "按钮默认",
+        "image": "symbols/图纸案例/电力图/按钮默认.json",
+        "position": {
+          "x": 457.80341,
+          "y": 903.45717
+        },
+        "width": 60.08186,
+        "height": 18.90216
+      },
+      "s": {
+        "layout.v": "bottom",
+        "layout.h": "center",
+        "text.color": "#60ACFC"
+      },
+      "a": {
+        "text": "N/A"
+      }
+    },
+    {
+      "c": "ht.Text",
+      "i": 93732,
+      "p": {
+        "position": {
+          "x": 456.2444,
+          "y": 930.65071
+        }
+      },
+      "s": {
+        "text": "测试文本",
+        "text.align": "center",
+        "text.color": "#60ACFC"
+      }
+    },
+    {
+      "c": "ht.Text",
+      "i": 93733,
+      "p": {
+        "position": {
+          "x": 456.2444,
+          "y": 949.4207
+        }
+      },
+      "s": {
+        "text": "测试文本",
+        "text.align": "center",
+        "text.color": "#60ACFC"
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 93734,
+      "p": {
+        "displayName": "按钮-选中",
+        "image": "symbols/图纸案例/电力图/按钮-选中.json",
+        "position": {
+          "x": 575.56485,
+          "y": 813.86793
+        },
+        "width": 70.14549,
+        "height": 20.67446
+      },
+      "s": {
+        "layout.v": "bottom",
+        "layout.h": "center",
+        "text.color": "#60ACFC"
+      },
+      "a": {
+        "name": "配电拓扑",
+        "text": "1-1AH8"
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 93735,
+      "p": {
+        "displayName": "按钮默认",
+        "image": "symbols/图纸案例/电力图/按钮默认.json",
+        "position": {
+          "x": 573.1409,
+          "y": 844.04033
+        },
+        "width": 60.08186,
+        "height": 18.90216
+      },
+      "s": {
+        "layout.v": "bottom",
+        "layout.h": "center",
+        "text.color": "#60ACFC"
+      },
+      "a": {
+        "text": "N/A"
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 93736,
+      "p": {
+        "displayName": "按钮默认",
+        "image": "symbols/图纸案例/电力图/按钮默认.json",
+        "position": {
+          "x": 573.1409,
+          "y": 863.84594
+        },
+        "width": 60.08186,
+        "height": 18.90216
+      },
+      "s": {
+        "layout.v": "bottom",
+        "layout.h": "center",
+        "text.color": "#60ACFC"
+      },
+      "a": {
+        "text": "N/A"
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 93737,
+      "p": {
+        "displayName": "按钮默认",
+        "image": "symbols/图纸案例/电力图/按钮默认.json",
+        "position": {
+          "x": 573.1409,
+          "y": 883.65156
+        },
+        "width": 60.08186,
+        "height": 18.90216
+      },
+      "s": {
+        "layout.v": "bottom",
+        "layout.h": "center",
+        "text.color": "#60ACFC"
+      },
+      "a": {
+        "text": "N/A"
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 93738,
+      "p": {
+        "displayName": "按钮默认",
+        "image": "symbols/图纸案例/电力图/按钮默认.json",
+        "position": {
+          "x": 573.1409,
+          "y": 903.45717
+        },
+        "width": 60.08186,
+        "height": 18.90216
+      },
+      "s": {
+        "layout.v": "bottom",
+        "layout.h": "center",
+        "text.color": "#60ACFC"
+      },
+      "a": {
+        "text": "N/A"
+      }
+    },
+    {
+      "c": "ht.Text",
+      "i": 93739,
+      "p": {
+        "position": {
+          "x": 571.58189,
+          "y": 930.65071
+        }
+      },
+      "s": {
+        "text": "测试文本",
+        "text.align": "center",
+        "text.color": "#60ACFC"
+      }
+    },
+    {
+      "c": "ht.Text",
+      "i": 93740,
+      "p": {
+        "position": {
+          "x": 571.58189,
+          "y": 949.4207
+        }
+      },
+      "s": {
+        "text": "测试文本",
+        "text.align": "center",
+        "text.color": "#60ACFC"
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 93741,
+      "p": {
+        "displayName": "按钮-选中",
+        "image": "symbols/图纸案例/电力图/按钮-选中.json",
+        "position": {
+          "x": 665.55107,
+          "y": 813.86793
+        },
+        "width": 70.14549,
+        "height": 20.67446
+      },
+      "s": {
+        "layout.v": "bottom",
+        "layout.h": "center",
+        "text.color": "#60ACFC"
+      },
+      "a": {
+        "name": "配电拓扑",
+        "text": "1-1AH9"
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 93742,
+      "p": {
+        "displayName": "按钮默认",
+        "image": "symbols/图纸案例/电力图/按钮默认.json",
+        "position": {
+          "x": 663.12712,
+          "y": 844.04033
+        },
+        "width": 60.08186,
+        "height": 18.90216
+      },
+      "s": {
+        "layout.v": "bottom",
+        "layout.h": "center",
+        "text.color": "#60ACFC"
+      },
+      "a": {
+        "text": "N/A"
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 93743,
+      "p": {
+        "displayName": "按钮默认",
+        "image": "symbols/图纸案例/电力图/按钮默认.json",
+        "position": {
+          "x": 663.12712,
+          "y": 863.84594
+        },
+        "width": 60.08186,
+        "height": 18.90216
+      },
+      "s": {
+        "layout.v": "bottom",
+        "layout.h": "center",
+        "text.color": "#60ACFC"
+      },
+      "a": {
+        "text": "N/A"
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 93744,
+      "p": {
+        "displayName": "按钮默认",
+        "image": "symbols/图纸案例/电力图/按钮默认.json",
+        "position": {
+          "x": 663.12712,
+          "y": 883.65156
+        },
+        "width": 60.08186,
+        "height": 18.90216
+      },
+      "s": {
+        "layout.v": "bottom",
+        "layout.h": "center",
+        "text.color": "#60ACFC"
+      },
+      "a": {
+        "text": "N/A"
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 93745,
+      "p": {
+        "displayName": "按钮默认",
+        "image": "symbols/图纸案例/电力图/按钮默认.json",
+        "position": {
+          "x": 663.12712,
+          "y": 903.45717
+        },
+        "width": 60.08186,
+        "height": 18.90216
+      },
+      "s": {
+        "layout.v": "bottom",
+        "layout.h": "center",
+        "text.color": "#60ACFC"
+      },
+      "a": {
+        "text": "N/A"
+      }
+    },
+    {
+      "c": "ht.Text",
+      "i": 93746,
+      "p": {
+        "position": {
+          "x": 661.56811,
+          "y": 930.65071
+        }
+      },
+      "s": {
+        "text": "测试文本",
+        "text.align": "center",
+        "text.color": "#60ACFC"
+      }
+    },
+    {
+      "c": "ht.Text",
+      "i": 93747,
+      "p": {
+        "position": {
+          "x": 234.72232,
+          "y": 687.97596
+        },
+        "width": 20.39325,
+        "height": 45.16631
+      },
+      "s": {
+        "text": "001",
+        "text.align": "right",
+        "text.color": "#60ACFC",
+        "opacity": 1
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 93748,
+      "p": {
+        "displayName": "手车式断路器",
+        "image": "symbols/图纸案例/电力图/手车式断路器.json",
+        "position": {
+          "x": 282.63401,
+          "y": 683.93477
+        }
+      },
+      "s": {
+        "text.color": "#60ACFC",
+        "state": "合闸"
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 93749,
+      "p": {
+        "displayName": "接地",
+        "image": "symbols/图纸案例/电力图/接地.json",
+        "rotation": 3.14159,
+        "position": {
+          "x": 306.06975,
+          "y": 762.83289
+        }
+      },
+      "s": {
+        "text.color": "#60ACFC"
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 93750,
+      "p": {
+        "position": {
+          "x": 282.63401,
+          "y": 757.61185
+        },
+        "width": 20.2499,
+        "height": 20.2499
+      },
+      "s": {
+        "shape": "oval",
+        "opacity": 1,
+        "shape.background": null,
+        "shape.border.width": 1,
+        "shape.border.color": "#60ACFC",
+        "shape.dash.pattern": [
+          16,
+          16
+        ]
+      }
+    },
+    {
+      "c": "ht.Shape",
+      "i": 93751,
+      "p": {
+        "position": {
+          "x": 282.78918,
+          "y": 754.75129
+        },
+        "width": 9.18678,
+        "height": 10.50063,
+        "segments": {
+          "__a": [
+            1,
+            2,
+            1,
+            2,
+            2
+          ]
+        },
+        "points": {
+          "__a": [
+            {
+              "x": 282.94433,
+              "y": 749.50097
+            },
+            {
+              "x": 282.94433,
+              "y": 755.08785
+            },
+            {
+              "x": 278.19579,
+              "y": 760.0016
+            },
+            {
+              "x": 282.94433,
+              "y": 755.08785
+            },
+            {
+              "x": 287.38257,
+              "y": 760.0016
+            }
+          ]
+        }
+      },
+      "s": {
+        "type": "shape",
+        "opacity": 1,
+        "shape.background": null,
+        "shape.border.width": 1,
+        "shape.border.color": "rgb(212,0,0)",
+        "shape.dash.pattern": [
+          16,
+          16
+        ]
+      }
+    },
+    {
+      "c": "ht.Shape",
+      "i": 93752,
+      "p": {
+        "position": {
+          "x": 282.63401,
+          "y": 773.83289
+        },
+        "width": 9.18678,
+        "height": 7.41917,
+        "segments": {
+          "__a": [
+            1,
+            2,
+            2,
+            2
+          ]
+        },
+        "points": {
+          "__a": [
+            {
+              "x": 282.78916,
+              "y": 770.1233
+            },
+            {
+              "x": 287.2274,
+              "y": 777.54247
+            },
+            {
+              "x": 278.04062,
+              "y": 777.54247
+            },
+            {
+              "x": 282.78916,
+              "y": 770.1233
+            }
+          ]
+        },
+        "closePath": true
+      },
+      "s": {
+        "type": "shape",
+        "opacity": 1,
+        "shape.background": null,
+        "shape.border.width": 1,
+        "shape.border.color": "rgb(212,0,0)",
+        "shape.dash.pattern": [
+          16,
+          16
+        ]
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 93753,
+      "p": {
+        "position": {
+          "x": 282.63401,
+          "y": 773.8968
+        },
+        "width": 20.2499,
+        "height": 20.2499
+      },
+      "s": {
+        "shape": "oval",
+        "opacity": 1,
+        "shape.background": null,
+        "shape.border.width": 1,
+        "shape.border.color": "#FEB64D",
+        "shape.dash.pattern": [
+          16,
+          16
+        ]
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 93754,
+      "p": {
+        "displayName": "L",
+        "image": "symbols/图纸案例/电力图/L.json",
+        "position": {
+          "x": 300.75896,
+          "y": 657.39281
+        }
+      },
+      "s": {
+        "text.color": "#60ACFC"
+      }
+    },
+    {
+      "c": "ht.Text",
+      "i": 93755,
+      "p": {
+        "position": {
+          "x": 314.18971,
+          "y": 687.97596
+        },
+        "width": 20.39325,
+        "height": 45.16631
+      },
+      "s": {
+        "text": "001",
+        "text.align": "right",
+        "text.color": "#60ACFC",
+        "opacity": 1
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 93756,
+      "p": {
+        "displayName": "手车式断路器",
+        "image": "symbols/图纸案例/电力图/手车式断路器.json",
+        "position": {
+          "x": 368.35576,
+          "y": 683.93477
+        }
+      },
+      "s": {
+        "text.color": "#60ACFC",
+        "state": "合闸"
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 93757,
+      "p": {
+        "displayName": "接地",
+        "image": "symbols/图纸案例/电力图/接地.json",
+        "rotation": 3.14159,
+        "position": {
+          "x": 391.7915,
+          "y": 762.83289
+        }
+      },
+      "s": {
+        "text.color": "#60ACFC"
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 93758,
+      "p": {
+        "position": {
+          "x": 368.35576,
+          "y": 757.61185
+        },
+        "width": 20.2499,
+        "height": 20.2499
+      },
+      "s": {
+        "shape": "oval",
+        "opacity": 1,
+        "shape.background": null,
+        "shape.border.width": 1,
+        "shape.border.color": "#60ACFC",
+        "shape.dash.pattern": [
+          16,
+          16
+        ]
+      }
+    },
+    {
+      "c": "ht.Shape",
+      "i": 93759,
+      "p": {
+        "position": {
+          "x": 368.51093,
+          "y": 754.75129
+        },
+        "width": 9.18678,
+        "height": 10.50063,
+        "segments": {
+          "__a": [
+            1,
+            2,
+            1,
+            2,
+            2
+          ]
+        },
+        "points": {
+          "__a": [
+            {
+              "x": 368.66608,
+              "y": 749.50097
+            },
+            {
+              "x": 368.66608,
+              "y": 755.08785
+            },
+            {
+              "x": 363.91754,
+              "y": 760.0016
+            },
+            {
+              "x": 368.66608,
+              "y": 755.08785
+            },
+            {
+              "x": 373.10432,
+              "y": 760.0016
+            }
+          ]
+        }
+      },
+      "s": {
+        "type": "shape",
+        "opacity": 1,
+        "shape.background": null,
+        "shape.border.width": 1,
+        "shape.border.color": "rgb(212,0,0)",
+        "shape.dash.pattern": [
+          16,
+          16
+        ]
+      }
+    },
+    {
+      "c": "ht.Shape",
+      "i": 93760,
+      "p": {
+        "position": {
+          "x": 368.35576,
+          "y": 773.83289
+        },
+        "width": 9.18678,
+        "height": 7.41917,
+        "segments": {
+          "__a": [
+            1,
+            2,
+            2,
+            2
+          ]
+        },
+        "points": {
+          "__a": [
+            {
+              "x": 368.51091,
+              "y": 770.1233
+            },
+            {
+              "x": 372.94914,
+              "y": 777.54247
+            },
+            {
+              "x": 363.76237,
+              "y": 777.54247
+            },
+            {
+              "x": 368.51091,
+              "y": 770.1233
+            }
+          ]
+        },
+        "closePath": true
+      },
+      "s": {
+        "type": "shape",
+        "opacity": 1,
+        "shape.background": null,
+        "shape.border.width": 1,
+        "shape.border.color": "rgb(212,0,0)",
+        "shape.dash.pattern": [
+          16,
+          16
+        ]
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 93761,
+      "p": {
+        "position": {
+          "x": 368.35576,
+          "y": 773.8968
+        },
+        "width": 20.2499,
+        "height": 20.2499
+      },
+      "s": {
+        "shape": "oval",
+        "opacity": 1,
+        "shape.background": null,
+        "shape.border.width": 1,
+        "shape.border.color": "#FEB64D",
+        "shape.dash.pattern": [
+          16,
+          16
+        ]
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 93762,
+      "p": {
+        "displayName": "L",
+        "image": "symbols/图纸案例/电力图/L.json",
+        "position": {
+          "x": 386.4807,
+          "y": 657.39281
+        }
+      },
+      "s": {
+        "text.color": "#60ACFC"
+      }
+    },
+    {
+      "c": "ht.Text",
+      "i": 93763,
+      "p": {
+        "position": {
+          "x": 399.91146,
+          "y": 687.97596
+        },
+        "width": 20.39325,
+        "height": 45.16631
+      },
+      "s": {
+        "text": "001",
+        "text.align": "right",
+        "text.color": "#60ACFC",
+        "opacity": 1
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 93764,
+      "p": {
+        "displayName": "手车式断路器",
+        "image": "symbols/图纸案例/电力图/手车式断路器.json",
+        "position": {
+          "x": 453.36702,
+          "y": 683.93477
+        }
+      },
+      "s": {
+        "text.color": "#60ACFC",
+        "state": "合闸"
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 93765,
+      "p": {
+        "displayName": "接地",
+        "image": "symbols/图纸案例/电力图/接地.json",
+        "rotation": 3.14159,
+        "position": {
+          "x": 476.80276,
+          "y": 762.83289
+        }
+      },
+      "s": {
+        "text.color": "#60ACFC"
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 93766,
+      "p": {
+        "position": {
+          "x": 453.36702,
+          "y": 757.61185
+        },
+        "width": 20.2499,
+        "height": 20.2499
+      },
+      "s": {
+        "shape": "oval",
+        "opacity": 1,
+        "shape.background": null,
+        "shape.border.width": 1,
+        "shape.border.color": "#60ACFC",
+        "shape.dash.pattern": [
+          16,
+          16
+        ]
+      }
+    },
+    {
+      "c": "ht.Shape",
+      "i": 93767,
+      "p": {
+        "position": {
+          "x": 453.52219,
+          "y": 754.75129
+        },
+        "width": 9.18678,
+        "height": 10.50063,
+        "segments": {
+          "__a": [
+            1,
+            2,
+            1,
+            2,
+            2
+          ]
+        },
+        "points": {
+          "__a": [
+            {
+              "x": 453.67734,
+              "y": 749.50097
+            },
+            {
+              "x": 453.67734,
+              "y": 755.08785
+            },
+            {
+              "x": 448.9288,
+              "y": 760.0016
+            },
+            {
+              "x": 453.67734,
+              "y": 755.08785
+            },
+            {
+              "x": 458.11558,
+              "y": 760.0016
+            }
+          ]
+        }
+      },
+      "s": {
+        "type": "shape",
+        "opacity": 1,
+        "shape.background": null,
+        "shape.border.width": 1,
+        "shape.border.color": "rgb(212,0,0)",
+        "shape.dash.pattern": [
+          16,
+          16
+        ]
+      }
+    },
+    {
+      "c": "ht.Shape",
+      "i": 93768,
+      "p": {
+        "position": {
+          "x": 453.36702,
+          "y": 773.83289
+        },
+        "width": 9.18678,
+        "height": 7.41917,
+        "segments": {
+          "__a": [
+            1,
+            2,
+            2,
+            2
+          ]
+        },
+        "points": {
+          "__a": [
+            {
+              "x": 453.52217,
+              "y": 770.1233
+            },
+            {
+              "x": 457.96041,
+              "y": 777.54247
+            },
+            {
+              "x": 448.77363,
+              "y": 777.54247
+            },
+            {
+              "x": 453.52217,
+              "y": 770.1233
+            }
+          ]
+        },
+        "closePath": true
+      },
+      "s": {
+        "type": "shape",
+        "opacity": 1,
+        "shape.background": null,
+        "shape.border.width": 1,
+        "shape.border.color": "rgb(212,0,0)",
+        "shape.dash.pattern": [
+          16,
+          16
+        ]
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 93769,
+      "p": {
+        "position": {
+          "x": 453.36702,
+          "y": 773.8968
+        },
+        "width": 20.2499,
+        "height": 20.2499
+      },
+      "s": {
+        "shape": "oval",
+        "opacity": 1,
+        "shape.background": null,
+        "shape.border.width": 1,
+        "shape.border.color": "#FEB64D",
+        "shape.dash.pattern": [
+          16,
+          16
+        ]
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 93770,
+      "p": {
+        "displayName": "L",
+        "image": "symbols/图纸案例/电力图/L.json",
+        "position": {
+          "x": 471.49197,
+          "y": 657.39281
+        }
+      },
+      "s": {
+        "text.color": "#60ACFC"
+      }
+    },
+    {
+      "c": "ht.Text",
+      "i": 93771,
+      "p": {
+        "position": {
+          "x": 484.92273,
+          "y": 687.97596
+        },
+        "width": 20.39325,
+        "height": 45.16631
+      },
+      "s": {
+        "text": "001",
+        "text.align": "right",
+        "text.color": "#60ACFC",
+        "opacity": 1
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 93772,
+      "p": {
+        "displayName": "手车式断路器",
+        "image": "symbols/图纸案例/电力图/手车式断路器.json",
+        "position": {
+          "x": 566.82571,
+          "y": 683.93477
+        }
+      },
+      "s": {
+        "text.color": "#60ACFC",
+        "state": "合闸"
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 93773,
+      "p": {
+        "displayName": "L",
+        "image": "symbols/图纸案例/电力图/L.json",
+        "position": {
+          "x": 584.95066,
+          "y": 657.39281
+        }
+      },
+      "s": {
+        "text.color": "#60ACFC"
+      }
+    },
+    {
+      "c": "ht.Text",
+      "i": 93774,
+      "p": {
+        "position": {
+          "x": 598.38142,
+          "y": 687.97596
+        },
+        "width": 20.39325,
+        "height": 45.16631
+      },
+      "s": {
+        "text": "001",
+        "text.align": "right",
+        "text.color": "#60ACFC",
+        "opacity": 1
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 93775,
+      "p": {
+        "displayName": "手车式断路器",
+        "image": "symbols/图纸案例/电力图/手车式断路器.json",
+        "position": {
+          "x": 670.07783,
+          "y": 683.93477
+        }
+      },
+      "s": {
+        "text.color": "#60ACFC",
+        "state": "合闸"
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 93776,
+      "p": {
+        "displayName": "L",
+        "image": "symbols/图纸案例/电力图/L.json",
+        "position": {
+          "x": 688.20278,
+          "y": 657.39281
+        }
+      },
+      "s": {
+        "text.color": "#60ACFC"
+      }
+    },
+    {
+      "c": "ht.Shape",
+      "i": 93777,
+      "p": {
+        "displayName": "不规则图形",
+        "position": {
+          "x": 734.75158,
+          "y": 732.34033
+        },
+        "width": 129.3475,
+        "height": 39.71879,
+        "segments": {
+          "__a": [
+            1,
+            2,
+            2,
+            2
+          ]
+        },
+        "points": {
+          "__a": [
+            {
+              "x": 799.42533,
+              "y": 712.48093
+            },
+            {
+              "x": 799.42533,
+              "y": 752.19972
+            },
+            {
+              "x": 670.07783,
+              "y": 752.19972
+            },
+            {
+              "x": 670.07783,
+              "y": 712.48093
+            }
+          ]
+        }
+      },
+      "s": {
+        "shape.background": null,
+        "shape.border.color": "rgb(212,0,0)",
+        "shape.border.width": 1,
+        "text.color": "#60ACFC"
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 93778,
+      "p": {
+        "displayName": "手车式断路器",
+        "image": "symbols/图纸案例/电力图/手车式断路器.json",
+        "position": {
+          "x": 999.20313,
+          "y": 683.93477
+        }
+      },
+      "s": {
+        "text.color": "#60ACFC",
+        "state": "合闸"
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 93779,
+      "p": {
+        "displayName": "接地",
+        "image": "symbols/图纸案例/电力图/接地.json",
+        "rotation": 3.14159,
+        "position": {
+          "x": 1022.63888,
+          "y": 762.83289
+        }
+      },
+      "s": {
+        "text.color": "#60ACFC"
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 93780,
+      "p": {
+        "position": {
+          "x": 999.20313,
+          "y": 757.61185
+        },
+        "width": 20.2499,
+        "height": 20.2499
+      },
+      "s": {
+        "shape": "oval",
+        "opacity": 1,
+        "shape.background": null,
+        "shape.border.width": 1,
+        "shape.border.color": "#60ACFC",
+        "shape.dash.pattern": [
+          16,
+          16
+        ]
+      }
+    },
+    {
+      "c": "ht.Shape",
+      "i": 93781,
+      "p": {
+        "position": {
+          "x": 999.35831,
+          "y": 754.75129
+        },
+        "width": 9.18678,
+        "height": 10.50063,
+        "segments": {
+          "__a": [
+            1,
+            2,
+            1,
+            2,
+            2
+          ]
+        },
+        "points": {
+          "__a": [
+            {
+              "x": 999.51346,
+              "y": 749.50097
+            },
+            {
+              "x": 999.51346,
+              "y": 755.08785
+            },
+            {
+              "x": 994.76492,
+              "y": 760.0016
+            },
+            {
+              "x": 999.51346,
+              "y": 755.08785
+            },
+            {
+              "x": 1003.9517,
+              "y": 760.0016
+            }
+          ]
+        }
+      },
+      "s": {
+        "type": "shape",
+        "opacity": 1,
+        "shape.background": null,
+        "shape.border.width": 1,
+        "shape.border.color": "rgb(212,0,0)",
+        "shape.dash.pattern": [
+          16,
+          16
+        ]
+      }
+    },
+    {
+      "c": "ht.Shape",
+      "i": 93782,
+      "p": {
+        "position": {
+          "x": 999.20313,
+          "y": 773.83289
+        },
+        "width": 9.18678,
+        "height": 7.41917,
+        "segments": {
+          "__a": [
+            1,
+            2,
+            2,
+            2
+          ]
+        },
+        "points": {
+          "__a": [
+            {
+              "x": 999.35829,
+              "y": 770.1233
+            },
+            {
+              "x": 1003.79652,
+              "y": 777.54247
+            },
+            {
+              "x": 994.60975,
+              "y": 777.54247
+            },
+            {
+              "x": 999.35829,
+              "y": 770.1233
+            }
+          ]
+        },
+        "closePath": true
+      },
+      "s": {
+        "type": "shape",
+        "opacity": 1,
+        "shape.background": null,
+        "shape.border.width": 1,
+        "shape.border.color": "rgb(212,0,0)",
+        "shape.dash.pattern": [
+          16,
+          16
+        ]
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 93783,
+      "p": {
+        "position": {
+          "x": 999.20313,
+          "y": 773.8968
+        },
+        "width": 20.2499,
+        "height": 20.2499
+      },
+      "s": {
+        "shape": "oval",
+        "opacity": 1,
+        "shape.background": null,
+        "shape.border.width": 1,
+        "shape.border.color": "#FEB64D",
+        "shape.dash.pattern": [
+          16,
+          16
+        ]
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 93784,
+      "p": {
+        "displayName": "L",
+        "image": "symbols/图纸案例/电力图/L.json",
+        "position": {
+          "x": 1017.32808,
+          "y": 657.39281
+        }
+      },
+      "s": {
+        "text.color": "#60ACFC"
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 93785,
+      "p": {
+        "displayName": "按钮-选中",
+        "image": "symbols/图纸案例/电力图/按钮-选中.json",
+        "position": {
+          "x": 1003.68609,
+          "y": 813.86793
+        },
+        "width": 70.14549,
+        "height": 20.67446
+      },
+      "s": {
+        "layout.v": "bottom",
+        "layout.h": "center",
+        "text.color": "#60ACFC"
+      },
+      "a": {
+        "name": "配电拓扑",
+        "text": "1-2AH6"
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 93786,
+      "p": {
+        "displayName": "按钮默认",
+        "image": "symbols/图纸案例/电力图/按钮默认.json",
+        "position": {
+          "x": 1001.26214,
+          "y": 844.04033
+        },
+        "width": 60.08186,
+        "height": 18.90216
+      },
+      "s": {
+        "layout.v": "bottom",
+        "layout.h": "center",
+        "text.color": "#60ACFC"
+      },
+      "a": {
+        "text": "N/A"
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 93787,
+      "p": {
+        "displayName": "按钮默认",
+        "image": "symbols/图纸案例/电力图/按钮默认.json",
+        "position": {
+          "x": 1001.26214,
+          "y": 863.84594
+        },
+        "width": 60.08186,
+        "height": 18.90216
+      },
+      "s": {
+        "layout.v": "bottom",
+        "layout.h": "center",
+        "text.color": "#60ACFC"
+      },
+      "a": {
+        "text": "N/A"
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 93788,
+      "p": {
+        "displayName": "按钮默认",
+        "image": "symbols/图纸案例/电力图/按钮默认.json",
+        "position": {
+          "x": 1001.26214,
+          "y": 883.65156
+        },
+        "width": 60.08186,
+        "height": 18.90216
+      },
+      "s": {
+        "layout.v": "bottom",
+        "layout.h": "center",
+        "text.color": "#60ACFC"
+      },
+      "a": {
+        "text": "N/A"
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 93789,
+      "p": {
+        "displayName": "按钮默认",
+        "image": "symbols/图纸案例/电力图/按钮默认.json",
+        "position": {
+          "x": 1001.26214,
+          "y": 903.45717
+        },
+        "width": 60.08186,
+        "height": 18.90216
+      },
+      "s": {
+        "layout.v": "bottom",
+        "layout.h": "center",
+        "text.color": "#60ACFC"
+      },
+      "a": {
+        "text": "N/A"
+      }
+    },
+    {
+      "c": "ht.Text",
+      "i": 93790,
+      "p": {
+        "position": {
+          "x": 999.70313,
+          "y": 930.65071
+        }
+      },
+      "s": {
+        "text": "测试文本",
+        "text.align": "center",
+        "text.color": "#60ACFC"
+      }
+    },
+    {
+      "c": "ht.Text",
+      "i": 93791,
+      "p": {
+        "position": {
+          "x": 999.70313,
+          "y": 949.4207
+        }
+      },
+      "s": {
+        "text": "测试文本",
+        "text.align": "center",
+        "text.color": "#60ACFC"
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 93792,
+      "p": {
+        "displayName": "按钮-选中",
+        "image": "symbols/图纸案例/电力图/按钮-选中.json",
+        "position": {
+          "x": 1085.28603,
+          "y": 813.86793
+        },
+        "width": 70.14549,
+        "height": 20.67446
+      },
+      "s": {
+        "layout.v": "bottom",
+        "layout.h": "center",
+        "text.color": "#60ACFC"
+      },
+      "a": {
+        "name": "配电拓扑",
+        "text": "1-2AH7"
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 93793,
+      "p": {
+        "displayName": "按钮默认",
+        "image": "symbols/图纸案例/电力图/按钮默认.json",
+        "position": {
+          "x": 1082.86208,
+          "y": 844.04033
+        },
+        "width": 60.08186,
+        "height": 18.90216
+      },
+      "s": {
+        "layout.v": "bottom",
+        "layout.h": "center",
+        "text.color": "#60ACFC"
+      },
+      "a": {
+        "text": "N/A"
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 93794,
+      "p": {
+        "displayName": "按钮默认",
+        "image": "symbols/图纸案例/电力图/按钮默认.json",
+        "position": {
+          "x": 1082.86208,
+          "y": 863.84594
+        },
+        "width": 60.08186,
+        "height": 18.90216
+      },
+      "s": {
+        "layout.v": "bottom",
+        "layout.h": "center",
+        "text.color": "#60ACFC"
+      },
+      "a": {
+        "text": "N/A"
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 93795,
+      "p": {
+        "displayName": "按钮默认",
+        "image": "symbols/图纸案例/电力图/按钮默认.json",
+        "position": {
+          "x": 1082.86208,
+          "y": 883.65156
+        },
+        "width": 60.08186,
+        "height": 18.90216
+      },
+      "s": {
+        "layout.v": "bottom",
+        "layout.h": "center",
+        "text.color": "#60ACFC"
+      },
+      "a": {
+        "text": "N/A"
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 93796,
+      "p": {
+        "displayName": "按钮默认",
+        "image": "symbols/图纸案例/电力图/按钮默认.json",
+        "position": {
+          "x": 1082.86208,
+          "y": 903.45717
+        },
+        "width": 60.08186,
+        "height": 18.90216
+      },
+      "s": {
+        "layout.v": "bottom",
+        "layout.h": "center",
+        "text.color": "#60ACFC"
+      },
+      "a": {
+        "text": "N/A"
+      }
+    },
+    {
+      "c": "ht.Text",
+      "i": 93797,
+      "p": {
+        "position": {
+          "x": 1081.30308,
+          "y": 930.65071
+        }
+      },
+      "s": {
+        "text": "测试文本",
+        "text.align": "center",
+        "text.color": "#60ACFC"
+      }
+    },
+    {
+      "c": "ht.Text",
+      "i": 93798,
+      "p": {
+        "position": {
+          "x": 1081.30308,
+          "y": 949.4207
+        }
+      },
+      "s": {
+        "text": "测试文本",
+        "text.align": "center",
+        "text.color": "#60ACFC"
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 93799,
+      "p": {
+        "displayName": "按钮-选中",
+        "image": "symbols/图纸案例/电力图/按钮-选中.json",
+        "position": {
+          "x": 1172.85005,
+          "y": 813.86793
+        },
+        "width": 70.14549,
+        "height": 20.67446
+      },
+      "s": {
+        "layout.v": "bottom",
+        "layout.h": "center",
+        "text.color": "#60ACFC"
+      },
+      "a": {
+        "name": "配电拓扑",
+        "text": "1-2AH8"
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 93800,
+      "p": {
+        "displayName": "按钮默认",
+        "image": "symbols/图纸案例/电力图/按钮默认.json",
+        "position": {
+          "x": 1170.4261,
+          "y": 844.04033
+        },
+        "width": 60.08186,
+        "height": 18.90216
+      },
+      "s": {
+        "layout.v": "bottom",
+        "layout.h": "center",
+        "text.color": "#60ACFC"
+      },
+      "a": {
+        "text": "N/A"
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 93801,
+      "p": {
+        "displayName": "按钮默认",
+        "image": "symbols/图纸案例/电力图/按钮默认.json",
+        "position": {
+          "x": 1170.4261,
+          "y": 863.84594
+        },
+        "width": 60.08186,
+        "height": 18.90216
+      },
+      "s": {
+        "layout.v": "bottom",
+        "layout.h": "center",
+        "text.color": "#60ACFC"
+      },
+      "a": {
+        "text": "N/A"
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 93802,
+      "p": {
+        "displayName": "按钮默认",
+        "image": "symbols/图纸案例/电力图/按钮默认.json",
+        "position": {
+          "x": 1170.4261,
+          "y": 883.65156
+        },
+        "width": 60.08186,
+        "height": 18.90216
+      },
+      "s": {
+        "layout.v": "bottom",
+        "layout.h": "center",
+        "text.color": "#60ACFC"
+      },
+      "a": {
+        "text": "N/A"
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 93803,
+      "p": {
+        "displayName": "按钮默认",
+        "image": "symbols/图纸案例/电力图/按钮默认.json",
+        "position": {
+          "x": 1170.4261,
+          "y": 903.45717
+        },
+        "width": 60.08186,
+        "height": 18.90216
+      },
+      "s": {
+        "layout.v": "bottom",
+        "layout.h": "center",
+        "text.color": "#60ACFC"
+      },
+      "a": {
+        "text": "N/A"
+      }
+    },
+    {
+      "c": "ht.Text",
+      "i": 93804,
+      "p": {
+        "position": {
+          "x": 1168.86709,
+          "y": 930.65071
+        }
+      },
+      "s": {
+        "text": "测试文本",
+        "text.align": "center",
+        "text.color": "#60ACFC"
+      }
+    },
+    {
+      "c": "ht.Text",
+      "i": 93805,
+      "p": {
+        "position": {
+          "x": 1168.86709,
+          "y": 949.4207
+        }
+      },
+      "s": {
+        "text": "测试文本",
+        "text.align": "center",
+        "text.color": "#60ACFC"
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 93806,
+      "p": {
+        "displayName": "按钮-选中",
+        "image": "symbols/图纸案例/电力图/按钮-选中.json",
+        "position": {
+          "x": 1256.26389,
+          "y": 813.86793
+        },
+        "width": 70.14549,
+        "height": 20.67446
+      },
+      "s": {
+        "layout.v": "bottom",
+        "layout.h": "center",
+        "text.color": "#60ACFC"
+      },
+      "a": {
+        "name": "配电拓扑",
+        "text": "1-2AH9"
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 93807,
+      "p": {
+        "displayName": "按钮默认",
+        "image": "symbols/图纸案例/电力图/按钮默认.json",
+        "position": {
+          "x": 1253.83993,
+          "y": 844.04033
+        },
+        "width": 60.08186,
+        "height": 18.90216
+      },
+      "s": {
+        "layout.v": "bottom",
+        "layout.h": "center",
+        "text.color": "#60ACFC"
+      },
+      "a": {
+        "text": "N/A"
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 93808,
+      "p": {
+        "displayName": "按钮默认",
+        "image": "symbols/图纸案例/电力图/按钮默认.json",
+        "position": {
+          "x": 1253.83993,
+          "y": 863.84594
+        },
+        "width": 60.08186,
+        "height": 18.90216
+      },
+      "s": {
+        "layout.v": "bottom",
+        "layout.h": "center",
+        "text.color": "#60ACFC"
+      },
+      "a": {
+        "text": "N/A"
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 93809,
+      "p": {
+        "displayName": "按钮默认",
+        "image": "symbols/图纸案例/电力图/按钮默认.json",
+        "position": {
+          "x": 1253.83993,
+          "y": 883.65156
+        },
+        "width": 60.08186,
+        "height": 18.90216
+      },
+      "s": {
+        "layout.v": "bottom",
+        "layout.h": "center",
+        "text.color": "#60ACFC"
+      },
+      "a": {
+        "text": "N/A"
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 93810,
+      "p": {
+        "displayName": "按钮默认",
+        "image": "symbols/图纸案例/电力图/按钮默认.json",
+        "position": {
+          "x": 1253.83993,
+          "y": 903.45717
+        },
+        "width": 60.08186,
+        "height": 18.90216
+      },
+      "s": {
+        "layout.v": "bottom",
+        "layout.h": "center",
+        "text.color": "#60ACFC"
+      },
+      "a": {
+        "text": "N/A"
+      }
+    },
+    {
+      "c": "ht.Text",
+      "i": 93811,
+      "p": {
+        "position": {
+          "x": 1252.28093,
+          "y": 930.65071
+        }
+      },
+      "s": {
+        "text": "测试文本",
+        "text.align": "center",
+        "text.color": "#60ACFC"
+      }
+    },
+    {
+      "c": "ht.Text",
+      "i": 93812,
+      "p": {
+        "position": {
+          "x": 1252.28093,
+          "y": 949.4207
+        }
+      },
+      "s": {
+        "text": "测试文本",
+        "text.align": "center",
+        "text.color": "#60ACFC"
+      }
+    },
+    {
+      "c": "ht.Text",
+      "i": 93813,
+      "p": {
+        "position": {
+          "x": 1030.75884,
+          "y": 687.97596
+        },
+        "width": 20.39325,
+        "height": 45.16631
+      },
+      "s": {
+        "text": "001",
+        "text.align": "right",
+        "text.color": "#60ACFC",
+        "opacity": 1
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 93814,
+      "p": {
+        "displayName": "手车式断路器",
+        "image": "symbols/图纸案例/电力图/手车式断路器.json",
+        "position": {
+          "x": 1078.67053,
+          "y": 683.93477
+        }
+      },
+      "s": {
+        "text.color": "#60ACFC",
+        "state": "合闸"
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 93815,
+      "p": {
+        "displayName": "接地",
+        "image": "symbols/图纸案例/电力图/接地.json",
+        "rotation": 3.14159,
+        "position": {
+          "x": 1102.10628,
+          "y": 762.83289
+        }
+      },
+      "s": {
+        "text.color": "#60ACFC"
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 93816,
+      "p": {
+        "position": {
+          "x": 1078.67053,
+          "y": 757.61185
+        },
+        "width": 20.2499,
+        "height": 20.2499
+      },
+      "s": {
+        "shape": "oval",
+        "opacity": 1,
+        "shape.background": null,
+        "shape.border.width": 1,
+        "shape.border.color": "#60ACFC",
+        "shape.dash.pattern": [
+          16,
+          16
+        ]
+      }
+    },
+    {
+      "c": "ht.Shape",
+      "i": 93817,
+      "p": {
+        "position": {
+          "x": 1078.82571,
+          "y": 754.75129
+        },
+        "width": 9.18678,
+        "height": 10.50063,
+        "segments": {
+          "__a": [
+            1,
+            2,
+            1,
+            2,
+            2
+          ]
+        },
+        "points": {
+          "__a": [
+            {
+              "x": 1078.98086,
+              "y": 749.50097
+            },
+            {
+              "x": 1078.98086,
+              "y": 755.08785
+            },
+            {
+              "x": 1074.23232,
+              "y": 760.0016
+            },
+            {
+              "x": 1078.98086,
+              "y": 755.08785
+            },
+            {
+              "x": 1083.4191,
+              "y": 760.0016
+            }
+          ]
+        }
+      },
+      "s": {
+        "type": "shape",
+        "opacity": 1,
+        "shape.background": null,
+        "shape.border.width": 1,
+        "shape.border.color": "rgb(212,0,0)",
+        "shape.dash.pattern": [
+          16,
+          16
+        ]
+      }
+    },
+    {
+      "c": "ht.Shape",
+      "i": 93818,
+      "p": {
+        "position": {
+          "x": 1078.67053,
+          "y": 773.83289
+        },
+        "width": 9.18678,
+        "height": 7.41917,
+        "segments": {
+          "__a": [
+            1,
+            2,
+            2,
+            2
+          ]
+        },
+        "points": {
+          "__a": [
+            {
+              "x": 1078.82569,
+              "y": 770.1233
+            },
+            {
+              "x": 1083.26392,
+              "y": 777.54247
+            },
+            {
+              "x": 1074.07715,
+              "y": 777.54247
+            },
+            {
+              "x": 1078.82569,
+              "y": 770.1233
+            }
+          ]
+        },
+        "closePath": true
+      },
+      "s": {
+        "type": "shape",
+        "opacity": 1,
+        "shape.background": null,
+        "shape.border.width": 1,
+        "shape.border.color": "rgb(212,0,0)",
+        "shape.dash.pattern": [
+          16,
+          16
+        ]
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 93819,
+      "p": {
+        "position": {
+          "x": 1078.67053,
+          "y": 773.8968
+        },
+        "width": 20.2499,
+        "height": 20.2499
+      },
+      "s": {
+        "shape": "oval",
+        "opacity": 1,
+        "shape.background": null,
+        "shape.border.width": 1,
+        "shape.border.color": "#FEB64D",
+        "shape.dash.pattern": [
+          16,
+          16
+        ]
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 93820,
+      "p": {
+        "displayName": "L",
+        "image": "symbols/图纸案例/电力图/L.json",
+        "position": {
+          "x": 1096.79548,
+          "y": 657.39281
+        }
+      },
+      "s": {
+        "text.color": "#60ACFC"
+      }
+    },
+    {
+      "c": "ht.Text",
+      "i": 93821,
+      "p": {
+        "position": {
+          "x": 1110.22624,
+          "y": 687.97596
+        },
+        "width": 20.39325,
+        "height": 45.16631
+      },
+      "s": {
+        "text": "001",
+        "text.align": "right",
+        "text.color": "#60ACFC",
+        "opacity": 1
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 93822,
+      "p": {
+        "displayName": "手车式断路器",
+        "image": "symbols/图纸案例/电力图/手车式断路器.json",
+        "position": {
+          "x": 1164.39228,
+          "y": 683.93477
+        }
+      },
+      "s": {
+        "text.color": "#60ACFC",
+        "state": "合闸"
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 93823,
+      "p": {
+        "displayName": "接地",
+        "image": "symbols/图纸案例/电力图/接地.json",
+        "rotation": 3.14159,
+        "position": {
+          "x": 1187.82802,
+          "y": 762.83289
+        }
+      },
+      "s": {
+        "text.color": "#60ACFC"
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 93824,
+      "p": {
+        "position": {
+          "x": 1164.39228,
+          "y": 757.61185
+        },
+        "width": 20.2499,
+        "height": 20.2499
+      },
+      "s": {
+        "shape": "oval",
+        "opacity": 1,
+        "shape.background": null,
+        "shape.border.width": 1,
+        "shape.border.color": "#60ACFC",
+        "shape.dash.pattern": [
+          16,
+          16
+        ]
+      }
+    },
+    {
+      "c": "ht.Shape",
+      "i": 93825,
+      "p": {
+        "position": {
+          "x": 1164.54745,
+          "y": 754.75129
+        },
+        "width": 9.18678,
+        "height": 10.50063,
+        "segments": {
+          "__a": [
+            1,
+            2,
+            1,
+            2,
+            2
+          ]
+        },
+        "points": {
+          "__a": [
+            {
+              "x": 1164.7026,
+              "y": 749.50097
+            },
+            {
+              "x": 1164.7026,
+              "y": 755.08785
+            },
+            {
+              "x": 1159.95406,
+              "y": 760.0016
+            },
+            {
+              "x": 1164.7026,
+              "y": 755.08785
+            },
+            {
+              "x": 1169.14084,
+              "y": 760.0016
+            }
+          ]
+        }
+      },
+      "s": {
+        "type": "shape",
+        "opacity": 1,
+        "shape.background": null,
+        "shape.border.width": 1,
+        "shape.border.color": "rgb(212,0,0)",
+        "shape.dash.pattern": [
+          16,
+          16
+        ]
+      }
+    },
+    {
+      "c": "ht.Shape",
+      "i": 93826,
+      "p": {
+        "position": {
+          "x": 1164.39228,
+          "y": 773.83289
+        },
+        "width": 9.18678,
+        "height": 7.41917,
+        "segments": {
+          "__a": [
+            1,
+            2,
+            2,
+            2
+          ]
+        },
+        "points": {
+          "__a": [
+            {
+              "x": 1164.54743,
+              "y": 770.1233
+            },
+            {
+              "x": 1168.98567,
+              "y": 777.54247
+            },
+            {
+              "x": 1159.79889,
+              "y": 777.54247
+            },
+            {
+              "x": 1164.54743,
+              "y": 770.1233
+            }
+          ]
+        },
+        "closePath": true
+      },
+      "s": {
+        "type": "shape",
+        "opacity": 1,
+        "shape.background": null,
+        "shape.border.width": 1,
+        "shape.border.color": "rgb(212,0,0)",
+        "shape.dash.pattern": [
+          16,
+          16
+        ]
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 93827,
+      "p": {
+        "position": {
+          "x": 1164.39228,
+          "y": 773.8968
+        },
+        "width": 20.2499,
+        "height": 20.2499
+      },
+      "s": {
+        "shape": "oval",
+        "opacity": 1,
+        "shape.background": null,
+        "shape.border.width": 1,
+        "shape.border.color": "#FEB64D",
+        "shape.dash.pattern": [
+          16,
+          16
+        ]
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 93828,
+      "p": {
+        "displayName": "L",
+        "image": "symbols/图纸案例/电力图/L.json",
+        "position": {
+          "x": 1182.51723,
+          "y": 657.39281
+        }
+      },
+      "s": {
+        "text.color": "#60ACFC"
+      }
+    },
+    {
+      "c": "ht.Text",
+      "i": 93829,
+      "p": {
+        "position": {
+          "x": 1195.94799,
+          "y": 687.97596
+        },
+        "width": 20.39325,
+        "height": 45.16631
+      },
+      "s": {
+        "text": "001",
+        "text.align": "right",
+        "text.color": "#60ACFC",
+        "opacity": 1
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 93830,
+      "p": {
+        "displayName": "手车式断路器",
+        "image": "symbols/图纸案例/电力图/手车式断路器.json",
+        "position": {
+          "x": 1249.40354,
+          "y": 683.93477
+        }
+      },
+      "s": {
+        "text.color": "#60ACFC",
+        "state": "合闸"
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 93831,
+      "p": {
+        "displayName": "接地",
+        "image": "symbols/图纸案例/电力图/接地.json",
+        "rotation": 3.14159,
+        "position": {
+          "x": 1272.83929,
+          "y": 762.83289
+        }
+      },
+      "s": {
+        "text.color": "#60ACFC"
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 93832,
+      "p": {
+        "position": {
+          "x": 1249.40354,
+          "y": 757.61185
+        },
+        "width": 20.2499,
+        "height": 20.2499
+      },
+      "s": {
+        "shape": "oval",
+        "opacity": 1,
+        "shape.background": null,
+        "shape.border.width": 1,
+        "shape.border.color": "#60ACFC",
+        "shape.dash.pattern": [
+          16,
+          16
+        ]
+      }
+    },
+    {
+      "c": "ht.Shape",
+      "i": 93833,
+      "p": {
+        "position": {
+          "x": 1249.55872,
+          "y": 754.75129
+        },
+        "width": 9.18678,
+        "height": 10.50063,
+        "segments": {
+          "__a": [
+            1,
+            2,
+            1,
+            2,
+            2
+          ]
+        },
+        "points": {
+          "__a": [
+            {
+              "x": 1249.71387,
+              "y": 749.50097
+            },
+            {
+              "x": 1249.71387,
+              "y": 755.08785
+            },
+            {
+              "x": 1244.96533,
+              "y": 760.0016
+            },
+            {
+              "x": 1249.71387,
+              "y": 755.08785
+            },
+            {
+              "x": 1254.15211,
+              "y": 760.0016
+            }
+          ]
+        }
+      },
+      "s": {
+        "type": "shape",
+        "opacity": 1,
+        "shape.background": null,
+        "shape.border.width": 1,
+        "shape.border.color": "rgb(212,0,0)",
+        "shape.dash.pattern": [
+          16,
+          16
+        ]
+      }
+    },
+    {
+      "c": "ht.Shape",
+      "i": 93834,
+      "p": {
+        "position": {
+          "x": 1249.40354,
+          "y": 773.83289
+        },
+        "width": 9.18678,
+        "height": 7.41917,
+        "segments": {
+          "__a": [
+            1,
+            2,
+            2,
+            2
+          ]
+        },
+        "points": {
+          "__a": [
+            {
+              "x": 1249.5587,
+              "y": 770.1233
+            },
+            {
+              "x": 1253.99693,
+              "y": 777.54247
+            },
+            {
+              "x": 1244.81016,
+              "y": 777.54247
+            },
+            {
+              "x": 1249.5587,
+              "y": 770.1233
+            }
+          ]
+        },
+        "closePath": true
+      },
+      "s": {
+        "type": "shape",
+        "opacity": 1,
+        "shape.background": null,
+        "shape.border.width": 1,
+        "shape.border.color": "rgb(212,0,0)",
+        "shape.dash.pattern": [
+          16,
+          16
+        ]
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 93835,
+      "p": {
+        "position": {
+          "x": 1249.40354,
+          "y": 773.8968
+        },
+        "width": 20.2499,
+        "height": 20.2499
+      },
+      "s": {
+        "shape": "oval",
+        "opacity": 1,
+        "shape.background": null,
+        "shape.border.width": 1,
+        "shape.border.color": "#FEB64D",
+        "shape.dash.pattern": [
+          16,
+          16
+        ]
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 93836,
+      "p": {
+        "displayName": "L",
+        "image": "symbols/图纸案例/电力图/L.json",
+        "position": {
+          "x": 1267.52849,
+          "y": 657.39281
+        }
+      },
+      "s": {
+        "text.color": "#60ACFC"
+      }
+    },
+    {
+      "c": "ht.Text",
+      "i": 93837,
+      "p": {
+        "position": {
+          "x": 1280.95925,
+          "y": 687.97596
+        },
+        "width": 20.39325,
+        "height": 45.16631
+      },
+      "s": {
+        "text": "001",
+        "text.align": "right",
+        "text.color": "#60ACFC",
+        "opacity": 1
+      }
+    },
+    {
+      "c": "ht.Text",
+      "i": 93838,
+      "p": {
+        "position": {
+          "x": 881.58232,
+          "y": 568.72602
+        },
+        "width": 20.39325,
+        "height": 45.16631
+      },
+      "s": {
+        "text": "10kV Ⅱ段PT",
+        "text.align": "right",
+        "text.color": "#60ACFC"
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 93839,
+      "p": {
+        "displayName": "手车式断路器",
+        "image": "symbols/图纸案例/电力图/手车式断路器.json",
+        "position": {
+          "x": 1089.18347,
+          "y": 427.10914
+        }
+      },
+      "s": {
+        "text.color": "#60ACFC"
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 93840,
+      "p": {
+        "displayName": "L",
+        "image": "symbols/图纸案例/电力图/L.json",
+        "position": {
+          "x": 1108.07839,
+          "y": 401.71282
+        }
+      },
+      "s": {
+        "text.color": "#60ACFC"
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 93841,
+      "p": {
+        "displayName": "手车式断路器",
+        "image": "symbols/图纸案例/电力图/手车式断路器.json",
+        "position": {
+          "x": 1089.18347,
+          "y": 533.55755
+        }
+      },
+      "s": {
+        "text.color": "#60ACFC"
+      }
+    },
+    {
+      "c": "ht.Shape",
+      "i": 93842,
+      "p": {
+        "position": {
+          "x": 1089.18347,
+          "y": 480.33334
+        },
+        "width": 1,
+        "height": 42.44841,
+        "segments": {
+          "__a": [
+            1,
+            2
+          ]
+        },
+        "points": {
+          "__a": [
+            {
+              "x": 1089.18347,
+              "y": 501.55755
+            },
+            {
+              "x": 1089.18347,
+              "y": 459.10914
+            }
+          ]
+        }
+      },
+      "s": {
+        "shape.background": null,
+        "shape.border.color": "rgb(212,0,0)",
+        "shape.border.width": 1,
+        "text.color": "#60ACFC"
+      }
+    },
+    {
+      "c": "ht.Shape",
+      "i": 93843,
+      "p": {
+        "position": {
+          "x": 1089.18347,
+          "y": 599.5693
+        },
+        "width": 1,
+        "height": 68.02351,
+        "segments": {
+          "__a": [
+            1,
+            2
+          ]
+        },
+        "points": {
+          "__a": [
+            {
+              "x": 1089.18347,
+              "y": 633.58106
+            },
+            {
+              "x": 1089.18347,
+              "y": 565.55755
+            }
+          ]
+        }
+      },
+      "s": {
+        "shape.background": null,
+        "shape.border.color": "rgb(212,0,0)",
+        "shape.border.width": 1,
+        "text.color": "#60ACFC"
+      }
+    },
+    {
+      "c": "ht.Shape",
+      "i": 93844,
+      "p": {
+        "position": {
+          "x": 1101.04443,
+          "y": 573.05063
+        },
+        "width": 23.14957,
+        "height": 1,
+        "segments": {
+          "__a": [
+            1,
+            2
+          ]
+        },
+        "points": {
+          "__a": [
+            {
+              "x": 1112.61921,
+              "y": 573.05063
+            },
+            {
+              "x": 1089.46965,
+              "y": 573.05063
+            }
+          ]
+        }
+      },
+      "s": {
+        "shape.background": null,
+        "shape.border.color": "rgb(212,0,0)",
+        "shape.border.width": 1,
+        "text.color": "#60ACFC"
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 93845,
+      "p": {
+        "displayName": "接地",
+        "image": "symbols/图纸案例/电力图/接地.json",
+        "rotation": 3.14159,
+        "position": {
+          "x": 1112.61921,
+          "y": 604.81013
+        }
+      },
+      "s": {
+        "text.color": "#60ACFC"
+      }
+    },
+    {
+      "c": "ht.Text",
+      "i": 93846,
+      "p": {
+        "position": {
+          "x": 1155.30103,
+          "y": 420.10914
+        }
+      },
+      "s": {
+        "text": "测试文本",
+        "text.align": "center",
+        "text.color": "#60ACFC"
+      }
+    },
+    {
+      "c": "ht.Text",
+      "i": 93847,
+      "p": {
+        "position": {
+          "x": 1155.30103,
+          "y": 438.87912
+        }
+      },
+      "s": {
+        "text": "测试文本",
+        "text.align": "center",
+        "text.color": "#60ACFC"
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 93848,
+      "p": {
+        "displayName": "按钮-选中",
+        "image": "symbols/图纸案例/电力图/按钮-选中.json",
+        "position": {
+          "x": 1237.70724,
+          "y": 394.52758
+        },
+        "width": 70.14549,
+        "height": 20.67446
+      },
+      "s": {
+        "layout.v": "bottom",
+        "layout.h": "center",
+        "text.color": "#60ACFC"
+      },
+      "a": {
+        "name": "配电拓扑",
+        "text": "1-2GH10"
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 93849,
+      "p": {
+        "displayName": "按钮默认",
+        "image": "symbols/图纸案例/电力图/按钮默认.json",
+        "position": {
+          "x": 1235.28329,
+          "y": 424.69998
+        },
+        "width": 60.08186,
+        "height": 18.90216
+      },
+      "s": {
+        "layout.v": "bottom",
+        "layout.h": "center",
+        "text.color": "#60ACFC"
+      },
+      "a": {
+        "text": "N/A"
+      }
+    },
+    {
+      "c": "ht.Text",
+      "i": 93850,
+      "p": {
+        "position": {
+          "x": 1275.52084,
+          "y": 424.70662
+        },
+        "width": 20.39325,
+        "height": 45.16631
+      },
+      "s": {
+        "text": "A",
+        "text.color": "#60ACFC"
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 93851,
+      "p": {
+        "displayName": "按钮默认",
+        "image": "symbols/图纸案例/电力图/按钮默认.json",
+        "position": {
+          "x": 1235.28329,
+          "y": 444.50559
+        },
+        "width": 60.08186,
+        "height": 18.90216
+      },
+      "s": {
+        "layout.v": "bottom",
+        "layout.h": "center",
+        "text.color": "#60ACFC"
+      },
+      "a": {
+        "text": "N/A"
+      }
+    },
+    {
+      "c": "ht.Text",
+      "i": 93852,
+      "p": {
+        "position": {
+          "x": 1275.52084,
+          "y": 444.04425
+        },
+        "width": 20.39325,
+        "height": 45.16631
+      },
+      "s": {
+        "text": "kW",
+        "text.color": "#60ACFC"
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 93853,
+      "p": {
+        "displayName": "按钮默认",
+        "image": "symbols/图纸案例/电力图/按钮默认.json",
+        "position": {
+          "x": 1235.28329,
+          "y": 464.31121
+        },
+        "width": 60.08186,
+        "height": 18.90216
+      },
+      "s": {
+        "layout.v": "bottom",
+        "layout.h": "center",
+        "text.color": "#60ACFC"
+      },
+      "a": {
+        "text": "N/A"
+      }
+    },
+    {
+      "c": "ht.Text",
+      "i": 93854,
+      "p": {
+        "position": {
+          "x": 1275.52084,
+          "y": 463.7272
+        },
+        "width": 20.39325,
+        "height": 45.16631
+      },
+      "s": {
+        "text": "kVar",
+        "text.color": "#60ACFC"
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 93855,
+      "p": {
+        "displayName": "按钮默认",
+        "image": "symbols/图纸案例/电力图/按钮默认.json",
+        "position": {
+          "x": 1235.28329,
+          "y": 484.11682
+        },
+        "width": 60.08186,
+        "height": 18.90216
+      },
+      "s": {
+        "layout.v": "bottom",
+        "layout.h": "center",
+        "text.color": "#60ACFC"
+      },
+      "a": {
+        "text": "N/A"
+      }
+    },
+    {
+      "c": "ht.Text",
+      "i": 93856,
+      "p": {
+        "position": {
+          "x": 1155.30103,
+          "y": 526.40998
+        }
+      },
+      "s": {
+        "text": "测试文本",
+        "text.align": "center",
+        "text.color": "#60ACFC"
+      }
+    },
+    {
+      "c": "ht.Text",
+      "i": 93857,
+      "p": {
+        "position": {
+          "x": 1155.30103,
+          "y": 545.17997
+        }
+      },
+      "s": {
+        "text": "测试文本",
+        "text.align": "center",
+        "text.color": "#60ACFC"
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 93858,
+      "p": {
+        "displayName": "按钮-选中",
+        "image": "symbols/图纸案例/电力图/按钮-选中.json",
+        "position": {
+          "x": 1237.70724,
+          "y": 528.19909
+        },
+        "width": 70.14549,
+        "height": 20.67446
+      },
+      "s": {
+        "layout.v": "bottom",
+        "layout.h": "center",
+        "text.color": "#60ACFC"
+      },
+      "a": {
+        "name": "配电拓扑",
+        "text": "1-1AH5"
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 93859,
+      "p": {
+        "displayName": "按钮默认",
+        "image": "symbols/图纸案例/电力图/按钮默认.json",
+        "position": {
+          "x": 1235.28329,
+          "y": 558.37149
+        },
+        "width": 60.08186,
+        "height": 18.90216
+      },
+      "s": {
+        "layout.v": "bottom",
+        "layout.h": "center",
+        "text.color": "#60ACFC"
+      },
+      "a": {
+        "text": "N/A"
+      }
+    },
+    {
+      "c": "ht.Text",
+      "i": 93860,
+      "p": {
+        "position": {
+          "x": 1275.52084,
+          "y": 558.37813
+        },
+        "width": 20.39325,
+        "height": 45.16631
+      },
+      "s": {
+        "text": "A",
+        "text.color": "#60ACFC"
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 93861,
+      "p": {
+        "displayName": "按钮默认",
+        "image": "symbols/图纸案例/电力图/按钮默认.json",
+        "position": {
+          "x": 1235.28329,
+          "y": 578.1771
+        },
+        "width": 60.08186,
+        "height": 18.90216
+      },
+      "s": {
+        "layout.v": "bottom",
+        "layout.h": "center",
+        "text.color": "#60ACFC"
+      },
+      "a": {
+        "text": "N/A"
+      }
+    },
+    {
+      "c": "ht.Text",
+      "i": 93862,
+      "p": {
+        "position": {
+          "x": 1275.52084,
+          "y": 577.71576
+        },
+        "width": 20.39325,
+        "height": 45.16631
+      },
+      "s": {
+        "text": "kW",
+        "text.color": "#60ACFC"
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 93863,
+      "p": {
+        "displayName": "按钮默认",
+        "image": "symbols/图纸案例/电力图/按钮默认.json",
+        "position": {
+          "x": 1235.28329,
+          "y": 597.98272
+        },
+        "width": 60.08186,
+        "height": 18.90216
+      },
+      "s": {
+        "layout.v": "bottom",
+        "layout.h": "center",
+        "text.color": "#60ACFC"
+      },
+      "a": {
+        "text": "N/A"
+      }
+    },
+    {
+      "c": "ht.Text",
+      "i": 93864,
+      "p": {
+        "position": {
+          "x": 1275.52084,
+          "y": 597.39871
+        },
+        "width": 20.39325,
+        "height": 45.16631
+      },
+      "s": {
+        "text": "kVar",
+        "text.color": "#60ACFC"
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 93865,
+      "p": {
+        "displayName": "按钮默认",
+        "image": "symbols/图纸案例/电力图/按钮默认.json",
+        "position": {
+          "x": 1235.28329,
+          "y": 617.78833
+        },
+        "width": 60.08186,
+        "height": 18.90216
+      },
+      "s": {
+        "layout.v": "bottom",
+        "layout.h": "center",
+        "text.color": "#60ACFC"
+      },
+      "a": {
+        "text": "N/A"
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 93866,
+      "p": {
+        "displayName": "PT",
+        "image": "symbols/图纸案例/电力图/PT.json",
+        "position": {
+          "x": 903.06667,
+          "y": 551.40998
+        },
+        "width": 91.86837,
+        "height": 105.64862
+      },
+      "s": {
+        "text.color": "#60ACFC"
+      }
+    },
+    {
+      "c": "ht.Shape",
+      "i": 93867,
+      "p": {
+        "position": {
+          "x": 902.56667,
+          "y": 624.9168
+        },
+        "width": 1,
+        "height": 17.32851,
+        "segments": {
+          "__a": [
+            1,
+            2
+          ]
+        },
+        "points": {
+          "__a": [
+            {
+              "x": 902.56667,
+              "y": 633.58106
+            },
+            {
+              "x": 902.56667,
+              "y": 616.25255
+            }
+          ]
+        }
+      },
+      "s": {
+        "shape.background": null,
+        "shape.border.color": "rgb(212,0,0)",
+        "shape.border.width": 1,
+        "text.color": "#60ACFC"
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 93868,
+      "p": {
+        "position": {
+          "x": 1090.86266,
+          "y": 633.58106
+        },
+        "width": 646.14532,
+        "height": 4
+      },
+      "s": {
+        "shape": "roundRect",
+        "shape.background": "rgb(212,0,0)",
+        "shape.border.color": "#979797",
+        "text.color": "#60ACFC"
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 93869,
+      "p": {
+        "displayName": "按钮-选中",
+        "image": "symbols/图纸案例/电力图/按钮-选中.json",
+        "position": {
+          "x": 984.07359,
+          "y": 528.19909
+        },
+        "width": 70.14549,
+        "height": 20.67446
+      },
+      "s": {
+        "layout.v": "bottom",
+        "layout.h": "center",
+        "text.color": "#60ACFC"
+      },
+      "a": {
+        "name": "配电拓扑",
+        "text": "1-2AH4"
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 93870,
+      "p": {
+        "displayName": "按钮默认",
+        "image": "symbols/图纸案例/电力图/按钮默认.json",
+        "position": {
+          "x": 981.64964,
+          "y": 558.37149
+        },
+        "width": 60.08186,
+        "height": 18.90216
+      },
+      "s": {
+        "layout.v": "bottom",
+        "layout.h": "center",
+        "text.color": "#60ACFC"
+      },
+      "a": {
+        "text": "N/A"
+      }
+    },
+    {
+      "c": "ht.Text",
+      "i": 93871,
+      "p": {
+        "position": {
+          "x": 1021.88719,
+          "y": 558.37813
+        },
+        "width": 20.39325,
+        "height": 45.16631
+      },
+      "s": {
+        "text": "kV",
+        "text.color": "#60ACFC"
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 93872,
+      "p": {
+        "displayName": "按钮默认",
+        "image": "symbols/图纸案例/电力图/按钮默认.json",
+        "position": {
+          "x": 981.64964,
+          "y": 578.1771
+        },
+        "width": 60.08186,
+        "height": 18.90216
+      },
+      "s": {
+        "layout.v": "bottom",
+        "layout.h": "center",
+        "text.color": "#60ACFC"
+      },
+      "a": {
+        "text": "N/A"
+      }
+    },
+    {
+      "c": "ht.Text",
+      "i": 93873,
+      "p": {
+        "position": {
+          "x": 1021.88719,
+          "y": 577.71576
+        },
+        "width": 20.39325,
+        "height": 45.16631
+      },
+      "s": {
+        "text": "kV",
+        "text.color": "#60ACFC"
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 93874,
+      "p": {
+        "displayName": "按钮默认",
+        "image": "symbols/图纸案例/电力图/按钮默认.json",
+        "position": {
+          "x": 981.64964,
+          "y": 597.98272
+        },
+        "width": 60.08186,
+        "height": 18.90216
+      },
+      "s": {
+        "layout.v": "bottom",
+        "layout.h": "center",
+        "text.color": "#60ACFC"
+      },
+      "a": {
+        "text": "N/A"
+      }
+    },
+    {
+      "c": "ht.Text",
+      "i": 93875,
+      "p": {
+        "position": {
+          "x": 1021.88719,
+          "y": 597.39871
+        },
+        "width": 20.39325,
+        "height": 45.16631
+      },
+      "s": {
+        "text": "kV",
+        "text.color": "#60ACFC"
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 93876,
+      "p": {
+        "displayName": "L",
+        "image": "symbols/图纸案例/电力图/L.json",
+        "position": {
+          "x": 1108.07839,
+          "y": 505.53632
+        }
+      },
+      "s": {
+        "text.color": "#60ACFC"
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 93877,
+      "p": {
+        "displayName": "按钮-选中",
+        "image": "symbols/图纸案例/电力图/按钮-选中.json",
+        "position": {
+          "x": 1348.18088,
+          "y": 813.86793
+        },
+        "width": 70.14549,
+        "height": 20.67446
+      },
+      "s": {
+        "layout.v": "bottom",
+        "layout.h": "center",
+        "text.color": "#60ACFC"
+      },
+      "a": {
+        "name": "配电拓扑",
+        "text": "1-2AH10"
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 93878,
+      "p": {
+        "displayName": "按钮默认",
+        "image": "symbols/图纸案例/电力图/按钮默认.json",
+        "position": {
+          "x": 1345.75693,
+          "y": 844.04033
+        },
+        "width": 60.08186,
+        "height": 18.90216
+      },
+      "s": {
+        "layout.v": "bottom",
+        "layout.h": "center",
+        "text.color": "#60ACFC"
+      },
+      "a": {
+        "text": "N/A"
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 93879,
+      "p": {
+        "displayName": "按钮默认",
+        "image": "symbols/图纸案例/电力图/按钮默认.json",
+        "position": {
+          "x": 1345.75693,
+          "y": 863.84594
+        },
+        "width": 60.08186,
+        "height": 18.90216
+      },
+      "s": {
+        "layout.v": "bottom",
+        "layout.h": "center",
+        "text.color": "#60ACFC"
+      },
+      "a": {
+        "text": "N/A"
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 93880,
+      "p": {
+        "displayName": "按钮默认",
+        "image": "symbols/图纸案例/电力图/按钮默认.json",
+        "position": {
+          "x": 1345.75693,
+          "y": 883.65156
+        },
+        "width": 60.08186,
+        "height": 18.90216
+      },
+      "s": {
+        "layout.v": "bottom",
+        "layout.h": "center",
+        "text.color": "#60ACFC"
+      },
+      "a": {
+        "text": "N/A"
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 93881,
+      "p": {
+        "displayName": "按钮默认",
+        "image": "symbols/图纸案例/电力图/按钮默认.json",
+        "position": {
+          "x": 1345.75693,
+          "y": 903.45717
+        },
+        "width": 60.08186,
+        "height": 18.90216
+      },
+      "s": {
+        "layout.v": "bottom",
+        "layout.h": "center",
+        "text.color": "#60ACFC"
+      },
+      "a": {
+        "text": "N/A"
+      }
+    },
+    {
+      "c": "ht.Text",
+      "i": 93882,
+      "p": {
+        "position": {
+          "x": 1344.19792,
+          "y": 930.65071
+        }
+      },
+      "s": {
+        "text": "测试文本",
+        "text.align": "center",
+        "text.color": "#60ACFC"
+      }
+    },
+    {
+      "c": "ht.Text",
+      "i": 93883,
+      "p": {
+        "position": {
+          "x": 1344.19792,
+          "y": 949.4207
+        }
+      },
+      "s": {
+        "text": "测试文本",
+        "text.align": "center",
+        "text.color": "#60ACFC"
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 93884,
+      "p": {
+        "displayName": "手车式断路器",
+        "image": "symbols/图纸案例/电力图/手车式断路器.json",
+        "position": {
+          "x": 1341.32054,
+          "y": 683.93477
+        }
+      },
+      "s": {
+        "text.color": "#60ACFC",
+        "state": "合闸"
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 93885,
+      "p": {
+        "displayName": "接地",
+        "image": "symbols/图纸案例/电力图/接地.json",
+        "rotation": 3.14159,
+        "position": {
+          "x": 1364.75629,
+          "y": 762.83289
+        }
+      },
+      "s": {
+        "text.color": "#60ACFC"
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 93886,
+      "p": {
+        "position": {
+          "x": 1341.32054,
+          "y": 757.61185
+        },
+        "width": 20.2499,
+        "height": 20.2499
+      },
+      "s": {
+        "shape": "oval",
+        "opacity": 1,
+        "shape.background": null,
+        "shape.border.width": 1,
+        "shape.border.color": "#60ACFC",
+        "shape.dash.pattern": [
+          16,
+          16
+        ]
+      }
+    },
+    {
+      "c": "ht.Shape",
+      "i": 93887,
+      "p": {
+        "position": {
+          "x": 1341.47572,
+          "y": 754.75129
+        },
+        "width": 9.18678,
+        "height": 10.50063,
+        "segments": {
+          "__a": [
+            1,
+            2,
+            1,
+            2,
+            2
+          ]
+        },
+        "points": {
+          "__a": [
+            {
+              "x": 1341.63087,
+              "y": 749.50097
+            },
+            {
+              "x": 1341.63087,
+              "y": 755.08785
+            },
+            {
+              "x": 1336.88233,
+              "y": 760.0016
+            },
+            {
+              "x": 1341.63087,
+              "y": 755.08785
+            },
+            {
+              "x": 1346.06911,
+              "y": 760.0016
+            }
+          ]
+        }
+      },
+      "s": {
+        "type": "shape",
+        "opacity": 1,
+        "shape.background": null,
+        "shape.border.width": 1,
+        "shape.border.color": "rgb(212,0,0)",
+        "shape.dash.pattern": [
+          16,
+          16
+        ]
+      }
+    },
+    {
+      "c": "ht.Shape",
+      "i": 93888,
+      "p": {
+        "position": {
+          "x": 1341.32054,
+          "y": 773.83289
+        },
+        "width": 9.18678,
+        "height": 7.41917,
+        "segments": {
+          "__a": [
+            1,
+            2,
+            2,
+            2
+          ]
+        },
+        "points": {
+          "__a": [
+            {
+              "x": 1341.4757,
+              "y": 770.1233
+            },
+            {
+              "x": 1345.91393,
+              "y": 777.54247
+            },
+            {
+              "x": 1336.72716,
+              "y": 777.54247
+            },
+            {
+              "x": 1341.4757,
+              "y": 770.1233
+            }
+          ]
+        },
+        "closePath": true
+      },
+      "s": {
+        "type": "shape",
+        "opacity": 1,
+        "shape.background": null,
+        "shape.border.width": 1,
+        "shape.border.color": "rgb(212,0,0)",
+        "shape.dash.pattern": [
+          16,
+          16
+        ]
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 93889,
+      "p": {
+        "position": {
+          "x": 1341.32054,
+          "y": 773.8968
+        },
+        "width": 20.2499,
+        "height": 20.2499
+      },
+      "s": {
+        "shape": "oval",
+        "opacity": 1,
+        "shape.background": null,
+        "shape.border.width": 1,
+        "shape.border.color": "#FEB64D",
+        "shape.dash.pattern": [
+          16,
+          16
+        ]
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 93890,
+      "p": {
+        "displayName": "L",
+        "image": "symbols/图纸案例/电力图/L.json",
+        "position": {
+          "x": 1359.44549,
+          "y": 657.39281
+        }
+      },
+      "s": {
+        "text.color": "#60ACFC"
+      }
+    },
+    {
+      "c": "ht.Text",
+      "i": 93891,
+      "p": {
+        "position": {
+          "x": 1372.87625,
+          "y": 687.97596
+        },
+        "width": 20.39325,
+        "height": 45.16631
+      },
+      "s": {
+        "text": "001",
+        "text.align": "right",
+        "text.color": "#60ACFC",
+        "opacity": 1
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 93892,
+      "p": {
+        "displayName": "手车式断路器",
+        "image": "symbols/图纸案例/电力图/手车式断路器.json",
+        "position": {
+          "x": 889.1905,
+          "y": 683.93477
+        }
+      },
+      "s": {
+        "text.color": "#60ACFC",
+        "state": "合闸"
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 93893,
+      "p": {
+        "displayName": "L",
+        "image": "symbols/图纸案例/电力图/L.json",
+        "position": {
+          "x": 907.31545,
+          "y": 657.39281
+        }
+      },
+      "s": {
+        "text.color": "#60ACFC"
+      }
+    },
+    {
+      "c": "ht.Text",
+      "i": 93894,
+      "p": {
+        "position": {
+          "x": 920.74621,
+          "y": 687.97596
+        },
+        "width": 20.39325,
+        "height": 45.16631
+      },
+      "s": {
+        "text": "001",
+        "text.align": "right",
+        "text.color": "#60ACFC",
+        "opacity": 1
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 93895,
+      "p": {
+        "displayName": "手车式断路器",
+        "image": "symbols/图纸案例/电力图/手车式断路器.json",
+        "position": {
+          "x": 799.46947,
+          "y": 683.93477
+        }
+      },
+      "s": {
+        "text.color": "#60ACFC",
+        "state": "断开"
+      }
+    },
+    {
+      "c": "ht.Shape",
+      "i": 93896,
+      "p": {
+        "position": {
+          "x": 783.96145,
+          "y": 704.09086
+        },
+        "width": 1161.58968,
+        "height": 137.01959,
+        "tall": 20,
+        "segments": {
+          "__a": [
+            1,
+            2,
+            2,
+            2,
+            2,
+            1,
+            2,
+            1,
+            2,
+            1,
+            2,
+            1,
+            2,
+            1,
+            2,
+            1,
+            2,
+            1,
+            2,
+            1,
+            2,
+            1,
+            2,
+            1,
+            2,
+            1,
+            2,
+            1,
+            2,
+            1,
+            2,
+            1,
+            2,
+            1,
+            2,
+            1,
+            2,
+            1,
+            2,
+            1,
+            2,
+            1,
+            2,
+            1,
+            2,
+            1,
+            2,
+            1,
+            2,
+            1,
+            2,
+            2,
+            2,
+            2,
+            1,
+            2,
+            1,
+            2,
+            1,
+            2,
+            1,
+            2,
+            1,
+            2,
+            1,
+            2,
+            1,
+            2,
+            1,
+            2,
+            1,
+            2,
+            1,
+            2,
+            1,
+            2
+          ]
+        },
+        "points": {
+          "__a": [
+            {
+              "x": 566.82571,
+              "y": 756.29734
+            },
+            {
+              "x": 571.75052,
+              "y": 756.29734
+            },
+            {
+              "x": 566.82571,
+              "y": 744.06985
+            },
+            {
+              "x": 562.01382,
+              "y": 756.29734
+            },
+            {
+              "x": 566.82571,
+              "y": 756.29734
+            },
+            {
+              "x": 566.82571,
+              "y": 772.60065
+            },
+            {
+              "x": 566.82571,
+              "y": 712.48093
+            },
+            {
+              "x": 476.80276,
+              "y": 731.07339
+            },
+            {
+              "x": 453.6532,
+              "y": 731.07339
+            },
+            {
+              "x": 453.36702,
+              "y": 747.4869
+            },
+            {
+              "x": 453.36702,
+              "y": 712.48093
+            },
+            {
+              "x": 391.7915,
+              "y": 731.07339
+            },
+            {
+              "x": 368.64193,
+              "y": 731.07339
+            },
+            {
+              "x": 368.35576,
+              "y": 747.4869
+            },
+            {
+              "x": 368.35576,
+              "y": 712.48093
+            },
+            {
+              "x": 306.06975,
+              "y": 731.07339
+            },
+            {
+              "x": 282.92019,
+              "y": 731.07339
+            },
+            {
+              "x": 282.63401,
+              "y": 747.4869
+            },
+            {
+              "x": 282.63401,
+              "y": 712.48093
+            },
+            {
+              "x": 226.60235,
+              "y": 731.07339
+            },
+            {
+              "x": 203.45279,
+              "y": 731.07339
+            },
+            {
+              "x": 203.16661,
+              "y": 747.4869
+            },
+            {
+              "x": 203.16661,
+              "y": 712.48093
+            },
+            {
+              "x": 670.07783,
+              "y": 657.39281
+            },
+            {
+              "x": 670.07783,
+              "y": 635.58106
+            },
+            {
+              "x": 566.82571,
+              "y": 657.39281
+            },
+            {
+              "x": 566.82571,
+              "y": 635.58106
+            },
+            {
+              "x": 453.36702,
+              "y": 657.39281
+            },
+            {
+              "x": 453.36702,
+              "y": 635.58106
+            },
+            {
+              "x": 368.35576,
+              "y": 657.39281
+            },
+            {
+              "x": 368.35576,
+              "y": 635.58106
+            },
+            {
+              "x": 282.63401,
+              "y": 657.39281
+            },
+            {
+              "x": 282.63401,
+              "y": 635.58106
+            },
+            {
+              "x": 203.16661,
+              "y": 657.39281
+            },
+            {
+              "x": 203.16661,
+              "y": 635.58106
+            },
+            {
+              "x": 799.46947,
+              "y": 657.39281
+            },
+            {
+              "x": 799.46947,
+              "y": 635.58106
+            },
+            {
+              "x": 889.1905,
+              "y": 657.39281
+            },
+            {
+              "x": 889.1905,
+              "y": 635.58106
+            },
+            {
+              "x": 1341.32054,
+              "y": 657.39281
+            },
+            {
+              "x": 1341.32054,
+              "y": 635.58106
+            },
+            {
+              "x": 1249.40354,
+              "y": 657.39281
+            },
+            {
+              "x": 1249.40354,
+              "y": 635.58106
+            },
+            {
+              "x": 1164.39228,
+              "y": 657.39281
+            },
+            {
+              "x": 1164.39228,
+              "y": 635.58106
+            },
+            {
+              "x": 1078.67053,
+              "y": 657.39281
+            },
+            {
+              "x": 1078.67053,
+              "y": 635.58106
+            },
+            {
+              "x": 999.20313,
+              "y": 657.39281
+            },
+            {
+              "x": 999.20313,
+              "y": 635.58106
+            },
+            {
+              "x": 889.1905,
+              "y": 756.29734
+            },
+            {
+              "x": 894.11531,
+              "y": 756.29734
+            },
+            {
+              "x": 889.1905,
+              "y": 744.06985
+            },
+            {
+              "x": 884.37861,
+              "y": 756.29734
+            },
+            {
+              "x": 889.1905,
+              "y": 756.29734
+            },
+            {
+              "x": 889.1905,
+              "y": 772.60065
+            },
+            {
+              "x": 889.1905,
+              "y": 712.48093
+            },
+            {
+              "x": 1364.75629,
+              "y": 731.07339
+            },
+            {
+              "x": 1341.60672,
+              "y": 731.07339
+            },
+            {
+              "x": 1341.32054,
+              "y": 747.4869
+            },
+            {
+              "x": 1341.32054,
+              "y": 712.48093
+            },
+            {
+              "x": 1272.83929,
+              "y": 731.07339
+            },
+            {
+              "x": 1249.68972,
+              "y": 731.07339
+            },
+            {
+              "x": 1249.40354,
+              "y": 747.4869
+            },
+            {
+              "x": 1249.40354,
+              "y": 712.48093
+            },
+            {
+              "x": 1187.82802,
+              "y": 731.07339
+            },
+            {
+              "x": 1164.67846,
+              "y": 731.07339
+            },
+            {
+              "x": 1164.39228,
+              "y": 747.4869
+            },
+            {
+              "x": 1164.39228,
+              "y": 712.48093
+            },
+            {
+              "x": 1102.10628,
+              "y": 731.07339
+            },
+            {
+              "x": 1078.95671,
+              "y": 731.07339
+            },
+            {
+              "x": 1078.67053,
+              "y": 747.4869
+            },
+            {
+              "x": 1078.67053,
+              "y": 712.48093
+            },
+            {
+              "x": 1022.63888,
+              "y": 731.07339
+            },
+            {
+              "x": 999.48931,
+              "y": 731.07339
+            },
+            {
+              "x": 999.20313,
+              "y": 747.4869
+            },
+            {
+              "x": 999.20313,
+              "y": 712.48093
+            }
+          ]
+        }
+      },
+      "s": {
+        "shape.background": null,
+        "shape.border.color": "rgb(212,0,0)",
+        "shape.border.width": 1,
+        "text.color": "#60ACFC"
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 93897,
+      "p": {
+        "displayName": "按钮-选中",
+        "image": "symbols/图纸案例/电力图/按钮-选中.json",
+        "position": {
+          "x": 892.48989,
+          "y": 813.86793
+        },
+        "width": 70.14549,
+        "height": 20.67446
+      },
+      "s": {
+        "layout.v": "bottom",
+        "layout.h": "center",
+        "text.color": "#60ACFC"
+      },
+      "a": {
+        "name": "配电拓扑",
+        "text": "1-2AH2"
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 93898,
+      "p": {
+        "displayName": "按钮默认",
+        "image": "symbols/图纸案例/电力图/按钮默认.json",
+        "position": {
+          "x": 890.06594,
+          "y": 844.04033
+        },
+        "width": 60.08186,
+        "height": 18.90216
+      },
+      "s": {
+        "layout.v": "bottom",
+        "layout.h": "center",
+        "text.color": "#60ACFC"
+      },
+      "a": {
+        "text": "N/A"
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 93899,
+      "p": {
+        "displayName": "按钮默认",
+        "image": "symbols/图纸案例/电力图/按钮默认.json",
+        "position": {
+          "x": 890.06594,
+          "y": 863.84594
+        },
+        "width": 60.08186,
+        "height": 18.90216
+      },
+      "s": {
+        "layout.v": "bottom",
+        "layout.h": "center",
+        "text.color": "#60ACFC"
+      },
+      "a": {
+        "text": "N/A"
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 93900,
+      "p": {
+        "displayName": "按钮默认",
+        "image": "symbols/图纸案例/电力图/按钮默认.json",
+        "position": {
+          "x": 890.06594,
+          "y": 883.65156
+        },
+        "width": 60.08186,
+        "height": 18.90216
+      },
+      "s": {
+        "layout.v": "bottom",
+        "layout.h": "center",
+        "text.color": "#60ACFC"
+      },
+      "a": {
+        "text": "N/A"
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 93901,
+      "p": {
+        "displayName": "按钮默认",
+        "image": "symbols/图纸案例/电力图/按钮默认.json",
+        "position": {
+          "x": 890.06594,
+          "y": 903.45717
+        },
+        "width": 60.08186,
+        "height": 18.90216
+      },
+      "s": {
+        "layout.v": "bottom",
+        "layout.h": "center",
+        "text.color": "#60ACFC"
+      },
+      "a": {
+        "text": "N/A"
+      }
+    },
+    {
+      "c": "ht.Text",
+      "i": 93902,
+      "p": {
+        "position": {
+          "x": 888.50693,
+          "y": 930.65071
+        }
+      },
+      "s": {
+        "text": "测试文本",
+        "text.align": "center",
+        "text.color": "#60ACFC"
+      }
+    },
+    {
+      "c": "ht.Text",
+      "i": 93903,
+      "p": {
+        "position": {
+          "x": 888.50693,
+          "y": 949.4207
+        }
+      },
+      "s": {
+        "text": "测试文本",
+        "text.align": "center",
+        "text.color": "#60ACFC"
+      }
+    },
+    {
+      "c": "ht.Text",
+      "i": 93904,
+      "p": {
+        "position": {
+          "x": 829.48013,
+          "y": 721.77343
+        }
+      },
+      "s": {
+        "text": "测试文本",
+        "text.align": "center",
+        "text.color": "#60ACFC"
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 93905,
+      "p": {
+        "displayName": "按钮-选中",
+        "image": "symbols/图纸案例/电力图/按钮-选中.json",
+        "position": {
+          "x": 840.42443,
+          "y": 741.49566
+        },
+        "width": 70.14549,
+        "height": 20.67446
+      },
+      "s": {
+        "layout.v": "bottom",
+        "layout.h": "center",
+        "text.color": "#60ACFC"
+      },
+      "a": {
+        "name": "配电拓扑",
+        "text": "1-2AH1"
+      }
+    },
+    {
+      "c": "ht.Node",
+      "i": 93906,
+      "p": {
+        "displayName": "按钮-选中",
+        "image": "symbols/图纸案例/电力图/按钮-选中.json",
+        "position": {
+          "x": 734.45096,
+          "y": 772.60065
+        },
+        "width": 145.76569,
+        "height": 31.84369
+      },
+      "s": {
+        "layout.v": "bottom",
+        "layout.h": "center",
+        "text.color": "#60ACFC"
+      },
+      "a": {
+        "name": "配电拓扑",
+        "text": "自控闭锁投入"
+      }
+    },
+    {
+      "c": "ht.Shape",
+      "i": 93907,
+      "p": {
+        "position": {
+          "x": 658.18043,
+          "y": 319.97794
+        },
+        "width": 887.19816,
+        "height": 157.54386,
+        "tall": 20,
+        "segments": {
+          "__a": [
+            1,
+            2,
+            1,
+            2,
+            1,
+            2,
+            1,
+            2,
+            1,
+            2,
+            1,
+            2,
+            1,
+            2,
+            1,
+            2,
+            1,
+            2,
+            1,
+            2,
+            1,
+            2
+          ]
+        },
+        "points": {
+          "__a": [
+            {
+              "x": 1088.79548,
+              "y": 398.74987
+            },
+            {
+              "x": 1088.79548,
+              "y": 373.70613
+            },
+            {
+              "x": 440.12684,
+              "y": 398.74987
+            },
+            {
+              "x": 440.12684,
+              "y": 373.70613
+            },
+            {
+              "x": 214.58135,
+              "y": 375.70613
+            },
+            {
+              "x": 214.58135,
+              "y": 350.66239
+            },
+            {
+              "x": 397.23192,
+              "y": 375.70613
+            },
+            {
+              "x": 397.23192,
+              "y": 350.66239
+            },
+            {
+              "x": 544.61935,
+              "y": 375.70613
+            },
+            {
+              "x": 544.61935,
+              "y": 350.66239
+            },
+            {
+              "x": 683.21444,
+              "y": 375.70613
+            },
+            {
+              "x": 683.21444,
+              "y": 350.66239
+            },
+            {
+              "x": 822.50693,
+              "y": 375.70613
+            },
+            {
+              "x": 822.50693,
+              "y": 350.66239
+            },
+            {
+              "x": 961.79615,
+              "y": 375.70613
+            },
+            {
+              "x": 961.79615,
+              "y": 350.66239
+            },
+            {
+              "x": 1101.77951,
+              "y": 375.70613
+            },
+            {
+              "x": 1101.77951,
+              "y": 350.66239
+            },
+            {
+              "x": 214.63201,
+              "y": 277.70467
+            },
+            {
+              "x": 237.16661,
+              "y": 277.70467
+            },
+            {
+              "x": 214.58135,
+              "y": 286.66239
+            },
+            {
+              "x": 214.58135,
+              "y": 241.20601
+            }
+          ]
+        }
+      },
+      "s": {
+        "shape.background": null,
+        "shape.border.color": "#60ACFC",
+        "shape.border.width": 1,
+        "text.color": "#60ACFC"
+      }
+    },
+    {
+      "c": "ht.Text",
+      "i": 93908,
+      "p": {
+        "position": {
+          "x": 803.41483,
+          "y": 513.53632
+        }
+      },
+      "s": {
+        "text": "模块B",
+        "text.color": "#60ACFC"
+      }
+    }
+  ],
+  "modified": "Fri May 20 2022 09:46:56 GMT+0800 (中国标准时间)",
+  "contentRect": {
+    "x": 125.77058,
+    "y": 199.00904,
+    "width": 1297.23012,
+    "height": 775.41166
+  }
+}

@@ -1,0 +1,278 @@
+@import "tailwindcss";
+@import "flag-icons/css/flag-icons.min.css";
+@plugin "tailwindcss-animate";
+
+/* ========================================================================
+ * 品牌色彩系统 — 琥珀强调 + 中性深底
+ * - :root 浅色主题（琥珀金品牌色 + 暖色中性底）
+ * - .dark 深色主题（中性深黑底 + 琥珀强调；战场氛围由背景图层承载，UI 面板保持中性不染色）
+ * - [data-theme="bf1"] 游戏专属覆盖（深色背景同走中性，仅主按钮色相偏橙）
+ * ====================================================================== */
+
+@layer base {
+  :root {
+    --background: oklch(0.98 0.008 75);
+    --foreground: oklch(0.15 0.02 60);
+
+    --card: oklch(1 0.005 75);
+    --card-foreground: oklch(0.15 0.02 60);
+
+    --popover: oklch(1 0.005 75);
+    --popover-foreground: oklch(0.15 0.02 60);
+
+    --primary: oklch(0.55 0.15 60);
+    --primary-foreground: oklch(0.98 0 0);
+
+    --secondary: oklch(0.94 0.02 65);
+    --secondary-foreground: oklch(0.25 0.04 60);
+
+    --muted: oklch(0.94 0.015 65);
+    --muted-foreground: oklch(0.5 0.03 60);
+
+    --accent: oklch(0.92 0.03 60);
+    --accent-foreground: oklch(0.25 0.04 60);
+
+    --destructive: oklch(0.58 0.22 27);
+    --destructive-foreground: oklch(0.98 0 0);
+
+    --border: oklch(0.9 0.02 65);
+    --input: oklch(0.9 0.02 65);
+    --ring: oklch(0.55 0.15 60);
+
+    /* 战地 UI 为硬朗方角几何，半径压到近直角（仅留 2px 防止像素生硬），
+       radius-sm/md 经 calc 后归零，全站 rounded-* 元素随之方角化 */
+    --radius: 0.125rem;
+  }
+
+  .dark {
+    --background: oklch(0.14 0 0);
+    --foreground: oklch(0.96 0 0);
+
+    --card: oklch(0.18 0 0);
+    --card-foreground: oklch(0.96 0 0);
+
+    --popover: oklch(0.18 0 0);
+    --popover-foreground: oklch(0.96 0 0);
+
+    --primary: oklch(0.72 0.15 60);
+    --primary-foreground: oklch(0.14 0 0);
+
+    --secondary: oklch(0.24 0 0);
+    --secondary-foreground: oklch(0.96 0 0);
+
+    --muted: oklch(0.24 0 0);
+    --muted-foreground: oklch(0.65 0 0);
+
+    --accent: oklch(0.24 0 0);
+    --accent-foreground: oklch(0.96 0 0);
+
+    --destructive: oklch(0.58 0.22 27);
+    --destructive-foreground: oklch(0.98 0 0);
+
+    --border: oklch(0.28 0 0);
+    --input: oklch(0.28 0 0);
+    --ring: oklch(0.72 0.15 60);
+  }
+
+  /* BF1 主题：更偏棕红的战地废土色调，与全局琥珀金形成区分 */
+  [data-theme="bf1"] {
+    --primary: oklch(0.55 0.15 50);
+    --primary-foreground: oklch(0.98 0 0);
+    --accent: oklch(0.65 0.18 30);
+    --accent-foreground: oklch(0.98 0 0);
+    --ring: oklch(0.55 0.15 50);
+  }
+
+  [data-theme="bf1"].dark {
+    --background: oklch(0.14 0 0);
+    --foreground: oklch(0.96 0 0);
+    --card: oklch(0.18 0 0);
+    --card-foreground: oklch(0.96 0 0);
+    --popover: oklch(0.18 0 0);
+    --popover-foreground: oklch(0.96 0 0);
+    --primary: oklch(0.72 0.15 50);
+    --primary-foreground: oklch(0.14 0 0);
+    --secondary: oklch(0.24 0 0);
+    --secondary-foreground: oklch(0.96 0 0);
+    --muted: oklch(0.24 0 0);
+    --muted-foreground: oklch(0.65 0 0);
+    --border: oklch(0.28 0 0);
+    --input: oklch(0.28 0 0);
+  }
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+  --font-display: var(--font-display), var(--font-sans), system-ui, sans-serif;
+}
+
+@layer base {
+  * {
+    border-color: var(--border);
+  }
+  body {
+    background-color: var(--background);
+    color: var(--foreground);
+    font-family: var(--font-sans), system-ui, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    padding-bottom: env(safe-area-inset-bottom);
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  /* 移动端最小触控区 44pt */
+  button,
+  a,
+  [role="button"] {
+    min-height: 44px;
+    min-width: 44px;
+  }
+  /* iOS Safari 聚焦字号小于 16px 的输入框会自动放大页面，手机端统一不低于 16px */
+  @media (max-width: 1023.98px) {
+    input:not([type="checkbox"]):not([type="radio"]):not([type="range"]),
+    select,
+    textarea {
+      font-size: max(16px, 1em);
+    }
+  }
+  .inline-action,
+  .compact-action,
+  table button,
+  table a {
+    min-height: 0;
+    min-width: 0;
+  }
+
+  /* 全站统一滚动条：细窄、半透明浅色方角滑块，取代各浏览器原生样式，
+     与战地大厅的极简滚动条一致；应用以深色为主，浅色滑块在深底上清晰可见。
+     方角滑块呼应全站硬朗几何（--radius 近直角）。 */
+  * {
+    scrollbar-width: thin;
+    scrollbar-color: rgba(255, 255, 255, 0.22) transparent;
+  }
+  ::-webkit-scrollbar {
+    width: 10px;
+    height: 10px;
+  }
+  ::-webkit-scrollbar-track {
+    background: transparent;
+  }
+  ::-webkit-scrollbar-thumb {
+    background-color: rgba(255, 255, 255, 0.18);
+    /* 2px 透明边 + padding-box 裁切，让滑块视觉更细、两侧留白 */
+    border: 2px solid transparent;
+    background-clip: padding-box;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background-color: rgba(255, 255, 255, 0.34);
+  }
+  ::-webkit-scrollbar-corner {
+    background: transparent;
+  }
+}
+
+/* 深色输入框（DarkInput）的 focus 光晕：暖白调，并带轻微的"太阳式"明暗波动。
+   真实阳光不是恒定亮度，会因大气扰动缓慢忽强忽弱——这里用非等距关键帧让光晕
+   强度与扩散半径不规则起伏，营造呼吸般的自然感，而非机械的匀速闪烁。
+   keyframes 只驱动 box-shadow，边框颜色由 :focus-visible 静态设定 + transition 平滑过渡。
+   定义在 @layer 之外（顶层），优先级高于 Tailwind 的 ring utilities，确保覆盖默认双圈。 */
+@keyframes dark-input-sun-glow {
+  0% {
+    box-shadow:
+      0 0 0 1px rgba(255, 238, 209, 0.28),
+      0 0 12px 2px rgba(255, 221, 168, 0.16);
+  }
+  35% {
+    box-shadow:
+      0 0 0 1px rgba(255, 238, 209, 0.44),
+      0 0 22px 5px rgba(255, 221, 168, 0.3);
+  }
+  65% {
+    box-shadow:
+      0 0 0 1px rgba(255, 238, 209, 0.34),
+      0 0 16px 3px rgba(255, 221, 168, 0.2);
+  }
+  100% {
+    box-shadow:
+      0 0 0 1px rgba(255, 238, 209, 0.4),
+      0 0 20px 4px rgba(255, 221, 168, 0.26);
+  }
+}
+
+.dark-input-glow:focus-visible {
+  border-color: rgba(255, 238, 209, 0.5);
+  animation: dark-input-sun-glow 4.5s ease-in-out infinite alternate;
+}
+
+/* 尊重系统「减少动态效果」偏好：关掉波动，退化为静态暖光晕 */
+@media (prefers-reduced-motion: reduce) {
+  .dark-input-glow:focus-visible {
+    animation: none;
+    box-shadow:
+      0 0 0 1px rgba(255, 238, 209, 0.32),
+      0 0 16px 2px rgba(255, 221, 168, 0.2);
+  }
+}
+
+/* 门户页胶片颗粒：SVG 噪点平铺，按非整数步进抖动位置，模拟放映机颗粒闪动 */
+@keyframes film-grain-shift {
+  0% {
+    transform: translate(0, 0);
+  }
+  20% {
+    transform: translate(-3%, 2%);
+  }
+  40% {
+    transform: translate(2%, -4%);
+  }
+  60% {
+    transform: translate(-4%, -1%);
+  }
+  80% {
+    transform: translate(3%, 3%);
+  }
+  100% {
+    transform: translate(0, 0);
+  }
+}
+
+.film-grain {
+  position: fixed;
+  inset: -10%;
+  pointer-events: none;
+  background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='200' height='200'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>");
+  opacity: 0.07;
+  mix-blend-mode: overlay;
+  animation: film-grain-shift 0.6s steps(5) infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .film-grain {
+    animation: none;
+  }
+}
